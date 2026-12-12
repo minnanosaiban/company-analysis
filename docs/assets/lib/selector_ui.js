@@ -1,7 +1,7 @@
 // 「対象の会社」の選択部品（全ページ共通）。選んだ内容は URL に入る。
-import { esc } from './fields.js?v=b35277da02';
-import { MODES, selectedCompanies, searchCompanies } from './selection.js?v=b35277da02';
-import { splitCsv } from './fields.js?v=b35277da02';
+import { esc } from './fields.js?v=0265347532';
+import { MODES, selectedCompanies, searchCompanies } from './selection.js?v=0265347532';
+import { splitCsv } from './fields.js?v=0265347532';
 
 /**
  * el に選択欄を描き、選ばれた会社のリストを返す。

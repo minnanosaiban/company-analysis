@@ -36,6 +36,8 @@ def compute_version() -> str:
     h = hashlib.sha1()
     for p in source_files():
         data = p.read_bytes()
+        if p.suffix in (".js", ".html", ".css", ".json", ".csv", ".svg"):
+            data = data.replace(b"\r\n", b"\n")   # 改行コード（Git の autocrlf）で番号が変わらないようにする
         if p.suffix in (".js", ".html", ".css"):
             data = VER_RE.sub("", data.decode("utf-8")).encode("utf-8")   # 番号そのものは、ハッシュに入れない
         h.update(p.relative_to(DOCS).as_posix().encode() + b"\0" + data + b"\0")

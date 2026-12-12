@@ -1,9 +1,9 @@
 // 入口。データを読み込み、ハッシュに応じてページを描画する。
-import { loadData } from './lib/data.js?v=b35277da02';
-import { parseHash, buildHash, patched } from './lib/router.js?v=b35277da02';
-import { disposeAll } from './lib/charts.js?v=b35277da02';
-import { RANGE_KEYS } from './lib/fields.js?v=b35277da02';
-import { CF_SIGN_KEYS } from './lib/filters.js?v=b35277da02';
+import { loadData } from './lib/data.js?v=0265347532';
+import { parseHash, buildHash, patched } from './lib/router.js?v=0265347532';
+import { disposeAll } from './lib/charts.js?v=0265347532';
+import { RANGE_KEYS } from './lib/fields.js?v=0265347532';
+import { CF_SIGN_KEYS } from './lib/filters.js?v=0265347532';
 
 // ページを移っても引き継ぐパラメータ（対象の会社の選び方、埋め込み表示）
 const SHARED = ['m', 'ind', 'co', 'embed'];
@@ -11,14 +11,14 @@ const SHARED = ['m', 'ind', 'co', 'embed'];
 const FILTER_PARAMS = ['std', 'cons', 'pat', 'p', ...RANGE_KEYS, ...CF_SIGN_KEYS.map((s) => s.param)];
 
 const PAGES = [
-  { path: '',          title: '企業を探す',             load: () => import('./pages/screen.js?v=b35277da02') },
-  { path: 'trend',     title: '財務の推移',             load: () => import('./pages/trend.js?v=b35277da02') },
-  { path: 'compare',   title: '会社を比べる',           load: () => import('./pages/compare.js?v=b35277da02') },
-  { path: 'valuation', title: 'バリュエーション散布図', load: () => import('./pages/valuation.js?v=b35277da02') },
-  { path: 'cashflow',  title: 'CFパターン',             load: () => import('./pages/cashflow.js?v=b35277da02') },
-  { path: 'portfolio', title: '業界ポートフォリオ',     load: () => import('./pages/portfolio.js?v=b35277da02') },
-  { path: 'segments',  title: 'セグメント推移',         load: () => import('./pages/segments.js?v=b35277da02') },
-  { path: 'about',     title: 'データと注意',           load: () => import('./pages/about.js?v=b35277da02') },
+  { path: '',          title: '企業を探す',             load: () => import('./pages/screen.js?v=0265347532') },
+  { path: 'trend',     title: '財務の推移',             load: () => import('./pages/trend.js?v=0265347532') },
+  { path: 'compare',   title: '会社を比べる',           load: () => import('./pages/compare.js?v=0265347532') },
+  { path: 'valuation', title: 'バリュエーション散布図', load: () => import('./pages/valuation.js?v=0265347532') },
+  { path: 'cashflow',  title: 'CFパターン',             load: () => import('./pages/cashflow.js?v=0265347532') },
+  { path: 'portfolio', title: '業界ポートフォリオ',     load: () => import('./pages/portfolio.js?v=0265347532') },
+  { path: 'segments',  title: 'セグメント推移',         load: () => import('./pages/segments.js?v=0265347532') },
+  { path: 'about',     title: 'データと注意',           load: () => import('./pages/about.js?v=0265347532') },
 ];
 
 let data = null;

@@ -1,5 +1,5 @@
 // データと注意（出典・加工・制約）。
-import { esc } from '../lib/fields.js?v=b35277da02';
+import { esc } from '../lib/fields.js?v=0265347532';
 
 export async function render(root, ctx) {
   const { meta, companies } = ctx.data;

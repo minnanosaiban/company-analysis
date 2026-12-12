@@ -1,10 +1,10 @@
 // セグメント推移: 1社を選び、セグメントごとの推移を小さなグラフで並べる。
-import { esc } from '../lib/fields.js?v=b35277da02';
-import { loadSegments } from '../lib/data.js?v=b35277da02';
-import { optionsHtml } from '../lib/ui_common.js?v=b35277da02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=b35277da02';
-import { availableMetrics, segmentSeries, METRIC_LABEL } from '../lib/chartdata.js?v=b35277da02';
-import { searchCompanies } from '../lib/selection.js?v=b35277da02';
+import { esc } from '../lib/fields.js?v=0265347532';
+import { loadSegments } from '../lib/data.js?v=0265347532';
+import { optionsHtml } from '../lib/ui_common.js?v=0265347532';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=0265347532';
+import { availableMetrics, segmentSeries, METRIC_LABEL } from '../lib/chartdata.js?v=0265347532';
+import { searchCompanies } from '../lib/selection.js?v=0265347532';
 
 const DEFAULT_COMPANY = 'E02529';   // 三菱商事（初期表示）
 
