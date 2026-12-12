@@ -1,6 +1,6 @@
 // ECharts の読み込みと、図の作成・片付け。ライブラリは docs/assets/vendor/ に同梱（外部の CDN には依存しない）。
 
-import { mergeChartOption } from './chartdata.js?v=60a1ba03e6';
+import { mergeChartOption } from './chartdata.js?v=b35277da02';
 
 let loading = null;
 const instances = new Set();
