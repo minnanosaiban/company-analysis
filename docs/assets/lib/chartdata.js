@@ -1,6 +1,6 @@
 // 図に渡すデータの組み立て（画面・ECharts に依存しない。テストできる部分）。
 // tests/make_expected_charts.py の Python の基準実装と同じ計算にそろえる（tests/charts.test.mjs で照合）。
-import { isNum } from './fields.js?v=0265347532';
+import { isNum } from './fields.js?v=f8d7b5ad02';
 
 /** 昇順にした配列の q 分位点（線形補間）。 */
 export function quantile(sorted, q) {
@@ -198,8 +198,8 @@ export function bestIndexes(values, better) {
   return values.map((v, i) => (v === top ? i : -1)).filter((i) => i >= 0);
 }
 
-// Treemap のタイルの色（ECharts の既定と同じ色合い。紫だけ、白い文字が読める濃さに調整）と、文字色
-export const TREEMAP_COLORS = ['#5470c6', '#91cc75', '#fac858', '#ee6666', '#73c0de', '#3ba272', '#fc8452', '#8f55aa', '#ea7ccc'];
+// Treemap のタイルの色（淡い色でそろえ、コントラストを抑える）と、文字色
+export const TREEMAP_COLORS = ['#a9c3e3', '#b9d6a8', '#ecd59b', '#e6aeae', '#b4dbe6', '#9fd0bd', '#edc0a0', '#c7b5dd', '#e8bdd6'];
 const relLum = (hex) => {
   const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
   return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
@@ -278,5 +278,33 @@ export function fmtAmount(yen) {
 
 /** 業種などのカテゴリ数に応じた、見分けやすい色（黄金角で色相をずらす）。 */
 export function categoryPalette(n) {
-  return Array.from({ length: n }, (_, i) => `hsl(${Math.round((i * 137.508) % 360)}, ${58 + (i % 3) * 8}%, ${46 + (i % 2) * 8}%)`);
+  return Array.from({ length: n }, (_, i) => `hsl(${Math.round((i * 137.508) % 360)}, ${38 + (i % 3) * 6}%, ${55 + (i % 2) * 7}%)`);
+}
+
+// ── 同業種の中の位置（最新期） ──────────────────────────────────
+
+export const PEER_KEYS = ['op_margin', 'net_margin', 'roe', 'equity_ratio', 'rev_growth', 'rev', 'total_assets', 'operating_cf', 'fcf'];
+
+/** 中央値（数値だけを使う。なければ null）。 */
+export function median(values) {
+  const a = values.filter(isNum).sort((x, y) => x - y);
+  return a.length ? quantile(a, 0.5) : null;
+}
+
+/**
+ * 業種の全社を、指標 key の大きい順に並べる。
+ * 戻り値: { rows:[{ e, name, sec, rank, value, ...compareValues }]（値のない会社は末尾・rank は null）, median, count（値のある社数） }
+ * rank は大きい順（同じ値は同じ順位）。
+ */
+export function peerRanking(data, industry, key) {
+  const rows = data.companies.filter((c) => c.i === industry && data.byCompany.has(c.e))
+    .map((c) => {
+      const cmp = compareValues(data.byCompany.get(c.e));
+      return { e: c.e, name: c.n, sec: c.s, value: cmp.values[key], ...cmp };
+    });
+  const known = rows.filter((r) => isNum(r.value)).sort((a, b) => b.value - a.value || a.sec.localeCompare(b.sec));
+  known.forEach((r, i) => { r.rank = i && known[i - 1].value === r.value ? known[i - 1].rank : i + 1; });
+  const unknown = rows.filter((r) => !isNum(r.value)).sort((a, b) => a.sec.localeCompare(b.sec));
+  unknown.forEach((r) => { r.rank = null; });
+  return { rows: [...known, ...unknown], median: median(known.map((r) => r.value)), count: known.length };
 }

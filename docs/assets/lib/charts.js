@@ -1,6 +1,6 @@
 // ECharts の読み込みと、図の作成・片付け。ライブラリは docs/assets/vendor/ に同梱（外部の CDN には依存しない）。
 
-import { mergeChartOption } from './chartdata.js?v=0265347532';
+import { mergeChartOption } from './chartdata.js?v=f8d7b5ad02';
 
 let loading = null;
 const instances = new Set();
@@ -23,7 +23,10 @@ const css = (name) => getComputedStyle(document.documentElement).getPropertyValu
 
 /** 現在のテーマ（ライト／ダーク）の色。 */
 export function themeColors() {
-  return { fg: css('--fg'), muted: css('--muted'), line: css('--line'), bg: css('--bg'), surface: css('--surface'), accent: css('--accent'), warn: css('--warn') };
+  return {
+    fg: css('--fg'), muted: css('--muted'), line: css('--line'), bg: css('--bg'), surface: css('--surface'), accent: css('--accent'), warn: css('--warn'),
+    series: [1, 2, 3, 4, 5].map((i) => css(`--s${i}`)), neg: css('--s-neg'), other: css('--s-other'),
+  };
 }
 
 /** すべての図に共通の設定（文字・ツールチップの色）。 */

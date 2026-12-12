@@ -1,6 +1,6 @@
 // データの読み込みと、会社×期の表の組み立て。画面に依存しない（fetch の基準 URL だけ渡す）。
-import { isNum } from './fields.js?v=0265347532';
-import { classifyCF } from './cf.js?v=0265347532';
+import { isNum } from './fields.js?v=f8d7b5ad02';
+import { classifyCF } from './cf.js?v=f8d7b5ad02';
 
 const GROUP_ORDER = { 商社: 0, 石油: 1 };
 

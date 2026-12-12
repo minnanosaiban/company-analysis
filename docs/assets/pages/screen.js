@@ -1,9 +1,11 @@
 // 企業を探す（スクリーニング）: 条件で絞り込み、結果を表で見る。
-import { FIELD, RANGE_KEYS, esc, fmtValue, isNum, parseRange, splitCsv } from '../lib/fields.js?v=0265347532';
-import { periodRows } from '../lib/data.js?v=0265347532';
-import { applyFilters, sortRows, hasActiveFilters, STANDARDS, STANDARD_LABEL, CF_SIGN_KEYS } from '../lib/filters.js?v=0265347532';
-import { PATTERNS, PATTERN_COLOR } from '../lib/cf.js?v=0265347532';
-import { renderSelector } from '../lib/selector_ui.js?v=0265347532';
+import { addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
+import { metricCell, unitLabel } from '../lib/export.js?v=f8d7b5ad02';
+import { FIELD, FIELDS, RANGE_KEYS, esc, fmtValue, isNum, parseRange, splitCsv } from '../lib/fields.js?v=f8d7b5ad02';
+import { periodRows } from '../lib/data.js?v=f8d7b5ad02';
+import { applyFilters, sortRows, hasActiveFilters, STANDARDS, STANDARD_LABEL, CF_SIGN_KEYS } from '../lib/filters.js?v=f8d7b5ad02';
+import { PATTERNS, PATTERN_COLOR } from '../lib/cf.js?v=f8d7b5ad02';
+import { renderSelector } from '../lib/selector_ui.js?v=f8d7b5ad02';
 
 const PAGE_SIZE = 50;
 const PERIOD_LABELS = ['最新期', '1期前', '2期前', '3期前', '4期前'];
@@ -175,8 +177,8 @@ function renderResults(el, ctx, filtered, targetCount, offset) {
         <a class="btn" href="${ctx.link('cashflow', {}, { withFilters: true })}">CFパターンで見る →</a>
         <a class="btn" href="${ctx.link('portfolio', {}, { withFilters: true })}">セグメント構成で見る →</a>
         <a class="btn" href="${ctx.link('compare', { cc: sorted.slice(0, 5).map((r) => r.e).join(',') })}">${sorted.length > 5 ? '先頭の5社' : '表示中の会社'}を比べる →</a>` : ''}
-      <button class="btn" id="csv" type="button" ${filtered.length ? '' : 'disabled'}>この結果を CSV で保存</button>
     </div>
+    <div id="dl"></div>
     ${filtered.length ? `
       <div class="table-wrap"><table class="data"><thead>${head}</thead><tbody>${body}</tbody></table></div>
       <div class="pager">
@@ -195,28 +197,13 @@ function renderResults(el, ctx, filtered, targetCount, offset) {
     ctx.update({ sort: k, dir: next, pg: '' });
   }));
   el.querySelectorAll('[data-pg]').forEach((b) => b.addEventListener('click', () => ctx.update({ pg: b.dataset.pg === '1' ? '' : b.dataset.pg })));
-  const csvBtn = el.querySelector('#csv');
-  if (csvBtn) csvBtn.addEventListener('click', () => downloadCsv(sorted, offset));
+  if (filtered.length) addTableButtons(el.querySelector('#dl'), `企業一覧_${PERIOD_LABELS[offset]}`, () => exportList(sorted));
 }
 
-function downloadCsv(rows, offset) {
-  const head = ['証券コード', '会社名', '業種', '会計基準', '連結', 'FY', ...COLUMNS.map((k) => `${FIELD[k].label}(${FIELD[k].unit})`), 'CFパターン'];
-  const q = (s) => `"${String(s ?? '').replace(/"/g, '""')}"`;
-  const lines = [head.map(q).join(',')];
-  rows.forEach((r) => {
-    lines.push([
-      q(r.sec), q(r.name), q(r.industry), q(r.std), r.cons ? '連結' : '個別', q(r.fy),
-      ...COLUMNS.map((k) => (isNum(r[k]) ? (r[k] * FIELD[k].scale).toFixed(FIELD[k].digits) : '')),
-      q(r.pattern || ''),
-    ].join(','));
-  });
-  lines.push('', q('出典: EDINET閲覧（提出）サイト、公共データ利用規約（第1.0版）。minnanosaiban が加工。'));
-  const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = `companies_${PERIOD_LABELS[offset]}.csv`;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+/** 絞り込みの結果（全件）を、すべての指標の列を付けて保存する。 */
+function exportList(rows) {
+  const out = [['証券コード', '会社名', '業種', '会計基準', '連結・個別', '決算期', ...FIELDS.map((f) => unitLabel(f.label, f.unit)), 'CFパターン']];
+  rows.forEach((r) => out.push([r.sec, r.name, r.industry, r.std, r.cons ? '連結' : '個別', r.fy,
+    ...FIELDS.map((f) => metricCell(f, r[f.key])), r.pattern || '']));
+  return { sheets: [{ name: '企業一覧', rows: out, widths: [12, 28, 16] }] };
 }

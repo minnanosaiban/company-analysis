@@ -1,12 +1,13 @@
 // 財務の推移: 会社ごとの時系列。1社は指標ごとの小さなグラフ、複数社（最大5社）は重ねて比べる。
-import { esc, splitCsv, isNum } from '../lib/fields.js?v=0265347532';
-import { renderPicker, optionsHtml } from '../lib/ui_common.js?v=0265347532';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=0265347532';
-import { TREND_METRICS, TREND_GROUPS, trendData, indexSeries, hasValues, standardChange } from '../lib/chartdata.js?v=0265347532';
+import { esc, splitCsv, isNum } from '../lib/fields.js?v=f8d7b5ad02';
+import { renderPicker, optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
+import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
+import { metricCell, unitLabel } from '../lib/export.js?v=f8d7b5ad02';
+import { TREND_METRICS, TREND_GROUPS, trendData, indexSeries, hasValues, standardChange } from '../lib/chartdata.js?v=f8d7b5ad02';
 
 const DEFAULT_COMPANY = 'E02529';   // 三菱商事（初期表示）
 const MAX_COMPANIES = 5;
-const COLORS = ['#2563eb', '#ea580c', '#16a34a', '#9333ea', '#dc2626'];
 const INDEXABLE = new Set(['rev', 'total_assets', 'net_assets', 'operating_income', 'ordinary_income', 'net_income']);
 const PERIOD_OPTIONS = [['', 'すべての期'], ['5', '直近5期'], ['8', '直近8期'], ['10', '直近10期']];
 
@@ -56,6 +57,7 @@ export async function render(root, ctx) {
   const companies = codes.map((e) => data.byE.get(e));
   const tds = codes.map((e) => trendData(data.byCompany.get(e), n));
   const tc = themeColors();
+  const COLORS = tc.series;
 
   // ── 注記
   const notes = [];
@@ -88,8 +90,8 @@ export async function render(root, ctx) {
     const vals = td.series[key].map((v) => (v === null ? null : v * m.scale));
     const cats = td.fys.map(ym);
     const series = m.kind === 'bar'
-      ? { type: 'bar', barCategoryGap: '35%', data: vals.map((v) => ({ value: v, itemStyle: { color: v !== null && v < 0 ? tc.warn : tc.accent } })) }
-      : { type: 'line', data: vals, symbolSize: 6, itemStyle: { color: tc.accent }, lineStyle: { color: tc.accent, width: 2 } };
+      ? { type: 'bar', barCategoryGap: '35%', data: vals.map((v) => ({ value: v, itemStyle: { color: v !== null && v < 0 ? tc.neg : COLORS[0] } })) }
+      : { type: 'line', data: vals, symbolSize: 6, itemStyle: { color: COLORS[0] }, lineStyle: { color: COLORS[0], width: 2 } };
     if (m.kind === 'line' && (key === 'roe' || key === 'equity_ratio')) series.markLine = { silent: true, symbol: 'none', lineStyle: { color: tc.muted, opacity: 0.4, width: 0.8 }, label: { show: false }, data: [{ yAxis: 0 }] };
     return {
       grid: { left: 58, right: 14, top: 18, bottom: cats.length > 7 ? 46 : 32 },
@@ -143,7 +145,9 @@ export async function render(root, ctx) {
       card.className = 'chart-card';
       card.innerHTML = `<h3>${esc(m.label)}<span class="muted small">（${esc(unit)}）</span></h3><div class="sm"></div>`;
       grid.appendChild(card);
-      mountChart(card.querySelector('.sm'), multi ? multiOption(k) : singleOption(k), { height: multi ? 230 : 200 });
+      const chart = mountChart(card.querySelector('.sm'), multi ? multiOption(k) : singleOption(k), { height: multi ? 230 : 200 });
+      addImageButton(card, chart, `${multi ? '' : `${companies[0].n} `}${m.label}（${unit}）`,
+        multi ? companies.map((c, i) => ({ name: c.n, color: COLORS[i] })) : []);
       anyChart = true;
     });
   });
@@ -163,6 +167,13 @@ export async function render(root, ctx) {
   next.innerHTML = `<h3 class="bar-title" style="margin-top:2rem">次に見る</h3><ul>${nextLinks.join('')}</ul>`;
   out.appendChild(next);
 
+  // ── 保存（Excel・CSV）
+  if (anyChart) {
+    const bar = document.createElement('div');
+    out.insertBefore(bar, out.children[1]);
+    addTableButtons(bar, `財務の推移_${companies.map((c) => c.n).join('_')}`, () => exportSheets(companies, tds));
+  }
+
   // ── 数値の表（会社ごと）
   root.querySelector('#table').innerHTML = companies.map((c, i) => {
     const td = tds[i];
@@ -172,4 +183,24 @@ export async function render(root, ctx) {
       ${keys.map((k) => { const m = TREND_METRICS[k]; return `<tr><td class="l name sticky-col">${esc(m.label)}<span class="sec">${esc(m.unit)}</span></td>${td.series[k].map((v) => `<td class="${isNum(v) && v < 0 ? 'neg' : ''}">${fmt(m, v)}</td>`).join('')}</tr>`; }).join('')}
       </tbody></table></div>`;
   }).join('');
+}
+
+/** 保存する表。1枚目は会社×期の一覧（集計・グラフ作成向き）、続いて会社ごとの「指標×期」の表。 */
+function exportSheets(companies, tds) {
+  const keys = Object.keys(TREND_METRICS).filter((k) => tds.some((td) => hasValues(td.series[k])));
+  const list = [['証券コード', '会社名', '決算期', '会計基準', '連結・個別', ...keys.map((k) => unitLabel(TREND_METRICS[k].label, TREND_METRICS[k].unit))]];
+  companies.forEach((c, i) => {
+    const td = tds[i];
+    td.fys.forEach((fy, j) => list.push([c.s, c.n, fy, td.std[j] || '', c.c ? '連結' : '個別', ...keys.map((k) => metricCell(TREND_METRICS[k], td.series[k][j]))]));
+  });
+  const each = companies.map((c, i) => {
+    const td = tds[i];
+    const rows = [['指標', ...td.fys.map(ym)], ['会計基準', ...td.std.map((s) => s || '')]];
+    keys.filter((k) => hasValues(td.series[k])).forEach((k) => {
+      const m = TREND_METRICS[k];
+      rows.push([unitLabel(m.label, m.unit), ...td.series[k].map((v) => metricCell(m, v))]);
+    });
+    return { name: c.n, rows, widths: [28] };
+  });
+  return { sheets: [{ name: '一覧', rows: list, widths: [12, 24, 12] }, ...each] };
 }

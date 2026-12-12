@@ -1,18 +1,18 @@
 // バリュエーション散布図: 財務指標を2軸でプロット。業種などで色分け、中央値の十字線、外れ値の除外、強調表示。
-import { FIELD, esc, fmtValue, isNum, splitCsv } from '../lib/fields.js?v=0265347532';
-import { periodRows } from '../lib/data.js?v=0265347532';
-import { applyFilters } from '../lib/filters.js?v=0265347532';
-import { renderSelector } from '../lib/selector_ui.js?v=0265347532';
-import { renderPicker, renderFilterBanner, optionsHtml } from '../lib/ui_common.js?v=0265347532';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=0265347532';
-import { clipBounds, markerSizes, categoryPalette, quantile } from '../lib/chartdata.js?v=0265347532';
+import { FIELD, esc, fmtValue, isNum, splitCsv } from '../lib/fields.js?v=f8d7b5ad02';
+import { periodRows } from '../lib/data.js?v=f8d7b5ad02';
+import { applyFilters } from '../lib/filters.js?v=f8d7b5ad02';
+import { renderSelector } from '../lib/selector_ui.js?v=f8d7b5ad02';
+import { renderPicker, renderFilterBanner, optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
+import { clipBounds, markerSizes, categoryPalette, quantile } from '../lib/chartdata.js?v=f8d7b5ad02';
 
 const AXIS_KEYS = ['roe', 'per', 'equity_ratio', 'eps', 'dps', 'bps', 'net_sales', 'net_income', 'gross_profit', 'total_assets', 'net_assets', 'operating_cf'];
 const SIZE_KEYS = ['none', 'net_sales', 'net_income', 'total_assets', 'gross_profit'];
 const COLOR_BY = [['industry', '業種'], ['std', '会計基準'], ['group', '商社・石油']];
 const PERIODS = ['最新期', '1期前', '2期前', '3期前', '4期前'];
-const GROUP_COLOR = { 商社: '#1f77b4', 石油: '#d62728', その他: '#b0b0b0' };
-const STD_COLOR = { JP: '#1f77b4', IFRS: '#ff7f0e', US: '#2ca02c' };
+const GROUP_COLOR = { 商社: '#4f86c6', 石油: '#c4676b', その他: '#b6bac1' };
+const STD_COLOR = { JP: '#4f86c6', IFRS: '#bd7640', US: '#35a07c' };
 
 const pick = (v, allowed, dflt) => (allowed.includes(v) ? v : dflt);
 

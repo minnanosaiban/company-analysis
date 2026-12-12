@@ -53,6 +53,8 @@ node tests\logic.test.mjs
 if errorlevel 1 goto test_failed
 node tests\charts.test.mjs
 if errorlevel 1 goto test_failed
+node tests\export.test.mjs
+if errorlevel 1 goto test_failed
 
 echo === Check for personal info ===
 git add -A

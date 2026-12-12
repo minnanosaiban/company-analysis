@@ -1,10 +1,11 @@
 // セグメント推移: 1社を選び、セグメントごとの推移を小さなグラフで並べる。
-import { esc } from '../lib/fields.js?v=0265347532';
-import { loadSegments } from '../lib/data.js?v=0265347532';
-import { optionsHtml } from '../lib/ui_common.js?v=0265347532';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=0265347532';
-import { availableMetrics, segmentSeries, METRIC_LABEL } from '../lib/chartdata.js?v=0265347532';
-import { searchCompanies } from '../lib/selection.js?v=0265347532';
+import { esc } from '../lib/fields.js?v=f8d7b5ad02';
+import { loadSegments } from '../lib/data.js?v=f8d7b5ad02';
+import { optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
+import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
+import { availableMetrics, segmentSeries, METRIC_LABEL } from '../lib/chartdata.js?v=f8d7b5ad02';
+import { searchCompanies } from '../lib/selection.js?v=f8d7b5ad02';
 
 const DEFAULT_COMPANY = 'E02529';   // 三菱商事（初期表示）
 
@@ -88,6 +89,7 @@ export async function render(root, ctx) {
   out.innerHTML = `
     <h2 style="margin-top:2rem">${esc(company.n)} ― ${esc(METRIC_LABEL[metric])}（億円・${nPeriods}期）</h2>
     ${noLabel ? `<p class="tag-note">ℹ ${noLabel}件のセグメントは、日本語の名称が未整備のため、英字のキーを区切って表示しています。</p>` : ''}
+    <div id="dl"></div>
     <div class="chart-sm-grid" id="grid"></div>
     <details class="panel"><summary>数値テーブル（億円）</summary><div class="panel-body"><div class="table-wrap"><table class="data"><thead><tr><th class="l">セグメント</th>
       ${res.fys.map((f) => `<th>${esc(f.slice(0, 7))}</th>`).join('')}</tr></thead><tbody>
@@ -102,18 +104,26 @@ export async function render(root, ctx) {
     grid.appendChild(card);
     const oku = s.values.map((v) => (v === null ? null : v / 1e8));
     const hasNeg = oku.some((v) => v !== null && v < 0);
-    const base = hasNeg ? tc.warn : tc.accent;
+    const base = hasNeg ? tc.neg : tc.series[0];
     const fmt = (v) => (v === null || v === undefined ? '' : Number(v).toLocaleString('ja-JP', { maximumFractionDigits: 0 }));
-    mountChart(card.querySelector('.sm'), {
+    const chart = mountChart(card.querySelector('.sm'), {
       grid: { left: 52, right: 14, top: 22, bottom: 30 },
       tooltip: { trigger: 'axis', formatter: (ps) => `${esc(s.name)}<br>FY ${esc(String(ps[0].axisValue).slice(0, 7))}：${fmt(ps[0].value)}億円` },
       xAxis: { type: 'category', data: res.fys.map((f) => f.slice(0, 7)), axisLabel: { color: tc.muted, fontSize: 10, rotate: 30 }, axisLine: { lineStyle: { color: tc.line } } },
       yAxis: { type: 'value', axisLabel: { color: tc.muted, fontSize: 10, formatter: (v) => v.toLocaleString('ja-JP') }, splitLine: { lineStyle: { color: tc.line } } },
       series: [kind === 'bar'
-        ? { type: 'bar', data: oku.map((v) => ({ value: v, itemStyle: { color: v !== null && v < 0 ? tc.warn : tc.accent } })), label: { show: true, position: 'top', fontSize: 10, color: tc.fg, formatter: (p) => fmt(p.value) }, barCategoryGap: '30%' }
+        ? { type: 'bar', data: oku.map((v) => ({ value: v, itemStyle: { color: v !== null && v < 0 ? tc.neg : tc.series[0] } })), label: { show: true, position: 'top', fontSize: 10, color: tc.fg, formatter: (p) => fmt(p.value) }, barCategoryGap: '30%' }
         : { type: 'line', data: oku, symbolSize: 7, itemStyle: { color: base }, lineStyle: { color: base, width: 2 }, markLine: { silent: true, symbol: 'none', lineStyle: { color: tc.muted, opacity: 0.4, width: 0.7 }, label: { show: false }, data: [{ yAxis: 0 }] } }],
     }, { height: 200 });
+    addImageButton(card, chart, `${company.n} ${s.name} ${METRIC_LABEL[metric]}（億円）`);
   });
+
+  addTableButtons(out.querySelector('#dl'), `セグメント推移_${company.n}_${METRIC_LABEL[metric]}`, () => ({
+    sheets: [{
+      name: 'セグメント推移', widths: [36],
+      rows: [[`セグメント：${METRIC_LABEL[metric]}（億円）`, ...res.fys], ...res.series.map((s) => [s.name, ...s.values.map((v) => (v === null ? null : { v: v / 1e8, f: 'int' }))])],
+    }],
+  }));
 
   // ── 次に見る
   const peers = pool.filter((c) => c.i === company.i && c.e !== ed).sort((a, b) => a.s.localeCompare(b.s)).slice(0, 2).map((c) => c.e);

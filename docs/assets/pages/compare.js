@@ -1,12 +1,14 @@
 // 会社の比較: 最大5社の最新期を、並べた表と棒グラフで比べる。
-import { esc, splitCsv, isNum } from '../lib/fields.js?v=0265347532';
-import { renderPicker } from '../lib/ui_common.js?v=0265347532';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=0265347532';
-import { COMPARE_ROWS, compareValues, bestIndexes, standardChange } from '../lib/chartdata.js?v=0265347532';
+import { esc, splitCsv, isNum } from '../lib/fields.js?v=f8d7b5ad02';
+import { renderPicker } from '../lib/ui_common.js?v=f8d7b5ad02';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
+import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
+import { metricCell, unitLabel } from '../lib/export.js?v=f8d7b5ad02';
+import { renderPeers } from './peers.js?v=f8d7b5ad02';
+import { COMPARE_ROWS, compareValues, bestIndexes } from '../lib/chartdata.js?v=f8d7b5ad02';
 
 const DEFAULT_COMPANIES = ['E02529', 'E02513'];   // 三菱商事・三井物産（初期表示）
 const MAX_COMPANIES = 5;
-const COLORS = ['#2563eb', '#ea580c', '#16a34a', '#9333ea', '#dc2626'];
 const BAR_METRICS = ['op_margin', 'roe', 'equity_ratio', 'rev_growth'];
 
 const ym = (fy) => `${fy.slice(0, 4)}/${fy.slice(5, 7)}`;
@@ -15,6 +17,7 @@ const fmt = (m, v) => (isNum(v) ? (v * m.scale).toLocaleString('ja-JP', { minimu
 export async function render(root, ctx) {
   const { data, params } = ctx;
   await loadECharts();
+  const COLORS = themeColors().series;
 
   const fromUrl = splitCsv(params.get('cc')).filter((e) => data.byCompany.has(e));
   const codes = (fromUrl.length ? fromUrl : DEFAULT_COMPANIES).slice(0, MAX_COMPANIES);
@@ -62,13 +65,14 @@ export async function render(root, ctx) {
     card.className = 'chart-card';
     card.innerHTML = `<h3>${esc(m.label)}<span class="muted small">（${esc(m.unit)}）</span></h3><div class="sm"></div>`;
     grid.appendChild(card);
-    mountChart(card.querySelector('.sm'), {
+    const chart = mountChart(card.querySelector('.sm'), {
       grid: { left: 50, right: 14, top: 18, bottom: 56 },
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: (v) => (v === null || v === undefined ? '—' : `${Number(v).toFixed(m.digits)} ${m.unit}`) },
       xAxis: { type: 'category', data: companies.map((c) => c.n), axisLabel: { color: tc.muted, fontSize: 10, interval: 0, width: 64, overflow: 'break' }, axisLine: { lineStyle: { color: tc.line } } },
       yAxis: { type: 'value', axisLabel: { color: tc.muted, fontSize: 10 }, splitLine: { lineStyle: { color: tc.line } } },
       series: [{ type: 'bar', barCategoryGap: '40%', data: vals.map((v, i) => ({ value: v, itemStyle: { color: COLORS[i] } })) }],
     }, { height: 230 });
+    addImageButton(card, chart, `${m.label}の比較（${m.unit}・最新期）`, companies.map((co, i) => ({ name: `${co.n}（FY ${ym(cmp[i].fy)}）`, color: COLORS[i] })));
   });
 
   // ── 表
@@ -90,14 +94,36 @@ export async function render(root, ctx) {
   const tbl = document.createElement('section');
   tbl.innerHTML = `<h3 class="bar-title" style="margin-top:2rem">数値の比較（最新期）</h3>
     <div class="table-wrap"><table class="data compare"><thead><tr><th class="l sticky-col">指標</th>${head}</tr></thead><tbody>${body}${patternRow}</tbody></table></div>
-    <p class="muted small">売上の前期比は、前期の有価証券報告書が公開データにあり、同じ区分の収益で比べられるときだけ表示します。</p>
+    <p class="muted small">売上の前期比は、前期の有価証券報告書が公開データにあり、同じ区分の収益で比べられるときだけ表示します。</p>`;
+  out.appendChild(tbl);
+  const dl = document.createElement('div');
+  tbl.insertBefore(dl, tbl.querySelector('.table-wrap'));
+  addTableButtons(dl, `会社比較_${companies.map((co) => co.n).join('_')}`, () => {
+    const rows = [['指標', ...companies.map((co) => co.n)],
+      ['証券コード', ...companies.map((co) => co.s)],
+      ['業種', ...companies.map((co) => co.i)],
+      ['決算期', ...cmp.map((x) => x.fy)],
+      ['会計基準', ...cmp.map((x) => x.std)],
+      ['連結・個別', ...companies.map((co) => (co.c ? '連結' : '個別'))]];
+    COMPARE_ROWS.forEach((m) => rows.push([unitLabel(m.label, m.unit), ...cmp.map((x) => metricCell(m, x.values[m.key]))]));
+    rows.push(['CFパターン', ...cmp.map((x) => x.pattern || '')]);
+    return { sheets: [{ name: '会社比較', rows, widths: [28, 22, 22, 22, 22, 22] }] };
+  });
+
+  // ── 同業種の全社の中の位置
+  const peers = document.createElement('section');
+  out.appendChild(peers);
+  renderPeers(peers, ctx, { codes, companies, COLORS });
+
+  const next = document.createElement('section');
+  next.innerHTML = `
     <h3 class="bar-title" style="margin-top:2rem">次に見る</h3>
     <ul>
       <li><a href="${ctx.link('trend', { tc: codes.join(',') })}">この${codes.length}社の財務の推移を、重ねて見る →</a></li>
       <li><a href="${ctx.link('valuation', { m: 'co', co: codes.join(','), x: 'roe', y: 'per', lab: '1' })}">ROE と PER の散布図で、この${codes.length}社の位置を見る →</a></li>
       <li><a href="${ctx.link('', {})}">条件から、比べる会社を探し直す →</a></li>
     </ul>`;
-  out.appendChild(tbl);
+  out.appendChild(next);
 
   // ── 関連する連載記事（ブログ）
   const BLOG = 'https://minnanosaiban.github.io/tomo/blog/posts/';

@@ -12,6 +12,10 @@
   --warn: #d93025;
   --orange: #f57c00;
   --shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  /* 図の色。コントラストを抑えつつ、色覚の違いがあっても隣どうしを見分けられる組み合わせ */
+  --s1: #4f86c6; --s2: #bd7640; --s3: #35a07c; --s4: #8d6cc4; --s5: #a8902c;
+  --s-neg: #c4616a;
+  --s-other: #c3c9d1;
   --radius: 8px;
 }
 @media (prefers-color-scheme: dark) {
@@ -26,6 +30,9 @@
     --accent-fg: #0b1020;
     --warn: #f2545b;
     --shadow: 0 1px 3px rgba(0, 0, 0, .5);
+    --s1: #5a8fcc; --s2: #b9743f; --s3: #2f9a78; --s4: #9879cc; --s5: #a18a30;
+    --s-neg: #c66a72;
+    --s-other: #4a515c;
   }
 }
 
@@ -200,3 +207,9 @@ input[type="text"], input[type="search"], input[type="number"], select { min-hei
 /* 開閉の見出し・並べ替えの見出し */
 .panel > summary { display: flex; align-items: center; min-height: 44px; list-style: none; }
 table.data th[data-sort] { height: 44px; }
+
+/* 保存ボタン */
+.dl-row { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0 .2rem; }
+.img-save { font-size: .8rem; }
+.chart-card { display: flex; flex-direction: column; min-width: 0; }
+.chart-card .img-save { align-self: flex-end; }

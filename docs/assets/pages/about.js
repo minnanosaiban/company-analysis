@@ -1,5 +1,5 @@
 // データと注意（出典・加工・制約）。
-import { esc } from '../lib/fields.js?v=0265347532';
+import { esc } from '../lib/fields.js?v=f8d7b5ad02';
 
 export async function render(root, ctx) {
   const { meta, companies } = ctx.data;
@@ -20,6 +20,11 @@ export async function render(root, ctx) {
       <a href="https://disclosure2.edinet-fsa.go.jp/" target="_blank" rel="noopener">EDINET閲覧（提出）サイト</a>、
       <a href="https://www.digital.go.jp/resources/open_data/public_data_license_v1.0" target="_blank" rel="noopener">公共データ利用規約（第1.0版）</a>。
       <a href="https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WZEK0030.html" target="_blank" rel="noopener">EDINET 利用規約</a>。</p>
+
+    <h2>仕事での利用</h2>
+    <p>表は Excel・CSV で、図は画像で保存して、資料に使えます。公共データ利用規約（第1.0版）に従い、<b>出典と加工の明記</b>をすれば、商用でも利用できます
+      （保存したファイルと画像には、出典を入れています）。対象はこのサイトに収録している会社だけで、非上場の会社などは含まれません。
+      取引の判断などに使うときは、数値を各社の有価証券報告書で確認してください。</p>
 
     <h2>見るときの注意</h2>
     <ul>
