@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02060",
+    "sec_code": "6387",
+    "company_name": "サムコ 株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-22",
+    "doc_id": "S100Z9F4"
+  },
+  "financials": {
+    "dps": 75,
+    "net_sales": 10800467000,
+    "ordinary_income": 3110114000,
+    "eps": 277.73,
+    "operating_cf": 3807202000,
+    "investing_cf": -146782000,
+    "financing_cf": -525806000,
+    "net_assets": 15625345000,
+    "total_assets": 21511503000,
+    "bps": 1945.31,
+    "cash_end": 8207348000,
+    "equity_ratio": 0.726,
+    "roe": 0.153,
+    "per": 30.6,
+    "gross_profit": 5535515000,
+    "operating_income": 3004541000,
+    "income_tax_expense": 899239000,
+    "interest_bearing_debt_current": 1000000000,
+    "current_portion_lt_loans": 23351000,
+    "lease_liabilities_current": 3071000,
+    "lease_liabilities_noncurrent": 4365000,
+    "depreciation": 131694000,
+    "capex_ppe": -121040000,
+    "current_assets": 15839891000,
+    "current_liabilities": 4849329000,
+    "noncurrent_assets": 5671612000,
+    "noncurrent_liabilities": 1036828000,
+    "ppe": 4528141000,
+    "intangible_assets": 36134000,
+    "investment_securities": 725038000,
+    "treasury_stock": -14515000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02060-000_2026-07-31_01_2026-10-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

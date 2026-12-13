@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05470",
+    "sec_code": "9514",
+    "company_name": "株式会社エフオン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-25",
+    "doc_id": "S100Z45A"
+  },
+  "financials": {
+    "net_sales": 20737000000,
+    "ordinary_income": 1672000000,
+    "net_income": 1198000000,
+    "comprehensive_income": 1198000000,
+    "eps": 56.67,
+    "dps": 8,
+    "operating_cf": 2824000000,
+    "investing_cf": -1766000000,
+    "financing_cf": -1814000000,
+    "net_assets": 19710000000,
+    "total_assets": 44621000000,
+    "bps": 931.69,
+    "cash_end": 4644000000,
+    "equity_ratio": 0.442,
+    "roe": 0.063,
+    "per": 5.5,
+    "gross_profit": 1361000000,
+    "operating_income": 419000000,
+    "income_tax_expense": 392000000,
+    "interest_bearing_debt_noncurrent": 18434000000,
+    "current_portion_lt_loans": 1964000000,
+    "depreciation": 2341000000,
+    "capex_ppe": -1703000000,
+    "capex_intangible": -3000000,
+    "current_assets": 10576000000,
+    "current_liabilities": 5733000000,
+    "noncurrent_assets": 34045000000,
+    "noncurrent_liabilities": 19177000000,
+    "ppe": 33082000000,
+    "intangible_assets": 703000000,
+    "treasury_stock": -251000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05470-000_2026-06-30_01_2026-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

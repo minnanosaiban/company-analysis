@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02254",
+    "sec_code": "7408",
+    "company_name": "株式会社ジャムコ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R713"
+  },
+  "financials": {
+    "net_sales": 50058297000,
+    "ordinary_income": -11756084000,
+    "net_income": -13585900000,
+    "comprehensive_income": -13064752000,
+    "eps": -506.46,
+    "operating_cf": -11615010000,
+    "investing_cf": -1104616000,
+    "financing_cf": 9581488000,
+    "net_assets": 16517480000,
+    "total_assets": 101236868000,
+    "bps": 604.6,
+    "cash_end": 3946665000,
+    "equity_ratio": 0.16,
+    "roe": -0.59
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02254-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

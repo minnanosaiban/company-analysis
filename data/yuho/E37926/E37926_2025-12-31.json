@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E37926",
+    "sec_code": "5126",
+    "company_name": "ポーターズ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-23",
+    "doc_id": "S100XSOH"
+  },
+  "financials": {
+    "net_sales": 2137000000,
+    "ordinary_income": 368000000,
+    "net_income": 129000000,
+    "comprehensive_income": 86000000,
+    "eps": 80.18,
+    "eps_diluted": 76.37,
+    "operating_cf": 146000000,
+    "investing_cf": -231000000,
+    "financing_cf": 170000000,
+    "net_assets": 1586000000,
+    "total_assets": 1875000000,
+    "bps": 845.23,
+    "cash_end": 928000000,
+    "equity_ratio": 0.735,
+    "roe": 0.095,
+    "per": 21.64,
+    "gross_profit": 1601000000,
+    "operating_income": 358000000,
+    "income_tax_expense": 156000000,
+    "depreciation": 11000000,
+    "capex_ppe": -2000000,
+    "capex_intangible": -206000000,
+    "current_assets": 1341000000,
+    "current_liabilities": 288000000,
+    "noncurrent_assets": 533000000,
+    "ppe": 9000000,
+    "intangible_assets": 407000000,
+    "noncontrolling_interests": 207000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37926-000_2025-12-31_01_2026-03-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

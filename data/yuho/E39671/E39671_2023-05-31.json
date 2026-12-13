@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E39671",
+    "sec_code": "205A",
+    "company_name": "株式会社ロゴスホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-30",
+    "doc_id": "S100UAOV"
+  },
+  "financials": {
+    "net_sales": 28025793000,
+    "ordinary_income": -139664000,
+    "net_income": -80865000,
+    "comprehensive_income": -80061000,
+    "eps": -20.96,
+    "operating_cf": -1523439000,
+    "investing_cf": -534903000,
+    "financing_cf": 1677889000,
+    "net_assets": 3190802000,
+    "total_assets": 14692621000,
+    "bps": 827.05,
+    "cash_end": 4945383000,
+    "equity_ratio": 0.217,
+    "roe": -0.025,
+    "gross_profit": 4094336000,
+    "operating_income": -118517000,
+    "income_tax_expense": 69298000,
+    "interest_bearing_debt_current": 1934627000,
+    "interest_bearing_debt_noncurrent": 2569501000,
+    "current_portion_lt_loans": 452820000,
+    "depreciation": 100039000,
+    "capex_ppe": -715063000,
+    "capex_intangible": -38011000,
+    "current_assets": 11045869000,
+    "current_liabilities": 8778829000,
+    "noncurrent_assets": 3646752000,
+    "noncurrent_liabilities": 2722989000,
+    "ppe": 2143534000,
+    "goodwill": 1155539000,
+    "intangible_assets": 1216594000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39671-000_2024-05-31_01_2024-08-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

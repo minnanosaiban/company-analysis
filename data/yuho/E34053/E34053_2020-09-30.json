@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E34053",
+    "sec_code": "7030",
+    "company_name": "株式会社スプリックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIAR"
+  },
+  "financials": {
+    "net_sales": 11843000000,
+    "ordinary_income": 1787000000,
+    "net_income": 1150000000,
+    "comprehensive_income": 1140000000,
+    "eps": 67.08,
+    "eps_diluted": 64.62,
+    "dps": 31,
+    "operating_cf": 1459000000,
+    "investing_cf": -373000000,
+    "financing_cf": -687000000,
+    "net_assets": 8091000000,
+    "total_assets": 11485000000,
+    "bps": 470.37,
+    "cash_end": 7308000000,
+    "equity_ratio": 0.702,
+    "roe": 0.1464,
+    "per": 12.19
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34053-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

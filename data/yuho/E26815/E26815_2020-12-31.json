@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E26815",
+    "sec_code": "7177",
+    "company_name": "GMOフィナンシャルホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-22",
+    "doc_id": "S100T326"
+  },
+  "financials": {
+    "ordinary_income": 11806000000,
+    "net_income": 7298000000,
+    "comprehensive_income": 7212000000,
+    "eps": 62.33,
+    "eps_diluted": 61.9,
+    "dps": 37.42,
+    "operating_cf": -5491000000,
+    "investing_cf": -2187000000,
+    "financing_cf": 6547000000,
+    "net_assets": 37331000000,
+    "total_assets": 725367000000,
+    "bps": 317.84,
+    "cash_end": 60129000000,
+    "equity_ratio": 0.05,
+    "roe": 0.201,
+    "per": 11.4,
+    "net_sales": 35988000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26815-000_2023-12-31_01_2024-03-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

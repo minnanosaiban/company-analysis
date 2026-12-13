@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E36697",
+    "sec_code": "4937",
+    "company_name": "株式会社Waqoo",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SIBJ"
+  },
+  "financials": {
+    "net_sales": 2731376000,
+    "ordinary_income": -21640000,
+    "net_income": -57156000,
+    "comprehensive_income": -57156000,
+    "eps": -19.04,
+    "operating_cf": 168547000,
+    "investing_cf": -175850000,
+    "financing_cf": -129166000,
+    "net_assets": 742533000,
+    "total_assets": 1563162000,
+    "bps": 246.98,
+    "cash_end": 906224000,
+    "equity_ratio": 0.475,
+    "gross_profit": 1929403000,
+    "operating_income": -39779000,
+    "income_tax_expense": 35516000,
+    "interest_bearing_debt_current": 170000000,
+    "interest_bearing_debt_noncurrent": 265651000,
+    "current_portion_lt_loans": 209987000,
+    "depreciation": 6346000,
+    "current_assets": 1343528000,
+    "current_liabilities": 554977000,
+    "noncurrent_assets": 219633000,
+    "noncurrent_liabilities": 265651000,
+    "ppe": 497000,
+    "intangible_assets": 13826000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36697-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

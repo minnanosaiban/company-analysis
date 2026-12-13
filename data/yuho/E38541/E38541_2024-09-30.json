@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E38541",
+    "sec_code": "5570",
+    "company_name": "株式会社ジェノバ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-24",
+    "doc_id": "S100V07B"
+  },
+  "financials": {
+    "dps": 5,
+    "net_sales": 1265333000,
+    "ordinary_income": 696774000,
+    "eps": 35.03,
+    "eps_diluted": 31.12,
+    "operating_cf": 572460000,
+    "investing_cf": -206927000,
+    "financing_cf": -26658000,
+    "net_assets": 3548261000,
+    "total_assets": 3983849000,
+    "bps": 255.95,
+    "cash_end": 3510827000,
+    "equity_ratio": 0.891,
+    "roe": 0.145,
+    "per": 17.5,
+    "gross_profit": 1033669000,
+    "operating_income": 694918000,
+    "income_tax_expense": 218163000,
+    "depreciation": 41971000,
+    "capex_ppe": -6501000,
+    "capex_intangible": -3627000,
+    "current_assets": 3699453000,
+    "current_liabilities": 373822000,
+    "noncurrent_assets": 284395000,
+    "noncurrent_liabilities": 61765000,
+    "ppe": 44733000,
+    "intangible_assets": 6233000,
+    "investment_securities": 100443000,
+    "treasury_stock": -92779000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38541-000_2024-09-30_01_2024-12-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

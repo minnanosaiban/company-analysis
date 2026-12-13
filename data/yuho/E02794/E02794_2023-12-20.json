@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02794",
+    "sec_code": "7422",
+    "company_name": "東邦レマック株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-18",
+    "doc_id": "S100T2JV"
+  },
+  "financials": {
+    "dps": 106,
+    "net_sales": 5096055000,
+    "ordinary_income": -178291000,
+    "eps": -266.53,
+    "operating_cf": 384797000,
+    "investing_cf": 192595000,
+    "financing_cf": -155930000,
+    "net_assets": 4443821000,
+    "total_assets": 5956952000,
+    "bps": 8732.07,
+    "cash_end": 1830177000,
+    "equity_ratio": 0.746,
+    "gross_profit": 1268815000,
+    "operating_income": -208419000,
+    "income_tax_expense": 3240000,
+    "interest_bearing_debt_current": 800000000,
+    "depreciation": 33138000,
+    "capex_ppe": -1377000,
+    "capex_intangible": -36957000,
+    "current_assets": 3928887000,
+    "current_liabilities": 1144472000,
+    "noncurrent_assets": 2028065000,
+    "noncurrent_liabilities": 368658000,
+    "ppe": 723118000,
+    "intangible_assets": 52608000,
+    "investment_securities": 554883000,
+    "treasury_stock": -16132000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02794-000_2023-12-20_01_2024-03-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E33282",
+    "sec_code": "9262",
+    "company_name": "株式会社シルバーライフ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-22",
+    "doc_id": "S100Z8TU"
+  },
+  "financials": {
+    "dps": 18,
+    "net_assets": 7627669000,
+    "total_assets": 10945661000,
+    "bps": 697.64,
+    "equity_ratio": 0.6969,
+    "interest_bearing_debt_noncurrent": 1002195000,
+    "current_portion_lt_loans": 339396000,
+    "lease_liabilities_current": 1061000,
+    "lease_liabilities_noncurrent": 1806000,
+    "current_assets": 4419088000,
+    "current_liabilities": 2175757000,
+    "noncurrent_assets": 6526572000,
+    "noncurrent_liabilities": 1142234000,
+    "ppe": 5927659000,
+    "goodwill": 58543000,
+    "intangible_assets": 354149000,
+    "treasury_stock": -957000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33282-000_2026-07-31_01_2026-10-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

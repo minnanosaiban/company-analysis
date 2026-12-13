@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05645",
+    "sec_code": "3825",
+    "company_name": "株式会社リミックスポイント",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YJHT"
+  },
+  "financials": {
+    "net_sales": 17751000000,
+    "ordinary_income": -5501000000,
+    "net_income": -4740000000,
+    "comprehensive_income": -4740000000,
+    "eps": -33.89,
+    "dps": 5,
+    "operating_cf": -12107000000,
+    "investing_cf": -2322000000,
+    "financing_cf": 11320000000,
+    "net_assets": 23988000000,
+    "total_assets": 27721000000,
+    "bps": 163.56,
+    "cash_end": 1994000000,
+    "equity_ratio": 0.865,
+    "roe": -0.226,
+    "gross_profit": -2285000000,
+    "operating_income": -5477000000,
+    "income_tax_expense": 29000000,
+    "interest_bearing_debt_current": 500000000,
+    "depreciation": 105000000,
+    "capex_ppe": -1326000000,
+    "capex_intangible": -45000000,
+    "current_assets": 23374000000,
+    "current_liabilities": 3732000000,
+    "noncurrent_assets": 4347000000,
+    "ppe": 1590000000,
+    "intangible_assets": 96000000,
+    "investment_securities": 0,
+    "treasury_stock": -1173000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05645-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

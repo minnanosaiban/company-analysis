@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E38969",
+    "sec_code": "9237",
+    "company_name": "株式会社笑美面",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-30",
+    "doc_id": "S100XIJD"
+  },
+  "financials": {
+    "net_sales": 1872987000,
+    "ordinary_income": 117054000,
+    "net_income": 89670000,
+    "comprehensive_income": 89670000,
+    "eps": 22.12,
+    "eps_diluted": 21.79,
+    "operating_cf": 76765000,
+    "investing_cf": -201680000,
+    "financing_cf": 13955000,
+    "net_assets": 813474000,
+    "total_assets": 1377811000,
+    "bps": 200.42,
+    "cash_end": 657258000,
+    "equity_ratio": 0.59,
+    "roe": 0.11,
+    "per": 49.9,
+    "operating_income": 114647000,
+    "income_tax_expense": 55817000,
+    "interest_bearing_debt_noncurrent": 97347000,
+    "current_portion_lt_loans": 28184000,
+    "depreciation": 8575000,
+    "capex_ppe": -29704000,
+    "capex_intangible": -3312000,
+    "current_assets": 1006461000,
+    "current_liabilities": 429910000,
+    "noncurrent_assets": 370308000,
+    "noncurrent_liabilities": 134425000,
+    "ppe": 72857000,
+    "intangible_assets": 22483000,
+    "treasury_stock": -297000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38969-000_2025-10-31_01_2026-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

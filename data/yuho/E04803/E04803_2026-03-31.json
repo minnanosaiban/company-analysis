@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04803",
+    "sec_code": "9742",
+    "company_name": "株式会社アイネス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YF4O"
+  },
+  "financials": {
+    "net_sales": 36616000000,
+    "ordinary_income": -460000000,
+    "net_income": -1843000000,
+    "comprehensive_income": -1102000000,
+    "eps": -88.57,
+    "dps": 50,
+    "operating_cf": 3480000000,
+    "investing_cf": 1779000000,
+    "financing_cf": -4979000000,
+    "net_assets": 36966000000,
+    "total_assets": 49361000000,
+    "bps": 1776.13,
+    "cash_end": 8273000000,
+    "equity_ratio": 0.749,
+    "roe": -0.048,
+    "gross_profit": 5362000000,
+    "operating_income": -647000000,
+    "income_tax_expense": 196000000,
+    "interest_bearing_debt_noncurrent": 2916000000,
+    "current_portion_lt_loans": 833000000,
+    "depreciation": 1844000000,
+    "capex_ppe": -316000000,
+    "capex_intangible": -2066000000,
+    "current_assets": 22217000000,
+    "current_liabilities": 6930000000,
+    "noncurrent_assets": 27143000000,
+    "noncurrent_liabilities": 5464000000,
+    "ppe": 11318000000,
+    "intangible_assets": 3369000000,
+    "investment_securities": 7824000000,
+    "treasury_stock": -106000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04803-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

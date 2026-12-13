@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34321",
+    "sec_code": "4420",
+    "company_name": "イーソル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T5TG"
+  },
+  "financials": {
+    "net_sales": 9628105000,
+    "ordinary_income": 62856000,
+    "net_income": 136720000,
+    "comprehensive_income": 353903000,
+    "eps": 6.7,
+    "dps": 5.5,
+    "operating_cf": -140969000,
+    "investing_cf": -232601000,
+    "financing_cf": -112404000,
+    "net_assets": 5661525000,
+    "total_assets": 7635850000,
+    "bps": 277.56,
+    "cash_end": 3387269000,
+    "equity_ratio": 0.7414,
+    "roe": 0.0247,
+    "per": 87.61,
+    "gross_profit": 3300059000,
+    "operating_income": -82162000,
+    "income_tax_expense": 46050000,
+    "depreciation": 102724000,
+    "capex_ppe": -16989000,
+    "capex_intangible": -3129000,
+    "current_assets": 5905653000,
+    "current_liabilities": 1545791000,
+    "noncurrent_assets": 1730197000,
+    "noncurrent_liabilities": 428533000,
+    "trade_payables": 483281000,
+    "ppe": 240630000,
+    "intangible_assets": 121625000,
+    "investment_securities": 1117721000,
+    "treasury_stock": -81113000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34321-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

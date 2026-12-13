@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E02806",
+    "sec_code": "7443",
+    "company_name": "横浜魚類株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TSFO"
+  },
+  "financials": {
+    "dps": 3,
+    "net_sales": 19925787000,
+    "ordinary_income": 180599000,
+    "eps": 26,
+    "operating_cf": 888930000,
+    "investing_cf": -82982000,
+    "financing_cf": -271838000,
+    "net_assets": 2355948000,
+    "total_assets": 5586616000,
+    "bps": 376.51,
+    "cash_end": 942935000,
+    "equity_ratio": 0.422,
+    "roe": 0.072,
+    "per": 22,
+    "gross_profit": 1722555000,
+    "operating_income": 122142000,
+    "income_tax_expense": 38502000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 401000000,
+    "current_portion_lt_loans": 166300000,
+    "depreciation": 125330000,
+    "capex_ppe": -69060000,
+    "current_assets": 3429503000,
+    "current_liabilities": 2235738000,
+    "noncurrent_assets": 2157113000,
+    "noncurrent_liabilities": 994929000,
+    "ppe": 1469877000,
+    "intangible_assets": 3040000,
+    "investment_securities": 547404000,
+    "treasury_stock": -12653000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02806-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

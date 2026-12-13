@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E01019",
+    "sec_code": "4951",
+    "company_name": "エステー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-18",
+    "doc_id": "S100TN44"
+  },
+  "financials": {
+    "net_sales": 47545000000,
+    "ordinary_income": 3344000000,
+    "net_income": 2261000000,
+    "comprehensive_income": 1782000000,
+    "eps": 102.19,
+    "eps_diluted": 101.97,
+    "dps": 36,
+    "operating_cf": 3637000000,
+    "investing_cf": -3684000000,
+    "financing_cf": -884000000,
+    "net_assets": 30135000000,
+    "total_assets": 43275000000,
+    "bps": 1337.42,
+    "cash_end": 10122000000,
+    "equity_ratio": 0.685,
+    "roe": 0.078,
+    "per": 15.67
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01019-000_2024-03-31_01_2024-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

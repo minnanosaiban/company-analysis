@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05378",
+    "sec_code": "2391",
+    "company_name": "株式会社プラネット",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-21",
+    "doc_id": "S100Z91A"
+  },
+  "financials": {
+    "dps": 44,
+    "net_sales": 3148985000,
+    "ordinary_income": 595544000,
+    "eps": 62.55,
+    "operating_cf": 677448000,
+    "investing_cf": -190888000,
+    "financing_cf": -389556000,
+    "net_assets": 5450253000,
+    "total_assets": 6377590000,
+    "bps": 831.82,
+    "cash_end": 2973068000,
+    "equity_ratio": 0.855,
+    "roe": 0.074,
+    "per": 18.8,
+    "gross_profit": 1909374000,
+    "operating_income": 557160000,
+    "income_tax_expense": 197417000,
+    "depreciation": 279377000,
+    "capex_ppe": -8970000,
+    "current_assets": 3539878000,
+    "current_liabilities": 476715000,
+    "noncurrent_assets": 2837711000,
+    "noncurrent_liabilities": 450621000,
+    "ppe": 21199000,
+    "intangible_assets": 741175000,
+    "investment_securities": 618216000,
+    "treasury_stock": -99791000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05378-000_2026-07-31_01_2026-10-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

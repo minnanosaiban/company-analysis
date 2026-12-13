@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05301",
+    "sec_code": "4563",
+    "company_name": "アンジェス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-31",
+    "doc_id": "S100VJ1A"
+  },
+  "financials": {
+    "ordinary_income": -7537856000,
+    "net_income": -28128983000,
+    "comprehensive_income": -28236534000,
+    "eps": -119.53,
+    "operating_cf": -6612875000,
+    "investing_cf": -130801000,
+    "financing_cf": 4202127000,
+    "net_assets": 2156591000,
+    "total_assets": 4668599000,
+    "bps": 7.17,
+    "cash_end": 1627669000,
+    "equity_ratio": 0.44,
+    "operating_income": -9109445000,
+    "income_tax_expense": 510626000,
+    "lease_liabilities_current": 163853000,
+    "lease_liabilities_noncurrent": 108595000,
+    "depreciation": 48854000,
+    "capex_ppe": -67282000,
+    "capex_intangible": -10170000,
+    "current_assets": 3542608000,
+    "current_liabilities": 2313283000,
+    "noncurrent_assets": 1125990000,
+    "noncurrent_liabilities": 198724000,
+    "ppe": 174887000,
+    "intangible_assets": 9661000,
+    "investment_securities": 441804000,
+    "treasury_stock": -39000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05301-000_2024-12-31_01_2025-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

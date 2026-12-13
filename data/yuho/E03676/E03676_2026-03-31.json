@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E03676",
+    "sec_code": "－",
+    "company_name": "株式会社　佐賀共栄銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-17",
+    "doc_id": "S100YCEI"
+  },
+  "financials": {
+    "dps": 8,
+    "ordinary_income": 1973000000,
+    "eps": 67.79,
+    "operating_cf": -17034000000,
+    "investing_cf": 15308000000,
+    "financing_cf": -199000000,
+    "net_assets": 22203000000,
+    "total_assets": 255568000000,
+    "bps": 1017.66,
+    "cash_end": 22125000000,
+    "equity_ratio": 0.0868,
+    "roe": 0.0728,
+    "income_tax_expense": 493000000,
+    "depreciation": 169000000,
+    "capex_ppe": -326000000,
+    "capex_intangible": -33000000,
+    "ppe": 2374000000,
+    "intangible_assets": 63000000,
+    "treasury_stock": -94000000,
+    "ordinary_revenue": 7885000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03676-000_2026-03-31_01_2026-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

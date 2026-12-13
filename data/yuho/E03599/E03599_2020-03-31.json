@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03599",
+    "sec_code": "8395",
+    "company_name": "株式会社佐賀銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TTHC"
+  },
+  "financials": {
+    "ordinary_income": 4602000000,
+    "net_income": 2441000000,
+    "comprehensive_income": -4620000000,
+    "eps": 145.8,
+    "eps_diluted": 144.89,
+    "dps": 70,
+    "operating_cf": 50914000000,
+    "investing_cf": -68692000000,
+    "financing_cf": -1173000000,
+    "net_assets": 114746000000,
+    "total_assets": 2559886000000,
+    "bps": 6838.06,
+    "cash_end": 207554000000,
+    "equity_ratio": 0.0447,
+    "roe": 0.0207,
+    "per": 7.87,
+    "ordinary_revenue": 41400000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03599-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02650",
+    "sec_code": "8123",
+    "company_name": "川辺株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVUC"
+  },
+  "financials": {
+    "net_sales": 11293144000,
+    "ordinary_income": -381764000,
+    "net_income": -433812000,
+    "comprehensive_income": -433644000,
+    "eps": -237.59,
+    "operating_cf": -579889000,
+    "investing_cf": 705429000,
+    "financing_cf": 51349000,
+    "net_assets": 6387664000,
+    "total_assets": 12546326000,
+    "bps": 3498.77,
+    "cash_end": 908879000,
+    "equity_ratio": 0.509,
+    "roe": -0.065
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02650-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E38036",
+    "sec_code": "5134",
+    "company_name": "株式会社ＰＯＰＥＲ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-01-30",
+    "doc_id": "S100V5L7"
+  },
+  "financials": {
+    "net_sales": 1071086000,
+    "ordinary_income": 70295000,
+    "eps": 21.33,
+    "eps_diluted": 20.87,
+    "operating_cf": 61005000,
+    "investing_cf": -87801000,
+    "financing_cf": 73160000,
+    "net_assets": 723390000,
+    "total_assets": 1070585000,
+    "bps": 184.12,
+    "cash_end": 705960000,
+    "equity_ratio": 0.675,
+    "roe": 0.123,
+    "per": 25.79,
+    "gross_profit": 797592000,
+    "operating_income": 73241000,
+    "income_tax_expense": 18621000,
+    "interest_bearing_debt_noncurrent": 106310000,
+    "current_portion_lt_loans": 80424000,
+    "depreciation": 8954000,
+    "capex_ppe": -511000,
+    "capex_intangible": -8916000,
+    "current_assets": 853248000,
+    "current_liabilities": 240885000,
+    "noncurrent_assets": 217337000,
+    "noncurrent_liabilities": 106310000,
+    "ppe": 11234000,
+    "goodwill": 2919000,
+    "intangible_assets": 84767000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38036-000_2024-10-31_01_2025-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E27506",
+    "sec_code": "6074",
+    "company_name": "株式会社ジェイエスエス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TR1T"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 8073122000,
+    "ordinary_income": 430037000,
+    "eps": 60.74,
+    "operating_cf": 802932000,
+    "investing_cf": -42817000,
+    "financing_cf": -787140000,
+    "net_assets": 2649458000,
+    "total_assets": 6997964000,
+    "bps": 685.03,
+    "cash_end": 1276996000,
+    "equity_ratio": 0.379,
+    "roe": 0.092,
+    "per": 9.05,
+    "gross_profit": 1377453000,
+    "operating_income": 425463000,
+    "income_tax_expense": 101819000,
+    "interest_bearing_debt_noncurrent": 1615659000,
+    "current_portion_lt_loans": 551352000,
+    "lease_liabilities_current": 7796000,
+    "lease_liabilities_noncurrent": 17319000,
+    "depreciation": 233020000,
+    "capex_ppe": -32872000,
+    "current_assets": 1583747000,
+    "current_liabilities": 2352009000,
+    "noncurrent_assets": 5414216000,
+    "noncurrent_liabilities": 1996496000,
+    "ppe": 4536263000,
+    "intangible_assets": 12424000,
+    "investment_securities": 2100000,
+    "treasury_stock": -100171000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27506-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

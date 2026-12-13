@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E35341",
+    "sec_code": "7078",
+    "company_name": "INCLUSIVE Holdings株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-26",
+    "doc_id": "S100YMA3"
+  },
+  "financials": {
+    "net_sales": 4560226000,
+    "ordinary_income": -428932000,
+    "net_income": -174070000,
+    "comprehensive_income": -212264000,
+    "eps": -17.32,
+    "operating_cf": -214682000,
+    "investing_cf": 103356000,
+    "financing_cf": -170967000,
+    "net_assets": 1836014000,
+    "total_assets": 3369537000,
+    "bps": 152.17,
+    "cash_end": 1862926000,
+    "equity_ratio": 0.454,
+    "gross_profit": 1699168000,
+    "operating_income": -417945000,
+    "income_tax_expense": 71933000,
+    "interest_bearing_debt_current": 180000000,
+    "interest_bearing_debt_noncurrent": 379965000,
+    "current_portion_lt_loans": 57780000,
+    "depreciation": 56775000,
+    "capex_ppe": -36023000,
+    "current_assets": 2494614000,
+    "current_liabilities": 907440000,
+    "noncurrent_assets": 874923000,
+    "noncurrent_liabilities": 626082000,
+    "inventories": 90361000,
+    "ppe": 503532000,
+    "intangible_assets": 164919000,
+    "investment_securities": 5882000,
+    "treasury_stock": -511000,
+    "noncontrolling_interests": 219020000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35341-000_2026-03-31_01_2026-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

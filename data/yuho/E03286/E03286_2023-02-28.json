@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E03286",
+    "sec_code": "7544",
+    "company_name": "株式会社スリーエフ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-31",
+    "doc_id": "S100TJK6"
+  },
+  "financials": {
+    "ordinary_income": 157000000,
+    "net_income": -164000000,
+    "comprehensive_income": -55000000,
+    "eps": -21.68,
+    "dps": 10,
+    "operating_cf": 38000000,
+    "investing_cf": 11000000,
+    "financing_cf": -483000000,
+    "net_assets": 3807000000,
+    "total_assets": 4347000000,
+    "bps": 461.38,
+    "cash_end": 3407000000,
+    "equity_ratio": 0.804,
+    "roe": -0.045,
+    "gross_profit": 999000000,
+    "operating_income": 152000000,
+    "income_tax_expense": 122000000,
+    "depreciation": 60000000,
+    "current_assets": 3714000000,
+    "current_liabilities": 503000000,
+    "noncurrent_assets": 633000000,
+    "noncurrent_liabilities": 36000000,
+    "ppe": 341000000,
+    "investment_securities": 38000000,
+    "treasury_stock": -86000000,
+    "noncontrolling_interests": 313000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03286-000_2024-02-29_01_2024-05-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

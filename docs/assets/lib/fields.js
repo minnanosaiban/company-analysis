@@ -22,6 +22,12 @@ export const FIELD = Object.fromEntries(FIELDS.map((f) => [f.key, f]));
 // スクリーニングで、数値の範囲を指定できる項目
 export const RANGE_KEYS = ['roe', 'per', 'equity_ratio', 'eps', 'dps', 'bps', 'net_sales', 'net_income', 'total_assets', 'operating_cf'];
 
+/** 証券コードの順。コードのない会社（非上場など）は後ろに置く。 */
+export const bySec = (a, b) => (!a || !b ? (a ? -1 : b ? 1 : 0) : a.localeCompare(b));
+
+/** 「コード・業種」のような付記。ないものは飛ばす。 */
+export const tagOf = (c) => [c.s || '非上場', c.i].filter(Boolean).join('・');
+
 export const isNum = (v) => typeof v === 'number' && Number.isFinite(v);
 
 export const esc = (s) =>

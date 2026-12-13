@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E38155",
+    "sec_code": "9565",
+    "company_name": "GLOE株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-01-29",
+    "doc_id": "S100V5DS"
+  },
+  "financials": {
+    "net_sales": 2260874000,
+    "ordinary_income": 13819000,
+    "net_income": -19210000,
+    "comprehensive_income": -7338000,
+    "eps": -7.02,
+    "operating_cf": 142097000,
+    "investing_cf": -6597000,
+    "financing_cf": -44712000,
+    "net_assets": 504599000,
+    "total_assets": 1030279000,
+    "bps": 171.36,
+    "cash_end": 359299000,
+    "equity_ratio": 0.455,
+    "gross_profit": 605069000,
+    "operating_income": 16712000,
+    "income_tax_expense": 16390000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 114513000,
+    "current_portion_lt_loans": 47095000,
+    "depreciation": 17429000,
+    "capex_ppe": -4733000,
+    "capex_intangible": -9144000,
+    "current_assets": 748184000,
+    "current_liabilities": 411167000,
+    "noncurrent_assets": 282095000,
+    "noncurrent_liabilities": 114513000,
+    "ppe": 29114000,
+    "goodwill": 135803000,
+    "intangible_assets": 152730000,
+    "noncontrolling_interests": 35719000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38155-000_2024-10-31_01_2025-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E33595",
+    "sec_code": "2334",
+    "company_name": "株式会社イオレ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W74X"
+  },
+  "financials": {
+    "net_sales": 3549234000,
+    "ordinary_income": -24253000,
+    "eps": -186.43,
+    "operating_cf": -18205000,
+    "investing_cf": -83668000,
+    "financing_cf": 220002000,
+    "net_assets": 310524000,
+    "total_assets": 1046576000,
+    "bps": 115.84,
+    "cash_end": 375712000,
+    "equity_ratio": 0.293,
+    "gross_profit": 1020315000,
+    "operating_income": -20189000,
+    "income_tax_expense": 2308000,
+    "interest_bearing_debt_current": 40000000,
+    "interest_bearing_debt_noncurrent": 140006000,
+    "current_portion_lt_loans": 39996000,
+    "depreciation": 35124000,
+    "capex_intangible": -105337000,
+    "current_assets": 920490000,
+    "current_liabilities": 596045000,
+    "noncurrent_assets": 126085000,
+    "noncurrent_liabilities": 140006000,
+    "ppe": 14874000,
+    "intangible_assets": 39809000,
+    "investment_securities": 49764000,
+    "treasury_stock": -245000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33595-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

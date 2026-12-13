@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05510",
+    "sec_code": "3777",
+    "company_name": "株式会社ＦＨＴホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6LT"
+  },
+  "financials": {
+    "net_sales": 754091000,
+    "ordinary_income": -116141000,
+    "net_income": -171307000,
+    "comprehensive_income": -172695000,
+    "eps": -0.76,
+    "operating_cf": -275824000,
+    "investing_cf": -2447000,
+    "financing_cf": 315508000,
+    "net_assets": 1669097000,
+    "total_assets": 1828708000,
+    "bps": 7.11,
+    "cash_end": 934576000,
+    "equity_ratio": 0.913,
+    "gross_profit": 184911000,
+    "operating_income": -109278000,
+    "income_tax_expense": 1857000,
+    "interest_bearing_debt_noncurrent": 18696000,
+    "current_portion_lt_loans": 5904000,
+    "depreciation": 2733000,
+    "capex_ppe": -1398000,
+    "current_assets": 1781213000,
+    "current_liabilities": 131069000,
+    "noncurrent_assets": 47495000,
+    "noncurrent_liabilities": 28541000,
+    "trade_receivables": 59822000,
+    "ppe": 38224000,
+    "intangible_assets": 631000,
+    "treasury_stock": -651000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05510-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E34965",
+    "sec_code": "4931",
+    "company_name": "新日本製薬株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-20",
+    "doc_id": "S100SHFC"
+  },
+  "financials": {
+    "net_sales": 33899000000,
+    "ordinary_income": 3415000000,
+    "net_income": 2323000000,
+    "comprehensive_income": 2323000000,
+    "eps": 107.72,
+    "eps_diluted": 106.7,
+    "dps": 32.5,
+    "operating_cf": 2071000000,
+    "investing_cf": -1359000000,
+    "financing_cf": 672000000,
+    "net_assets": 16180000000,
+    "total_assets": 23240000000,
+    "bps": 747.34,
+    "cash_end": 13652000000,
+    "equity_ratio": 0.688,
+    "roe": 0.145,
+    "per": 17.6
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34965-000_2023-09-30_01_2023-12-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03572",
+    "sec_code": "8364",
+    "company_name": "株式会社清水銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W0CW"
+  },
+  "financials": {
+    "ordinary_income": 2300000000,
+    "net_income": 1861000000,
+    "comprehensive_income": -5594000000,
+    "eps": 163.24,
+    "eps_diluted": 162.26,
+    "dps": 60,
+    "operating_cf": 73852000000,
+    "investing_cf": 4742000000,
+    "financing_cf": -1118000000,
+    "net_assets": 73250000000,
+    "total_assets": 1807263000000,
+    "bps": 6364.65,
+    "cash_end": 242482000000,
+    "equity_ratio": 0.0395,
+    "roe": 0.0248,
+    "per": 9.2,
+    "income_tax_expense": 434000000,
+    "depreciation": 1457000000,
+    "capex_ppe": -1045000000,
+    "capex_intangible": -1061000000,
+    "ppe": 16972000000,
+    "intangible_assets": 2138000000,
+    "treasury_stock": -700000000,
+    "noncontrolling_interests": 1597000000,
+    "ordinary_revenue": 29143000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03572-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

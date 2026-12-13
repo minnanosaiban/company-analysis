@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E03312",
+    "sec_code": "7601",
+    "company_name": "株式会社ポプラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIC8"
+  },
+  "financials": {
+    "ordinary_income": -219447000,
+    "net_income": -330327000,
+    "comprehensive_income": -500338000,
+    "eps": -28.02,
+    "operating_cf": 1107505000,
+    "investing_cf": 3061833000,
+    "financing_cf": -964049000,
+    "net_assets": 1589332000,
+    "total_assets": 9993034000,
+    "bps": 134.83,
+    "cash_end": 4018879000,
+    "equity_ratio": 0.159,
+    "roe": -0.18
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03312-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

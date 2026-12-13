@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E39162",
+    "sec_code": "5616",
+    "company_name": "株式会社雨風太陽",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-31",
+    "doc_id": "S100VJ02"
+  },
+  "financials": {
+    "net_sales": 1016159000,
+    "ordinary_income": -160490000,
+    "eps": -67.92,
+    "operating_cf": -250018000,
+    "investing_cf": -89499000,
+    "financing_cf": -60000,
+    "net_assets": 345949000,
+    "total_assets": 1042916000,
+    "bps": 143.22,
+    "cash_end": 543391000,
+    "equity_ratio": 0.3317,
+    "gross_profit": 661302000,
+    "operating_income": -161330000,
+    "income_tax_expense": 3376000,
+    "interest_bearing_debt_current": 90000000,
+    "interest_bearing_debt_noncurrent": 200000000,
+    "depreciation": 1583000,
+    "capex_ppe": -5375000,
+    "capex_intangible": -269000,
+    "current_assets": 941318000,
+    "current_liabilities": 492086000,
+    "noncurrent_assets": 101597000,
+    "noncurrent_liabilities": 204879000,
+    "ppe": 5985000,
+    "intangible_assets": 3845000,
+    "investment_securities": 15000000,
+    "treasury_stock": -42000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39162-000_2024-12-31_01_2025-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E32405",
+    "sec_code": "6195",
+    "company_name": "株式会社ホープ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TWFA"
+  },
+  "financials": {
+    "net_sales": 34615567000,
+    "ordinary_income": -6935626000,
+    "net_income": -6978950000,
+    "comprehensive_income": -6976556000,
+    "eps": -1109.09,
+    "operating_cf": -2847320000,
+    "investing_cf": 4057000,
+    "financing_cf": 3475382000,
+    "net_assets": -2498387000,
+    "total_assets": 10964536000,
+    "bps": -326.5,
+    "cash_end": 1921974000,
+    "equity_ratio": -0.231,
+    "per": -0.9
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32405-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

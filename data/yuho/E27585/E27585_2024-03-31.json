@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E27585",
+    "sec_code": "4978",
+    "company_name": "株式会社リプロセル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TRSE"
+  },
+  "financials": {
+    "net_sales": 2426817000,
+    "ordinary_income": 40191000,
+    "net_income": -31415000,
+    "comprehensive_income": 136095000,
+    "eps": -0.37,
+    "operating_cf": -11451000,
+    "investing_cf": 404424000,
+    "financing_cf": 544050000,
+    "net_assets": 8311593000,
+    "total_assets": 9052627000,
+    "bps": 93.41,
+    "cash_end": 2939057000,
+    "equity_ratio": 0.918,
+    "gross_profit": 1120972000,
+    "operating_income": -409293000,
+    "income_tax_expense": 2700000,
+    "depreciation": 34400000,
+    "capex_ppe": -171439000,
+    "capex_intangible": -20994000,
+    "current_assets": 7399338000,
+    "current_liabilities": 678403000,
+    "noncurrent_assets": 1653288000,
+    "noncurrent_liabilities": 62630000,
+    "ppe": 199590000,
+    "goodwill": 10852000,
+    "intangible_assets": 24216000,
+    "investment_securities": 1381921000,
+    "treasury_stock": -916000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27585-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

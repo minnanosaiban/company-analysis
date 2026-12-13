@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03439",
+    "sec_code": "3333",
+    "company_name": "株式会社あさひ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-02-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-13",
+    "doc_id": "S100TCYC"
+  },
+  "financials": {
+    "dps": 45,
+    "net_sales": 78076416000,
+    "ordinary_income": 5192209000,
+    "eps": 119.21,
+    "operating_cf": 8581614000,
+    "investing_cf": -3053355000,
+    "financing_cf": -1323039000,
+    "net_assets": 36964029000,
+    "total_assets": 52553873000,
+    "bps": 1415.47,
+    "cash_end": 9501065000,
+    "equity_ratio": 0.703,
+    "roe": 0.087,
+    "per": 10.7,
+    "gross_profit": 37305264000,
+    "operating_income": 4912078000,
+    "income_tax_expense": 1336000000,
+    "depreciation": 1592560000,
+    "capex_ppe": -2367110000,
+    "capex_intangible": -487110000,
+    "current_assets": 29238936000,
+    "current_liabilities": 14438078000,
+    "noncurrent_assets": 23314937000,
+    "noncurrent_liabilities": 1151765000,
+    "ppe": 14221995000,
+    "intangible_assets": 1104097000,
+    "treasury_stock": -180112000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03439-000_2024-02-20_01_2024-05-13.csv",
+    "parser_version": "0.1.3"
+  }
+}

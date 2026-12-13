@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04691",
+    "sec_code": "9679",
+    "company_name": "ホウライ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIA1"
+  },
+  "financials": {
+    "dps": 60,
+    "ordinary_income": 744899000,
+    "eps": 367.48,
+    "operating_cf": 657013000,
+    "investing_cf": -502507000,
+    "financing_cf": -362511000,
+    "net_assets": 9104624000,
+    "total_assets": 18853956000,
+    "bps": 6521.48,
+    "cash_end": 2492599000,
+    "equity_ratio": 0.483,
+    "roe": 0.058,
+    "per": 9,
+    "operating_income": 527518000,
+    "income_tax_expense": 190283000,
+    "interest_bearing_debt_noncurrent": 2600000000,
+    "current_portion_lt_loans": 100000000,
+    "lease_liabilities_current": 33752000,
+    "lease_liabilities_noncurrent": 79306000,
+    "depreciation": 339755000,
+    "capex_ppe": -527509000,
+    "capex_intangible": -14577000,
+    "current_assets": 3782191000,
+    "current_liabilities": 1240450000,
+    "noncurrent_assets": 15071764000,
+    "noncurrent_liabilities": 8508881000,
+    "ppe": 13826125000,
+    "intangible_assets": 31080000,
+    "investment_securities": 1074108000,
+    "treasury_stock": -19452000,
+    "net_sales": 5185512000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04691-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

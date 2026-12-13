@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03543",
+    "sec_code": "8345",
+    "company_name": "株式会社岩手銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSX1"
+  },
+  "financials": {
+    "ordinary_income": 6457000000,
+    "net_income": 5381000000,
+    "comprehensive_income": -6735000000,
+    "eps": 310.35,
+    "eps_diluted": 308.9,
+    "dps": 90,
+    "operating_cf": -111700000000,
+    "investing_cf": 58885000000,
+    "financing_cf": -1676000000,
+    "net_assets": 185228000000,
+    "total_assets": 3820134000000,
+    "bps": 10664.54,
+    "cash_end": 646099000000,
+    "equity_ratio": 0.048,
+    "roe": 0.0284,
+    "per": 6.84,
+    "income_tax_expense": 1102000000,
+    "depreciation": 2035000000,
+    "capex_ppe": -603000000,
+    "capex_intangible": -386000000,
+    "ppe": 14799000000,
+    "intangible_assets": 1917000000,
+    "treasury_stock": -4200000000,
+    "ordinary_revenue": 47591000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03543-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

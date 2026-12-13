@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01518",
+    "sec_code": "6208",
+    "company_name": "株式会社石川製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTJN"
+  },
+  "financials": {
+    "net_sales": 12593000000,
+    "ordinary_income": 217000000,
+    "net_income": 167000000,
+    "comprehensive_income": 203000000,
+    "eps": 26.19,
+    "operating_cf": 1285000000,
+    "investing_cf": -158000000,
+    "financing_cf": -920000000,
+    "net_assets": 4365000000,
+    "total_assets": 15032000000,
+    "bps": 684.41,
+    "cash_end": 1128000000,
+    "equity_ratio": 0.29,
+    "roe": 0.038,
+    "per": 53.3,
+    "gross_profit": 1718682000,
+    "operating_income": 207307000,
+    "income_tax_expense": 94285000,
+    "interest_bearing_debt_current": 3070000000,
+    "interest_bearing_debt_noncurrent": 785000000,
+    "current_portion_lt_loans": 240000000,
+    "depreciation": 210037000,
+    "current_assets": 11274526000,
+    "current_liabilities": 8823334000,
+    "noncurrent_assets": 3758333000,
+    "noncurrent_liabilities": 1843770000,
+    "trade_payables": 2665871000,
+    "ppe": 2558800000,
+    "intangible_assets": 158271000,
+    "investment_securities": 900455000,
+    "treasury_stock": -8269000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01518-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

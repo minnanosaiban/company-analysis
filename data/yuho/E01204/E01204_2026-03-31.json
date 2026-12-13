@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E01204",
+    "sec_code": "5386",
+    "company_name": "株式会社鶴弥",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YD8C"
+  },
+  "financials": {
+    "dps": 14.5,
+    "net_sales": 6505410000,
+    "ordinary_income": 302037000,
+    "eps": 50.29,
+    "operating_cf": -111452000,
+    "investing_cf": 1015427000,
+    "financing_cf": -607234000,
+    "net_assets": 12122492000,
+    "total_assets": 14840320000,
+    "bps": 1698.33,
+    "cash_end": 1736899000,
+    "equity_ratio": 0.817,
+    "roe": 0.0311,
+    "per": 7.6,
+    "gross_profit": 1669961000,
+    "operating_income": 146813000,
+    "income_tax_expense": 135029000,
+    "interest_bearing_debt_current": 900000000,
+    "depreciation": 156700000,
+    "current_assets": 4359558000,
+    "current_liabilities": 2139296000,
+    "noncurrent_assets": 10480762000,
+    "noncurrent_liabilities": 578531000,
+    "ppe": 9304913000,
+    "intangible_assets": 24753000,
+    "investment_securities": 933201000,
+    "treasury_stock": -258123000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01204-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

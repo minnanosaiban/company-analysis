@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02627",
+    "sec_code": "8105",
+    "company_name": "堀田丸正株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W75R"
+  },
+  "financials": {
+    "net_sales": 3098781000,
+    "ordinary_income": -300644000,
+    "net_income": -407319000,
+    "comprehensive_income": -387586000,
+    "eps": -7.24,
+    "operating_cf": -330390000,
+    "investing_cf": 379316000,
+    "financing_cf": -4000,
+    "net_assets": 2675391000,
+    "total_assets": 3330164000,
+    "bps": 47.57,
+    "cash_end": 474747000,
+    "equity_ratio": 0.803,
+    "roe": -0.142,
+    "gross_profit": 1009708000,
+    "operating_income": -355172000,
+    "income_tax_expense": 9466000,
+    "depreciation": 9833000,
+    "capex_ppe": -18930000,
+    "current_assets": 3112522000,
+    "current_liabilities": 627305000,
+    "noncurrent_assets": 217642000,
+    "noncurrent_liabilities": 27467000,
+    "trade_payables": 280779000,
+    "ppe": 117107000,
+    "investment_securities": 51318000,
+    "treasury_stock": -389580000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02627-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

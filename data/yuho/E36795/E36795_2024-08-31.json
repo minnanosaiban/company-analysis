@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E36795",
+    "sec_code": "4370",
+    "company_name": "モビルス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-29",
+    "doc_id": "S100UV2Q"
+  },
+  "financials": {
+    "net_sales": 1534111000,
+    "ordinary_income": -361918000,
+    "eps": -125.18,
+    "operating_cf": 32179000,
+    "investing_cf": -316931000,
+    "financing_cf": 372396000,
+    "net_assets": 1241828000,
+    "total_assets": 1963300000,
+    "bps": 211.44,
+    "cash_end": 1352981000,
+    "equity_ratio": 0.632,
+    "gross_profit": 789504000,
+    "operating_income": -352024000,
+    "income_tax_expense": 2290000,
+    "interest_bearing_debt_noncurrent": 305548000,
+    "current_portion_lt_loans": 66672000,
+    "depreciation": 242737000,
+    "capex_ppe": -4615000,
+    "capex_intangible": -312692000,
+    "current_assets": 1602472000,
+    "current_liabilities": 409405000,
+    "noncurrent_assets": 360659000,
+    "noncurrent_liabilities": 312066000,
+    "ppe": 7526000,
+    "intangible_assets": 308326000,
+    "treasury_stock": -52096000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36795-000_2024-08-31_01_2024-11-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

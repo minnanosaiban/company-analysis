@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05641",
+    "sec_code": "3824",
+    "company_name": "メディアファイブ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-08-26",
+    "doc_id": "S100YYIA"
+  },
+  "financials": {
+    "dps": 15,
+    "net_sales": 1795757000,
+    "ordinary_income": 63398000,
+    "eps": 44.33,
+    "operating_cf": 136671000,
+    "investing_cf": -15361000,
+    "financing_cf": -23351000,
+    "net_assets": 410375000,
+    "total_assets": 834658000,
+    "bps": 436.57,
+    "cash_end": 486913000,
+    "equity_ratio": 0.492,
+    "roe": 0.106,
+    "per": 15.6,
+    "gross_profit": 618268000,
+    "operating_income": 65138000,
+    "income_tax_expense": 38090000,
+    "interest_bearing_debt_noncurrent": 67320000,
+    "current_portion_lt_loans": 20280000,
+    "depreciation": 10456000,
+    "capex_ppe": -12478000,
+    "current_assets": 682275000,
+    "current_liabilities": 356962000,
+    "noncurrent_assets": 152382000,
+    "noncurrent_liabilities": 67320000,
+    "ppe": 21344000,
+    "intangible_assets": 11584000,
+    "treasury_stock": -8823000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05641-000_2026-05-31_01_2026-08-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03370",
+    "sec_code": "2686",
+    "company_name": "株式会社ジーフット",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-23",
+    "doc_id": "S100THHZ"
+  },
+  "financials": {
+    "net_sales": 89089000000,
+    "ordinary_income": -1994000000,
+    "net_income": -4453000000,
+    "comprehensive_income": -4941000000,
+    "eps": -104.68,
+    "dps": 10,
+    "operating_cf": -607000000,
+    "investing_cf": -451000000,
+    "financing_cf": 806000000,
+    "net_assets": 17707000000,
+    "total_assets": 53194000000,
+    "bps": 415.85,
+    "cash_end": 1559000000,
+    "equity_ratio": 0.333
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03370-000_2024-02-29_01_2024-05-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

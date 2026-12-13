@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38849",
+    "sec_code": "9330",
+    "company_name": "株式会社揚羽",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-24",
+    "doc_id": "S100XCV7"
+  },
+  "financials": {
+    "net_sales": 1547053000,
+    "ordinary_income": -76033000,
+    "eps": -44.63,
+    "operating_cf": 226264000,
+    "investing_cf": -24927000,
+    "financing_cf": 84697000,
+    "net_assets": 901807000,
+    "total_assets": 1310180000,
+    "bps": 629.11,
+    "cash_end": 868031000,
+    "equity_ratio": 0.688,
+    "gross_profit": 808023000,
+    "operating_income": -73617000,
+    "income_tax_expense": 530000,
+    "interest_bearing_debt_noncurrent": 116623000,
+    "current_portion_lt_loans": 61167000,
+    "depreciation": 10396000,
+    "capex_ppe": -6005000,
+    "capex_intangible": -18800000,
+    "current_assets": 1218447000,
+    "current_liabilities": 275549000,
+    "noncurrent_assets": 91733000,
+    "noncurrent_liabilities": 132823000,
+    "ppe": 20207000,
+    "intangible_assets": 21170000,
+    "investment_securities": 411000,
+    "treasury_stock": -41000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38849-000_2025-09-30_01_2025-12-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

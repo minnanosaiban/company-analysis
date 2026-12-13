@@ -1,11 +1,11 @@
 // 業界ポートフォリオ: 会社ごとの、事業セグメント別の利益を Treemap で一覧する。
-import { esc } from '../lib/fields.js?v=f8d7b5ad02';
-import { periodRows, loadSegments } from '../lib/data.js?v=f8d7b5ad02';
-import { applyFilters } from '../lib/filters.js?v=f8d7b5ad02';
-import { renderSelector } from '../lib/selector_ui.js?v=f8d7b5ad02';
-import { renderFilterBanner, optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
-import { portfolioItem, METRIC_LABEL, SEGMENT_METRICS, PROFIT_PRIORITY, fmtAmount, TREEMAP_COLORS, readableText } from '../lib/chartdata.js?v=f8d7b5ad02';
+import { esc } from '../lib/fields.js?v=e38669b0c4';
+import { periodRows, loadSegments } from '../lib/data.js?v=e38669b0c4';
+import { applyFilters } from '../lib/filters.js?v=e38669b0c4';
+import { renderSelector } from '../lib/selector_ui.js?v=e38669b0c4';
+import { renderFilterBanner, optionsHtml } from '../lib/ui_common.js?v=e38669b0c4';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=e38669b0c4';
+import { portfolioItem, METRIC_LABEL, SEGMENT_METRICS, PROFIT_PRIORITY, fmtAmount, TREEMAP_COLORS, readableText } from '../lib/chartdata.js?v=e38669b0c4';
 
 const PAGE_SIZE = 12;
 const PERIODS = ['最新期', '1期前', '2期前', '3期前', '4期前'];

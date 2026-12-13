@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E33357",
+    "sec_code": "6554",
+    "company_name": "株式会社エスユーエス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SISY"
+  },
+  "financials": {
+    "net_sales": 9419000000,
+    "ordinary_income": 648000000,
+    "net_income": 448000000,
+    "comprehensive_income": 414000000,
+    "eps": 50.87,
+    "eps_diluted": 48.64,
+    "dps": 7,
+    "operating_cf": 473000000,
+    "investing_cf": 69000000,
+    "financing_cf": -61000000,
+    "net_assets": 2840000000,
+    "total_assets": 4237000000,
+    "bps": 315.04,
+    "cash_end": 2275000000,
+    "equity_ratio": 0.656,
+    "roe": 0.173,
+    "per": 8.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33357-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

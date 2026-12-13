@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02463",
+    "sec_code": "2706",
+    "company_name": "株式会社ブロッコリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-05-29",
+    "doc_id": "S100QUC1"
+  },
+  "financials": {
+    "dps": 26,
+    "net_sales": 6083259000,
+    "ordinary_income": 227870000,
+    "eps": 10.49,
+    "operating_cf": 267934000,
+    "investing_cf": -702257000,
+    "financing_cf": -226207000,
+    "net_assets": 9551472000,
+    "total_assets": 11185792000,
+    "bps": 1091.94,
+    "cash_end": 2738967000,
+    "equity_ratio": 0.854,
+    "roe": 0.01,
+    "per": 101.7,
+    "gross_profit": 1560209000,
+    "operating_income": 202092000,
+    "income_tax_expense": 70138000,
+    "depreciation": 103359000,
+    "capex_ppe": -49347000,
+    "capex_intangible": -680695000,
+    "current_assets": 7537984000,
+    "current_liabilities": 1462878000,
+    "noncurrent_assets": 3647808000,
+    "noncurrent_liabilities": 171441000,
+    "ppe": 1786303000,
+    "intangible_assets": 1369825000,
+    "treasury_stock": -781000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02463-000_2023-02-28_01_2023-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

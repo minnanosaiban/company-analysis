@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05320",
+    "sec_code": "2345",
+    "company_name": "株式会社クシム",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-30",
+    "doc_id": "S100XIHR"
+  },
+  "financials": {
+    "net_sales": 26550000,
+    "ordinary_income": -453968000,
+    "net_income": -1366529000,
+    "comprehensive_income": -1177826000,
+    "eps": -77.12,
+    "operating_cf": -645410000,
+    "investing_cf": -251837000,
+    "financing_cf": 199949000,
+    "net_assets": 427843000,
+    "total_assets": 533389000,
+    "bps": 22.58,
+    "cash_end": 222836000,
+    "equity_ratio": 0.787,
+    "roe": -1.504,
+    "gross_profit": 24680000,
+    "operating_income": -489665000,
+    "income_tax_expense": 2119000,
+    "depreciation": 249000,
+    "capex_ppe": -1050000,
+    "current_assets": 237325000,
+    "current_liabilities": 102772000,
+    "noncurrent_assets": 296063000,
+    "noncurrent_liabilities": 2772000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "investment_securities": 132502000,
+    "treasury_stock": -12897000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05320-000_2025-10-31_01_2026-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

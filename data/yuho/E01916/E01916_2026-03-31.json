@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01916",
+    "sec_code": "6982",
+    "company_name": "株式会社リード",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YGCM"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 5141745000,
+    "ordinary_income": -79869000,
+    "eps": -26.78,
+    "operating_cf": 799703000,
+    "investing_cf": -535271000,
+    "financing_cf": -127023000,
+    "net_assets": 2545473000,
+    "total_assets": 8705991000,
+    "bps": 982.92,
+    "cash_end": 1522909000,
+    "equity_ratio": 0.292,
+    "roe": -0.027,
+    "gross_profit": 461550000,
+    "operating_income": -111737000,
+    "income_tax_expense": 820000,
+    "interest_bearing_debt_current": 610000000,
+    "interest_bearing_debt_noncurrent": 1873129000,
+    "current_portion_lt_loans": 986329000,
+    "lease_liabilities_current": 133796000,
+    "lease_liabilities_noncurrent": 630576000,
+    "depreciation": 541051000,
+    "capex_ppe": -552353000,
+    "current_assets": 2859916000,
+    "current_liabilities": 2719661000,
+    "noncurrent_assets": 5846075000,
+    "noncurrent_liabilities": 3440856000,
+    "ppe": 4737674000,
+    "intangible_assets": 2102000,
+    "investment_securities": 995629000,
+    "treasury_stock": -23998000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01916-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

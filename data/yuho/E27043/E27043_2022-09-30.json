@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E27043",
+    "sec_code": "6087",
+    "company_name": "株式会社アビスト",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SHMB"
+  },
+  "financials": {
+    "net_sales": 9362736000,
+    "ordinary_income": 836813000,
+    "net_income": 364064000,
+    "comprehensive_income": 417044000,
+    "eps": 91.48,
+    "dps": 102,
+    "operating_cf": 711856000,
+    "investing_cf": -44159000,
+    "financing_cf": -406684000,
+    "net_assets": 6152689000,
+    "total_assets": 8380017000,
+    "bps": 1546.05,
+    "cash_end": 3851982000,
+    "equity_ratio": 0.734,
+    "roe": 0.059,
+    "per": 30.2,
+    "gross_profit": 2265278000,
+    "operating_income": 765477000,
+    "income_tax_expense": 328295000,
+    "interest_bearing_debt_current": 50000000,
+    "lease_liabilities_current": 1188000,
+    "lease_liabilities_noncurrent": 1980000,
+    "current_assets": 5383483000,
+    "current_liabilities": 1354036000,
+    "noncurrent_assets": 2976476000,
+    "noncurrent_liabilities": 863490000,
+    "ppe": 1861273000,
+    "intangible_assets": 198915000,
+    "investment_securities": 198200000,
+    "treasury_stock": -1176000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27043-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

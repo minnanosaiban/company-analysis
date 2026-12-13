@@ -1,7 +1,7 @@
 // 図のページで共通の小さな部品（強調表示する会社の選択、スクリーニング条件の表示）。
-import { esc, splitCsv } from './fields.js?v=f8d7b5ad02';
-import { hasActiveFilters } from './filters.js?v=f8d7b5ad02';
-import { searchCompanies } from './selection.js?v=f8d7b5ad02';
+import { esc, splitCsv, tagOf } from './fields.js?v=e38669b0c4';
+import { hasActiveFilters } from './filters.js?v=e38669b0c4';
+import { searchCompanies } from './selection.js?v=e38669b0c4';
 
 /**
  * 会社を検索して、複数選べる欄（URL の param に EDINET コードをカンマ区切りで保存）。
@@ -27,7 +27,7 @@ export function renderPicker(el, ctx, { param = 'hl', label = '強調表示す�
   if (full) { input.disabled = true; input.placeholder = `最大${max}社まで（外してから追加）`; }
   input.addEventListener('input', () => {
     const hits = searchCompanies(data, input.value, 30).filter((c) => !chosen.includes(c.e) && (!poolSet || poolSet.has(c.e))).slice(0, 10);
-    box.innerHTML = hits.map((c) => `<li><button type="button" data-add="${esc(c.e)}">${esc(c.n)}<span class="muted small">　${esc(c.s)}・${esc(c.i)}</span></button></li>`).join('');
+    box.innerHTML = hits.map((c) => `<li><button type="button" data-add="${esc(c.e)}">${esc(c.n)}<span class="muted small">　${esc(tagOf(c))}</span></button></li>`).join('');
     box.hidden = hits.length === 0;
     box.querySelectorAll('[data-add]').forEach((b) => b.addEventListener('click', () => set([...chosen, b.dataset.add])));
   });

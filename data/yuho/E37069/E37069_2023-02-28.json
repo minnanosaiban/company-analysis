@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "edinet_code": "E37069",
+    "sec_code": "4891",
+    "company_name": "株式会社ティムス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIJL"
+  },
+  "financials": {
+    "ordinary_income": -861471000,
+    "eps": -25.28,
+    "operating_cf": -688423000,
+    "investing_cf": -13721000,
+    "financing_cf": 1688809000,
+    "net_assets": 3714053000,
+    "total_assets": 3790215000,
+    "bps": 101.55,
+    "cash_end": 3584667000,
+    "equity_ratio": 0.98,
+    "roe": -0.279,
+    "operating_income": -520149000,
+    "income_tax_expense": 950000,
+    "depreciation": 6596000,
+    "capex_ppe": -12721000,
+    "capex_intangible": -1000000,
+    "current_assets": 3766646000,
+    "current_liabilities": 76161000,
+    "noncurrent_assets": 23568000,
+    "ppe": 12142000,
+    "intangible_assets": 4112000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37069-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

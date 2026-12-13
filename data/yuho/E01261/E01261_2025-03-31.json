@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E01261",
+    "sec_code": "5423",
+    "company_name": "東京製鐵株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W38V"
+  },
+  "financials": {
+    "dps": 50,
+    "net_sales": 326775000000,
+    "operating_cf": 19588000000,
+    "investing_cf": -21876000000,
+    "financing_cf": -13766000000,
+    "net_assets": 209918000000,
+    "total_assets": 292973000000,
+    "bps": 2014.68,
+    "cash_end": 96111000000,
+    "equity_ratio": 0.717,
+    "roe": 0.102,
+    "per": 8.03,
+    "gross_profit": 58023000000,
+    "operating_income": 30105000000,
+    "income_tax_expense": 8002000000,
+    "lease_liabilities_noncurrent": 39000000,
+    "depreciation": 6809000000,
+    "capex_ppe": -22362000000,
+    "current_assets": 164153000000,
+    "current_liabilities": 66107000000,
+    "noncurrent_assets": 128820000000,
+    "noncurrent_liabilities": 16947000000,
+    "ppe": 102760000000,
+    "intangible_assets": 460000000,
+    "investment_securities": 25392000000,
+    "treasury_stock": -9140000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01261-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

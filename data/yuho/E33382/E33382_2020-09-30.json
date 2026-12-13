@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E33382",
+    "sec_code": "4124",
+    "company_name": "大阪油化工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIRA"
+  },
+  "financials": {
+    "net_sales": 1050767000,
+    "ordinary_income": 110510000,
+    "net_income": 75295000,
+    "comprehensive_income": 75295000,
+    "eps": 71.55,
+    "eps_diluted": 71.48,
+    "dps": 25,
+    "operating_cf": 334478000,
+    "investing_cf": -150494000,
+    "financing_cf": -54621000,
+    "net_assets": 1683880000,
+    "total_assets": 1937029000,
+    "bps": 1601.87,
+    "cash_end": 883024000,
+    "equity_ratio": 0.869,
+    "roe": 0.045,
+    "per": 19.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33382-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

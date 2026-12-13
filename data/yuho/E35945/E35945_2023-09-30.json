@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E35945",
+    "sec_code": "4059",
+    "company_name": "株式会社まぐまぐ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIF3"
+  },
+  "financials": {
+    "net_sales": 475427000,
+    "ordinary_income": -78619000,
+    "eps": -170.13,
+    "operating_cf": 19971000,
+    "investing_cf": -172846000,
+    "financing_cf": -1000,
+    "net_assets": 894313000,
+    "total_assets": 1034967000,
+    "bps": 317.72,
+    "cash_end": 832856000,
+    "equity_ratio": 0.8641,
+    "roe": -0.4224,
+    "gross_profit": 184415000,
+    "operating_income": -78926000,
+    "income_tax_expense": 950000,
+    "depreciation": 79868000,
+    "capex_ppe": -890000,
+    "capex_intangible": -171956000,
+    "current_assets": 931289000,
+    "current_liabilities": 140654000,
+    "noncurrent_assets": 103677000,
+    "investment_securities": 92920000,
+    "treasury_stock": -35000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35945-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

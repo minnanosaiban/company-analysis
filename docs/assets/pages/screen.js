@@ -1,11 +1,11 @@
 // 企業を探す（スクリーニング）: 条件で絞り込み、結果を表で見る。
-import { addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
-import { metricCell, unitLabel } from '../lib/export.js?v=f8d7b5ad02';
-import { FIELD, FIELDS, RANGE_KEYS, esc, fmtValue, isNum, parseRange, splitCsv } from '../lib/fields.js?v=f8d7b5ad02';
-import { periodRows } from '../lib/data.js?v=f8d7b5ad02';
-import { applyFilters, sortRows, hasActiveFilters, STANDARDS, STANDARD_LABEL, CF_SIGN_KEYS } from '../lib/filters.js?v=f8d7b5ad02';
-import { PATTERNS, PATTERN_COLOR } from '../lib/cf.js?v=f8d7b5ad02';
-import { renderSelector } from '../lib/selector_ui.js?v=f8d7b5ad02';
+import { addTableButtons } from '../lib/download_ui.js?v=e38669b0c4';
+import { metricCell, unitLabel } from '../lib/export.js?v=e38669b0c4';
+import { FIELD, FIELDS, RANGE_KEYS, esc, fmtValue, isNum, parseRange, splitCsv } from '../lib/fields.js?v=e38669b0c4';
+import { periodRows } from '../lib/data.js?v=e38669b0c4';
+import { applyFilters, sortRows, hasActiveFilters, STANDARDS, STANDARD_LABEL, CF_SIGN_KEYS } from '../lib/filters.js?v=e38669b0c4';
+import { PATTERNS, PATTERN_COLOR } from '../lib/cf.js?v=e38669b0c4';
+import { renderSelector } from '../lib/selector_ui.js?v=e38669b0c4';
 
 const PAGE_SIZE = 50;
 const PERIOD_LABELS = ['最新期', '1期前', '2期前', '3期前', '4期前'];
@@ -25,7 +25,7 @@ export async function render(root, ctx) {
 
   root.innerHTML = `
     <h1 class="page-title">企業を探す</h1>
-    <p class="page-lead">東証の主要企業（約500社）の有価証券報告書をもとに、業種や財務指標の条件で、会社を絞り込めます。
+    <p class="page-lead">上場・非上場の約${(Math.floor(data.companies.length / 100) * 100).toLocaleString()}社の有価証券報告書をもとに、業種・分類や財務指標の条件で、会社を絞り込めます。
       結果の URL をそのまま共有できます。</p>
     <div id="selector"></div>
     <details class="panel" id="cond" open>
@@ -89,6 +89,14 @@ function renderConditions(el, ctx, offset) {
         </select>
       </div>
       <div>
+        <label for="f-ls">上場区分</label>
+        <select id="f-ls">
+          <option value="">すべて</option>
+          <option value="1" ${params.get('ls') === '1' ? 'selected' : ''}>上場のみ</option>
+          <option value="0" ${params.get('ls') === '0' ? 'selected' : ''}>非上場のみ</option>
+        </select>
+      </div>
+      <div>
         <label for="f-period">期</label>
         <select id="f-period">${PERIOD_LABELS.map((l, i) => `<option value="${i}" ${i === offset ? 'selected' : ''}>${l}</option>`).join('')}</select>
       </div>
@@ -110,6 +118,7 @@ function renderConditions(el, ctx, offset) {
     ctx.update({ std: STANDARDS.filter((x) => s.has(x)).join(','), pg: '' });
   }));
   el.querySelector('#f-cons').addEventListener('change', (e) => ctx.update({ cons: e.target.value, pg: '' }));
+  el.querySelector('#f-ls').addEventListener('change', (e) => ctx.update({ ls: e.target.value, pg: '' }));
   el.querySelector('#f-period').addEventListener('change', (e) => ctx.update({ p: e.target.value === '0' ? '' : e.target.value, pg: '' }));
   el.querySelectorAll('[data-range]').forEach((inp) => inp.addEventListener('change', () => {
     const k = inp.dataset.range;
@@ -124,7 +133,7 @@ function renderConditions(el, ctx, offset) {
     ctx.update({ pat: PATTERNS.map((p) => p.name).filter((n) => s.has(n)).join(','), pg: '' });
   }));
   el.querySelector('#f-reset').addEventListener('click', () => {
-    const patch = { std: '', cons: '', pat: '', pg: '', p: '' };
+    const patch = { std: '', cons: '', ls: '', pat: '', pg: '', p: '' };
     RANGE_KEYS.forEach((k) => { patch[k] = ''; });
     CF_SIGN_KEYS.forEach((s) => { patch[s.param] = ''; });
     ctx.update(patch);
@@ -134,7 +143,7 @@ function renderConditions(el, ctx, offset) {
 function renderResults(el, ctx, filtered, targetCount, offset) {
   const { params } = ctx;
   const sortKey = params.get('sort') || 'sec';
-  const dir = params.get('dir') || (sortKey === 'sec' || sortKey === 'name' || sortKey === 'industry' ? 'asc' : 'desc');
+  const dir = params.get('dir') || (sortKey === 'sec' || sortKey === 'name' || sortKey === 'industry' || sortKey === 'klass' ? 'asc' : 'desc');
   const sorted = sortRows(filtered, sortKey, dir);
   const pages = Math.max(1, Math.ceil(sorted.length / PAGE_SIZE));
   const pg = Math.min(pages, Math.max(1, parseInt(params.get('pg') || '1', 10) || 1));
@@ -146,7 +155,7 @@ function renderResults(el, ctx, filtered, targetCount, offset) {
   const th = (key, label, cls = '') => `<th class="${cls}" data-sort="${key}" scope="col">${esc(label)}${arrow(key)}</th>`;
 
   const head = `<tr>
-    ${th('name', '会社', 'l sticky-col')}${th('industry', '業種', 'l')}${th('std', '基準', 'l')}${th('fy', 'FY', 'l')}
+    ${th('name', '会社', 'l sticky-col')}${th('industry', '業種', 'l')}${th('klass', '分類', 'l')}${th('std', '基準', 'l')}${th('fy', 'FY', 'l')}
     ${COLUMNS.map((k) => th(k, `${FIELD[k].label}（${FIELD[k].unit}）`)).join('')}${th('pattern', 'CFパターン', 'l')}
   </tr>`;
 
@@ -159,8 +168,8 @@ function renderResults(el, ctx, filtered, targetCount, offset) {
       ? `<span class="dot" style="background:${PATTERN_COLOR[r.pattern]}"></span> ${esc(r.pattern)}`
       : '<span class="muted">—</span>';
     return `<tr>
-      <td class="l name sticky-col">${esc(r.name)}<span class="sec">${esc(r.sec)}</span>${r.cons ? '' : ' <span class="pill" title="連結財務諸表を作成しない会社">個別</span>'}</td>
-      <td class="l">${esc(r.industry)}</td><td class="l">${esc(r.std)}</td><td class="l">${esc((r.fy || '').slice(0, 7))}</td>
+      <td class="l name sticky-col">${esc(r.name)}<span class="sec">${esc(r.sec)}</span>${r.listed ? '' : ' <span class="pill">非上場</span>'}${r.cons ? '' : ' <span class="pill" title="連結財務諸表を作成しない会社">個別</span>'}</td>
+      <td class="l">${esc(r.industry)}</td><td class="l">${esc(r.klass)}</td><td class="l">${esc(r.std)}</td><td class="l">${esc((r.fy || '').slice(0, 7))}</td>
       ${COLUMNS.map(cell).join('')}<td class="l">${pat}</td>
     </tr>`;
   }).join('');
@@ -192,7 +201,7 @@ function renderResults(el, ctx, filtered, targetCount, offset) {
 
   el.querySelectorAll('[data-sort]').forEach((h) => h.addEventListener('click', () => {
     const k = h.dataset.sort;
-    const textual = ['name', 'industry', 'std', 'fy', 'pattern'].includes(k);
+    const textual = ['name', 'industry', 'klass', 'std', 'fy', 'pattern'].includes(k);
     const next = sortKey === k ? (dir === 'asc' ? 'desc' : 'asc') : (textual ? 'asc' : 'desc');
     ctx.update({ sort: k, dir: next, pg: '' });
   }));
@@ -202,8 +211,8 @@ function renderResults(el, ctx, filtered, targetCount, offset) {
 
 /** 絞り込みの結果（全件）を、すべての指標の列を付けて保存する。 */
 function exportList(rows) {
-  const out = [['証券コード', '会社名', '業種', '会計基準', '連結・個別', '決算期', ...FIELDS.map((f) => unitLabel(f.label, f.unit)), 'CFパターン']];
-  rows.forEach((r) => out.push([r.sec, r.name, r.industry, r.std, r.cons ? '連結' : '個別', r.fy,
+  const out = [['証券コード', '会社名', '上場区分', '業種', '分類', '会計基準', '連結・個別', '決算期', ...FIELDS.map((f) => unitLabel(f.label, f.unit)), 'CFパターン']];
+  rows.forEach((r) => out.push([r.sec, r.name, r.listed ? '上場' : '非上場', r.industry, r.klass, r.std, r.cons ? '連結' : '個別', r.fy,
     ...FIELDS.map((f) => metricCell(f, r[f.key])), r.pattern || '']));
-  return { sheets: [{ name: '企業一覧', rows: out, widths: [12, 28, 16] }] };
+  return { sheets: [{ name: '企業一覧', rows: out, widths: [12, 28, 10, 16, 28] }] };
 }

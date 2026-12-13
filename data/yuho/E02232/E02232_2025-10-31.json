@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02232",
+    "sec_code": "7265",
+    "company_name": "エイケン工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-26",
+    "doc_id": "S100XH0G"
+  },
+  "financials": {
+    "dps": 110,
+    "net_sales": 8100115000,
+    "ordinary_income": 453004000,
+    "eps": 319.31,
+    "operating_cf": 762395000,
+    "investing_cf": -322924000,
+    "financing_cf": -117310000,
+    "net_assets": 6055815000,
+    "total_assets": 7782880000,
+    "bps": 5911.12,
+    "cash_end": 1147075000,
+    "equity_ratio": 0.778,
+    "roe": 0.055,
+    "per": 10.3,
+    "gross_profit": 1203005000,
+    "operating_income": 411189000,
+    "income_tax_expense": 141191000,
+    "interest_bearing_debt_current": 460000000,
+    "lease_liabilities_current": 4353000,
+    "lease_liabilities_noncurrent": 5200000,
+    "depreciation": 237727000,
+    "capex_ppe": -249632000,
+    "capex_intangible": -242000,
+    "current_assets": 4922371000,
+    "current_liabilities": 1418899000,
+    "noncurrent_assets": 2860508000,
+    "noncurrent_liabilities": 308164000,
+    "ppe": 2088769000,
+    "intangible_assets": 8796000,
+    "investment_securities": 440137000,
+    "treasury_stock": -485982000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02232-000_2025-10-31_01_2026-01-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

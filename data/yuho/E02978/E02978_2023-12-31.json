@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E02978",
+    "sec_code": "3350",
+    "company_name": "株式会社メタプラネット",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T4YP"
+  },
+  "financials": {
+    "net_sales": 261633000,
+    "ordinary_income": -414710000,
+    "net_income": -683923000,
+    "comprehensive_income": -632639000,
+    "eps": -6.29,
+    "dps": 0,
+    "operating_cf": -571525000,
+    "investing_cf": 2333129000,
+    "financing_cf": -1415689000,
+    "net_assets": 1152087000,
+    "total_assets": 1666137000,
+    "bps": 9.86,
+    "cash_end": 553175000,
+    "equity_ratio": 0.678,
+    "gross_profit": 211690000,
+    "operating_income": -468070000,
+    "income_tax_expense": 1178000,
+    "interest_bearing_debt_noncurrent": 130501000,
+    "depreciation": 41601000,
+    "capex_ppe": -137818000,
+    "capex_intangible": -21430000,
+    "current_assets": 599412000,
+    "current_liabilities": 378125000,
+    "noncurrent_assets": 1066724000,
+    "noncurrent_liabilities": 135924000,
+    "ppe": 974988000,
+    "investment_securities": 73654000,
+    "treasury_stock": -139463000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02978-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

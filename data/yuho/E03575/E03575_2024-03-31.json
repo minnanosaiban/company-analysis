@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E03575",
+    "sec_code": "8366",
+    "company_name": "株式会社滋賀銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-11",
+    "doc_id": "S100TKQK"
+  },
+  "financials": {
+    "ordinary_income": 23967000000,
+    "net_income": 15940000000,
+    "comprehensive_income": 55925000000,
+    "eps": 336.31,
+    "dps": 90,
+    "operating_cf": 453292000000,
+    "investing_cf": -288586000000,
+    "financing_cf": -6280000000,
+    "net_assets": 490887000000,
+    "total_assets": 7970551000000,
+    "bps": 10459.88,
+    "cash_end": 1359724000000,
+    "equity_ratio": 0.0615,
+    "roe": 0.0342,
+    "per": 12.47,
+    "income_tax_expense": 10078000000,
+    "depreciation": 2400000000,
+    "capex_ppe": -1132000000,
+    "capex_intangible": -50000000,
+    "ppe": 47638000000,
+    "intangible_assets": 1342000000,
+    "treasury_stock": -16476000000,
+    "ordinary_revenue": 122630000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03575-000_2024-03-31_01_2024-06-11.csv",
+    "parser_version": "0.1.3"
+  }
+}

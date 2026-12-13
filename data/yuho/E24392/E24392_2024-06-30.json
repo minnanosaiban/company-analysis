@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E24392",
+    "sec_code": "3639",
+    "company_name": "株式会社ボルテージ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-27",
+    "doc_id": "S100UFYP"
+  },
+  "financials": {
+    "net_sales": 3456700000,
+    "ordinary_income": 15919000,
+    "net_income": 5269000,
+    "comprehensive_income": 11339000,
+    "eps": 0.82,
+    "eps_diluted": 0.82,
+    "operating_cf": -41272000,
+    "investing_cf": -79979000,
+    "financing_cf": -34001000,
+    "net_assets": 2175060000,
+    "total_assets": 2836238000,
+    "bps": 337.72,
+    "cash_end": 1294356000,
+    "equity_ratio": 0.765,
+    "roe": 0.002,
+    "per": 326.6,
+    "gross_profit": 1831194000,
+    "operating_income": -94355000,
+    "income_tax_expense": 7172000,
+    "interest_bearing_debt_noncurrent": 101685000,
+    "current_portion_lt_loans": 3996000,
+    "capex_ppe": -4798000,
+    "capex_intangible": -23970000,
+    "current_assets": 2201702000,
+    "current_liabilities": 535336000,
+    "noncurrent_assets": 634536000,
+    "noncurrent_liabilities": 125842000,
+    "ppe": 8489000,
+    "intangible_assets": 52306000,
+    "investment_securities": 245040000,
+    "treasury_stock": -100222000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24392-000_2024-06-30_01_2024-09-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

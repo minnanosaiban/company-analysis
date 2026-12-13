@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E05320",
+    "sec_code": "2345",
+    "company_name": "株式会社クシム",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-26",
+    "doc_id": "S100SOG0"
+  },
+  "financials": {
+    "net_sales": 754039000,
+    "ordinary_income": -5641000,
+    "net_income": -18959000,
+    "comprehensive_income": -18959000,
+    "eps": -4.77,
+    "dps": 3.5,
+    "operating_cf": -50368000,
+    "investing_cf": 117518000,
+    "financing_cf": 84427000,
+    "net_assets": 1350000000,
+    "total_assets": 1858294000,
+    "bps": 338.83,
+    "cash_end": 1071421000,
+    "equity_ratio": 0.725,
+    "roe": -0.014
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05320-000_2023-10-31_01_2024-01-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03437",
+    "sec_code": "3328",
+    "company_name": "BEENOS株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-15",
+    "doc_id": "S100SH70"
+  },
+  "financials": {
+    "net_sales": 25872000000,
+    "ordinary_income": 3283000000,
+    "net_income": 1891000000,
+    "comprehensive_income": 1803000000,
+    "eps": 151.34,
+    "eps_diluted": 150.61,
+    "dps": 20,
+    "operating_cf": 5955000000,
+    "investing_cf": -578000000,
+    "financing_cf": -619000000,
+    "net_assets": 11210000000,
+    "total_assets": 23029000000,
+    "bps": 882.12,
+    "cash_end": 10220000000,
+    "equity_ratio": 0.483,
+    "roe": 0.193,
+    "per": 11.9
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03437-000_2023-09-30_01_2023-12-15.csv",
+    "parser_version": "0.1.3"
+  }
+}

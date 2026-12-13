@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E38036",
+    "sec_code": "5134",
+    "company_name": "株式会社ＰＯＰＥＲ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-26",
+    "doc_id": "S100SNUG"
+  },
+  "financials": {
+    "net_sales": 665331000,
+    "ordinary_income": -26987000,
+    "eps": 2.25,
+    "operating_cf": -13306000,
+    "investing_cf": -4476000,
+    "financing_cf": 309717000,
+    "net_assets": 406600000,
+    "total_assets": 695807000,
+    "bps": 113.14,
+    "cash_end": 505579000,
+    "equity_ratio": 0.582,
+    "roe": 0.033,
+    "gross_profit": 476244000,
+    "operating_income": -20483000,
+    "income_tax_expense": 10321000,
+    "interest_bearing_debt_noncurrent": 151160000,
+    "current_portion_lt_loans": 12768000,
+    "depreciation": 3243000,
+    "capex_ppe": -1476000,
+    "current_assets": 602324000,
+    "current_liabilities": 138046000,
+    "noncurrent_assets": 93482000,
+    "noncurrent_liabilities": 151160000,
+    "ppe": 13985000,
+    "intangible_assets": 10000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38036-000_2023-10-31_01_2024-01-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

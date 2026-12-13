@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00209",
+    "sec_code": "1966",
+    "company_name": "株式会社高田工業所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YGU2"
+  },
+  "financials": {
+    "net_sales": 53693589000,
+    "ordinary_income": 1692010000,
+    "net_income": 1254749000,
+    "comprehensive_income": 1994958000,
+    "eps": 171.32,
+    "dps": 70,
+    "operating_cf": -1146878000,
+    "investing_cf": -1844290000,
+    "financing_cf": 2309627000,
+    "net_assets": 22026055000,
+    "total_assets": 47716996000,
+    "bps": 2965.37,
+    "cash_end": 4502385000,
+    "equity_ratio": 0.455,
+    "roe": 0.06,
+    "per": 10.4,
+    "operating_income": 1778990000,
+    "income_tax_expense": 499814000,
+    "interest_bearing_debt_current": 9200000000,
+    "interest_bearing_debt_noncurrent": 3048576000,
+    "current_portion_lt_loans": 77011000,
+    "depreciation": 850094000,
+    "current_assets": 32777940000,
+    "current_liabilities": 19223520000,
+    "noncurrent_assets": 14939055000,
+    "noncurrent_liabilities": 6467420000,
+    "ppe": 11382029000,
+    "intangible_assets": 1172355000,
+    "investment_securities": 373736000,
+    "treasury_stock": -12626000,
+    "noncontrolling_interests": 306389000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00209-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

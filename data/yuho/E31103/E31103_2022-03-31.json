@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E31103",
+    "sec_code": "6032",
+    "company_name": "株式会社インターワークス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R2AS"
+  },
+  "financials": {
+    "dps": 15,
+    "net_sales": 2525924000,
+    "ordinary_income": 371482000,
+    "eps": 27.7,
+    "operating_cf": 659590000,
+    "investing_cf": -206085000,
+    "financing_cf": -247310000,
+    "net_assets": 1995643000,
+    "total_assets": 2458709000,
+    "bps": 208.12,
+    "cash_end": 1348916000,
+    "equity_ratio": 0.812,
+    "roe": 0.135,
+    "per": 14.2,
+    "gross_profit": 1967213000,
+    "operating_income": 332123000,
+    "income_tax_expense": 78862000,
+    "depreciation": 64216000,
+    "capex_ppe": -20244000,
+    "capex_intangible": -162851000,
+    "current_assets": 1691534000,
+    "current_liabilities": 463066000,
+    "noncurrent_assets": 767175000,
+    "ppe": 56506000,
+    "intangible_assets": 490019000,
+    "treasury_stock": -79639000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31103-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

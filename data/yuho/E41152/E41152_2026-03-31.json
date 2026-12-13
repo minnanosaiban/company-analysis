@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E41152",
+    "sec_code": "477A",
+    "company_name": "株式会社スタートライン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-26",
+    "doc_id": "S100YM56"
+  },
+  "financials": {
+    "net_sales": 5599179000,
+    "ordinary_income": 374351000,
+    "eps": 146.96,
+    "eps_diluted": 139.35,
+    "operating_cf": 686088000,
+    "investing_cf": -1515522000,
+    "financing_cf": 1940251000,
+    "net_assets": 1881415000,
+    "total_assets": 8217154000,
+    "bps": 455.44,
+    "cash_end": 2327272000,
+    "equity_ratio": 0.229,
+    "roe": 0.332,
+    "gross_profit": 2107257000,
+    "operating_income": 450662000,
+    "income_tax_expense": 149181000,
+    "interest_bearing_debt_current": 823650000,
+    "interest_bearing_debt_noncurrent": 3026139000,
+    "bonds_payable": 51000000,
+    "current_portion_of_bonds": 14000000,
+    "current_portion_lt_loans": 627756000,
+    "lease_liabilities_current": 4981000,
+    "capex_ppe": -1421905000,
+    "capex_intangible": -4696000,
+    "current_assets": 3262775000,
+    "current_liabilities": 2451295000,
+    "noncurrent_assets": 4954379000,
+    "noncurrent_liabilities": 3884443000,
+    "ppe": 4242743000,
+    "intangible_assets": 25132000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41152-000_2026-03-31_01_2026-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

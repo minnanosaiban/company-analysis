@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E32193",
+    "sec_code": "6198",
+    "company_name": "株式会社キャリア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-25",
+    "doc_id": "S100XD0G"
+  },
+  "financials": {
+    "net_sales": 14935902000,
+    "ordinary_income": -22706000,
+    "net_income": -150151000,
+    "comprehensive_income": -150151000,
+    "eps": -17.66,
+    "operating_cf": -15252000,
+    "investing_cf": -334290000,
+    "financing_cf": 57422000,
+    "net_assets": 1833821000,
+    "total_assets": 4285683000,
+    "bps": 207.52,
+    "cash_end": 1860624000,
+    "equity_ratio": 0.411,
+    "roe": -0.08,
+    "gross_profit": 3234005000,
+    "operating_income": -9116000,
+    "income_tax_expense": 54802000,
+    "interest_bearing_debt_current": 742978000,
+    "interest_bearing_debt_noncurrent": 171912000,
+    "depreciation": 53857000,
+    "capex_ppe": -279097000,
+    "capex_intangible": -18598000,
+    "current_assets": 3459819000,
+    "current_liabilities": 2049769000,
+    "noncurrent_assets": 825863000,
+    "noncurrent_liabilities": 402091000,
+    "ppe": 543444000,
+    "intangible_assets": 34801000,
+    "treasury_stock": -156991000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32193-000_2025-09-30_01_2025-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

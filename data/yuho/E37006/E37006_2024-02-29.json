@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E37006",
+    "sec_code": "9253",
+    "company_name": "スローガン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TI8V"
+  },
+  "financials": {
+    "net_sales": 1418396000,
+    "ordinary_income": 151648000,
+    "net_income": 91438000,
+    "comprehensive_income": 91662000,
+    "eps": 34.43,
+    "eps_diluted": 33.73,
+    "operating_cf": 115716000,
+    "investing_cf": -55439000,
+    "financing_cf": -67003000,
+    "net_assets": 1438941000,
+    "total_assets": 1968072000,
+    "bps": 543.34,
+    "cash_end": 1650036000,
+    "equity_ratio": 0.7311,
+    "roe": 0.065,
+    "per": 18.33,
+    "gross_profit": 1354421000,
+    "operating_income": 155396000,
+    "income_tax_expense": 49351000,
+    "depreciation": 4390000,
+    "capex_intangible": -5434000,
+    "current_assets": 1825391000,
+    "current_liabilities": 529131000,
+    "noncurrent_assets": 142681000,
+    "ppe": 581000,
+    "intangible_assets": 901000,
+    "investment_securities": 127884000,
+    "treasury_stock": -61515000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37006-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

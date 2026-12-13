@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01219",
+    "sec_code": "5380",
+    "company_name": "新東株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-25",
+    "doc_id": "S100Z3I1"
+  },
+  "financials": {
+    "dps": 37.5,
+    "net_sales": 4261802000,
+    "ordinary_income": -98563000,
+    "eps": -163.52,
+    "operating_cf": 479444000,
+    "investing_cf": -198593000,
+    "financing_cf": -288850000,
+    "net_assets": 3159620000,
+    "total_assets": 5764032000,
+    "bps": 4465.64,
+    "cash_end": 77268000,
+    "equity_ratio": 0.548,
+    "roe": -0.036,
+    "gross_profit": 675846000,
+    "operating_income": -101561000,
+    "income_tax_expense": 1561000,
+    "interest_bearing_debt_current": 1630000000,
+    "interest_bearing_debt_noncurrent": 103716000,
+    "current_portion_lt_loans": 34670000,
+    "lease_liabilities_current": 9843000,
+    "lease_liabilities_noncurrent": 16729000,
+    "depreciation": 115826000,
+    "capex_ppe": -184323000,
+    "current_assets": 2049774000,
+    "current_liabilities": 2191118000,
+    "noncurrent_assets": 3714257000,
+    "noncurrent_liabilities": 413293000,
+    "ppe": 3515134000,
+    "intangible_assets": 3879000,
+    "investment_securities": 153817000,
+    "treasury_stock": -125354000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01219-000_2026-06-30_01_2026-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

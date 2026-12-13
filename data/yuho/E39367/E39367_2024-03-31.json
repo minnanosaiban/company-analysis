@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E39367",
+    "sec_code": "142A",
+    "company_name": "株式会社ジンジブ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXRM"
+  },
+  "financials": {
+    "net_sales": 2082994000,
+    "ordinary_income": 253949000,
+    "eps": 130.47,
+    "eps_diluted": 125.33,
+    "operating_cf": 499339000,
+    "investing_cf": -116907000,
+    "financing_cf": 26200000,
+    "net_assets": 486090000,
+    "total_assets": 2179309000,
+    "bps": 348.08,
+    "cash_end": 1554565000,
+    "equity_ratio": 0.223,
+    "roe": 0.558,
+    "per": 23.03,
+    "gross_profit": 1760480000,
+    "operating_income": 272411000,
+    "income_tax_expense": 38152000,
+    "interest_bearing_debt_noncurrent": 272851000,
+    "current_portion_lt_loans": 89238000,
+    "depreciation": 15526000,
+    "capex_ppe": -53649000,
+    "capex_intangible": -21728000,
+    "current_assets": 1730230000,
+    "current_liabilities": 1386982000,
+    "noncurrent_assets": 449078000,
+    "noncurrent_liabilities": 306236000,
+    "ppe": 91766000,
+    "goodwill": 11532000,
+    "intangible_assets": 47328000,
+    "investment_securities": 50000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39367-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

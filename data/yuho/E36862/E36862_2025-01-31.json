@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E36862",
+    "sec_code": "5075",
+    "company_name": "アップコン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-04-25",
+    "doc_id": "S100VNZ9"
+  },
+  "financials": {
+    "dps": 25,
+    "net_sales": 1194781000,
+    "ordinary_income": 337649000,
+    "eps": 174.12,
+    "operating_cf": 334260000,
+    "investing_cf": -98271000,
+    "financing_cf": -15956000,
+    "net_assets": 1539065000,
+    "total_assets": 1792760000,
+    "bps": 1095.96,
+    "cash_end": 1075736000,
+    "equity_ratio": 0.858,
+    "roe": 0.173,
+    "per": 8.5,
+    "gross_profit": 754462000,
+    "operating_income": 331888000,
+    "income_tax_expense": 115156000,
+    "lease_liabilities_current": 2335000,
+    "lease_liabilities_noncurrent": 5315000,
+    "depreciation": 11034000,
+    "capex_ppe": -1959000,
+    "current_assets": 1442564000,
+    "current_liabilities": 248379000,
+    "noncurrent_assets": 350196000,
+    "noncurrent_liabilities": 5315000,
+    "ppe": 21830000,
+    "intangible_assets": 192000,
+    "investment_securities": 257858000,
+    "treasury_stock": -124000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36862-000_2025-01-31_01_2025-04-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E35325",
+    "sec_code": "4478",
+    "company_name": "フリー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-27",
+    "doc_id": "S100UFI8"
+  },
+  "financials": {
+    "net_sales": 19219994000,
+    "ordinary_income": -7982411000,
+    "net_income": -12338435000,
+    "comprehensive_income": -12197227000,
+    "eps": -215.64,
+    "operating_cf": -4753626000,
+    "investing_cf": -1935418000,
+    "financing_cf": 543864000,
+    "net_assets": 27059061000,
+    "total_assets": 42786885000,
+    "bps": 444.66,
+    "cash_end": 35905852000,
+    "equity_ratio": 0.601,
+    "gross_profit": 16066468000,
+    "operating_income": -7919419000,
+    "income_tax_expense": 16548000,
+    "capex_ppe": -685814000,
+    "capex_intangible": -44783000,
+    "current_assets": 41210091000,
+    "current_liabilities": 14053924000,
+    "noncurrent_assets": 1576793000,
+    "noncurrent_liabilities": 1673898000,
+    "investment_securities": 529937000,
+    "treasury_stock": -281000,
+    "noncontrolling_interests": 1000906000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35325-000_2024-06-30_01_2024-09-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

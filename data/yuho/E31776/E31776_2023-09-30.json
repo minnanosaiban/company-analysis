@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E31776",
+    "sec_code": "6176",
+    "company_name": "株式会社ブランジスタ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-19",
+    "doc_id": "S100SHKW"
+  },
+  "financials": {
+    "net_sales": 4558874000,
+    "ordinary_income": 601953000,
+    "net_income": 579549000,
+    "comprehensive_income": 583796000,
+    "eps": 41.63,
+    "operating_cf": 617055000,
+    "investing_cf": -50141000,
+    "financing_cf": 332844000,
+    "net_assets": 2249999000,
+    "total_assets": 3884896000,
+    "bps": 157.74,
+    "cash_end": 1856549000,
+    "equity_ratio": 0.565,
+    "roe": 0.304,
+    "per": 21.4,
+    "gross_profit": 3262890000,
+    "operating_income": 604054000,
+    "income_tax_expense": 70006000,
+    "interest_bearing_debt_current": 408755000,
+    "interest_bearing_debt_noncurrent": 340200000,
+    "capex_ppe": -14109000,
+    "capex_intangible": -29395000,
+    "current_assets": 3053526000,
+    "current_liabilities": 1294697000,
+    "noncurrent_assets": 831369000,
+    "noncurrent_liabilities": 340200000,
+    "ppe": 23831000,
+    "intangible_assets": 60847000,
+    "treasury_stock": -493361000,
+    "noncontrolling_interests": 54203000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31776-000_2023-09-30_01_2023-12-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

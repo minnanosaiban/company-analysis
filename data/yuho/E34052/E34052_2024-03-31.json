@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34052",
+    "sec_code": "4388",
+    "company_name": "株式会社エーアイ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TO5L"
+  },
+  "financials": {
+    "net_sales": 734975000,
+    "ordinary_income": 81960000,
+    "eps": 22.18,
+    "operating_cf": 169608000,
+    "investing_cf": -1036598000,
+    "financing_cf": 90835000,
+    "net_assets": 1300784000,
+    "total_assets": 1710046000,
+    "bps": 262.89,
+    "cash_end": 575198000,
+    "equity_ratio": 0.7607,
+    "roe": 0.0881,
+    "per": 40.4,
+    "gross_profit": 513904000,
+    "operating_income": 81596000,
+    "income_tax_expense": 452000,
+    "interest_bearing_debt_current": 110000000,
+    "bonds_payable": 105000000,
+    "current_portion_of_bonds": 30000000,
+    "lease_liabilities_current": 746000,
+    "lease_liabilities_noncurrent": 645000,
+    "depreciation": 11587000,
+    "capex_ppe": -1371000,
+    "capex_intangible": -572000,
+    "current_assets": 701842000,
+    "current_liabilities": 303616000,
+    "noncurrent_assets": 1005162000,
+    "noncurrent_liabilities": 105645000,
+    "ppe": 10792000,
+    "intangible_assets": 43571000,
+    "treasury_stock": -287067000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34052-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

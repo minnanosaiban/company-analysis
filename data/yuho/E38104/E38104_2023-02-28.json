@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38104",
+    "sec_code": "2936",
+    "company_name": "ベースフード株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIZT"
+  },
+  "financials": {
+    "net_sales": 9857651000,
+    "ordinary_income": -995237000,
+    "eps": -25.44,
+    "operating_cf": -732916000,
+    "investing_cf": -265404000,
+    "financing_cf": 2457923000,
+    "net_assets": 1638822000,
+    "total_assets": 3609777000,
+    "bps": 33.09,
+    "cash_end": 2296608000,
+    "equity_ratio": 0.454,
+    "gross_profit": 5266093000,
+    "operating_income": -970985000,
+    "income_tax_expense": 5687000,
+    "interest_bearing_debt_current": 500000000,
+    "current_portion_lt_loans": 30000000,
+    "depreciation": 16842000,
+    "capex_ppe": -67060000,
+    "capex_intangible": -1208000,
+    "current_assets": 3293315000,
+    "current_liabilities": 1947131000,
+    "noncurrent_assets": 316462000,
+    "noncurrent_liabilities": 23822000,
+    "ppe": 79134000,
+    "intangible_assets": 1270000,
+    "treasury_stock": -27567000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38104-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

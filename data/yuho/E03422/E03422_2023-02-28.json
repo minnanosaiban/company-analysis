@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03422",
+    "sec_code": "2789",
+    "company_name": "株式会社カルラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THNN"
+  },
+  "financials": {
+    "net_sales": 6041392000,
+    "ordinary_income": 14967000,
+    "net_income": -61351000,
+    "comprehensive_income": -61351000,
+    "eps": -10.21,
+    "operating_cf": 186108000,
+    "investing_cf": 45053000,
+    "financing_cf": -369170000,
+    "net_assets": 1335416000,
+    "total_assets": 5300941000,
+    "bps": 220.9,
+    "cash_end": 1165500000,
+    "equity_ratio": 0.25,
+    "gross_profit": 4199227000,
+    "operating_income": -6913000,
+    "income_tax_expense": 35214000,
+    "interest_bearing_debt_current": 87500000,
+    "interest_bearing_debt_noncurrent": 2221526000,
+    "current_portion_lt_loans": 809235000,
+    "depreciation": 145446000,
+    "capex_ppe": -76809000,
+    "capex_intangible": -1756000,
+    "current_assets": 1673281000,
+    "current_liabilities": 1490865000,
+    "noncurrent_assets": 3627659000,
+    "noncurrent_liabilities": 2474659000,
+    "ppe": 2937077000,
+    "intangible_assets": 113102000,
+    "investment_securities": 283000,
+    "treasury_stock": -29615000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03422-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E38180",
+    "sec_code": "5139",
+    "company_name": "オープンワーク株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6L3"
+  },
+  "financials": {
+    "ordinary_income": 590179000,
+    "eps": 21.6,
+    "eps_diluted": 21.35,
+    "operating_cf": 554329000,
+    "investing_cf": -6973000,
+    "financing_cf": 1435104000,
+    "net_assets": 4667576000,
+    "total_assets": 5129429000,
+    "bps": 226.93,
+    "cash_end": 4797389000,
+    "equity_ratio": 0.91,
+    "roe": 0.108,
+    "per": 54.4,
+    "operating_income": 611488000,
+    "income_tax_expense": 209616000,
+    "depreciation": 6247000,
+    "capex_ppe": -6973000,
+    "current_assets": 5015145000,
+    "current_liabilities": 461852000,
+    "noncurrent_assets": 114283000,
+    "ppe": 12121000,
+    "net_sales": 2037087000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38180-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

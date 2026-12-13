@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E01827",
+    "sec_code": "6715",
+    "company_name": "株式会社ナカヨ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R88L"
+  },
+  "financials": {
+    "net_sales": 17086000000,
+    "ordinary_income": -858000000,
+    "net_income": -708000000,
+    "comprehensive_income": -1215000000,
+    "eps": -159,
+    "dps": 20,
+    "operating_cf": -1746000000,
+    "investing_cf": -136000000,
+    "financing_cf": -177000000,
+    "net_assets": 16895000000,
+    "total_assets": 22392000000,
+    "bps": 3790.7,
+    "cash_end": 3913000000,
+    "equity_ratio": 0.755,
+    "gross_profit": 2168000000,
+    "operating_income": -974000000,
+    "income_tax_expense": 196000000,
+    "depreciation": 380000000,
+    "capex_ppe": -318000000,
+    "current_assets": 15034000000,
+    "current_liabilities": 4404000000,
+    "noncurrent_assets": 7357000000,
+    "noncurrent_liabilities": 1091000000,
+    "trade_payables": 1691000000,
+    "ppe": 2613000000,
+    "intangible_assets": 724000000,
+    "investment_securities": 1681000000,
+    "treasury_stock": -357000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01827-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

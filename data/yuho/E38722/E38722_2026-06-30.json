@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38722",
+    "sec_code": "387A",
+    "company_name": "フラー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-29",
+    "doc_id": "S100Z3K6"
+  },
+  "financials": {
+    "net_sales": 2009583000,
+    "ordinary_income": 102922000,
+    "eps": 77.93,
+    "eps_diluted": 77.5,
+    "operating_cf": -25081000,
+    "investing_cf": -527631000,
+    "financing_cf": -13191000,
+    "net_assets": 1220983000,
+    "total_assets": 1825736000,
+    "bps": 702.45,
+    "cash_end": 789652000,
+    "equity_ratio": 0.669,
+    "roe": 0.12,
+    "per": 11.4,
+    "gross_profit": 726549000,
+    "operating_income": 57117000,
+    "income_tax_expense": 1110000,
+    "interest_bearing_debt_noncurrent": 231640000,
+    "current_portion_lt_loans": 100008000,
+    "depreciation": 19672000,
+    "capex_ppe": -24711000,
+    "current_assets": 1610214000,
+    "current_liabilities": 373112000,
+    "noncurrent_assets": 215521000,
+    "noncurrent_liabilities": 231640000,
+    "ppe": 49007000,
+    "treasury_stock": -263000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38722-000_2026-06-30_01_2026-09-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

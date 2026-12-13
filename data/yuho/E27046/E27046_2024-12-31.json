@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E27046",
+    "sec_code": "3261",
+    "company_name": "株式会社グランディーズ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VHVC"
+  },
+  "financials": {
+    "net_sales": 4226381000,
+    "ordinary_income": 466088000,
+    "net_income": 251054000,
+    "comprehensive_income": 251054000,
+    "eps": 69.45,
+    "dps": 20,
+    "operating_cf": 176663000,
+    "investing_cf": -17392000,
+    "financing_cf": 279082000,
+    "net_assets": 2771486000,
+    "total_assets": 4525792000,
+    "bps": 675.97,
+    "cash_end": 1608667000,
+    "equity_ratio": 0.612,
+    "roe": 0.104,
+    "per": 15.6,
+    "gross_profit": 1260604000,
+    "operating_income": 482257000,
+    "income_tax_expense": 214086000,
+    "interest_bearing_debt_current": 150000000,
+    "interest_bearing_debt_noncurrent": 807750000,
+    "current_portion_lt_loans": 81376000,
+    "depreciation": 36940000,
+    "capex_ppe": -10999000,
+    "current_assets": 4404549000,
+    "current_liabilities": 839896000,
+    "noncurrent_assets": 121243000,
+    "noncurrent_liabilities": 914409000,
+    "ppe": 17298000,
+    "intangible_assets": 2179000,
+    "treasury_stock": -371000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27046-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05623",
+    "sec_code": "2122",
+    "company_name": "株式会社インタースペース",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-25",
+    "doc_id": "S100SJ2T"
+  },
+  "financials": {
+    "net_sales": 7284721000,
+    "ordinary_income": 908606000,
+    "net_income": 585976000,
+    "comprehensive_income": 583059000,
+    "eps": 93.36,
+    "dps": 25,
+    "operating_cf": 512551000,
+    "investing_cf": -482458000,
+    "financing_cf": -156804000,
+    "net_assets": 5780519000,
+    "total_assets": 11094044000,
+    "bps": 920.93,
+    "cash_end": 5631668000,
+    "equity_ratio": 0.521,
+    "roe": 0.105,
+    "per": 10.2,
+    "gross_profit": 5939767000,
+    "operating_income": 791987000,
+    "income_tax_expense": 318217000,
+    "depreciation": 215370000,
+    "capex_ppe": -101409000,
+    "capex_intangible": -198429000,
+    "current_assets": 9339164000,
+    "current_liabilities": 5244504000,
+    "noncurrent_assets": 1754879000,
+    "noncurrent_liabilities": 69019000,
+    "ppe": 174974000,
+    "goodwill": 128961000,
+    "intangible_assets": 585071000,
+    "investment_securities": 595714000,
+    "treasury_stock": -626270000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05623-000_2023-09-30_01_2023-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03372",
+    "sec_code": "2687",
+    "company_name": "株式会社シー・ヴイ・エス・ベイエリア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIPV"
+  },
+  "financials": {
+    "ordinary_income": 47213000,
+    "net_income": -13528000,
+    "comprehensive_income": -21011000,
+    "eps": -2.74,
+    "dps": 16,
+    "operating_cf": -172530000,
+    "investing_cf": 654760000,
+    "financing_cf": -442980000,
+    "net_assets": 2744102000,
+    "total_assets": 8679526000,
+    "bps": 555.9,
+    "cash_end": 1772179000,
+    "equity_ratio": 0.316,
+    "operating_income": 81530000,
+    "income_tax_expense": 28697000,
+    "interest_bearing_debt_current": 1730000000,
+    "interest_bearing_debt_noncurrent": 2442837000,
+    "current_portion_lt_loans": 290592000,
+    "lease_liabilities_current": 9396000,
+    "lease_liabilities_noncurrent": 5692000,
+    "depreciation": 157279000,
+    "capex_ppe": -23490000,
+    "capex_intangible": -4978000,
+    "current_assets": 2557193000,
+    "current_liabilities": 2917577000,
+    "noncurrent_assets": 6122333000,
+    "noncurrent_liabilities": 3017847000,
+    "ppe": 3222600000,
+    "intangible_assets": 38783000,
+    "investment_securities": 262694000,
+    "treasury_stock": -124469000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03372-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

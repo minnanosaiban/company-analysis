@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00101",
+    "sec_code": "1841",
+    "company_name": "サンユー建設株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-29",
+    "doc_id": "S100R6E3"
+  },
+  "financials": {
+    "net_sales": 8119000000,
+    "ordinary_income": 174000000,
+    "net_income": 131000000,
+    "comprehensive_income": 142000000,
+    "eps": 36.69,
+    "dps": 25,
+    "operating_cf": 1000000,
+    "investing_cf": -628000000,
+    "financing_cf": 69000000,
+    "net_assets": 11102000000,
+    "total_assets": 14105000000,
+    "bps": 3096.9,
+    "cash_end": 4150000000,
+    "equity_ratio": 0.787,
+    "roe": 0.012,
+    "per": 23.9,
+    "gross_profit": 551088000,
+    "operating_income": 119087000,
+    "income_tax_expense": 64570000,
+    "interest_bearing_debt_current": 220175000,
+    "interest_bearing_debt_noncurrent": 132309000,
+    "depreciation": 146534000,
+    "capex_ppe": -620932000,
+    "current_assets": 6217819000,
+    "current_liabilities": 1979512000,
+    "noncurrent_assets": 7887469000,
+    "noncurrent_liabilities": 1023471000,
+    "ppe": 7317383000,
+    "intangible_assets": 53849000,
+    "investment_securities": 339633000,
+    "treasury_stock": -346257000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00101-000_2023-03-31_01_2023-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

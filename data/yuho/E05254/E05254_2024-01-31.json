@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05254",
+    "sec_code": "4334",
+    "company_name": "株式会社ユークス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-26",
+    "doc_id": "S100TBVM"
+  },
+  "financials": {
+    "net_sales": 4087093000,
+    "ordinary_income": 282710000,
+    "net_income": -1349644000,
+    "comprehensive_income": -1336467000,
+    "eps": -160.68,
+    "dps": 10,
+    "operating_cf": -29411000,
+    "investing_cf": -657262000,
+    "financing_cf": -56475000,
+    "net_assets": 2434308000,
+    "total_assets": 3253617000,
+    "bps": 281.68,
+    "cash_end": 1183933000,
+    "equity_ratio": 0.728,
+    "roe": -0.423,
+    "gross_profit": 1179450000,
+    "operating_income": 179488000,
+    "income_tax_expense": 58582000,
+    "interest_bearing_debt_current": 300000000,
+    "depreciation": 48906000,
+    "capex_ppe": -10887000,
+    "capex_intangible": -606350000,
+    "current_assets": 2393592000,
+    "current_liabilities": 694972000,
+    "noncurrent_assets": 860024000,
+    "noncurrent_liabilities": 124336000,
+    "ppe": 34690000,
+    "intangible_assets": 1701000,
+    "investment_securities": 404815000,
+    "treasury_stock": -1060229000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05254-000_2024-01-31_01_2024-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

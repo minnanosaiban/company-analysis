@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05657",
+    "sec_code": "2136",
+    "company_name": "株式会社ヒップ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TV2D"
+  },
+  "financials": {
+    "dps": 50,
+    "net_sales": 5660130000,
+    "ordinary_income": 550939000,
+    "eps": 97.91,
+    "operating_cf": 549417000,
+    "investing_cf": 1706000,
+    "financing_cf": -214645000,
+    "net_assets": 3810570000,
+    "total_assets": 6144020000,
+    "bps": 969.56,
+    "cash_end": 3755526000,
+    "equity_ratio": 0.62,
+    "roe": 0.104,
+    "per": 12.56,
+    "gross_profit": 1294309000,
+    "operating_income": 554177000,
+    "income_tax_expense": 187981000,
+    "interest_bearing_debt_current": 600000000,
+    "lease_liabilities_current": 667000,
+    "depreciation": 22100000,
+    "capex_ppe": -5473000,
+    "capex_intangible": -622000,
+    "current_assets": 4541404000,
+    "current_liabilities": 1635621000,
+    "noncurrent_assets": 1602616000,
+    "noncurrent_liabilities": 697828000,
+    "ppe": 1237125000,
+    "intangible_assets": 13273000,
+    "treasury_stock": -54081000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05657-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03574",
+    "sec_code": "8368",
+    "company_name": "株式会社　百五銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TN8B"
+  },
+  "financials": {
+    "ordinary_income": 20054000000,
+    "net_income": 14281000000,
+    "comprehensive_income": 111031000000,
+    "eps": 56.44,
+    "eps_diluted": 56.37,
+    "dps": 15,
+    "operating_cf": 84162000000,
+    "investing_cf": -18114000000,
+    "financing_cf": -6165000000,
+    "net_assets": 496919000000,
+    "total_assets": 8097192000000,
+    "bps": 1987.95,
+    "cash_end": 1408178000000,
+    "equity_ratio": 0.0613,
+    "roe": 0.0321,
+    "per": 11.49,
+    "income_tax_expense": 6446000000,
+    "depreciation": 3756000000,
+    "capex_ppe": -3298000000,
+    "capex_intangible": -1655000000,
+    "ppe": 43796000000,
+    "intangible_assets": 3561000000,
+    "treasury_stock": -2527000000,
+    "ordinary_revenue": 119487000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03574-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

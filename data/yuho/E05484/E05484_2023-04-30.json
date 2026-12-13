@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05484",
+    "sec_code": "3770",
+    "company_name": "株式会社ザッパラス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-07-31",
+    "doc_id": "S100RHKA"
+  },
+  "financials": {
+    "net_sales": 4375993000,
+    "ordinary_income": -341690000,
+    "net_income": -469046000,
+    "comprehensive_income": -469387000,
+    "eps": -36.86,
+    "dps": 10,
+    "operating_cf": -365857000,
+    "investing_cf": 43254000,
+    "financing_cf": -297721000,
+    "net_assets": 5749152000,
+    "total_assets": 6280976000,
+    "bps": 473.32,
+    "cash_end": 4617003000,
+    "equity_ratio": 0.915,
+    "roe": -0.076,
+    "gross_profit": 2981035000,
+    "operating_income": -362742000,
+    "income_tax_expense": 44291000,
+    "depreciation": 101101000,
+    "capex_ppe": -9528000,
+    "capex_intangible": -49156000,
+    "current_assets": 5572000000,
+    "current_liabilities": 531289000,
+    "noncurrent_assets": 708976000,
+    "noncurrent_liabilities": 534000,
+    "ppe": 59801000,
+    "goodwill": 69666000,
+    "intangible_assets": 114789000,
+    "investment_securities": 424251000,
+    "treasury_stock": -1549910000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05484-000_2023-04-30_01_2023-07-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

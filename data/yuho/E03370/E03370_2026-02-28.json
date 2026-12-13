@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03370",
+    "sec_code": "2686",
+    "company_name": "株式会社ジーフット",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-25",
+    "doc_id": "S100Y651"
+  },
+  "financials": {
+    "net_sales": 56906000000,
+    "ordinary_income": -2630000000,
+    "net_income": -3257000000,
+    "comprehensive_income": -3264000000,
+    "eps": -76.51,
+    "operating_cf": -6723000000,
+    "investing_cf": -245000000,
+    "financing_cf": 6013000000,
+    "net_assets": -2359000000,
+    "total_assets": 32194000000,
+    "bps": -325.59,
+    "cash_end": 672000000,
+    "equity_ratio": -0.073,
+    "gross_profit": 24362000000,
+    "operating_income": -2388000000,
+    "income_tax_expense": 220000000,
+    "interest_bearing_debt_current": 17900000000,
+    "interest_bearing_debt_noncurrent": 42000000,
+    "current_portion_lt_loans": 333000000,
+    "lease_liabilities_current": 36000000,
+    "lease_liabilities_noncurrent": 126000000,
+    "depreciation": 22000000,
+    "current_assets": 28434000000,
+    "current_liabilities": 33389000000,
+    "noncurrent_assets": 3759000000,
+    "noncurrent_liabilities": 1164000000,
+    "ppe": 631000000,
+    "intangible_assets": 24000000,
+    "investment_securities": 4000000,
+    "treasury_stock": -4000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03370-000_2026-02-28_01_2026-05-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

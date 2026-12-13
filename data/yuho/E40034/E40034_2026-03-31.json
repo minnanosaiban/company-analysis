@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E40034",
+    "sec_code": "263A",
+    "company_name": "株式会社デジタルキューブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YN30"
+  },
+  "financials": {
+    "net_sales": 641154000,
+    "ordinary_income": -74298000,
+    "net_income": -80244000,
+    "comprehensive_income": -80244000,
+    "eps": -136.23,
+    "operating_cf": -91127000,
+    "investing_cf": -20250000,
+    "financing_cf": 29993000,
+    "net_assets": -29331000,
+    "total_assets": 241076000,
+    "bps": -46.86,
+    "cash_end": 67536000,
+    "equity_ratio": -0.122,
+    "gross_profit": 162182000,
+    "operating_income": -72797000,
+    "income_tax_expense": 689000,
+    "interest_bearing_debt_noncurrent": 131453000,
+    "current_portion_lt_loans": 26664000,
+    "capex_intangible": -8000000,
+    "current_assets": 174148000,
+    "current_liabilities": 138955000,
+    "noncurrent_assets": 66927000,
+    "noncurrent_liabilities": 131453000,
+    "ppe": 0,
+    "goodwill": 10160000,
+    "intangible_assets": 59733000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40034-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

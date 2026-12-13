@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E02518",
+    "sec_code": "8084",
+    "company_name": "株式会社RYODEN",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TOQI"
+  },
+  "financials": {
+    "net_sales": 230087000000,
+    "ordinary_income": 5758000000,
+    "net_income": 3860000000,
+    "comprehensive_income": 3009000000,
+    "eps": 177.77,
+    "eps_diluted": 176.96,
+    "dps": 56,
+    "operating_cf": 5938000000,
+    "investing_cf": -518000000,
+    "financing_cf": -2281000000,
+    "net_assets": 67557000000,
+    "total_assets": 128304000000,
+    "bps": 3104,
+    "cash_end": 20165000000,
+    "equity_ratio": 0.5254,
+    "roe": 0.058,
+    "per": 7.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02518-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

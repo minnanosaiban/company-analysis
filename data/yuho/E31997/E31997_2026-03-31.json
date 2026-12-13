@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E31997",
+    "sec_code": "6186",
+    "company_name": "株式会社一蔵",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YFD3"
+  },
+  "financials": {
+    "net_sales": 19446323000,
+    "ordinary_income": -85385000,
+    "net_income": -1441014000,
+    "comprehensive_income": -1592830000,
+    "eps": -260.93,
+    "dps": 14,
+    "operating_cf": 1291704000,
+    "investing_cf": 528510000,
+    "financing_cf": -1548920000,
+    "net_assets": 2712460000,
+    "total_assets": 17593584000,
+    "bps": 490.65,
+    "cash_end": 1304097000,
+    "equity_ratio": 0.154,
+    "roe": -0.407,
+    "gross_profit": 12284845000,
+    "operating_income": -129975000,
+    "income_tax_expense": 44120000,
+    "interest_bearing_debt_current": 3180000000,
+    "interest_bearing_debt_noncurrent": 747945000,
+    "current_portion_lt_loans": 593011000,
+    "depreciation": 575150000,
+    "current_assets": 10493220000,
+    "current_liabilities": 12653970000,
+    "noncurrent_assets": 7100364000,
+    "noncurrent_liabilities": 2227153000,
+    "ppe": 5130863000,
+    "intangible_assets": 181846000,
+    "investment_securities": 100000000,
+    "treasury_stock": -27000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31997-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03792",
+    "sec_code": "8700",
+    "company_name": "丸八証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSS3"
+  },
+  "financials": {
+    "dps": 80,
+    "ordinary_income": 768000000,
+    "eps": 129.74,
+    "operating_cf": 1628000000,
+    "investing_cf": -526000000,
+    "financing_cf": -119000000,
+    "net_assets": 7832000000,
+    "total_assets": 11326000000,
+    "bps": 1962.41,
+    "cash_end": 3725000000,
+    "equity_ratio": 0.691,
+    "roe": 0.068,
+    "per": 12.88,
+    "operating_income": 663740000,
+    "income_tax_expense": 285382000,
+    "depreciation": 57207000,
+    "capex_ppe": -53368000,
+    "capex_intangible": -4326000,
+    "current_assets": 9306987000,
+    "current_liabilities": 3389592000,
+    "noncurrent_assets": 2019762000,
+    "noncurrent_liabilities": 82632000,
+    "ppe": 246561000,
+    "intangible_assets": 5687000,
+    "investment_securities": 1344306000,
+    "treasury_stock": -113756000,
+    "net_sales": 3262000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03792-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

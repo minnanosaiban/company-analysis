@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E00240",
+    "sec_code": "1840",
+    "company_name": "株式会社　土屋ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-25",
+    "doc_id": "S100SO3Q"
+  },
+  "financials": {
+    "net_sales": 28739621000,
+    "ordinary_income": -434452000,
+    "net_income": -788500000,
+    "comprehensive_income": -796787000,
+    "eps": -31.54,
+    "dps": 1,
+    "operating_cf": 176002000,
+    "investing_cf": -46494000,
+    "financing_cf": -173346000,
+    "net_assets": 11470507000,
+    "total_assets": 19473007000,
+    "bps": 458.87,
+    "cash_end": 3238672000,
+    "equity_ratio": 0.589,
+    "roe": -0.066
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00240-000_2023-10-31_01_2024-01-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

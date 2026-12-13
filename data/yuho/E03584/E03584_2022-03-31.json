@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E03584",
+    "sec_code": "－",
+    "company_name": "株式会社中国銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-16",
+    "doc_id": "S100QYVK"
+  },
+  "financials": {
+    "ordinary_income": 25804000000,
+    "net_income": 18374000000,
+    "comprehensive_income": -3079000000,
+    "eps": 98.43,
+    "eps_diluted": 98.3,
+    "dps": 28,
+    "operating_cf": 649889000000,
+    "investing_cf": 111333000000,
+    "financing_cf": -6659000000,
+    "net_assets": 552414000000,
+    "total_assets": 10208209000000,
+    "bps": 2972.57,
+    "cash_end": 1753389000000,
+    "equity_ratio": 0.054,
+    "roe": 0.0329,
+    "per": 8,
+    "income_tax_expense": 7140000000,
+    "bonds_payable": 10000000000,
+    "commercial_papers": 55017000000,
+    "depreciation": 4460000000,
+    "capex_ppe": -2023000000,
+    "capex_intangible": -599000000,
+    "ppe": 36855000000,
+    "intangible_assets": 1484000000,
+    "treasury_stock": -11623000000,
+    "ordinary_revenue": 128565000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03584-000_2023-03-31_01_2023-06-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

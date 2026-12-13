@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E00718",
+    "sec_code": "－",
+    "company_name": "株式会社朝日新聞社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R29L"
+  },
+  "financials": {
+    "net_sales": 353608000000,
+    "ordinary_income": 13085000000,
+    "net_income": 10688000000,
+    "comprehensive_income": -6561000000,
+    "eps": 3462.9,
+    "dps": 70,
+    "operating_cf": 6319000000,
+    "investing_cf": -27655000000,
+    "financing_cf": 7233000000,
+    "net_assets": 375380000000,
+    "total_assets": 599162000000,
+    "bps": 118357.47,
+    "cash_end": 61658000000,
+    "equity_ratio": 0.6093,
+    "roe": 0.029
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00718-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

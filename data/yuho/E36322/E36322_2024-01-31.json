@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E36322",
+    "sec_code": "4175",
+    "company_name": "株式会社coly",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-26",
+    "doc_id": "S100TBUZ"
+  },
+  "financials": {
+    "net_sales": 5064540000,
+    "ordinary_income": -794573000,
+    "eps": -150.97,
+    "operating_cf": -517623000,
+    "investing_cf": -493819000,
+    "net_assets": 5767118000,
+    "total_assets": 6529526000,
+    "bps": 1048.03,
+    "cash_end": 5086068000,
+    "equity_ratio": 0.883,
+    "roe": -0.134,
+    "gross_profit": 1837656000,
+    "operating_income": -813715000,
+    "income_tax_expense": 3050000,
+    "depreciation": 16332000,
+    "capex_ppe": -32623000,
+    "current_assets": 5821751000,
+    "current_liabilities": 762407000,
+    "noncurrent_assets": 707774000,
+    "ppe": 31681000,
+    "intangible_assets": 4112000,
+    "investment_securities": 438476000,
+    "treasury_stock": -203000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36322-000_2024-01-31_01_2024-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

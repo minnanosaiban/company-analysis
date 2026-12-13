@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E37987",
+    "sec_code": "5131",
+    "company_name": "リンカーズ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-26",
+    "doc_id": "S100Z9WO"
+  },
+  "financials": {
+    "net_sales": 1353363000,
+    "ordinary_income": -665864000,
+    "net_income": -672256000,
+    "comprehensive_income": -672256000,
+    "eps": -48.47,
+    "operating_cf": -577339000,
+    "investing_cf": -462410000,
+    "financing_cf": 544343000,
+    "net_assets": 465498000,
+    "total_assets": 1288128000,
+    "bps": 33.47,
+    "cash_end": 417111000,
+    "equity_ratio": 0.361,
+    "gross_profit": 853322000,
+    "operating_income": -667236000,
+    "income_tax_expense": 2065000,
+    "interest_bearing_debt_noncurrent": 402347000,
+    "current_portion_lt_loans": 155344000,
+    "depreciation": 99423000,
+    "capex_ppe": -144128000,
+    "capex_intangible": -224313000,
+    "current_assets": 694079000,
+    "current_liabilities": 420282000,
+    "noncurrent_assets": 594049000,
+    "noncurrent_liabilities": 402347000,
+    "ppe": 137090000,
+    "intangible_assets": 347166000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37987-000_2026-07-31_01_2026-10-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

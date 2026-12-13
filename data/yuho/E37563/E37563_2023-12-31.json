@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E37563",
+    "sec_code": "281A",
+    "company_name": "インフォメティス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VHPA"
+  },
+  "financials": {
+    "net_sales": 923322000,
+    "ordinary_income": -71875000,
+    "net_income": -313027000,
+    "comprehensive_income": -306895000,
+    "eps": -76.9,
+    "operating_cf": -19476000,
+    "investing_cf": -372021000,
+    "financing_cf": 536461000,
+    "net_assets": 614297000,
+    "total_assets": 1327539000,
+    "bps": 144.09,
+    "cash_end": 462591000,
+    "equity_ratio": 0.4627,
+    "gross_profit": 502049000,
+    "operating_income": -169374000,
+    "income_tax_expense": -1981000,
+    "interest_bearing_debt_current": 200000000,
+    "interest_bearing_debt_noncurrent": 213600000,
+    "current_portion_lt_loans": 38850000,
+    "depreciation": 62793000,
+    "capex_ppe": -3821000,
+    "capex_intangible": -388623000,
+    "current_assets": 727635000,
+    "current_liabilities": 499641000,
+    "noncurrent_assets": 599903000,
+    "noncurrent_liabilities": 213600000,
+    "ppe": 7324000,
+    "intangible_assets": 267117000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37563-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

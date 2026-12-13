@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E37098",
+    "sec_code": "9252",
+    "company_name": "株式会社ラストワンマイル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-29",
+    "doc_id": "S100UV2Y"
+  },
+  "financials": {
+    "net_sales": 6544460000,
+    "ordinary_income": -30070000,
+    "net_income": -54468000,
+    "comprehensive_income": -54468000,
+    "eps": -20.2,
+    "operating_cf": -284395000,
+    "investing_cf": 69898000,
+    "financing_cf": 83943000,
+    "net_assets": 1119911000,
+    "total_assets": 3023801000,
+    "bps": 417.39,
+    "cash_end": 1110852000,
+    "equity_ratio": 0.37,
+    "roe": -0.046,
+    "interest_bearing_debt_current": 395382000,
+    "lease_liabilities_current": 106375000,
+    "lease_liabilities_noncurrent": 496732000,
+    "current_assets": 2723065000,
+    "current_liabilities": 1718413000,
+    "noncurrent_assets": 966458000,
+    "trade_receivables": 1318460000,
+    "inventories": 14697000,
+    "trade_payables": 807889000,
+    "ppe": 69621000,
+    "goodwill": 36319000,
+    "intangible_assets": 120206000,
+    "treasury_stock": -66443000,
+    "noncontrolling_interests": -57000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37098-000_2024-08-31_01_2024-11-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

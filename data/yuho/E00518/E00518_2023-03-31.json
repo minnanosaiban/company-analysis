@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00518",
+    "sec_code": "2928",
+    "company_name": "RIZAPグループ株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TY2D"
+  },
+  "financials": {
+    "net_sales": 154550000000,
+    "net_income": -12673000000,
+    "comprehensive_income": -12554000000,
+    "net_assets": 14142000000,
+    "total_assets": 142649000000,
+    "equity_ratio": 0.099,
+    "bps": 25.43,
+    "eps": -22.78,
+    "eps_diluted": -22.78,
+    "roe": -0.621,
+    "operating_cf": 247000000,
+    "investing_cf": -7106000000,
+    "financing_cf": -1490000000,
+    "cash_end": 15832000000,
+    "operating_income": -4948000000,
+    "gross_profit": 69961000000,
+    "income_tax_expense": 5190000000,
+    "sga_expense": 74768000000,
+    "profit_before_tax": -7031000000,
+    "depreciation": 12531000000,
+    "capex_ppe": -7180000000,
+    "current_assets": 67196000000,
+    "current_liabilities": 75921000000,
+    "noncurrent_assets": 75452000000,
+    "trade_receivables": 18377000000,
+    "inventories": 28541000000,
+    "trade_payables": 23637000000,
+    "ppe": 23640000000,
+    "goodwill": 1792000000,
+    "intangible_assets": 2568000000,
+    "noncontrolling_interests": 9969000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00518-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

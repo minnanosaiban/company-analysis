@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E01320",
+    "sec_code": "5928",
+    "company_name": "アルメタックス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YF9N"
+  },
+  "financials": {
+    "dps": 8,
+    "net_sales": 7886491000,
+    "ordinary_income": 162274000,
+    "eps": 15.39,
+    "operating_cf": 280009000,
+    "investing_cf": -343026000,
+    "financing_cf": -83893000,
+    "net_assets": 9387656000,
+    "total_assets": 11395938000,
+    "bps": 895.89,
+    "cash_end": 1733984000,
+    "equity_ratio": 0.824,
+    "roe": 0.017,
+    "per": 18.65,
+    "gross_profit": 1537560000,
+    "operating_income": 9557000,
+    "income_tax_expense": 34037000,
+    "depreciation": 116250000,
+    "capex_ppe": -305467000,
+    "capex_intangible": -138068000,
+    "current_assets": 5049968000,
+    "current_liabilities": 1036962000,
+    "noncurrent_assets": 6345969000,
+    "noncurrent_liabilities": 971319000,
+    "ppe": 2306174000,
+    "intangible_assets": 347694000,
+    "investment_securities": 1682074000,
+    "treasury_stock": -356148000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01320-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

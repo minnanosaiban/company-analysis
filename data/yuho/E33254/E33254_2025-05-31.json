@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E33254",
+    "sec_code": "6552",
+    "company_name": "株式会社GameWith",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-08-26",
+    "doc_id": "S100WLAB"
+  },
+  "financials": {
+    "net_sales": 3451000000,
+    "ordinary_income": -207000000,
+    "net_income": -235000000,
+    "comprehensive_income": -245000000,
+    "eps": -13.5,
+    "operating_cf": -268000000,
+    "investing_cf": -155000000,
+    "financing_cf": -258000000,
+    "net_assets": 2675000000,
+    "total_assets": 3347000000,
+    "bps": 153.21,
+    "cash_end": 2142000000,
+    "equity_ratio": 0.799,
+    "gross_profit": 1226896000,
+    "operating_income": -196885000,
+    "income_tax_expense": 18960000,
+    "current_portion_lt_loans": 44981000,
+    "depreciation": 26001000,
+    "capex_ppe": -20322000,
+    "capex_intangible": -40556000,
+    "current_assets": 2778102000,
+    "current_liabilities": 640629000,
+    "noncurrent_assets": 568980000,
+    "noncurrent_liabilities": 30966000,
+    "ppe": 52782000,
+    "intangible_assets": 48195000,
+    "investment_securities": 233744000,
+    "treasury_stock": -400062000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33254-000_2025-05-31_01_2025-08-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

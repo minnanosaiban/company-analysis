@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E31382",
+    "sec_code": "4592",
+    "company_name": "サンバイオ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-04-23",
+    "doc_id": "S100VNSW"
+  },
+  "financials": {
+    "ordinary_income": -3022392000,
+    "net_income": -2882885000,
+    "comprehensive_income": -3524948000,
+    "eps": -41.86,
+    "operating_cf": -3603106000,
+    "investing_cf": -4267000,
+    "financing_cf": 2091005000,
+    "net_assets": 1762921000,
+    "total_assets": 3447339000,
+    "bps": 21.93,
+    "cash_end": 2853132000,
+    "equity_ratio": 0.451,
+    "operating_income": -3516093000,
+    "income_tax_expense": 1131000,
+    "interest_bearing_debt_noncurrent": 129000000,
+    "current_portion_lt_loans": 268000000,
+    "depreciation": 9368000,
+    "capex_ppe": -4891000,
+    "current_assets": 3335580000,
+    "current_liabilities": 732076000,
+    "noncurrent_assets": 111759000,
+    "noncurrent_liabilities": 952340000,
+    "ppe": 40319000,
+    "intangible_assets": 43891000,
+    "treasury_stock": -1128000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31382-000_2025-01-31_01_2025-04-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

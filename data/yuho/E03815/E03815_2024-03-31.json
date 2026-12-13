@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03815",
+    "sec_code": "8698",
+    "company_name": "マネックスグループ株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TR45"
+  },
+  "financials": {
+    "dps": 23,
+    "net_sales": 66796000000,
+    "net_income": 31293000000,
+    "comprehensive_income": 35813000000,
+    "net_assets": 131712000000,
+    "total_assets": 761642000000,
+    "equity_ratio": 0.173,
+    "bps": 511.38,
+    "eps": 121.67,
+    "roe": 0.271,
+    "per": 7.3,
+    "operating_cf": 8055000000,
+    "investing_cf": -86353000000,
+    "financing_cf": -5106000000,
+    "cash_end": 97935000000,
+    "income_tax_expense": 8074000000,
+    "sga_expense": 50303000000,
+    "profit_before_tax": 25237000000,
+    "depreciation": 8153000000,
+    "capex_ppe": -857000000,
+    "capex_intangible": -5836000000,
+    "ppe": 6579000000,
+    "goodwill": 13581000000,
+    "intangible_assets": 30240000000,
+    "equity_method_investments": 47312000000,
+    "treasury_stock": -173000000,
+    "noncontrolling_interests": 1411000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03815-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

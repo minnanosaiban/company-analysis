@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E33622",
+    "sec_code": "8919",
+    "company_name": "株式会社カチタス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSCE"
+  },
+  "financials": {
+    "net_sales": 126718000000,
+    "ordinary_income": 12321000000,
+    "net_income": 8497000000,
+    "comprehensive_income": 8497000000,
+    "eps": 109.23,
+    "eps_diluted": 108.74,
+    "dps": 54,
+    "operating_cf": 9502000000,
+    "investing_cf": -192000000,
+    "financing_cf": 3989000000,
+    "net_assets": 40341000000,
+    "total_assets": 77366000000,
+    "bps": 516.73,
+    "cash_end": 22027000000,
+    "equity_ratio": 0.521,
+    "roe": 0.224,
+    "per": 18.3,
+    "gross_profit": 27814000000,
+    "operating_income": 12672000000,
+    "income_tax_expense": 3911000000,
+    "interest_bearing_debt_noncurrent": 26500000000,
+    "depreciation": 51000000,
+    "capex_ppe": -71000000,
+    "capex_intangible": -120000000,
+    "current_assets": 75334000000,
+    "current_liabilities": 10441000000,
+    "noncurrent_assets": 2031000000,
+    "noncurrent_liabilities": 26583000000,
+    "ppe": 758000000,
+    "intangible_assets": 151000000,
+    "treasury_stock": -332000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33622-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

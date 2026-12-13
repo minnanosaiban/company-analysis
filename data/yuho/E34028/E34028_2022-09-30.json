@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E34028",
+    "sec_code": "7800",
+    "company_name": "株式会社アミファ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJ6C"
+  },
+  "financials": {
+    "dps": 24,
+    "net_sales": 5919488000,
+    "ordinary_income": 260386000,
+    "eps": 68.65,
+    "operating_cf": -233923000,
+    "investing_cf": -15460000,
+    "financing_cf": -131496000,
+    "net_assets": 2472918000,
+    "total_assets": 3084738000,
+    "bps": 764.44,
+    "cash_end": 898135000,
+    "equity_ratio": 0.8017,
+    "roe": 0.0933,
+    "per": 9.05,
+    "gross_profit": 2376751000,
+    "operating_income": 295497000,
+    "income_tax_expense": 39419000,
+    "current_portion_lt_loans": 17500000,
+    "depreciation": 29509000,
+    "capex_ppe": -5742000,
+    "capex_intangible": -9988000,
+    "current_assets": 2934331000,
+    "current_liabilities": 329136000,
+    "noncurrent_assets": 150406000,
+    "noncurrent_liabilities": 282683000,
+    "inventories": 1315296000,
+    "ppe": 46691000,
+    "intangible_assets": 41385000,
+    "treasury_stock": -31000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34028-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

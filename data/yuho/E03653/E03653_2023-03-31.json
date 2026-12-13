@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03653",
+    "sec_code": "－",
+    "company_name": "株式会社中京銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-23",
+    "doc_id": "S100R25O"
+  },
+  "financials": {
+    "ordinary_income": 421000000,
+    "net_income": -1618000000,
+    "comprehensive_income": -4926000000,
+    "eps": -97.34,
+    "dps": 255,
+    "operating_cf": -209372000000,
+    "investing_cf": 4510000000,
+    "financing_cf": -13968000000,
+    "net_assets": 89312000000,
+    "total_assets": 2150136000000,
+    "bps": 6745.84,
+    "cash_end": 130973000000,
+    "equity_ratio": 0.0415,
+    "roe": -0.0164,
+    "income_tax_expense": 89000000,
+    "bonds_payable": 5000000000,
+    "depreciation": 1184000000,
+    "capex_ppe": -1044000000,
+    "capex_intangible": -551000000,
+    "ppe": 17579000000,
+    "intangible_assets": 1522000000,
+    "ordinary_revenue": 27571000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03653-000_2023-03-31_01_2023-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

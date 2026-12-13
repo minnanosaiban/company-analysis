@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E39184",
+    "sec_code": "150A",
+    "company_name": "株式会社JSH",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TPOV"
+  },
+  "financials": {
+    "net_sales": 2967671000,
+    "ordinary_income": 160762000,
+    "eps": 41.25,
+    "operating_cf": 224538000,
+    "investing_cf": -195499000,
+    "financing_cf": 94224000,
+    "net_assets": 1332589000,
+    "total_assets": 1993094000,
+    "bps": -258.78,
+    "cash_end": 803465000,
+    "equity_ratio": 0.669,
+    "roe": 0.188,
+    "gross_profit": 1130707000,
+    "operating_income": 164687000,
+    "income_tax_expense": 16181000,
+    "interest_bearing_debt_noncurrent": 145030000,
+    "current_portion_lt_loans": 44872000,
+    "lease_liabilities_current": 18164000,
+    "lease_liabilities_noncurrent": 53841000,
+    "depreciation": 87264000,
+    "capex_ppe": -171724000,
+    "current_assets": 1258471000,
+    "current_liabilities": 404538000,
+    "noncurrent_assets": 734623000,
+    "noncurrent_liabilities": 255966000,
+    "ppe": 541129000,
+    "goodwill": 1504000,
+    "intangible_assets": 7120000,
+    "investment_securities": 1851000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39184-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E37627",
+    "sec_code": "192A",
+    "company_name": "インテグループ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-28",
+    "doc_id": "S100UALH"
+  },
+  "financials": {
+    "net_sales": 2197835000,
+    "ordinary_income": 983497000,
+    "eps": 336.17,
+    "operating_cf": 986366000,
+    "investing_cf": -109514000,
+    "net_assets": 1362359000,
+    "total_assets": 2121041000,
+    "bps": 681.18,
+    "cash_end": 1915760000,
+    "equity_ratio": 0.6423,
+    "roe": 0.6552,
+    "gross_profit": 1435922000,
+    "operating_income": 983874000,
+    "income_tax_expense": 309372000,
+    "depreciation": 7604000,
+    "capex_ppe": -29134000,
+    "capex_intangible": -1680000,
+    "current_assets": 1922755000,
+    "current_liabilities": 758681000,
+    "noncurrent_assets": 198285000,
+    "ppe": 51465000,
+    "intangible_assets": 1837000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37627-000_2024-05-31_01_2024-08-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

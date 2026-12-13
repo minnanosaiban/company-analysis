@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05452",
+    "sec_code": "1711",
+    "company_name": "株式会社ＳＤＳホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXSX"
+  },
+  "financials": {
+    "net_sales": 3402015000,
+    "ordinary_income": -210858000,
+    "net_income": -296355000,
+    "comprehensive_income": -281049000,
+    "eps": -34.6,
+    "operating_cf": -717609000,
+    "investing_cf": -657523000,
+    "financing_cf": 1287281000,
+    "net_assets": 620783000,
+    "total_assets": 4456248000,
+    "bps": 59.69,
+    "cash_end": 381179000,
+    "equity_ratio": 0.117,
+    "gross_profit": 632470000,
+    "operating_income": -155187000,
+    "income_tax_expense": 10032000,
+    "interest_bearing_debt_current": 2021000000,
+    "interest_bearing_debt_noncurrent": 1235944000,
+    "current_portion_lt_loans": 136820000,
+    "depreciation": 37058000,
+    "capex_ppe": -465229000,
+    "current_assets": 2848334000,
+    "current_liabilities": 2481781000,
+    "noncurrent_assets": 1607913000,
+    "noncurrent_liabilities": 1353682000,
+    "ppe": 1370463000,
+    "goodwill": 106630000,
+    "intangible_assets": 106630000,
+    "investment_securities": 11781000,
+    "treasury_stock": -52000,
+    "noncontrolling_interests": 99523000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05452-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

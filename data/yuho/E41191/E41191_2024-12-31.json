@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E41191",
+    "sec_code": "479A",
+    "company_name": "PRONI株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XTAR"
+  },
+  "financials": {
+    "net_sales": 2197804000,
+    "ordinary_income": -383095000,
+    "eps": -65.45,
+    "operating_cf": -343214000,
+    "investing_cf": -1152000,
+    "financing_cf": -179184000,
+    "net_assets": 663207000,
+    "total_assets": 1771498000,
+    "bps": -1033.41,
+    "cash_end": 1199549000,
+    "equity_ratio": 0.368,
+    "gross_profit": 1837555000,
+    "operating_income": -384242000,
+    "income_tax_expense": 530000,
+    "interest_bearing_debt_noncurrent": 581420000,
+    "current_portion_lt_loans": 125787000,
+    "depreciation": 7336000,
+    "capex_ppe": -1152000,
+    "current_assets": 1561061000,
+    "current_liabilities": 526474000,
+    "noncurrent_assets": 210437000,
+    "noncurrent_liabilities": 581816000,
+    "ppe": 32263000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41191-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34294",
+    "sec_code": "7036",
+    "company_name": "株式会社イーエムネットジャパン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2024-03-21",
+    "doc_id": "S100T2Y5",
+    "amendment_doc_id": "S100XVX3"
+  },
+  "financials": {
+    "dps": 32,
+    "ordinary_income": 120711000,
+    "eps": 17.17,
+    "eps_diluted": 17,
+    "operating_cf": 342670000,
+    "investing_cf": -17623000,
+    "financing_cf": -116933000,
+    "net_assets": 1444385000,
+    "total_assets": 3006258000,
+    "bps": 374.63,
+    "cash_end": 1414313000,
+    "equity_ratio": 0.478,
+    "roe": 0.045,
+    "per": 44.26,
+    "operating_income": 112169000,
+    "income_tax_expense": 57206000,
+    "lease_liabilities_current": 681000,
+    "lease_liabilities_noncurrent": 403000,
+    "depreciation": 10862000,
+    "capex_ppe": -839000,
+    "capex_intangible": -504000,
+    "current_assets": 2709010000,
+    "current_liabilities": 1417322000,
+    "noncurrent_assets": 297248000,
+    "noncurrent_liabilities": 144550000,
+    "ppe": 11547000,
+    "intangible_assets": 4145000,
+    "investment_securities": 78447000,
+    "treasury_stock": -73556000,
+    "net_sales": 1370104000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34294-000_2023-12-31_01_2024-03-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03641",
+    "sec_code": "8544",
+    "company_name": "株式会社　京葉銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TS8L"
+  },
+  "financials": {
+    "ordinary_income": 8182000000,
+    "net_income": 5564000000,
+    "comprehensive_income": -8875000000,
+    "eps": 42.52,
+    "eps_diluted": 42.39,
+    "dps": 20,
+    "operating_cf": 23671000000,
+    "investing_cf": -45206000000,
+    "financing_cf": -3829000000,
+    "net_assets": 282306000000,
+    "total_assets": 4994723000000,
+    "bps": 2125.95,
+    "cash_end": 248118000000,
+    "equity_ratio": 0.055,
+    "roe": 0.0196,
+    "per": 12.55,
+    "ordinary_revenue": 68081000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03641-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

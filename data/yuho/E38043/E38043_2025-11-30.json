@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E38043",
+    "sec_code": "5243",
+    "company_name": "note株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-02-25",
+    "doc_id": "S100XMWX"
+  },
+  "financials": {
+    "net_sales": 4141280000,
+    "ordinary_income": 262673000,
+    "net_income": 440642000,
+    "comprehensive_income": 467479000,
+    "eps": 26.83,
+    "eps_diluted": 25.77,
+    "operating_cf": 393294000,
+    "investing_cf": -747803000,
+    "financing_cf": 1244811000,
+    "net_assets": 2878649000,
+    "total_assets": 6145256000,
+    "bps": 168.47,
+    "cash_end": 3056361000,
+    "equity_ratio": 0.459,
+    "roe": 0.195,
+    "per": 61.9,
+    "gross_profit": 3876505000,
+    "operating_income": 256142000,
+    "income_tax_expense": 3081000,
+    "interest_bearing_debt_noncurrent": 612500000,
+    "current_portion_lt_loans": 70000000,
+    "depreciation": 6843000,
+    "current_assets": 5099676000,
+    "current_liabilities": 2654088000,
+    "noncurrent_assets": 1045580000,
+    "noncurrent_liabilities": 612519000,
+    "ppe": 3468000,
+    "investment_securities": 768980000,
+    "treasury_stock": -69000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38043-000_2025-11-30_01_2026-02-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

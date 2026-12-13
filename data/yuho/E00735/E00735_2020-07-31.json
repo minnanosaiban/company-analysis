@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E00735",
+    "sec_code": "7850",
+    "company_name": "総合商研株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-10-29",
+    "doc_id": "S100ULG5"
+  },
+  "financials": {
+    "net_sales": 15983251000,
+    "ordinary_income": -88362000,
+    "net_income": -169855000,
+    "comprehensive_income": -132752000,
+    "eps": -56.63,
+    "dps": 20,
+    "operating_cf": 723439000,
+    "investing_cf": -1163576000,
+    "financing_cf": 810711000,
+    "net_assets": 2089852000,
+    "total_assets": 9550677000,
+    "bps": 696.81,
+    "cash_end": 1602659000,
+    "equity_ratio": 0.219,
+    "roe": -0.078
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00735-000_2024-07-31_01_2024-10-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

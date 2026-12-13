@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02922",
+    "sec_code": "2667",
+    "company_name": "株式会社イメージワン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-31",
+    "doc_id": "S100SP1S"
+  },
+  "financials": {
+    "net_sales": 3301389000,
+    "ordinary_income": -356347000,
+    "net_income": -508370000,
+    "comprehensive_income": -508370000,
+    "eps": -49.57,
+    "operating_cf": -318284000,
+    "investing_cf": -984280000,
+    "financing_cf": 297713000,
+    "net_assets": 2466257000,
+    "total_assets": 3225758000,
+    "bps": 227.65,
+    "cash_end": 630402000,
+    "equity_ratio": 0.757,
+    "roe": -0.208,
+    "gross_profit": 556395000,
+    "operating_income": -301091000,
+    "income_tax_expense": 5698000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 29315000,
+    "current_portion_lt_loans": 17220000,
+    "depreciation": 96028000,
+    "capex_ppe": -789275000,
+    "capex_intangible": -12531000,
+    "current_assets": 1910235000,
+    "current_liabilities": 724317000,
+    "noncurrent_assets": 1315523000,
+    "noncurrent_liabilities": 35183000,
+    "ppe": 998564000,
+    "intangible_assets": 33909000,
+    "investment_securities": 2072000,
+    "treasury_stock": -111977000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02922-000_2023-09-30_01_2024-01-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

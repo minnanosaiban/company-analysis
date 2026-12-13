@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E37502",
+    "sec_code": "4197",
+    "company_name": "株式会社アスマーク",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-28",
+    "doc_id": "S100SYVT"
+  },
+  "financials": {
+    "net_sales": 3892498000,
+    "ordinary_income": 318955000,
+    "eps": 178.88,
+    "eps_diluted": 172.11,
+    "operating_cf": 266887000,
+    "investing_cf": -25944000,
+    "financing_cf": -70294000,
+    "net_assets": 777041000,
+    "total_assets": 1631496000,
+    "bps": 777.04,
+    "cash_end": 737077000,
+    "equity_ratio": 0.474,
+    "roe": 0.261,
+    "per": 6.1,
+    "gross_profit": 1534569000,
+    "operating_income": 323708000,
+    "income_tax_expense": 122603000,
+    "current_portion_lt_loans": 34040000,
+    "depreciation": 28205000,
+    "capex_ppe": -5994000,
+    "capex_intangible": -40063000,
+    "current_assets": 1303296000,
+    "current_liabilities": 802965000,
+    "noncurrent_assets": 328199000,
+    "noncurrent_liabilities": 51489000,
+    "ppe": 54673000,
+    "intangible_assets": 68795000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37502-000_2023-11-30_01_2024-02-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

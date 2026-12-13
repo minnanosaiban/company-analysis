@@ -1,11 +1,11 @@
 // 会社の比較: 最大5社の最新期を、並べた表と棒グラフで比べる。
-import { esc, splitCsv, isNum } from '../lib/fields.js?v=f8d7b5ad02';
-import { renderPicker } from '../lib/ui_common.js?v=f8d7b5ad02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
-import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
-import { metricCell, unitLabel } from '../lib/export.js?v=f8d7b5ad02';
-import { renderPeers } from './peers.js?v=f8d7b5ad02';
-import { COMPARE_ROWS, compareValues, bestIndexes } from '../lib/chartdata.js?v=f8d7b5ad02';
+import { esc, splitCsv, isNum, tagOf } from '../lib/fields.js?v=e38669b0c4';
+import { renderPicker } from '../lib/ui_common.js?v=e38669b0c4';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=e38669b0c4';
+import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=e38669b0c4';
+import { metricCell, unitLabel } from '../lib/export.js?v=e38669b0c4';
+import { renderPeers } from './peers.js?v=e38669b0c4';
+import { COMPARE_ROWS, compareValues, bestIndexes } from '../lib/chartdata.js?v=e38669b0c4';
 
 const DEFAULT_COMPANIES = ['E02529', 'E02513'];   // 三菱商事・三井物産（初期表示）
 const MAX_COMPANIES = 5;
@@ -77,7 +77,7 @@ export async function render(root, ctx) {
 
   // ── 表
   const head = companies.map((c, i) => `<th><span style="color:${COLORS[i]}">●</span> ${esc(c.n)}
-    <span class="sec">${esc(c.s)}・${esc(c.i)}<br>FY ${ym(cmp[i].fy)}・${esc(cmp[i].std)}<br><a href="${ctx.link('trend', { tc: c.e })}">推移を見る →</a></span></th>`).join('');
+    <span class="sec">${esc(tagOf(c))}<br>${esc(data.classes.get(c.k)?.name || '')}<br>FY ${ym(cmp[i].fy)}・${esc(cmp[i].std)}<br><a href="${ctx.link('trend', { tc: c.e })}">推移を見る →</a></span></th>`).join('');
   let lastGroup = '';
   const body = COMPARE_ROWS.map((m) => {
     const vals = cmp.map((c) => c.values[m.key]);
@@ -102,6 +102,7 @@ export async function render(root, ctx) {
     const rows = [['指標', ...companies.map((co) => co.n)],
       ['証券コード', ...companies.map((co) => co.s)],
       ['業種', ...companies.map((co) => co.i)],
+      ['分類', ...companies.map((co) => data.classes.get(co.k)?.name || '')],
       ['決算期', ...cmp.map((x) => x.fy)],
       ['会計基準', ...cmp.map((x) => x.std)],
       ['連結・個別', ...companies.map((co) => (co.c ? '連結' : '個別'))]];

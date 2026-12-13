@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E04163",
+    "sec_code": "－",
+    "company_name": "長崎自動車株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T557"
+  },
+  "financials": {
+    "net_sales": 15119000000,
+    "ordinary_income": -1831000000,
+    "net_income": -1227000000,
+    "comprehensive_income": -1642000000,
+    "eps": -786.55,
+    "dps": 25,
+    "operating_cf": 235000000,
+    "investing_cf": -385000000,
+    "financing_cf": 749000000,
+    "net_assets": 12114000000,
+    "total_assets": 28512000000,
+    "bps": 7735.03,
+    "cash_end": 3601000000,
+    "equity_ratio": 0.423,
+    "roe": -0.095
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04163-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38541",
+    "sec_code": "5570",
+    "company_name": "株式会社ジェノバ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIYK"
+  },
+  "financials": {
+    "dps": 3000,
+    "net_sales": 1162160000,
+    "ordinary_income": 596801000,
+    "eps": 30.96,
+    "operating_cf": 563168000,
+    "investing_cf": -19245000,
+    "financing_cf": -216548000,
+    "net_assets": 2287681000,
+    "total_assets": 2685109000,
+    "bps": 180.59,
+    "cash_end": 2295403000,
+    "equity_ratio": 0.852,
+    "roe": 0.189,
+    "gross_profit": 882304000,
+    "operating_income": 596240000,
+    "income_tax_expense": 189224000,
+    "current_portion_lt_loans": 4146000,
+    "depreciation": 75595000,
+    "capex_ppe": -17570000,
+    "current_assets": 2506480000,
+    "current_liabilities": 354464000,
+    "noncurrent_assets": 178629000,
+    "noncurrent_liabilities": 42963000,
+    "ppe": 119174000,
+    "intangible_assets": 13056000,
+    "treasury_stock": -233400000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38541-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

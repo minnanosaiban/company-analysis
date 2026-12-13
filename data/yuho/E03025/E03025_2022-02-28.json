@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03025",
+    "sec_code": "8247",
+    "company_name": "株式会社大和",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIHK"
+  },
+  "financials": {
+    "net_sales": 37698238000,
+    "ordinary_income": -283859000,
+    "net_income": -303287000,
+    "comprehensive_income": -199884000,
+    "eps": -54.06,
+    "operating_cf": -702234000,
+    "investing_cf": -147247000,
+    "financing_cf": 410811000,
+    "net_assets": 2975744000,
+    "total_assets": 26733585000,
+    "bps": 530.4,
+    "cash_end": 1993829000,
+    "equity_ratio": 0.111,
+    "roe": -0.0986,
+    "per": -6.62
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03025-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

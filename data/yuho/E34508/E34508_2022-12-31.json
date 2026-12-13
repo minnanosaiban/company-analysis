@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E34508",
+    "sec_code": "7048",
+    "company_name": "ベルトラ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T62M"
+  },
+  "financials": {
+    "ordinary_income": -753928000,
+    "net_income": -794447000,
+    "comprehensive_income": -761866000,
+    "eps": -22.92,
+    "operating_cf": 146317000,
+    "investing_cf": -58705000,
+    "financing_cf": 1439685000,
+    "net_assets": 1381132000,
+    "total_assets": 4051944000,
+    "bps": 38.14,
+    "cash_end": 2799164000,
+    "equity_ratio": 0.334,
+    "operating_income": -794711000,
+    "income_tax_expense": 61663000,
+    "interest_bearing_debt_current": 500000000,
+    "depreciation": 188253000,
+    "current_assets": 3678951000,
+    "current_liabilities": 2670745000,
+    "noncurrent_assets": 372992000,
+    "noncurrent_liabilities": 66000,
+    "ppe": 21747000,
+    "intangible_assets": 318389000,
+    "investment_securities": 373000,
+    "treasury_stock": -70000,
+    "noncontrolling_interests": 14293000,
+    "net_sales": 1163530000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34508-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

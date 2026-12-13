@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35568",
+    "sec_code": "4932",
+    "company_name": "株式会社アルマード",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YFI1"
+  },
+  "financials": {
+    "dps": 42,
+    "net_sales": 10118869000,
+    "ordinary_income": 689741000,
+    "eps": 56.07,
+    "operating_cf": 762606000,
+    "investing_cf": -8551000,
+    "financing_cf": -701196000,
+    "net_assets": 1818725000,
+    "total_assets": 4537371000,
+    "bps": 196.55,
+    "cash_end": 1623397000,
+    "equity_ratio": 0.4008,
+    "roe": 0.2808,
+    "per": 14.25,
+    "gross_profit": 7624227000,
+    "operating_income": 685387000,
+    "income_tax_expense": 194449000,
+    "interest_bearing_debt_current": 2000000000,
+    "lease_liabilities_current": 1060000,
+    "lease_liabilities_noncurrent": 3317000,
+    "depreciation": 26169000,
+    "capex_ppe": -5968000,
+    "capex_intangible": -13572000,
+    "current_assets": 4237583000,
+    "current_liabilities": 2648717000,
+    "noncurrent_assets": 299788000,
+    "noncurrent_liabilities": 69927000,
+    "ppe": 91167000,
+    "intangible_assets": 42746000,
+    "treasury_stock": -1350099000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35568-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

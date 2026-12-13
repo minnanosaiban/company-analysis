@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E39760",
+    "sec_code": "215A",
+    "company_name": "株式会社タイミー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-01-29",
+    "doc_id": "S100V59M"
+  },
+  "financials": {
+    "net_sales": 26880693000,
+    "ordinary_income": 3924631000,
+    "eps": 29.31,
+    "eps_diluted": 25.63,
+    "operating_cf": 1183639000,
+    "investing_cf": -284335000,
+    "financing_cf": 3343471000,
+    "net_assets": 9095992000,
+    "total_assets": 26575010000,
+    "bps": 93.47,
+    "cash_end": 12238870000,
+    "equity_ratio": 0.342,
+    "roe": 0.367,
+    "per": 40.6,
+    "gross_profit": 25606577000,
+    "operating_income": 4247676000,
+    "income_tax_expense": 1260563000,
+    "interest_bearing_debt_current": 10500000000,
+    "interest_bearing_debt_noncurrent": 765100000,
+    "current_portion_lt_loans": 143315000,
+    "lease_liabilities_current": 3295000,
+    "lease_liabilities_noncurrent": 14813000,
+    "depreciation": 182153000,
+    "capex_ppe": -138038000,
+    "current_assets": 25360846000,
+    "current_liabilities": 16699104000,
+    "noncurrent_assets": 1214163000,
+    "noncurrent_liabilities": 779913000,
+    "ppe": 507309000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39760-000_2024-10-31_01_2025-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

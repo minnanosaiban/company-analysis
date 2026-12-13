@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E03044",
+    "sec_code": "8254",
+    "company_name": "株式会社さいか屋",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-19",
+    "doc_id": "S100USSZ"
+  },
+  "financials": {
+    "net_sales": 15002677000,
+    "ordinary_income": -732773000,
+    "net_income": -846526000,
+    "comprehensive_income": -839876000,
+    "eps": -271.35,
+    "operating_cf": -452300000,
+    "investing_cf": -99978000,
+    "financing_cf": 732300000,
+    "net_assets": 514588000,
+    "total_assets": 11213800000,
+    "bps": -72.74,
+    "cash_end": 861791000,
+    "equity_ratio": 0.0459
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03044-000_2024-08-31_01_2024-11-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

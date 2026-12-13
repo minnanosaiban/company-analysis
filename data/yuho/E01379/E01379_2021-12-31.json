@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E01379",
+    "sec_code": "5851",
+    "company_name": "リョービ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T40Z"
+  },
+  "financials": {
+    "net_sales": 198073000000,
+    "ordinary_income": 4000000,
+    "net_income": -4397000000,
+    "comprehensive_income": 6131000000,
+    "eps": -135.87,
+    "dps": 20,
+    "operating_cf": 14900000000,
+    "investing_cf": -12162000000,
+    "financing_cf": -1936000000,
+    "net_assets": 131717000000,
+    "total_assets": 279422000000,
+    "bps": 3797.69,
+    "cash_end": 27388000000,
+    "equity_ratio": 0.44,
+    "roe": -0.037
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01379-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

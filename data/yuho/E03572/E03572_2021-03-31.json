@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03572",
+    "sec_code": "8364",
+    "company_name": "株式会社清水銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TNLU"
+  },
+  "financials": {
+    "ordinary_income": 3475000000,
+    "net_income": 2163000000,
+    "comprehensive_income": 5179000000,
+    "eps": 186.69,
+    "eps_diluted": 186.17,
+    "dps": 60,
+    "operating_cf": 141149000000,
+    "investing_cf": -20733000000,
+    "financing_cf": -661000000,
+    "net_assets": 87071000000,
+    "total_assets": 1795397000000,
+    "bps": 7388.4,
+    "cash_end": 214634000000,
+    "equity_ratio": 0.0476,
+    "roe": 0.0259,
+    "per": 9.07,
+    "ordinary_revenue": 27782000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03572-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

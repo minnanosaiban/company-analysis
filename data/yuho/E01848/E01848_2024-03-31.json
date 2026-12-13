@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E01848",
+    "sec_code": "6930",
+    "company_name": "日本アンテナ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TX1A"
+  },
+  "financials": {
+    "net_sales": 11386000000,
+    "ordinary_income": -1918000000,
+    "net_income": -2906000000,
+    "comprehensive_income": -2596000000,
+    "eps": -278.3,
+    "operating_cf": -918000000,
+    "investing_cf": 781000000,
+    "financing_cf": -110000000,
+    "net_assets": 11939000000,
+    "total_assets": 17928000000,
+    "bps": 1142.25,
+    "cash_end": 6556000000,
+    "equity_ratio": 0.666,
+    "gross_profit": 3059000000,
+    "operating_income": -2081000000,
+    "income_tax_expense": 37000000,
+    "interest_bearing_debt_current": 212000000,
+    "lease_liabilities_current": 9000000,
+    "lease_liabilities_noncurrent": 10000000,
+    "depreciation": 556000000,
+    "current_assets": 14317000000,
+    "current_liabilities": 4849000000,
+    "noncurrent_assets": 3610000000,
+    "noncurrent_liabilities": 1138000000,
+    "trade_payables": 1391000000,
+    "ppe": 2087000000,
+    "intangible_assets": 119000000,
+    "investment_securities": 472000000,
+    "treasury_stock": -3013000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01848-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

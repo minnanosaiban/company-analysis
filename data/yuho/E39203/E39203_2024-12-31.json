@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E39203",
+    "sec_code": "5618",
+    "company_name": "ナイル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-31",
+    "doc_id": "S100VJD1"
+  },
+  "financials": {
+    "net_sales": 5465135000,
+    "ordinary_income": -695954000,
+    "net_income": -703266000,
+    "comprehensive_income": -703266000,
+    "eps": -82.38,
+    "operating_cf": -1091436000,
+    "investing_cf": 40044000,
+    "financing_cf": 193900000,
+    "net_assets": 591019000,
+    "total_assets": 2912635000,
+    "bps": 67.76,
+    "cash_end": 1234971000,
+    "equity_ratio": 0.199,
+    "gross_profit": 2158539000,
+    "operating_income": -677969000,
+    "income_tax_expense": 2390000,
+    "interest_bearing_debt_current": 300000000,
+    "interest_bearing_debt_noncurrent": 1068595000,
+    "current_portion_lt_loans": 358397000,
+    "lease_liabilities_current": 2445000,
+    "lease_liabilities_noncurrent": 11989000,
+    "depreciation": 6500000,
+    "capex_ppe": -5386000,
+    "current_assets": 2340582000,
+    "current_liabilities": 1232862000,
+    "noncurrent_assets": 572053000,
+    "noncurrent_liabilities": 1088752000,
+    "ppe": 114989000,
+    "goodwill": 38458000,
+    "intangible_assets": 39501000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39203-000_2024-12-31_01_2025-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05042",
+    "sec_code": "4728",
+    "company_name": "株式会社トーセ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-11-20",
+    "doc_id": "S100X5JM"
+  },
+  "financials": {
+    "net_sales": 6636289000,
+    "ordinary_income": 677580000,
+    "net_income": 250235000,
+    "comprehensive_income": 271653000,
+    "eps": 33.01,
+    "dps": 25,
+    "operating_cf": 332516000,
+    "investing_cf": -51903000,
+    "financing_cf": -188985000,
+    "net_assets": 6161896000,
+    "total_assets": 7836334000,
+    "bps": 807.79,
+    "cash_end": 1361922000,
+    "equity_ratio": 0.781,
+    "roe": 0.041,
+    "per": 20.7,
+    "gross_profit": 1792400000,
+    "operating_income": 689872000,
+    "income_tax_expense": 98546000,
+    "depreciation": 106876000,
+    "capex_ppe": -51426000,
+    "capex_intangible": -23626000,
+    "current_assets": 4325383000,
+    "current_liabilities": 1276624000,
+    "noncurrent_assets": 3510950000,
+    "noncurrent_liabilities": 397813000,
+    "ppe": 1395204000,
+    "intangible_assets": 67696000,
+    "investment_securities": 685015000,
+    "treasury_stock": -173522000,
+    "noncontrolling_interests": 39198000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05042-000_2025-08-31_01_2025-11-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

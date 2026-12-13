@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E05422",
+    "sec_code": "3341",
+    "company_name": "日本調剤株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R1YS"
+  },
+  "financials": {
+    "net_sales": 278951000000,
+    "ordinary_income": 8409000000,
+    "net_income": 3538000000,
+    "comprehensive_income": 3545000000,
+    "eps": 118.01,
+    "dps": 25,
+    "operating_cf": 11213000000,
+    "investing_cf": -7767000000,
+    "financing_cf": -2806000000,
+    "net_assets": 49868000000,
+    "total_assets": 186262000000,
+    "bps": 1663.01,
+    "cash_end": 32893000000,
+    "equity_ratio": 0.2677,
+    "roe": 0.073,
+    "per": 15.13
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05422-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

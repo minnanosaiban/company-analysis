@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E41514",
+    "sec_code": "554A",
+    "company_name": "株式会社バトンズ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YNO3"
+  },
+  "financials": {
+    "net_sales": 2004484000,
+    "ordinary_income": 367324000,
+    "eps": 60.83,
+    "operating_cf": 543300000,
+    "investing_cf": -76443000,
+    "net_assets": 706125000,
+    "total_assets": 1187645000,
+    "bps": 163.75,
+    "cash_end": 790563000,
+    "equity_ratio": 0.5946,
+    "roe": 0.4563,
+    "gross_profit": 1696835000,
+    "operating_income": 363601000,
+    "income_tax_expense": 121131000,
+    "depreciation": 48694000,
+    "capex_ppe": -2777000,
+    "capex_intangible": -73665000,
+    "current_assets": 973221000,
+    "current_liabilities": 481519000,
+    "noncurrent_assets": 214423000,
+    "ppe": 15831000,
+    "intangible_assets": 155202000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41514-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

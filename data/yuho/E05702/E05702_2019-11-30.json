@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05702",
+    "sec_code": "6634",
+    "company_name": "株式会社ネクスグループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-28",
+    "doc_id": "S100SYKE"
+  },
+  "financials": {
+    "net_sales": 9670223000,
+    "ordinary_income": -678676000,
+    "net_income": -1272860000,
+    "comprehensive_income": -1721146000,
+    "eps": -85.4,
+    "operating_cf": -602360000,
+    "investing_cf": 1230455000,
+    "financing_cf": -733243000,
+    "net_assets": 2234856000,
+    "total_assets": 6685099000,
+    "bps": 100.22,
+    "cash_end": 914039000,
+    "equity_ratio": 0.223,
+    "roe": -0.54
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05702-000_2023-11-30_01_2024-02-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E02521",
+    "sec_code": "8016",
+    "company_name": "株式会社オンワードホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THD7"
+  },
+  "financials": {
+    "net_sales": 248233000000,
+    "ordinary_income": -3835000000,
+    "net_income": -52135000000,
+    "comprehensive_income": -58757000000,
+    "eps": -383.97,
+    "dps": 24,
+    "operating_cf": 8003000000,
+    "investing_cf": -10758000000,
+    "financing_cf": -1595000000,
+    "net_assets": 94036000000,
+    "total_assets": 234316000000,
+    "bps": 665.17,
+    "cash_end": 28780000000,
+    "equity_ratio": 0.383,
+    "roe": -0.42
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02521-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

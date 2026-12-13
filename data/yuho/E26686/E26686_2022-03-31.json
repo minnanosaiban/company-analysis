@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E26686",
+    "sec_code": "7161",
+    "company_name": "株式会社じもとホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TO1E"
+  },
+  "financials": {
+    "ordinary_income": 4486000000,
+    "net_income": 2585000000,
+    "comprehensive_income": -14758000000,
+    "eps": 108.29,
+    "eps_diluted": 25.29,
+    "dps": 20,
+    "operating_cf": 28964000000,
+    "investing_cf": -7983000000,
+    "financing_cf": -698000000,
+    "net_assets": 100898000000,
+    "total_assets": 2698662000000,
+    "bps": 1889.22,
+    "cash_end": 222299000000,
+    "equity_ratio": 0.0373,
+    "roe": 0.0238,
+    "per": 5.73,
+    "ordinary_revenue": 40207000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26686-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

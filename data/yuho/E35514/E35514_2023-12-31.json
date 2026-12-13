@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E35514",
+    "sec_code": "7093",
+    "company_name": "アディッシュ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T4KO"
+  },
+  "financials": {
+    "net_sales": 3520743000,
+    "ordinary_income": -172276000,
+    "net_income": -193265000,
+    "comprehensive_income": -191070000,
+    "eps": -110.47,
+    "operating_cf": -249565000,
+    "investing_cf": -14572000,
+    "financing_cf": -27990000,
+    "net_assets": 439715000,
+    "total_assets": 1176948000,
+    "bps": 253.97,
+    "cash_end": 557215000,
+    "equity_ratio": 0.371,
+    "gross_profit": 999171000,
+    "operating_income": -171889000,
+    "income_tax_expense": 21964000,
+    "interest_bearing_debt_noncurrent": 179004000,
+    "current_portion_lt_loans": 92608000,
+    "depreciation": 19955000,
+    "capex_ppe": -20970000,
+    "current_assets": 1018504000,
+    "current_liabilities": 555111000,
+    "noncurrent_assets": 158444000,
+    "noncurrent_liabilities": 182121000,
+    "ppe": 70255000,
+    "intangible_assets": 0,
+    "treasury_stock": -100261000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35514-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E38690",
+    "sec_code": "5577",
+    "company_name": "株式会社アイデミー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-08-30",
+    "doc_id": "S100RS69"
+  },
+  "financials": {
+    "net_sales": 1666618000,
+    "ordinary_income": 240070000,
+    "eps": 74.09,
+    "operating_cf": 350877000,
+    "investing_cf": -38164000,
+    "net_assets": 904095000,
+    "total_assets": 1451696000,
+    "bps": 230.69,
+    "cash_end": 1247670000,
+    "equity_ratio": 0.622,
+    "roe": 0.382,
+    "gross_profit": 1239832000,
+    "operating_income": 238207000,
+    "income_tax_expense": 531000,
+    "depreciation": 15956000,
+    "capex_ppe": -10498000,
+    "capex_intangible": -45332000,
+    "current_assets": 1344877000,
+    "current_liabilities": 547601000,
+    "noncurrent_assets": 106819000,
+    "ppe": 9518000,
+    "intangible_assets": 43825000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38690-000_2023-05-31_01_2023-08-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

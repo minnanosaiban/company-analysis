@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04604",
+    "sec_code": "－",
+    "company_name": "名古屋競馬株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-18",
+    "doc_id": "S100TMNL"
+  },
+  "financials": {
+    "dps": 500,
+    "net_sales": 4547000000,
+    "ordinary_income": 2249000000,
+    "eps": 1865.51,
+    "operating_cf": 2304000000,
+    "investing_cf": -1949000000,
+    "financing_cf": -411000000,
+    "net_assets": 52860000000,
+    "total_assets": 53384000000,
+    "bps": 63842.43,
+    "cash_end": 631000000,
+    "equity_ratio": 0.99,
+    "roe": 0.0294,
+    "gross_profit": 2537401000,
+    "operating_income": 2118443000,
+    "income_tax_expense": 690645000,
+    "depreciation": 860266000,
+    "capex_ppe": -656714000,
+    "capex_intangible": -900000,
+    "current_assets": 3972203000,
+    "current_liabilities": 511793000,
+    "noncurrent_assets": 49412784000,
+    "noncurrent_liabilities": 12420000,
+    "ppe": 15718373000,
+    "intangible_assets": 63813000,
+    "investment_securities": 28078704000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04604-000_2024-03-31_01_2024-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

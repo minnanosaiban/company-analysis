@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E38139",
+    "sec_code": "9340",
+    "company_name": "株式会社アソインターナショナル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-24",
+    "doc_id": "S100Z3PS"
+  },
+  "financials": {
+    "net_sales": 4166118000,
+    "ordinary_income": 734630000,
+    "net_income": 518610000,
+    "comprehensive_income": 538893000,
+    "eps": 52.9,
+    "eps_diluted": 51.94,
+    "dps": 26,
+    "operating_cf": 454642000,
+    "investing_cf": -761679000,
+    "financing_cf": -224042000,
+    "net_assets": 3244985000,
+    "total_assets": 3740144000,
+    "bps": 329.01,
+    "cash_end": 1428091000,
+    "equity_ratio": 0.868,
+    "roe": 0.168,
+    "per": 13,
+    "gross_profit": 1840951000,
+    "operating_income": 723465000,
+    "income_tax_expense": 214553000,
+    "depreciation": 41664000,
+    "capex_ppe": -30765000,
+    "capex_intangible": -5514000,
+    "current_assets": 2802742000,
+    "current_liabilities": 482557000,
+    "noncurrent_assets": 937402000,
+    "noncurrent_liabilities": 12601000,
+    "ppe": 97155000,
+    "intangible_assets": 26891000,
+    "investment_securities": 428023000,
+    "treasury_stock": -32000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38139-000_2026-06-30_01_2026-09-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

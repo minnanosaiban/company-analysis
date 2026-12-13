@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34070",
+    "sec_code": "7031",
+    "company_name": "株式会社インバウンドテック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YMRC"
+  },
+  "financials": {
+    "net_sales": 2133609000,
+    "ordinary_income": -194123000,
+    "net_income": -235472000,
+    "comprehensive_income": -236970000,
+    "eps": -99.17,
+    "operating_cf": 92186000,
+    "investing_cf": -86097000,
+    "financing_cf": -76859000,
+    "net_assets": 1720818000,
+    "total_assets": 2553550000,
+    "bps": 575.32,
+    "cash_end": 1336376000,
+    "equity_ratio": 0.538,
+    "gross_profit": 343263000,
+    "operating_income": -153754000,
+    "income_tax_expense": 7263000,
+    "interest_bearing_debt_current": 400000000,
+    "current_portion_lt_loans": 108000000,
+    "depreciation": 52492000,
+    "capex_ppe": -32686000,
+    "capex_intangible": -54134000,
+    "current_assets": 1821336000,
+    "current_liabilities": 793924000,
+    "noncurrent_assets": 732214000,
+    "noncurrent_liabilities": 38808000,
+    "ppe": 115357000,
+    "goodwill": 93124000,
+    "intangible_assets": 424865000,
+    "investment_securities": 40000000,
+    "treasury_stock": -123132000,
+    "noncontrolling_interests": 326089000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34070-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

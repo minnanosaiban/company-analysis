@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E04397",
+    "sec_code": "－",
+    "company_name": "青森放送株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YLYO"
+  },
+  "financials": {
+    "dps": 60,
+    "net_sales": 4987000000,
+    "ordinary_income": -308000000,
+    "eps": -817.34,
+    "operating_cf": 259000000,
+    "investing_cf": -288000000,
+    "financing_cf": -277000000,
+    "net_assets": 5864000000,
+    "total_assets": 9282000000,
+    "bps": 19548.13,
+    "cash_end": 1503000000,
+    "equity_ratio": 0.632,
+    "roe": -0.041,
+    "gross_profit": 2234295000,
+    "operating_income": -328052000,
+    "income_tax_expense": 3297000,
+    "interest_bearing_debt_current": 900000000,
+    "lease_liabilities_current": 131402000,
+    "lease_liabilities_noncurrent": 608791000,
+    "depreciation": 562141000,
+    "capex_ppe": -215943000,
+    "current_assets": 2962091000,
+    "current_liabilities": 1742735000,
+    "noncurrent_assets": 6320290000,
+    "noncurrent_liabilities": 1675205000,
+    "ppe": 4700307000,
+    "intangible_assets": 22769000,
+    "investment_securities": 1262864000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04397-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

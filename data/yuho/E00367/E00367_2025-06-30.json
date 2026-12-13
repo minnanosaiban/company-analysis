@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E00367",
+    "sec_code": "－",
+    "company_name": "久米島製糖株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-09-30",
+    "doc_id": "S100WSE9"
+  },
+  "financials": {
+    "net_sales": 1118000000,
+    "ordinary_income": -289000000,
+    "eps": -885.27,
+    "operating_cf": 39000000,
+    "investing_cf": -331000000,
+    "financing_cf": 213000000,
+    "net_assets": 764000000,
+    "total_assets": 2442000000,
+    "bps": 3058.07,
+    "cash_end": 370000000,
+    "equity_ratio": 0.312,
+    "roe": -0.289,
+    "gross_profit": -160264000,
+    "operating_income": -288724000,
+    "income_tax_expense": 6381000,
+    "interest_bearing_debt_current": 550000000,
+    "interest_bearing_debt_noncurrent": 706204000,
+    "current_portion_lt_loans": 130830000,
+    "depreciation": 164898000,
+    "capex_ppe": -337650000,
+    "capex_intangible": -1813000,
+    "current_assets": 444750000,
+    "current_liabilities": 756411000,
+    "noncurrent_assets": 1998106000,
+    "noncurrent_liabilities": 921927000,
+    "ppe": 858711000,
+    "intangible_assets": 2641000,
+    "investment_securities": 616095000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00367-000_2025-06-30_01_2025-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

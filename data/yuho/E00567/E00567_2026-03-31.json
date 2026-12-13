@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00567",
+    "sec_code": "3529",
+    "company_name": "アツギ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-26",
+    "doc_id": "S100YKV3"
+  },
+  "financials": {
+    "net_sales": 21469000000,
+    "ordinary_income": -912000000,
+    "net_income": -1137000000,
+    "comprehensive_income": 352000000,
+    "eps": -71.01,
+    "operating_cf": -388000000,
+    "investing_cf": -1176000000,
+    "financing_cf": -674000000,
+    "net_assets": 32010000000,
+    "total_assets": 39902000000,
+    "bps": 1998.92,
+    "cash_end": 3633000000,
+    "equity_ratio": 0.802,
+    "roe": -0.036,
+    "gross_profit": 6670000000,
+    "operating_income": -1019000000,
+    "income_tax_expense": 39000000,
+    "interest_bearing_debt_current": 462000000,
+    "depreciation": 582000000,
+    "capex_ppe": -1279000000,
+    "capex_intangible": -179000000,
+    "current_assets": 14570000000,
+    "current_liabilities": 3424000000,
+    "noncurrent_assets": 25331000000,
+    "noncurrent_liabilities": 4467000000,
+    "trade_receivables": 3850000000,
+    "trade_payables": 1098000000,
+    "ppe": 20180000000,
+    "intangible_assets": 520000000,
+    "investment_securities": 4353000000,
+    "treasury_stock": -1474000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00567-000_2026-03-31_01_2026-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38043",
+    "sec_code": "5243",
+    "company_name": "note株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-02-25",
+    "doc_id": "S100VAPS"
+  },
+  "financials": {
+    "net_sales": 3312248000,
+    "ordinary_income": 75183000,
+    "net_income": 98939000,
+    "comprehensive_income": 98939000,
+    "eps": 6.44,
+    "eps_diluted": 6.34,
+    "operating_cf": 225762000,
+    "investing_cf": -9771000,
+    "financing_cf": -38140000,
+    "net_assets": 1722164000,
+    "total_assets": 3769151000,
+    "bps": 110.63,
+    "cash_end": 2166058000,
+    "equity_ratio": 0.452,
+    "roe": 0.058,
+    "per": 75.7,
+    "gross_profit": 3110268000,
+    "operating_income": 52844000,
+    "income_tax_expense": 3805000,
+    "current_portion_lt_loans": 80000000,
+    "depreciation": 9307000,
+    "capex_ppe": -1389000,
+    "current_assets": 3671436000,
+    "current_liabilities": 2046987000,
+    "noncurrent_assets": 97715000,
+    "ppe": 10311000,
+    "treasury_stock": -69000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38043-000_2024-11-30_01_2025-02-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

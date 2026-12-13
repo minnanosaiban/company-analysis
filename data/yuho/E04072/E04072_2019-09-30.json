@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04072",
+    "sec_code": "3245",
+    "company_name": "株式会社ディア・ライフ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SIHY"
+  },
+  "financials": {
+    "net_sales": 19866000000,
+    "ordinary_income": 3409000000,
+    "net_income": 2363000000,
+    "comprehensive_income": 2363000000,
+    "eps": 59.52,
+    "eps_diluted": 59.12,
+    "dps": 27,
+    "operating_cf": -3165000000,
+    "investing_cf": -114000000,
+    "financing_cf": 337000000,
+    "net_assets": 13089000000,
+    "total_assets": 25337000000,
+    "bps": 335.52,
+    "cash_end": 10142000000,
+    "equity_ratio": 0.517,
+    "roe": 0.186,
+    "per": 8.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04072-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

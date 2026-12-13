@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E00745",
+    "sec_code": "2388",
+    "company_name": "株式会社ウェッジホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJJS"
+  },
+  "financials": {
+    "net_sales": 9318905000,
+    "ordinary_income": 212652000,
+    "net_income": -448133000,
+    "comprehensive_income": -251631000,
+    "eps": -12.53,
+    "operating_cf": 4936445000,
+    "investing_cf": -60240000,
+    "financing_cf": -5151471000,
+    "net_assets": 18228935000,
+    "total_assets": 43979140000,
+    "bps": 210.86,
+    "cash_end": 11209727000,
+    "equity_ratio": 0.171,
+    "roe": -0.058
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00745-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00056",
+    "sec_code": "1861",
+    "company_name": "株式会社熊谷組",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TUWN"
+  },
+  "financials": {
+    "net_sales": 443193000000,
+    "ordinary_income": 13040000000,
+    "net_income": 8316000000,
+    "comprehensive_income": 17845000000,
+    "eps": 192.35,
+    "dps": 130,
+    "operating_cf": 16971000000,
+    "investing_cf": -10778000000,
+    "financing_cf": 22319000000,
+    "net_assets": 180014000000,
+    "total_assets": 467232000000,
+    "bps": 4185.54,
+    "cash_end": 70073000000,
+    "equity_ratio": 0.385,
+    "roe": 0.048,
+    "per": 21.7,
+    "operating_income": 12649000000,
+    "income_tax_expense": 4888000000,
+    "interest_bearing_debt_current": 10906000000,
+    "interest_bearing_debt_noncurrent": 26474000000,
+    "commercial_papers": 14999000000,
+    "depreciation": 2062000000,
+    "capex_ppe": -2239000000,
+    "current_assets": 369460000000,
+    "current_liabilities": 243460000000,
+    "noncurrent_assets": 97771000000,
+    "noncurrent_liabilities": 43757000000,
+    "ppe": 29803000000,
+    "intangible_assets": 1592000000,
+    "investment_securities": 48586000000,
+    "treasury_stock": -657000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00056-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

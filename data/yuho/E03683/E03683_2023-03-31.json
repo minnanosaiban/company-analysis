@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03683",
+    "sec_code": "－",
+    "company_name": "株式会社沖縄海邦銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TRV3"
+  },
+  "financials": {
+    "ordinary_income": 2171000000,
+    "net_income": 1845000000,
+    "comprehensive_income": 32000000,
+    "eps": 544.17,
+    "dps": 50,
+    "operating_cf": -41643000000,
+    "investing_cf": -13753000000,
+    "financing_cf": -210000000,
+    "net_assets": 43035000000,
+    "total_assets": 824041000000,
+    "bps": 12676.34,
+    "cash_end": 77681000000,
+    "equity_ratio": 0.0521,
+    "roe": 0.0428,
+    "income_tax_expense": 526000000,
+    "depreciation": 758000000,
+    "capex_ppe": -66000000,
+    "ppe": 8321000000,
+    "intangible_assets": 704000000,
+    "treasury_stock": -28000000,
+    "noncontrolling_interests": 35000000,
+    "ordinary_revenue": 12555000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03683-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

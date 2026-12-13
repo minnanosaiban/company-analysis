@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E05230",
+    "sec_code": "4317",
+    "company_name": "株式会社レイ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIZD"
+  },
+  "financials": {
+    "net_sales": 7045209000,
+    "ordinary_income": -496772000,
+    "net_income": -367977000,
+    "comprehensive_income": -365567000,
+    "eps": -25.68,
+    "dps": 5,
+    "operating_cf": 849862000,
+    "investing_cf": -149478000,
+    "financing_cf": 263211000,
+    "net_assets": 5130102000,
+    "total_assets": 8648420000,
+    "bps": 358.02,
+    "cash_end": 3016525000,
+    "equity_ratio": 0.593,
+    "roe": -0.069
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05230-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

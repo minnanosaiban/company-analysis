@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E05360",
+    "sec_code": "3723",
+    "company_name": "日本ファルコム株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-18",
+    "doc_id": "S100SGQH"
+  },
+  "financials": {
+    "dps": 20,
+    "net_sales": 2533808000,
+    "ordinary_income": 1573306000,
+    "eps": 99.97,
+    "operating_cf": 1239550000,
+    "investing_cf": -1432000,
+    "financing_cf": -204608000,
+    "net_assets": 8826837000,
+    "total_assets": 9690331000,
+    "bps": 858.66,
+    "cash_end": 8208226000,
+    "equity_ratio": 0.911,
+    "roe": 0.124,
+    "per": 12.5,
+    "gross_profit": 2309046000,
+    "operating_income": 1460610000,
+    "income_tax_expense": 601431000,
+    "depreciation": 12154000,
+    "capex_ppe": -1432000,
+    "current_assets": 9515904000,
+    "current_liabilities": 863493000,
+    "noncurrent_assets": 174426000,
+    "ppe": 57752000,
+    "intangible_assets": 922000,
+    "treasury_stock": -300000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05360-000_2023-09-30_01_2023-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

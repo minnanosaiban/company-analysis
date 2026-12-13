@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E02803",
+    "sec_code": "7434",
+    "company_name": "株式会社オータケ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-28",
+    "doc_id": "S100UA1G"
+  },
+  "financials": {
+    "dps": 35,
+    "net_sales": 31253427000,
+    "ordinary_income": 1117949000,
+    "eps": 193.53,
+    "operating_cf": 1540771000,
+    "investing_cf": -767698000,
+    "financing_cf": -41581000,
+    "net_assets": 14923434000,
+    "total_assets": 24526504000,
+    "bps": 3725,
+    "cash_end": 2649356000,
+    "equity_ratio": 0.608,
+    "roe": 0.054,
+    "per": 9,
+    "gross_profit": 4353418000,
+    "operating_income": 916929000,
+    "income_tax_expense": 322628000,
+    "interest_bearing_debt_noncurrent": 71500000,
+    "current_portion_lt_loans": 19000000,
+    "depreciation": 136712000,
+    "capex_ppe": -324431000,
+    "capex_intangible": -69141000,
+    "current_assets": 16319371000,
+    "current_liabilities": 8275929000,
+    "noncurrent_assets": 8207132000,
+    "noncurrent_liabilities": 1327140000,
+    "ppe": 4819537000,
+    "intangible_assets": 98208000,
+    "investment_securities": 3130097000,
+    "treasury_stock": -481099000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02803-000_2024-05-31_01_2024-08-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

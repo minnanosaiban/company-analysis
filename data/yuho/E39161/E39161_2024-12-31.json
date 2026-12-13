@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E39161",
+    "sec_code": "149A",
+    "company_name": "株式会社シンカ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VII7"
+  },
+  "financials": {
+    "net_sales": 1232218000,
+    "ordinary_income": 48758000,
+    "eps": 5.27,
+    "eps_diluted": 5.08,
+    "operating_cf": 101623000,
+    "investing_cf": -64918000,
+    "financing_cf": 615807000,
+    "net_assets": 978011000,
+    "total_assets": 1228956000,
+    "bps": 309.07,
+    "cash_end": 972053000,
+    "equity_ratio": 0.796,
+    "roe": 0.023,
+    "per": 153.7,
+    "gross_profit": 1015869000,
+    "operating_income": 78065000,
+    "income_tax_expense": 14980000,
+    "interest_bearing_debt_current": 90000000,
+    "capex_ppe": -41106000,
+    "capex_intangible": -43317000,
+    "current_assets": 1105847000,
+    "current_liabilities": 250944000,
+    "noncurrent_assets": 123109000,
+    "ppe": 41767000,
+    "intangible_assets": 54741000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39161-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

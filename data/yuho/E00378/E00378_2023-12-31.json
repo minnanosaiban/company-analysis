@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00378",
+    "sec_code": "2216",
+    "company_name": "カンロ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T57Y"
+  },
+  "financials": {
+    "dps": 58,
+    "net_sales": 29015855000,
+    "ordinary_income": 3432788000,
+    "eps": 177.09,
+    "operating_cf": 3935829000,
+    "investing_cf": -1839717000,
+    "financing_cf": -585117000,
+    "net_assets": 14533900000,
+    "total_assets": 25839244000,
+    "bps": 1043.94,
+    "cash_end": 3761803000,
+    "equity_ratio": 0.562,
+    "roe": 0.182,
+    "per": 11.7,
+    "gross_profit": 11738480000,
+    "operating_income": 3388810000,
+    "income_tax_expense": 1003755000,
+    "lease_liabilities_current": 48177000,
+    "lease_liabilities_noncurrent": 115579000,
+    "depreciation": 1216160000,
+    "capex_ppe": -1628633000,
+    "capex_intangible": -208943000,
+    "current_assets": 13936325000,
+    "current_liabilities": 8631655000,
+    "noncurrent_assets": 11902919000,
+    "noncurrent_liabilities": 2673688000,
+    "ppe": 9742515000,
+    "intangible_assets": 375009000,
+    "investment_securities": 226856000,
+    "treasury_stock": -841285000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00378-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

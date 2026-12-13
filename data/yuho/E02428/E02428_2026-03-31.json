@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E02428",
+    "sec_code": "7902",
+    "company_name": "株式会社ソノコム",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YJAF"
+  },
+  "financials": {
+    "dps": 13,
+    "net_sales": 2712844000,
+    "ordinary_income": 459194000,
+    "eps": 83.86,
+    "operating_cf": 524673000,
+    "investing_cf": -256874000,
+    "financing_cf": -43498000,
+    "net_assets": 9344315000,
+    "total_assets": 10144881000,
+    "bps": 2568.29,
+    "cash_end": 4143387000,
+    "equity_ratio": 0.921,
+    "roe": 0.033,
+    "per": 12.6,
+    "gross_profit": 873446000,
+    "operating_income": 332405000,
+    "income_tax_expense": 176749000,
+    "depreciation": 172229000,
+    "capex_ppe": -257830000,
+    "capex_intangible": -230000,
+    "current_assets": 5570470000,
+    "current_liabilities": 502647000,
+    "noncurrent_assets": 4574410000,
+    "noncurrent_liabilities": 297918000,
+    "ppe": 2147586000,
+    "intangible_assets": 4430000,
+    "investment_securities": 2188162000,
+    "treasury_stock": -855773000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02428-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

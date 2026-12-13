@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E33238",
+    "sec_code": "6550",
+    "company_name": "Unipos株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-29",
+    "doc_id": "S100R9KQ"
+  },
+  "financials": {
+    "net_sales": 803889000,
+    "ordinary_income": -976715000,
+    "eps": -70.48,
+    "operating_cf": -933421000,
+    "investing_cf": 99108000,
+    "financing_cf": -8908000,
+    "net_assets": 999396000,
+    "total_assets": 1835270000,
+    "bps": -215.99,
+    "cash_end": 1320634000,
+    "equity_ratio": 0.542,
+    "gross_profit": 494185000,
+    "operating_income": -983059000,
+    "income_tax_expense": 533000,
+    "interest_bearing_debt_noncurrent": 629304000,
+    "current_portion_lt_loans": 84936000,
+    "capex_ppe": -3956000,
+    "current_assets": 1549572000,
+    "current_liabilities": 206569000,
+    "noncurrent_assets": 285697000,
+    "noncurrent_liabilities": 629304000,
+    "ppe": 0,
+    "treasury_stock": -142000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33238-000_2023-03-31_01_2023-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

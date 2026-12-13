@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E32141",
+    "sec_code": "3930",
+    "company_name": "株式会社はてな",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-29",
+    "doc_id": "S100ZASH"
+  },
+  "financials": {
+    "net_sales": 3647171000,
+    "ordinary_income": 103523000,
+    "eps": -332.8,
+    "operating_cf": -1155095000,
+    "investing_cf": 2310000,
+    "financing_cf": 249951000,
+    "net_assets": 1836106000,
+    "total_assets": 2564675000,
+    "bps": 612.97,
+    "cash_end": 1221553000,
+    "equity_ratio": 0.716,
+    "roe": -0.428,
+    "gross_profit": 3141619000,
+    "operating_income": 173606000,
+    "income_tax_expense": 1060000,
+    "interest_bearing_debt_current": 250000000,
+    "depreciation": 138853000,
+    "capex_ppe": -20847000,
+    "capex_intangible": -105471000,
+    "current_assets": 1981601000,
+    "current_liabilities": 688793000,
+    "noncurrent_assets": 583074000,
+    "noncurrent_liabilities": 39775000,
+    "ppe": 68099000,
+    "intangible_assets": 306524000,
+    "treasury_stock": -68971000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32141-000_2026-07-31_01_2026-10-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

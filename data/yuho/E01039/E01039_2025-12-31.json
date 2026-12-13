@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01039",
+    "sec_code": "4919",
+    "company_name": "株式会社ミルボン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-27",
+    "doc_id": "S100XTTF"
+  },
+  "financials": {
+    "net_sales": 52863291000,
+    "ordinary_income": 5455712000,
+    "net_income": 3437911000,
+    "comprehensive_income": 5022415000,
+    "eps": 106.26,
+    "dps": 88,
+    "operating_cf": 5383960000,
+    "investing_cf": -3014300000,
+    "financing_cf": -4865034000,
+    "net_assets": 49058760000,
+    "total_assets": 57801771000,
+    "bps": 1543.67,
+    "cash_end": 11513601000,
+    "equity_ratio": 0.849,
+    "roe": 0.07,
+    "per": 22.9,
+    "gross_profit": 33176390000,
+    "operating_income": 5652803000,
+    "income_tax_expense": 1323187000,
+    "depreciation": 2317284000,
+    "capex_ppe": -2948364000,
+    "capex_intangible": -385996000,
+    "current_assets": 29101056000,
+    "current_liabilities": 7685245000,
+    "noncurrent_assets": 28700715000,
+    "noncurrent_liabilities": 1057765000,
+    "trade_receivables": 5956056000,
+    "ppe": 22909724000,
+    "intangible_assets": 1538722000,
+    "investment_securities": 642800000,
+    "treasury_stock": -1493326000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01039-000_2025-12-31_01_2026-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

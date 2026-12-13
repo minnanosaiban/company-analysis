@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05297",
+    "sec_code": "2321",
+    "company_name": "株式会社ソフトフロントホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YNI3"
+  },
+  "financials": {
+    "net_sales": 960060000,
+    "ordinary_income": -111521000,
+    "net_income": -99474000,
+    "comprehensive_income": -103671000,
+    "eps": -1.93,
+    "operating_cf": -219952000,
+    "investing_cf": -76744000,
+    "financing_cf": 581639000,
+    "net_assets": 1871220000,
+    "total_assets": 2213558000,
+    "bps": 32.37,
+    "cash_end": 1704431000,
+    "equity_ratio": 0.76,
+    "gross_profit": 419493000,
+    "operating_income": -117888000,
+    "income_tax_expense": 7149000,
+    "depreciation": 28177000,
+    "capex_ppe": -20129000,
+    "capex_intangible": -44477000,
+    "current_assets": 2039935000,
+    "current_liabilities": 150502000,
+    "noncurrent_assets": 173623000,
+    "noncurrent_liabilities": 191835000,
+    "ppe": 19615000,
+    "intangible_assets": 55098000,
+    "investment_securities": 41568000,
+    "treasury_stock": -64000,
+    "noncontrolling_interests": 54037000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05297-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

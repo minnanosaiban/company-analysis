@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05351",
+    "sec_code": "2370",
+    "company_name": "株式会社メディネット",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SI7J"
+  },
+  "financials": {
+    "net_sales": 661543000,
+    "ordinary_income": -1419182000,
+    "eps": -6.65,
+    "operating_cf": -1263723000,
+    "investing_cf": 3267000,
+    "financing_cf": 1157693000,
+    "net_assets": 5043941000,
+    "total_assets": 5634145000,
+    "bps": 21.64,
+    "cash_end": 4396333000,
+    "equity_ratio": 0.892,
+    "roe": -0.273,
+    "gross_profit": 98252000,
+    "operating_income": -1425952000,
+    "income_tax_expense": 4210000,
+    "lease_liabilities_current": 1526000,
+    "lease_liabilities_noncurrent": 781000,
+    "depreciation": 103170000,
+    "capex_ppe": -20523000,
+    "capex_intangible": -64254000,
+    "current_assets": 4768828000,
+    "current_liabilities": 346838000,
+    "noncurrent_assets": 865316000,
+    "noncurrent_liabilities": 243365000,
+    "ppe": 478402000,
+    "intangible_assets": 113248000,
+    "investment_securities": 211666000,
+    "treasury_stock": -4000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05351-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

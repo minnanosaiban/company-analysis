@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E27208",
+    "sec_code": "4586",
+    "company_name": "株式会社メドレックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6BL"
+  },
+  "financials": {
+    "net_sales": 115092000,
+    "ordinary_income": -1149863000,
+    "net_income": -1114645000,
+    "comprehensive_income": -1115240000,
+    "eps": -68.61,
+    "operating_cf": -985354000,
+    "investing_cf": -5098000,
+    "financing_cf": 1393651000,
+    "net_assets": 2147487000,
+    "total_assets": 2297368000,
+    "bps": 108.06,
+    "cash_end": 1812360000,
+    "equity_ratio": 0.914
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27208-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

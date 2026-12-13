@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E31367",
+    "sec_code": "3133",
+    "company_name": "株式会社海帆",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W6B3"
+  },
+  "financials": {
+    "net_sales": 2791353000,
+    "ordinary_income": -504468000,
+    "net_income": -737838000,
+    "comprehensive_income": -737838000,
+    "eps": -14.26,
+    "operating_cf": -293747000,
+    "investing_cf": -395487000,
+    "financing_cf": 321165000,
+    "net_assets": 1482494000,
+    "total_assets": 4576411000,
+    "bps": 26.89,
+    "cash_end": 209092000,
+    "equity_ratio": 0.307,
+    "gross_profit": 1993818000,
+    "operating_income": -462211000,
+    "income_tax_expense": 141369000,
+    "interest_bearing_debt_current": 735000000,
+    "interest_bearing_debt_noncurrent": 1042272000,
+    "current_portion_lt_loans": 345825000,
+    "lease_liabilities_current": 90639000,
+    "lease_liabilities_noncurrent": 80886000,
+    "depreciation": 82568000,
+    "capex_ppe": -321334000,
+    "capex_intangible": -1954000,
+    "current_assets": 770847000,
+    "current_liabilities": 1935487000,
+    "noncurrent_assets": 3805065000,
+    "noncurrent_liabilities": 1158430000,
+    "ppe": 1522425000,
+    "goodwill": 1588754000,
+    "intangible_assets": 1640277000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31367-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

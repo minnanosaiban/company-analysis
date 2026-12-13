@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E36637",
+    "sec_code": "4198",
+    "company_name": "株式会社テンダ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-30",
+    "doc_id": "S100UAPT"
+  },
+  "financials": {
+    "net_sales": 2985190000,
+    "ordinary_income": 336305000,
+    "net_income": 223916000,
+    "comprehensive_income": 229351000,
+    "eps": 40.5,
+    "dps": 24,
+    "operating_cf": 264467000,
+    "investing_cf": -49102000,
+    "financing_cf": -148488000,
+    "net_assets": 1002514000,
+    "total_assets": 1875815000,
+    "bps": 181.32,
+    "cash_end": 1271069000,
+    "equity_ratio": 0.534,
+    "roe": 0.247
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36637-000_2024-05-31_01_2024-08-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

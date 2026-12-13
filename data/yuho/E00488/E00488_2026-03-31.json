@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00488",
+    "sec_code": "2876",
+    "company_name": "株式会社デルソーレ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-16",
+    "doc_id": "S100YC0N"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 14620266000,
+    "ordinary_income": 375093000,
+    "eps": 23.82,
+    "operating_cf": -124713000,
+    "investing_cf": -704677000,
+    "financing_cf": -192060000,
+    "net_assets": 6230219000,
+    "total_assets": 10245547000,
+    "bps": 699.63,
+    "cash_end": 1715922000,
+    "equity_ratio": 0.608,
+    "roe": 0.034,
+    "per": 19.7,
+    "gross_profit": 5433999000,
+    "operating_income": 430306000,
+    "income_tax_expense": 31314000,
+    "interest_bearing_debt_noncurrent": 30000000,
+    "current_portion_lt_loans": 60000000,
+    "depreciation": 340324000,
+    "capex_ppe": -703004000,
+    "capex_intangible": -11946000,
+    "current_assets": 5682344000,
+    "current_liabilities": 2531720000,
+    "noncurrent_assets": 4563203000,
+    "noncurrent_liabilities": 1483608000,
+    "ppe": 3209358000,
+    "intangible_assets": 13986000,
+    "investment_securities": 243760000,
+    "treasury_stock": -87489000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00488-000_2026-03-31_01_2026-06-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E00374",
+    "sec_code": "2211",
+    "company_name": "株式会社不二家",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-22",
+    "doc_id": "S100T2V0"
+  },
+  "financials": {
+    "net_sales": 104751000000,
+    "ordinary_income": 5218000000,
+    "net_income": 3173000000,
+    "comprehensive_income": 4665000000,
+    "eps": 123.11,
+    "dps": 30,
+    "operating_cf": 7478000000,
+    "investing_cf": -4653000000,
+    "financing_cf": -1285000000,
+    "net_assets": 54356000000,
+    "total_assets": 75720000000,
+    "bps": 2012.23,
+    "cash_end": 14364000000,
+    "equity_ratio": 0.685,
+    "roe": 0.063,
+    "per": 18.4
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00374-000_2023-12-31_01_2024-03-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

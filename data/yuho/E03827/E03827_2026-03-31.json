@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03827",
+    "sec_code": "－",
+    "company_name": "損害保険ジャパン株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-17",
+    "doc_id": "S100YC6H"
+  },
+  "financials": {
+    "dps": 327.99,
+    "net_income": 564620000000,
+    "comprehensive_income": 1032464000000,
+    "net_assets": 3847130000000,
+    "total_assets": 14605252000000,
+    "equity_ratio": 0.263,
+    "bps": 3667.23,
+    "eps": 553.48,
+    "roe": 0.166,
+    "operating_cf": 500908000000,
+    "investing_cf": -312242000000,
+    "financing_cf": -165998000000,
+    "cash_end": 945379000000,
+    "income_tax_expense": 170466000000,
+    "profit_before_tax": 737738000000,
+    "depreciation": 77564000000,
+    "capex_ppe": -28917000000,
+    "capex_intangible": -18817000000,
+    "ppe": 384598000000,
+    "goodwill": 141327000000,
+    "equity_method_investments": 18992000000,
+    "noncontrolling_interests": 119539000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03827-000_2026-03-31_01_2026-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

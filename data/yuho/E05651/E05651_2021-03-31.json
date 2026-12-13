@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05651",
+    "sec_code": "3237",
+    "company_name": "株式会社イントランス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TOOV"
+  },
+  "financials": {
+    "net_sales": 1175952000,
+    "ordinary_income": -965625000,
+    "net_income": -993160000,
+    "comprehensive_income": -995558000,
+    "eps": -26.79,
+    "operating_cf": 485239000,
+    "investing_cf": 67633000,
+    "financing_cf": -301981000,
+    "net_assets": 1033875000,
+    "total_assets": 2911269000,
+    "bps": 27.13,
+    "cash_end": 871079000,
+    "equity_ratio": 0.346,
+    "roe": -0.665
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05651-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

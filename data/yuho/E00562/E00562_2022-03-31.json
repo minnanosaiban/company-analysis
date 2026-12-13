@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00562",
+    "sec_code": "3569",
+    "company_name": "セーレン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TOXY"
+  },
+  "financials": {
+    "net_sales": 109771000000,
+    "ordinary_income": 11927000000,
+    "net_income": 8553000000,
+    "comprehensive_income": 12757000000,
+    "eps": 159.43,
+    "eps_diluted": 136.36,
+    "dps": 38,
+    "operating_cf": 9712000000,
+    "investing_cf": -8652000000,
+    "financing_cf": -6623000000,
+    "net_assets": 91845000000,
+    "total_assets": 155493000000,
+    "bps": 1685.37,
+    "cash_end": 35451000000,
+    "equity_ratio": 0.582,
+    "roe": 0.101,
+    "per": 13.95
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00562-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

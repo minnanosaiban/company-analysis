@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E01027",
+    "sec_code": "4917",
+    "company_name": "株式会社マンダム",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R0SA"
+  },
+  "financials": {
+    "net_sales": 63310000000,
+    "ordinary_income": -273000000,
+    "net_income": 860000000,
+    "comprehensive_income": -1393000000,
+    "eps": 19.17,
+    "dps": 32,
+    "operating_cf": 6208000000,
+    "investing_cf": -5680000000,
+    "financing_cf": 1125000000,
+    "net_assets": 69713000000,
+    "total_assets": 87911000000,
+    "bps": 1431.42,
+    "cash_end": 13040000000,
+    "equity_ratio": 0.731,
+    "roe": 0.013,
+    "per": 108.9
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01027-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

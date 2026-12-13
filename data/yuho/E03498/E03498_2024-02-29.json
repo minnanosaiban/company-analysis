@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03498",
+    "sec_code": "3083",
+    "company_name": "株式会社 シーズメン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THOW"
+  },
+  "financials": {
+    "net_sales": 5530096000,
+    "ordinary_income": -155726000,
+    "net_income": -332798000,
+    "comprehensive_income": -332798000,
+    "eps": -115.45,
+    "operating_cf": -149953000,
+    "investing_cf": 60158000,
+    "financing_cf": -38273000,
+    "net_assets": 483717000,
+    "total_assets": 1899539000,
+    "bps": 167.8,
+    "cash_end": 349785000,
+    "equity_ratio": 0.255,
+    "roe": -0.512,
+    "per": -4.2,
+    "gross_profit": 3179090000,
+    "operating_income": -103011000,
+    "income_tax_expense": 44463000,
+    "interest_bearing_debt_current": 243112000,
+    "interest_bearing_debt_noncurrent": 111259000,
+    "current_portion_lt_loans": 193756000,
+    "depreciation": 1588000,
+    "capex_ppe": -1027000,
+    "current_assets": 1409022000,
+    "current_liabilities": 856196000,
+    "noncurrent_assets": 490516000,
+    "noncurrent_liabilities": 559626000,
+    "ppe": 2068000,
+    "intangible_assets": 691000,
+    "treasury_stock": -72000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03498-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

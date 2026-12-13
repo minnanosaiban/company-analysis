@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38688",
+    "sec_code": "4894",
+    "company_name": "クオリプス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVVW"
+  },
+  "financials": {
+    "net_sales": 23102000,
+    "ordinary_income": -627930000,
+    "net_income": -632183000,
+    "comprehensive_income": -632183000,
+    "eps": -85.86,
+    "operating_cf": -451060000,
+    "investing_cf": -34998000,
+    "financing_cf": 3125418000,
+    "net_assets": 5983777000,
+    "total_assets": 6184738000,
+    "bps": 751.28,
+    "cash_end": 5582270000,
+    "equity_ratio": 0.966,
+    "gross_profit": 9631000,
+    "operating_income": -588487000,
+    "income_tax_expense": 3726000,
+    "depreciation": 70102000,
+    "capex_ppe": -23770000,
+    "capex_intangible": -12178000,
+    "current_assets": 5612137000,
+    "current_liabilities": 166015000,
+    "noncurrent_assets": 572600000,
+    "noncurrent_liabilities": 34945000,
+    "inventories": 1043000,
+    "ppe": 514104000,
+    "intangible_assets": 17079000,
+    "treasury_stock": -12016000,
+    "noncontrolling_interests": 1500000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38688-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04631",
+    "sec_code": "－",
+    "company_name": "株式会社水戸カンツリー倶楽部",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-26",
+    "doc_id": "S100YLFL"
+  },
+  "financials": {
+    "net_sales": 1020514000,
+    "ordinary_income": -64640000,
+    "eps": -50138,
+    "operating_cf": -20356000,
+    "investing_cf": -41049000,
+    "financing_cf": -13661000,
+    "net_assets": 203582000,
+    "total_assets": 1227914000,
+    "bps": 110343,
+    "cash_end": 440102000,
+    "equity_ratio": 0.166,
+    "roe": -0.454,
+    "operating_income": -91153000,
+    "income_tax_expense": 623000,
+    "interest_bearing_debt_noncurrent": 41360000,
+    "current_portion_lt_loans": 3456000,
+    "lease_liabilities_current": 9745000,
+    "lease_liabilities_noncurrent": 30151000,
+    "depreciation": 63558000,
+    "capex_ppe": -41049000,
+    "current_assets": 498506000,
+    "current_liabilities": 460209000,
+    "noncurrent_assets": 729408000,
+    "noncurrent_liabilities": 564123000,
+    "ppe": 726189000,
+    "intangible_assets": 556000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04631-000_2026-03-31_01_2026-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02467",
+    "sec_code": "7844",
+    "company_name": "株式会社マーベラス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YGG0"
+  },
+  "financials": {
+    "net_sales": 37982000000,
+    "ordinary_income": 2856000000,
+    "net_income": 1994000000,
+    "comprehensive_income": 2196000000,
+    "eps": 32.93,
+    "dps": 12,
+    "operating_cf": 11344000000,
+    "investing_cf": -1617000000,
+    "financing_cf": -608000000,
+    "net_assets": 27775000000,
+    "total_assets": 35510000000,
+    "bps": 458.02,
+    "cash_end": 17488000000,
+    "equity_ratio": 0.781,
+    "roe": 0.074,
+    "per": 13.7,
+    "gross_profit": 13500000000,
+    "operating_income": 2248000000,
+    "income_tax_expense": 811000000,
+    "depreciation": 2349000000,
+    "capex_ppe": -573000000,
+    "capex_intangible": -963000000,
+    "current_assets": 26075000000,
+    "current_liabilities": 7572000000,
+    "noncurrent_assets": 9434000000,
+    "noncurrent_liabilities": 163000000,
+    "ppe": 2355000000,
+    "intangible_assets": 1277000000,
+    "investment_securities": 2900000000,
+    "treasury_stock": -1740000000,
+    "noncontrolling_interests": 31000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02467-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

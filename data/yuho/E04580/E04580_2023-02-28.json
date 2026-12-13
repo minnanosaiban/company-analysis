@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E04580",
+    "sec_code": "－",
+    "company_name": "株式会社コープビル",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIA6"
+  },
+  "financials": {
+    "net_sales": 1317612000,
+    "ordinary_income": -45382000,
+    "eps": -113.39,
+    "operating_cf": -26031000,
+    "investing_cf": -47495000,
+    "financing_cf": -17280000,
+    "net_assets": 54954000,
+    "total_assets": 1032244000,
+    "bps": 130.71,
+    "cash_end": 158143000,
+    "equity_ratio": 0.053,
+    "roe": -0.605,
+    "operating_income": -141894000,
+    "income_tax_expense": 2290000,
+    "interest_bearing_debt_noncurrent": 673280000,
+    "current_portion_lt_loans": 39440000,
+    "depreciation": 30993000,
+    "capex_ppe": -47295000,
+    "current_assets": 261908000,
+    "current_liabilities": 184254000,
+    "noncurrent_assets": 770335000,
+    "noncurrent_liabilities": 793035000,
+    "ppe": 766415000,
+    "intangible_assets": 175000,
+    "investment_securities": 100000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04580-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

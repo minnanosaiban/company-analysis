@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E41257",
+    "sec_code": "500A",
+    "company_name": "株式会社ＴＯブックス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-07-27",
+    "doc_id": "S100YSBO"
+  },
+  "financials": {
+    "dps": 76,
+    "net_sales": 11795979000,
+    "ordinary_income": 1954068000,
+    "eps": 422.09,
+    "eps_diluted": 377.61,
+    "operating_cf": 1766767000,
+    "investing_cf": -277287000,
+    "financing_cf": 1610211000,
+    "net_assets": 7273591000,
+    "total_assets": 10441993000,
+    "bps": 2067.77,
+    "cash_end": 4363794000,
+    "equity_ratio": 0.696,
+    "roe": 0.227,
+    "per": 8.1,
+    "gross_profit": 8521871000,
+    "operating_income": 1984672000,
+    "income_tax_expense": 684943000,
+    "interest_bearing_debt_current": 100000000,
+    "current_portion_of_bonds": 60000000,
+    "depreciation": 94861000,
+    "capex_ppe": -183651000,
+    "capex_intangible": -8316000,
+    "current_assets": 9434836000,
+    "current_liabilities": 3168401000,
+    "noncurrent_assets": 1007156000,
+    "ppe": 378286000,
+    "intangible_assets": 34805000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41257-000_2026-04-30_01_2026-07-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

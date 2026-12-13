@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03596",
+    "sec_code": "8392",
+    "company_name": "株式会社大分銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-18",
+    "doc_id": "S100VYMF"
+  },
+  "financials": {
+    "ordinary_income": 11088000000,
+    "net_income": 7555000000,
+    "comprehensive_income": -5921000000,
+    "eps": 485.58,
+    "eps_diluted": 482.12,
+    "dps": 110,
+    "operating_cf": -118204000000,
+    "investing_cf": 29691000000,
+    "financing_cf": -3435000000,
+    "net_assets": 208559000000,
+    "total_assets": 4506698000000,
+    "bps": 13651.03,
+    "cash_end": 778428000000,
+    "equity_ratio": 0.0462,
+    "roe": 0.0354,
+    "per": 7.14,
+    "income_tax_expense": 3360000000,
+    "depreciation": 1660000000,
+    "capex_ppe": -1527000000,
+    "capex_intangible": -421000000,
+    "ppe": 29368000000,
+    "intangible_assets": 842000000,
+    "treasury_stock": -1624000000,
+    "noncontrolling_interests": 68000000,
+    "ordinary_revenue": 77922000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03596-000_2025-03-31_01_2025-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

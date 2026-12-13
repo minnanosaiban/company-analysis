@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02882",
+    "sec_code": "7865",
+    "company_name": "ピープル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-01-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-15",
+    "doc_id": "S100T9S0"
+  },
+  "financials": {
+    "dps": 48,
+    "net_sales": 5352847000,
+    "ordinary_income": 449134000,
+    "eps": 71.53,
+    "operating_cf": 773830000,
+    "investing_cf": -8234000,
+    "financing_cf": -254718000,
+    "net_assets": 2394933000,
+    "total_assets": 2767580000,
+    "bps": 547.52,
+    "cash_end": 1823193000,
+    "equity_ratio": 0.865,
+    "roe": 0.132,
+    "per": 13.9,
+    "gross_profit": 1637458000,
+    "operating_income": 430518000,
+    "income_tax_expense": 131157000,
+    "depreciation": 65046000,
+    "capex_ppe": -17333000,
+    "capex_intangible": -1010000,
+    "current_assets": 2487866000,
+    "current_liabilities": 372647000,
+    "noncurrent_assets": 279714000,
+    "ppe": 23380000,
+    "intangible_assets": 17587000,
+    "investment_securities": 28000,
+    "treasury_stock": -34362000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02882-000_2024-01-20_01_2024-04-15.csv",
+    "parser_version": "0.1.3"
+  }
+}

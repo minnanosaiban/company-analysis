@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05252",
+    "sec_code": "4333",
+    "company_name": "株式会社東邦システムサイエンス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R3CS"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 14211055000,
+    "ordinary_income": 1337297000,
+    "eps": 77.95,
+    "operating_cf": 942616000,
+    "investing_cf": -39966000,
+    "financing_cf": -482010000,
+    "net_assets": 8122803000,
+    "total_assets": 12131513000,
+    "bps": 670.96,
+    "cash_end": 8421299000,
+    "equity_ratio": 0.67,
+    "roe": 0.12,
+    "per": 11.8,
+    "gross_profit": 2531261000,
+    "operating_income": 1327819000,
+    "income_tax_expense": 460837000,
+    "depreciation": 47619000,
+    "capex_ppe": -4993000,
+    "capex_intangible": -34963000,
+    "current_assets": 10648866000,
+    "current_liabilities": 1886625000,
+    "noncurrent_assets": 1482647000,
+    "noncurrent_liabilities": 2122084000,
+    "ppe": 71290000,
+    "intangible_assets": 54558000,
+    "investment_securities": 483235000,
+    "treasury_stock": -610372000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05252-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

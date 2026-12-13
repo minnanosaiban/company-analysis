@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E25115",
+    "sec_code": "－",
+    "company_name": "株式会社　新南愛知",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YLXG"
+  },
+  "financials": {
+    "net_sales": 841933000,
+    "ordinary_income": -23139000,
+    "eps": -16872.23,
+    "operating_cf": 17723000,
+    "investing_cf": -15234000,
+    "financing_cf": -19771000,
+    "net_assets": 1132867000,
+    "total_assets": 1674901000,
+    "bps": -6644438.05,
+    "cash_end": 115416000,
+    "equity_ratio": 0.676,
+    "roe": -0.023,
+    "gross_profit": 182201000,
+    "operating_income": -18613000,
+    "income_tax_expense": 2317000,
+    "interest_bearing_debt_current": 20000000,
+    "interest_bearing_debt_noncurrent": 250550000,
+    "current_portion_lt_loans": 23400000,
+    "lease_liabilities_current": 17214000,
+    "lease_liabilities_noncurrent": 69366000,
+    "depreciation": 40128000,
+    "capex_ppe": -15234000,
+    "current_assets": 176894000,
+    "current_liabilities": 181603000,
+    "noncurrent_assets": 1498007000,
+    "noncurrent_liabilities": 360430000,
+    "ppe": 1489001000,
+    "intangible_assets": 2269000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25115-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

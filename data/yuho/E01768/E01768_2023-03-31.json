@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E01768",
+    "sec_code": "6704",
+    "company_name": "岩崎通信機株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R6DK"
+  },
+  "financials": {
+    "ordinary_income": -905000000,
+    "net_income": -1181000000,
+    "comprehensive_income": -957000000,
+    "eps": -118.64,
+    "operating_cf": -439000000,
+    "investing_cf": -467000000,
+    "financing_cf": -211000000,
+    "net_assets": 24176000000,
+    "total_assets": 35316000000,
+    "bps": 2425.27,
+    "cash_end": 4668000000,
+    "equity_ratio": 0.685,
+    "roe": -0.048,
+    "gross_profit": 6805000000,
+    "operating_income": -983000000,
+    "income_tax_expense": 67000000,
+    "interest_bearing_debt_current": 80000000,
+    "depreciation": 1061000000,
+    "capex_ppe": -293000000,
+    "current_assets": 16878000000,
+    "current_liabilities": 4129000000,
+    "noncurrent_assets": 18438000000,
+    "noncurrent_liabilities": 7010000000,
+    "trade_payables": 1582000000,
+    "ppe": 16051000000,
+    "intangible_assets": 548000000,
+    "investment_securities": 1456000000,
+    "treasury_stock": -112000000,
+    "net_sales": 22903000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01768-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

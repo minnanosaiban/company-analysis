@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E27394",
+    "sec_code": "3674",
+    "company_name": "株式会社オークファン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-26",
+    "doc_id": "S100XDE3"
+  },
+  "financials": {
+    "net_sales": 4657045000,
+    "ordinary_income": -168562000,
+    "net_income": -329112000,
+    "comprehensive_income": -391562000,
+    "eps": -31.51,
+    "operating_cf": 203032000,
+    "investing_cf": -546283000,
+    "financing_cf": -391244000,
+    "net_assets": 4092621000,
+    "total_assets": 7084468000,
+    "bps": 388.97,
+    "cash_end": 3790567000,
+    "equity_ratio": 0.578,
+    "roe": -0.077,
+    "gross_profit": 2172151000,
+    "operating_income": -201012000,
+    "income_tax_expense": 31044000,
+    "interest_bearing_debt_current": 1300000000,
+    "depreciation": 267899000,
+    "capex_ppe": -13660000,
+    "capex_intangible": -197046000,
+    "current_assets": 5922231000,
+    "current_liabilities": 2945689000,
+    "noncurrent_assets": 1162236000,
+    "noncurrent_liabilities": 46157000,
+    "ppe": 104857000,
+    "goodwill": 994000,
+    "intangible_assets": 384782000,
+    "investment_securities": 297511000,
+    "treasury_stock": -184880000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27394-000_2025-09-30_01_2025-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

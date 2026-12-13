@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03679",
+    "sec_code": "7150",
+    "company_name": "株式会社島根銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YHPP"
+  },
+  "financials": {
+    "ordinary_income": 417000000,
+    "net_income": 370000000,
+    "comprehensive_income": -2371000000,
+    "eps": 30.98,
+    "eps_diluted": 17.06,
+    "dps": 10,
+    "operating_cf": -4202000000,
+    "investing_cf": -16537000000,
+    "financing_cf": -199000000,
+    "net_assets": 12374000000,
+    "total_assets": 563161000000,
+    "bps": 651.41,
+    "cash_end": 25189000000,
+    "equity_ratio": 0.0219,
+    "roe": 0.0272,
+    "per": 16.42,
+    "income_tax_expense": 21000000,
+    "depreciation": 664000000,
+    "capex_ppe": -146000000,
+    "capex_intangible": -138000000,
+    "ppe": 6453000000,
+    "intangible_assets": 495000000,
+    "treasury_stock": -127000000,
+    "noncontrolling_interests": 19000000,
+    "ordinary_revenue": 12245000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03679-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

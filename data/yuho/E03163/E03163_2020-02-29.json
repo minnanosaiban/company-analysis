@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E03163",
+    "sec_code": "9876",
+    "company_name": "株式会社コックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-27",
+    "doc_id": "S100THVW"
+  },
+  "financials": {
+    "net_sales": 17130242000,
+    "ordinary_income": -444768000,
+    "net_income": -897071000,
+    "comprehensive_income": -2024325000,
+    "eps": -32.52,
+    "operating_cf": -1454800000,
+    "investing_cf": 144563000,
+    "financing_cf": 7000,
+    "net_assets": 7658131000,
+    "total_assets": 12402151000,
+    "bps": 277.24,
+    "cash_end": 1990478000,
+    "equity_ratio": 0.617
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03163-000_2024-02-29_01_2024-05-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

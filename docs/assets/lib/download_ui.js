@@ -1,6 +1,6 @@
 // 保存ボタン（Excel・CSV・図の画像）。画面の部品。
-import { toCsv, buildXlsx, safeFileName } from './export.js?v=f8d7b5ad02';
-import { themeColors } from './charts.js?v=f8d7b5ad02';
+import { toCsv, buildXlsx, safeFileName } from './export.js?v=e38669b0c4';
+import { themeColors } from './charts.js?v=e38669b0c4';
 
 export function saveBlob(blob, filename) {
   const a = document.createElement('a');

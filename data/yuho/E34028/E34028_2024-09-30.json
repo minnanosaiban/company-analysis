@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E34028",
+    "sec_code": "7800",
+    "company_name": "株式会社アミファ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-26",
+    "doc_id": "S100V0GI"
+  },
+  "financials": {
+    "dps": 24,
+    "net_sales": 8602129000,
+    "ordinary_income": -286447000,
+    "eps": -94.2,
+    "operating_cf": 441886000,
+    "investing_cf": -44200000,
+    "financing_cf": -555953000,
+    "net_assets": 1883476000,
+    "total_assets": 3809110000,
+    "bps": 623.96,
+    "cash_end": 719071000,
+    "equity_ratio": 0.4945,
+    "roe": -0.1328,
+    "gross_profit": 2445738000,
+    "operating_income": -298058000,
+    "income_tax_expense": 535000,
+    "interest_bearing_debt_current": 300000000,
+    "interest_bearing_debt_noncurrent": 300666000,
+    "current_portion_lt_loans": 199599000,
+    "depreciation": 37146000,
+    "capex_ppe": -7067000,
+    "capex_intangible": -37133000,
+    "current_assets": 3553187000,
+    "current_liabilities": 1335328000,
+    "noncurrent_assets": 255922000,
+    "noncurrent_liabilities": 590305000,
+    "inventories": 2056949000,
+    "ppe": 35311000,
+    "intangible_assets": 73212000,
+    "treasury_stock": -141766000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34028-000_2024-09-30_01_2024-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

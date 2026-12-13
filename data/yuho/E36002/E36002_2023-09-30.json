@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36002",
+    "sec_code": "4172",
+    "company_name": "東和ハイシステム株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJGH"
+  },
+  "financials": {
+    "dps": 50,
+    "net_sales": 2041688000,
+    "ordinary_income": 385888000,
+    "eps": 116.03,
+    "operating_cf": 61074000,
+    "investing_cf": -360864000,
+    "financing_cf": -95879000,
+    "net_assets": 3733793000,
+    "total_assets": 4061635000,
+    "bps": 1675.89,
+    "cash_end": 1092910000,
+    "equity_ratio": 0.919,
+    "roe": 0.071,
+    "per": 15.1,
+    "gross_profit": 1460930000,
+    "operating_income": 230931000,
+    "income_tax_expense": 127022000,
+    "depreciation": 68410000,
+    "capex_ppe": -13692000,
+    "capex_intangible": -159893000,
+    "current_assets": 2305597000,
+    "current_liabilities": 278804000,
+    "noncurrent_assets": 1756037000,
+    "noncurrent_liabilities": 49036000,
+    "ppe": 714830000,
+    "intangible_assets": 254893000,
+    "investment_securities": 710600000,
+    "treasury_stock": -77000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36002-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

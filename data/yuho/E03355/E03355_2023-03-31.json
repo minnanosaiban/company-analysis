@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03355",
+    "sec_code": "2666",
+    "company_name": "株式会社オートウェーブ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TPJ2"
+  },
+  "financials": {
+    "dps": 2,
+    "net_sales": 7994236000,
+    "ordinary_income": 409666000,
+    "eps": 17.96,
+    "operating_cf": 367752000,
+    "investing_cf": -245651000,
+    "financing_cf": -279549000,
+    "net_assets": 3679770000,
+    "total_assets": 7459857000,
+    "bps": 254.64,
+    "cash_end": 606736000,
+    "equity_ratio": 0.493,
+    "roe": 0.073,
+    "per": 11.97,
+    "gross_profit": 2675196000,
+    "operating_income": 296115000,
+    "income_tax_expense": 152235000,
+    "interest_bearing_debt_current": 400000000,
+    "interest_bearing_debt_noncurrent": 1384000000,
+    "current_portion_lt_loans": 200000000,
+    "depreciation": 214447000,
+    "capex_ppe": -157773000,
+    "capex_intangible": -2011000,
+    "current_assets": 1769572000,
+    "current_liabilities": 1537176000,
+    "noncurrent_assets": 5690285000,
+    "noncurrent_liabilities": 2242910000,
+    "ppe": 4815675000,
+    "intangible_assets": 30111000,
+    "treasury_stock": -155000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03355-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

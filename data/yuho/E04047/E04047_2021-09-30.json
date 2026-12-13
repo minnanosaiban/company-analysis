@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04047",
+    "sec_code": "3254",
+    "company_name": "株式会社プレサンスコーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-18",
+    "doc_id": "S100SH7A"
+  },
+  "financials": {
+    "net_sales": 99752000000,
+    "ordinary_income": 13888000000,
+    "net_income": 9121000000,
+    "comprehensive_income": 9159000000,
+    "eps": 134.17,
+    "eps_diluted": 134.05,
+    "dps": 16,
+    "operating_cf": 25900000000,
+    "investing_cf": -1069000000,
+    "financing_cf": -12616000000,
+    "net_assets": 148256000000,
+    "total_assets": 256024000000,
+    "bps": 2167.93,
+    "cash_end": 99922000000,
+    "equity_ratio": 0.576,
+    "roe": 0.064,
+    "per": 13.7
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04047-000_2023-09-30_01_2023-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

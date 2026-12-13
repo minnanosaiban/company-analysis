@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38969",
+    "sec_code": "9237",
+    "company_name": "株式会社笑美面",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-30",
+    "doc_id": "S100SP21"
+  },
+  "financials": {
+    "ordinary_income": 97890000,
+    "eps": 63.66,
+    "eps_diluted": 62.37,
+    "operating_cf": 104832000,
+    "investing_cf": -9364000,
+    "financing_cf": 303108000,
+    "net_assets": 464389000,
+    "total_assets": 788684000,
+    "bps": 239.41,
+    "cash_end": 590560000,
+    "equity_ratio": 0.589,
+    "roe": 0.421,
+    "per": 21.5,
+    "operating_income": 114662000,
+    "income_tax_expense": 18331000,
+    "interest_bearing_debt_noncurrent": 113212000,
+    "current_portion_lt_loans": 22368000,
+    "depreciation": 3420000,
+    "capex_ppe": -625000,
+    "capex_intangible": -10064000,
+    "current_assets": 716428000,
+    "current_liabilities": 202632000,
+    "noncurrent_assets": 69180000,
+    "noncurrent_liabilities": 121662000,
+    "ppe": 5894000,
+    "intangible_assets": 10226000,
+    "net_sales": 814287000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38969-000_2023-10-31_01_2024-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E22016",
+    "sec_code": "3444",
+    "company_name": "株式会社菊池製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-07-25",
+    "doc_id": "S100U3OP"
+  },
+  "financials": {
+    "net_sales": 5365546000,
+    "ordinary_income": -450591000,
+    "net_income": -541217000,
+    "comprehensive_income": -1260483000,
+    "eps": -44.94,
+    "dps": 10,
+    "operating_cf": -254776000,
+    "investing_cf": -726465000,
+    "financing_cf": -183033000,
+    "net_assets": 7492430000,
+    "total_assets": 10557043000,
+    "bps": 619.89,
+    "cash_end": 2231837000,
+    "equity_ratio": 0.71,
+    "roe": -0.066
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E22016-000_2024-04-30_01_2024-07-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

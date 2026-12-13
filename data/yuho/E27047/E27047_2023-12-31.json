@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E27047",
+    "sec_code": "3667",
+    "company_name": "株式会社enish",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6IG"
+  },
+  "financials": {
+    "net_sales": 3508746000,
+    "ordinary_income": -1265054000,
+    "eps": -76.6,
+    "operating_cf": -1338962000,
+    "investing_cf": -81923000,
+    "financing_cf": 798415000,
+    "net_assets": 508544000,
+    "total_assets": 1893395000,
+    "bps": 23.43,
+    "cash_end": 707713000,
+    "equity_ratio": 0.267,
+    "gross_profit": -377366000,
+    "operating_income": -1206024000,
+    "income_tax_expense": 3801000,
+    "interest_bearing_debt_current": 750000000,
+    "lease_liabilities_current": 654000,
+    "lease_liabilities_noncurrent": 2346000,
+    "depreciation": 4923000,
+    "capex_ppe": -7444000,
+    "current_assets": 1605761000,
+    "current_liabilities": 1380564000,
+    "noncurrent_assets": 287634000,
+    "noncurrent_liabilities": 4286000,
+    "ppe": 15399000,
+    "intangible_assets": 1252000,
+    "investment_securities": 40659000,
+    "treasury_stock": -40000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27047-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

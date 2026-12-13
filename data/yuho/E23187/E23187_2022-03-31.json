@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E23187",
+    "sec_code": "8713",
+    "company_name": "フィデアホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-19",
+    "doc_id": "S100TNLE"
+  },
+  "financials": {
+    "ordinary_income": 6572000000,
+    "net_income": 3506000000,
+    "comprehensive_income": -3959000000,
+    "eps": 190.15,
+    "eps_diluted": 148.59,
+    "dps": 41.25,
+    "operating_cf": 85902000000,
+    "investing_cf": 34700000000,
+    "financing_cf": -7021000000,
+    "net_assets": 109233000000,
+    "total_assets": 3265199000000,
+    "bps": 5732.01,
+    "cash_end": 722891000000,
+    "equity_ratio": 0.033,
+    "roe": 0.0306,
+    "per": 6.69,
+    "ordinary_revenue": 51094000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E23187-000_2024-03-31_01_2024-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

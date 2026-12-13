@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E38685",
+    "sec_code": "5579",
+    "company_name": "株式会社GSI",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVVN"
+  },
+  "financials": {
+    "net_sales": 4022020000,
+    "ordinary_income": 440218000,
+    "net_income": 308138000,
+    "comprehensive_income": 313397000,
+    "eps": 159.7,
+    "dps": 53,
+    "operating_cf": 272272000,
+    "investing_cf": -71573000,
+    "financing_cf": 374165000,
+    "net_assets": 2096046000,
+    "total_assets": 3206346000,
+    "bps": 1048.02,
+    "cash_end": 2091985000,
+    "equity_ratio": 0.654,
+    "roe": 0.171,
+    "per": 8.77,
+    "gross_profit": 951209000,
+    "operating_income": 426105000,
+    "income_tax_expense": 135763000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 220836000,
+    "current_portion_lt_loans": 119332000,
+    "depreciation": 13928000,
+    "capex_ppe": -33215000,
+    "current_assets": 2788400000,
+    "current_liabilities": 889463000,
+    "noncurrent_assets": 417945000,
+    "noncurrent_liabilities": 220836000,
+    "ppe": 257751000,
+    "intangible_assets": 1438000,
+    "investment_securities": 37004000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38685-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

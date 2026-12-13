@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E31336",
+    "sec_code": "3908",
+    "company_name": "株式会社コラボス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-18",
+    "doc_id": "S100YEB9"
+  },
+  "financials": {
+    "dps": 6,
+    "net_sales": 1699015000,
+    "ordinary_income": 52641000,
+    "eps": 21.72,
+    "operating_cf": 151544000,
+    "investing_cf": -30545000,
+    "financing_cf": -141982000,
+    "net_assets": 1367303000,
+    "total_assets": 1670096000,
+    "bps": 292.83,
+    "cash_end": 1286032000,
+    "equity_ratio": 0.816,
+    "roe": 0.077,
+    "per": 15.61,
+    "gross_profit": 680827000,
+    "operating_income": 74317000,
+    "income_tax_expense": 950000,
+    "interest_bearing_debt_current": 10000000,
+    "current_portion_lt_loans": 50000000,
+    "lease_liabilities_current": 42230000,
+    "lease_liabilities_noncurrent": 63367000,
+    "depreciation": 77383000,
+    "capex_ppe": -9246000,
+    "capex_intangible": -21298000,
+    "current_assets": 1452641000,
+    "current_liabilities": 239425000,
+    "noncurrent_assets": 217454000,
+    "noncurrent_liabilities": 63367000,
+    "ppe": 129376000,
+    "intangible_assets": 31470000,
+    "treasury_stock": -171464000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31336-000_2026-03-31_01_2026-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

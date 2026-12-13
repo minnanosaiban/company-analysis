@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03296",
+    "sec_code": "7564",
+    "company_name": "株式会社ワークマン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YGNI"
+  },
+  "financials": {
+    "dps": 89,
+    "ordinary_income": 30567000000,
+    "eps": 252.64,
+    "operating_cf": 18838000000,
+    "investing_cf": -13404000000,
+    "financing_cf": -6071000000,
+    "net_assets": 153456000000,
+    "total_assets": 185257000000,
+    "bps": 1880.29,
+    "cash_end": 36743000000,
+    "equity_ratio": 0.828,
+    "roe": 0.143,
+    "per": 24.7,
+    "operating_income": 29676000000,
+    "income_tax_expense": 10380000000,
+    "interest_bearing_debt_current": 1350000000,
+    "lease_liabilities_current": 98000000,
+    "lease_liabilities_noncurrent": 245000000,
+    "depreciation": 3225000000,
+    "capex_ppe": -7867000000,
+    "capex_intangible": -744000000,
+    "current_assets": 138440000000,
+    "current_liabilities": 26454000000,
+    "noncurrent_assets": 46816000000,
+    "noncurrent_liabilities": 5345000000,
+    "ppe": 38531000000,
+    "intangible_assets": 1437000000,
+    "investment_securities": 1000000,
+    "treasury_stock": -68000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03296-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

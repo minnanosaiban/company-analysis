@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E37936",
+    "sec_code": "9560",
+    "company_name": "株式会社プログリット",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-28",
+    "doc_id": "S100UUUO"
+  },
+  "financials": {
+    "dps": 13,
+    "net_sales": 4453271000,
+    "ordinary_income": 817105000,
+    "eps": 49.89,
+    "eps_diluted": 47.83,
+    "operating_cf": 1077384000,
+    "investing_cf": -82873000,
+    "financing_cf": 71768000,
+    "net_assets": 1796483000,
+    "total_assets": 3886418000,
+    "bps": 143.25,
+    "cash_end": 3041922000,
+    "equity_ratio": 0.46,
+    "roe": 0.424,
+    "per": 25.65,
+    "gross_profit": 3199847000,
+    "operating_income": 824257000,
+    "income_tax_expense": 260258000,
+    "interest_bearing_debt_noncurrent": 93380000,
+    "current_portion_lt_loans": 58665000,
+    "capex_ppe": -55240000,
+    "current_assets": 3293377000,
+    "current_liabilities": 1990151000,
+    "noncurrent_assets": 593040000,
+    "noncurrent_liabilities": 99784000,
+    "ppe": 158553000,
+    "investment_securities": 11267000,
+    "treasury_stock": -401000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37936-000_2024-08-31_01_2024-11-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

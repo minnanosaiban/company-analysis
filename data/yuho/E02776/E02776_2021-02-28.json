@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02776",
+    "sec_code": "9982",
+    "company_name": "タキヒヨー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-31",
+    "doc_id": "S100TJ4O"
+  },
+  "financials": {
+    "net_sales": 50042000000,
+    "ordinary_income": -770000000,
+    "net_income": -1121000000,
+    "comprehensive_income": -826000000,
+    "eps": -120.36,
+    "dps": 20,
+    "operating_cf": -630000000,
+    "investing_cf": -111000000,
+    "financing_cf": 1215000000,
+    "net_assets": 31404000000,
+    "total_assets": 44673000000,
+    "bps": 3357.62,
+    "cash_end": 3877000000,
+    "equity_ratio": 0.698
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02776-000_2024-02-29_01_2024-05-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

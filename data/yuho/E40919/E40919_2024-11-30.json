@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E40919",
+    "sec_code": "418A",
+    "company_name": "ウリドキ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-02-26",
+    "doc_id": "S100XN60"
+  },
+  "financials": {
+    "ordinary_income": 50062000,
+    "eps": 15.85,
+    "operating_cf": 43741000,
+    "investing_cf": -165000,
+    "financing_cf": -6230000,
+    "net_assets": 103674000,
+    "total_assets": 289595000,
+    "bps": -26.71,
+    "cash_end": 152612000,
+    "equity_ratio": 0.358,
+    "roe": 1.074,
+    "operating_income": 48420000,
+    "income_tax_expense": 180000,
+    "interest_bearing_debt_noncurrent": 27461000,
+    "current_portion_lt_loans": 46684000,
+    "depreciation": 549000,
+    "current_assets": 265496000,
+    "current_liabilities": 158145000,
+    "noncurrent_assets": 24098000,
+    "noncurrent_liabilities": 27775000,
+    "ppe": 1781000,
+    "net_sales": 598639000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40919-000_2025-11-30_01_2026-02-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

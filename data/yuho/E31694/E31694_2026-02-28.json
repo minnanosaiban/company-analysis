@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E31694",
+    "sec_code": "6173",
+    "company_name": "株式会社アクアライン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-01",
+    "doc_id": "S100Y7NR"
+  },
+  "financials": {
+    "net_sales": 1834776000,
+    "ordinary_income": -465349000,
+    "net_income": -707065000,
+    "comprehensive_income": -707065000,
+    "eps": -96.85,
+    "operating_cf": -659119000,
+    "investing_cf": 50286000,
+    "financing_cf": 892021000,
+    "net_assets": 131798000,
+    "total_assets": 602461000,
+    "bps": 12.39,
+    "cash_end": 347615000,
+    "equity_ratio": 0.2175,
+    "per": -1.81,
+    "gross_profit": 589472000,
+    "operating_income": -419478000,
+    "income_tax_expense": 3856000,
+    "interest_bearing_debt_current": 10000,
+    "interest_bearing_debt_noncurrent": 29736000,
+    "current_portion_lt_loans": 28621000,
+    "lease_liabilities_current": 10316000,
+    "lease_liabilities_noncurrent": 33387000,
+    "depreciation": 322000,
+    "current_assets": 543105000,
+    "current_liabilities": 407538000,
+    "noncurrent_assets": 59356000,
+    "noncurrent_liabilities": 63123000,
+    "ppe": 9352000,
+    "intangible_assets": 0,
+    "treasury_stock": -23425000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31694-000_2026-02-28_01_2026-06-01.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01303",
+    "sec_code": "5852",
+    "company_name": "株式会社アーレスティ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TY4U"
+  },
+  "financials": {
+    "net_sales": 140938000000,
+    "ordinary_income": 94000000,
+    "net_income": -84000000,
+    "comprehensive_income": 3288000000,
+    "eps": -3.26,
+    "dps": 10,
+    "operating_cf": 10727000000,
+    "investing_cf": -6331000000,
+    "financing_cf": -1534000000,
+    "net_assets": 56649000000,
+    "total_assets": 137069000000,
+    "bps": 2180.28,
+    "cash_end": 12991000000,
+    "equity_ratio": 0.4124,
+    "gross_profit": 10480000000,
+    "operating_income": 23000000,
+    "income_tax_expense": 661000000,
+    "interest_bearing_debt_current": 18599000000,
+    "interest_bearing_debt_noncurrent": 14319000000,
+    "current_portion_lt_loans": 10600000000,
+    "depreciation": 12906000000,
+    "capex_ppe": -9888000000,
+    "current_assets": 61299000000,
+    "current_liabilities": 59277000000,
+    "noncurrent_assets": 75769000000,
+    "noncurrent_liabilities": 21142000000,
+    "trade_payables": 11670000000,
+    "ppe": 69903000000,
+    "intangible_assets": 1642000000,
+    "investment_securities": 1261000000,
+    "treasury_stock": -58000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01303-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

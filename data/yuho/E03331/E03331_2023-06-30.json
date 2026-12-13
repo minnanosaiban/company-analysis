@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03331",
+    "sec_code": "7636",
+    "company_name": "株式会社ハンズマン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFAY"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 30865000000,
+    "ordinary_income": 1765000000,
+    "eps": 84.85,
+    "operating_cf": 408000000,
+    "investing_cf": -4341000000,
+    "financing_cf": 2467000000,
+    "net_assets": 17480000000,
+    "total_assets": 26324000000,
+    "bps": 1230.5,
+    "cash_end": 1892000000,
+    "equity_ratio": 0.664,
+    "roe": 0.071,
+    "per": 12.2,
+    "gross_profit": 10007000000,
+    "operating_income": 1547000000,
+    "income_tax_expense": 622000000,
+    "interest_bearing_debt_noncurrent": 2335000000,
+    "current_portion_lt_loans": 679000000,
+    "lease_liabilities_current": 47000000,
+    "lease_liabilities_noncurrent": 113000000,
+    "depreciation": 528000000,
+    "capex_ppe": -4417000000,
+    "current_assets": 10324000000,
+    "current_liabilities": 5885000000,
+    "noncurrent_assets": 15999000000,
+    "noncurrent_liabilities": 2957000000,
+    "ppe": 13694000000,
+    "intangible_assets": 347000000,
+    "investment_securities": 46000000,
+    "treasury_stock": -425000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03331-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

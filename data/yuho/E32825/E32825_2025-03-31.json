@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E32825",
+    "sec_code": "3969",
+    "company_name": "株式会社エイトレッド",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W19A"
+  },
+  "financials": {
+    "dps": 32,
+    "net_sales": 2766310000,
+    "ordinary_income": 1060916000,
+    "eps": 97.28,
+    "operating_cf": 1148987000,
+    "investing_cf": -454458000,
+    "financing_cf": -217076000,
+    "net_assets": 5137068000,
+    "total_assets": 6267586000,
+    "bps": 676.4,
+    "cash_end": 4991470000,
+    "equity_ratio": 0.808,
+    "roe": 0.151,
+    "per": 14.72,
+    "gross_profit": 1840710000,
+    "operating_income": 1058199000,
+    "income_tax_expense": 319699000,
+    "depreciation": 376434000,
+    "capex_ppe": -3173000,
+    "capex_intangible": -451285000,
+    "current_assets": 5435933000,
+    "current_liabilities": 1044109000,
+    "noncurrent_assets": 831652000,
+    "noncurrent_liabilities": 86408000,
+    "ppe": 4886000,
+    "intangible_assets": 749559000,
+    "treasury_stock": -397000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32825-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

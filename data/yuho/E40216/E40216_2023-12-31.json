@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E40216",
+    "sec_code": "290A",
+    "company_name": "株式会社Synspective",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-26",
+    "doc_id": "S100VGCK"
+  },
+  "financials": {
+    "net_sales": 1386283000,
+    "ordinary_income": -1951232000,
+    "net_income": -1520458000,
+    "comprehensive_income": -1521703000,
+    "eps": -20.6,
+    "operating_cf": -2221564000,
+    "investing_cf": -3636955000,
+    "financing_cf": 3722615000,
+    "net_assets": 7870638000,
+    "total_assets": 11314943000,
+    "bps": -193.87,
+    "cash_end": 4468524000,
+    "equity_ratio": 0.695,
+    "gross_profit": 816338000,
+    "operating_income": -1795927000,
+    "income_tax_expense": 15449000,
+    "interest_bearing_debt_current": 1000000000,
+    "interest_bearing_debt_noncurrent": 1938500000,
+    "current_portion_lt_loans": 91500000,
+    "depreciation": 115259000,
+    "capex_ppe": -3619099000,
+    "capex_intangible": -7500000,
+    "current_assets": 5980162000,
+    "current_liabilities": 1505805000,
+    "noncurrent_assets": 5334781000,
+    "noncurrent_liabilities": 1938500000,
+    "ppe": 5253643000,
+    "intangible_assets": 12552000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40216-000_2024-12-31_01_2025-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

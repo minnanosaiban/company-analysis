@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03306",
+    "sec_code": "7585",
+    "company_name": "株式会社かんなん丸",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-25",
+    "doc_id": "S100Z46T"
+  },
+  "financials": {
+    "net_sales": 1882212000,
+    "ordinary_income": -107963000,
+    "eps": -49.64,
+    "operating_cf": -77894000,
+    "investing_cf": -52313000,
+    "financing_cf": 79456000,
+    "net_assets": 237387000,
+    "total_assets": 1369187000,
+    "bps": 62.28,
+    "cash_end": 315753000,
+    "equity_ratio": 0.173,
+    "roe": -0.57,
+    "gross_profit": 1300957000,
+    "operating_income": -108346000,
+    "income_tax_expense": 4905000,
+    "interest_bearing_debt_current": 150000000,
+    "interest_bearing_debt_noncurrent": 587754000,
+    "current_portion_lt_loans": 86592000,
+    "lease_liabilities_current": 766000,
+    "lease_liabilities_noncurrent": 2768000,
+    "depreciation": 61941000,
+    "capex_ppe": -44675000,
+    "current_assets": 550998000,
+    "current_liabilities": 416499000,
+    "noncurrent_assets": 818189000,
+    "noncurrent_liabilities": 715301000,
+    "ppe": 554338000,
+    "intangible_assets": 13942000,
+    "investment_securities": 18730000,
+    "treasury_stock": -622168000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03306-000_2026-06-30_01_2026-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

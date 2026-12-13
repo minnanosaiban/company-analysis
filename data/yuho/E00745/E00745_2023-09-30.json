@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E00745",
+    "sec_code": "2388",
+    "company_name": "株式会社ウェッジホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJJS"
+  },
+  "financials": {
+    "net_sales": 765896000,
+    "ordinary_income": -486982000,
+    "net_income": -513197000,
+    "comprehensive_income": -263027000,
+    "eps": -13.69,
+    "operating_cf": 85645000,
+    "investing_cf": -329700000,
+    "financing_cf": 688100000,
+    "net_assets": 3385910000,
+    "total_assets": 4038091000,
+    "bps": 79.62,
+    "cash_end": 677112000,
+    "equity_ratio": 0.837,
+    "roe": -0.163,
+    "gross_profit": 290951000,
+    "operating_income": 36579000,
+    "income_tax_expense": 22862000,
+    "interest_bearing_debt_current": 18833000,
+    "depreciation": 711000,
+    "capex_intangible": -848000,
+    "current_assets": 1426719000,
+    "current_liabilities": 273812000,
+    "noncurrent_assets": 2611372000,
+    "noncurrent_liabilities": 378369000,
+    "trade_receivables": 97764000,
+    "trade_payables": 28095000,
+    "ppe": 6064000,
+    "intangible_assets": 833000,
+    "treasury_stock": -40961000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00745-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03640",
+    "sec_code": "8558",
+    "company_name": "株式会社東和銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TX9F"
+  },
+  "financials": {
+    "ordinary_income": 4093000000,
+    "net_income": 2495000000,
+    "comprehensive_income": 6626000000,
+    "eps": 62.36,
+    "eps_diluted": 42.04,
+    "dps": 30,
+    "operating_cf": 178218000000,
+    "investing_cf": -33398000000,
+    "financing_cf": -1848000000,
+    "net_assets": 135103000000,
+    "total_assets": 2551480000000,
+    "bps": 3237.95,
+    "cash_end": 382887000000,
+    "equity_ratio": 0.0526,
+    "roe": 0.0189,
+    "per": 11.03,
+    "ordinary_revenue": 36437000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03640-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

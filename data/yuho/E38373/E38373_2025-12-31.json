@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38373",
+    "sec_code": "5241",
+    "company_name": "株式会社日本オーエー研究所",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XTGF"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 2990619000,
+    "ordinary_income": 158898000,
+    "eps": 67.23,
+    "operating_cf": 66377000,
+    "investing_cf": 17584000,
+    "financing_cf": -154472000,
+    "net_assets": 777100000,
+    "total_assets": 1257705000,
+    "bps": 483.27,
+    "cash_end": 587721000,
+    "equity_ratio": 0.618,
+    "roe": 0.148,
+    "per": 14.7,
+    "gross_profit": 559169000,
+    "operating_income": 154499000,
+    "income_tax_expense": 53605000,
+    "interest_bearing_debt_noncurrent": 104000000,
+    "current_portion_lt_loans": 90000000,
+    "depreciation": 4597000,
+    "capex_ppe": -1513000,
+    "current_assets": 1105849000,
+    "current_liabilities": 376605000,
+    "noncurrent_assets": 151855000,
+    "noncurrent_liabilities": 104000000,
+    "ppe": 18141000,
+    "intangible_assets": 1632000,
+    "investment_securities": 12399000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38373-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

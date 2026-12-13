@@ -208,6 +208,11 @@ input[type="text"], input[type="search"], input[type="number"], select { min-hei
 .panel > summary { display: flex; align-items: center; min-height: 44px; list-style: none; }
 table.data th[data-sort] { height: 44px; }
 
+/* 分類の選択 */
+.check[hidden] { display: none; }
+.cls-list { margin-top: .6rem; }
+.cls-list summary { cursor: pointer; min-height: 44px; padding-top: .5rem; }
+
 /* 保存ボタン */
 .dl-row { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0 .2rem; }
 .img-save { font-size: .8rem; }

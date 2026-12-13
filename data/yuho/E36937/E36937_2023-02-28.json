@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36937",
+    "sec_code": "4270",
+    "company_name": "株式会社ＢｅｅＸ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIPS"
+  },
+  "financials": {
+    "net_sales": 5759268000,
+    "ordinary_income": 409288000,
+    "eps": 135.03,
+    "eps_diluted": 120.18,
+    "operating_cf": 335766000,
+    "investing_cf": -56724000,
+    "financing_cf": -136605000,
+    "net_assets": 1649099000,
+    "total_assets": 3329424000,
+    "bps": 742.3,
+    "cash_end": 1163141000,
+    "equity_ratio": 0.495,
+    "roe": 0.205,
+    "per": 20.6,
+    "gross_profit": 1051864000,
+    "operating_income": 403090000,
+    "income_tax_expense": 123525000,
+    "interest_bearing_debt_current": 200000000,
+    "depreciation": 45851000,
+    "capex_ppe": -7872000,
+    "capex_intangible": -48851000,
+    "current_assets": 3039400000,
+    "current_liabilities": 1680324000,
+    "noncurrent_assets": 290024000,
+    "ppe": 53147000,
+    "intangible_assets": 122398000,
+    "investment_securities": 11625000,
+    "treasury_stock": -2638000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36937-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

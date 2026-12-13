@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E26032",
+    "sec_code": "6054",
+    "company_name": "株式会社リブセンス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T4C8"
+  },
+  "financials": {
+    "net_sales": 4757968000,
+    "ordinary_income": 438246000,
+    "net_income": 537538000,
+    "comprehensive_income": 254972000,
+    "eps": 19.6,
+    "operating_cf": 731034000,
+    "investing_cf": 128835000,
+    "financing_cf": -4900000,
+    "net_assets": 3356849000,
+    "total_assets": 4468172000,
+    "bps": 122.42,
+    "cash_end": 3560051000,
+    "equity_ratio": 0.751,
+    "roe": 0.167,
+    "per": 14.2,
+    "gross_profit": 4001403000,
+    "operating_income": 284005000,
+    "income_tax_expense": 46639000,
+    "interest_bearing_debt_noncurrent": 19600000,
+    "depreciation": 1808000,
+    "current_assets": 4116849000,
+    "current_liabilities": 1087625000,
+    "noncurrent_assets": 351322000,
+    "noncurrent_liabilities": 23697000,
+    "ppe": 2731000,
+    "investment_securities": 181152000,
+    "treasury_stock": -206887000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26032-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

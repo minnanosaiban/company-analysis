@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E31321",
+    "sec_code": "3224",
+    "company_name": "株式会社ゼネラル・オイスター",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXU4"
+  },
+  "financials": {
+    "net_sales": 3790016000,
+    "ordinary_income": 29235000,
+    "net_income": -95467000,
+    "comprehensive_income": -111278000,
+    "eps": -23.7,
+    "operating_cf": -99599000,
+    "investing_cf": -313835000,
+    "financing_cf": -65128000,
+    "net_assets": 909591000,
+    "total_assets": 2235681000,
+    "bps": 230.25,
+    "cash_end": 855734000,
+    "equity_ratio": 0.415,
+    "roe": -0.098,
+    "gross_profit": 2477467000,
+    "operating_income": 16412000,
+    "income_tax_expense": 11688000,
+    "interest_bearing_debt_noncurrent": 387495000,
+    "current_portion_lt_loans": 67428000,
+    "depreciation": 61319000,
+    "current_assets": 1245737000,
+    "current_liabilities": 473527000,
+    "noncurrent_assets": 989944000,
+    "noncurrent_liabilities": 852562000,
+    "ppe": 677476000,
+    "intangible_assets": 13610000,
+    "treasury_stock": -114000,
+    "noncontrolling_interests": -26323000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31321-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

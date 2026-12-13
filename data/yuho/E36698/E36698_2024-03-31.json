@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36698",
+    "sec_code": "5759",
+    "company_name": "日本電解株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TVRZ"
+  },
+  "financials": {
+    "net_sales": 16650302000,
+    "ordinary_income": -1288765000,
+    "net_income": -874484000,
+    "comprehensive_income": -722773000,
+    "eps": -96.63,
+    "operating_cf": 698194000,
+    "investing_cf": -2108644000,
+    "financing_cf": 1110173000,
+    "net_assets": 6724899000,
+    "total_assets": 23908111000,
+    "bps": 743.1,
+    "cash_end": 3376480000,
+    "equity_ratio": 0.281,
+    "gross_profit": 190183000,
+    "operating_income": -1034233000,
+    "income_tax_expense": 4814000,
+    "interest_bearing_debt_current": 6711650000,
+    "interest_bearing_debt_noncurrent": 5075910000,
+    "current_portion_lt_loans": 1856940000,
+    "lease_liabilities_current": 19808000,
+    "lease_liabilities_noncurrent": 215720000,
+    "depreciation": 1225964000,
+    "capex_ppe": -2101819000,
+    "capex_intangible": -16554000,
+    "current_assets": 8580502000,
+    "current_liabilities": 11885120000,
+    "noncurrent_assets": 15327609000,
+    "noncurrent_liabilities": 5298091000,
+    "ppe": 14824685000,
+    "intangible_assets": 27375000,
+    "treasury_stock": -318000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36698-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

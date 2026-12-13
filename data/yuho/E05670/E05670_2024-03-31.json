@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05670",
+    "sec_code": "2137",
+    "company_name": "株式会社　光ハイツ・ヴェラス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXUM"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 3025019000,
+    "ordinary_income": 57413000,
+    "eps": 20.23,
+    "operating_cf": 156324000,
+    "investing_cf": -297708000,
+    "financing_cf": -56132000,
+    "net_assets": 3667800000,
+    "total_assets": 7771996000,
+    "bps": 1755.6,
+    "cash_end": 3184230000,
+    "equity_ratio": 0.472,
+    "roe": 0.012,
+    "per": 36.5,
+    "gross_profit": 300066000,
+    "operating_income": -11214000,
+    "income_tax_expense": 10617000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 6750000,
+    "current_portion_lt_loans": 1500000,
+    "lease_liabilities_current": 41248000,
+    "lease_liabilities_noncurrent": 355766000,
+    "depreciation": 63057000,
+    "capex_ppe": -65845000,
+    "capex_intangible": -1402000,
+    "current_assets": 6475056000,
+    "current_liabilities": 980417000,
+    "noncurrent_assets": 1296940000,
+    "noncurrent_liabilities": 3123778000,
+    "ppe": 495440000,
+    "intangible_assets": 19055000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05670-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

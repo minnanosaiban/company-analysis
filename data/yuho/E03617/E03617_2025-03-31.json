@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E03617",
+    "sec_code": "－",
+    "company_name": "株式会社三井住友銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W0X8"
+  },
+  "financials": {
+    "ordinary_income": 1735832000000,
+    "net_income": 1236342000000,
+    "comprehensive_income": 693525000000,
+    "eps": 11636.2,
+    "eps_diluted": 11636.13,
+    "dps": 5641,
+    "operating_cf": 3610101000000,
+    "investing_cf": -4127304000000,
+    "financing_cf": -401937000000,
+    "net_assets": 11410174000000,
+    "total_assets": 281800788000000,
+    "bps": 105969.48,
+    "cash_end": 63186945000000,
+    "equity_ratio": 0.04,
+    "roe": 0.1096,
+    "income_tax_expense": 518257000000,
+    "bonds_payable": 1015949000000,
+    "commercial_papers": 2672952000000,
+    "depreciation": 149256000000,
+    "capex_ppe": -87168000000,
+    "capex_intangible": -158447000000,
+    "ppe": 842283000000,
+    "intangible_assets": 481329000000,
+    "treasury_stock": -210003000000,
+    "noncontrolling_interests": 150815000000,
+    "ordinary_revenue": 8448877000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03617-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

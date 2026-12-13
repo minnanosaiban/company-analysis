@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05606",
+    "sec_code": "3042",
+    "company_name": "株式会社セキュアヴェイル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXWG"
+  },
+  "financials": {
+    "net_sales": 1029209000,
+    "ordinary_income": -30769000,
+    "net_income": -44039000,
+    "comprehensive_income": -51085000,
+    "eps": -5.73,
+    "operating_cf": -41211000,
+    "investing_cf": 3720000,
+    "financing_cf": -4081000,
+    "net_assets": 1060053000,
+    "total_assets": 1320503000,
+    "bps": 137.74,
+    "cash_end": 769488000,
+    "equity_ratio": 0.802,
+    "gross_profit": 413742000,
+    "operating_income": -34782000,
+    "income_tax_expense": 4127000,
+    "lease_liabilities_current": 1931000,
+    "lease_liabilities_noncurrent": 4356000,
+    "depreciation": 15353000,
+    "capex_ppe": -4245000,
+    "capex_intangible": -2580000,
+    "current_assets": 991005000,
+    "current_liabilities": 199618000,
+    "noncurrent_assets": 329498000,
+    "noncurrent_liabilities": 60831000,
+    "ppe": 35117000,
+    "intangible_assets": 2279000,
+    "investment_securities": 239939000,
+    "treasury_stock": -123000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05606-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

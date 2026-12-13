@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "edinet_code": "E41488",
+    "sec_code": "520A",
+    "company_name": "ジェイファーマ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YJUW"
+  },
+  "financials": {
+    "ordinary_income": -1527089000,
+    "eps": -184.05,
+    "operating_cf": -1694864000,
+    "investing_cf": -191000,
+    "financing_cf": 2924000000,
+    "net_assets": 2377869000,
+    "total_assets": 2856719000,
+    "bps": -734.62,
+    "cash_end": 2301862000,
+    "equity_ratio": 0.457,
+    "operating_income": -1595660000,
+    "income_tax_expense": 987000,
+    "depreciation": 191000,
+    "capex_ppe": -191000,
+    "current_assets": 2839086000,
+    "current_liabilities": 451934000,
+    "noncurrent_assets": 17632000,
+    "noncurrent_liabilities": 26915000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41488-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

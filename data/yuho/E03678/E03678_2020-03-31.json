@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03678",
+    "sec_code": "8542",
+    "company_name": "株式会社トマト銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TW9C"
+  },
+  "financials": {
+    "ordinary_income": 1993000000,
+    "net_income": 1371000000,
+    "comprehensive_income": -748000000,
+    "eps": 104.09,
+    "eps_diluted": 77.7,
+    "dps": 50,
+    "operating_cf": -23805000000,
+    "investing_cf": 27929000000,
+    "financing_cf": -787000000,
+    "net_assets": 48914000000,
+    "total_assets": 1211128000000,
+    "bps": 3639.98,
+    "cash_end": 64733000000,
+    "equity_ratio": 0.0403,
+    "roe": 0.0276,
+    "per": 10.04,
+    "ordinary_revenue": 22447000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03678-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

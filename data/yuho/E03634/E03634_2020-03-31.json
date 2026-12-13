@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03634",
+    "sec_code": "8551",
+    "company_name": "株式会社北日本銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TMW9"
+  },
+  "financials": {
+    "ordinary_income": 2388000000,
+    "net_income": 1291000000,
+    "comprehensive_income": -1731000000,
+    "eps": 152.6,
+    "eps_diluted": 151.31,
+    "dps": 60,
+    "operating_cf": -23549000000,
+    "investing_cf": 4811000000,
+    "financing_cf": -810000000,
+    "net_assets": 69422000000,
+    "total_assets": 1405248000000,
+    "bps": 8217.38,
+    "cash_end": 102466000000,
+    "equity_ratio": 0.049,
+    "roe": 0.0183,
+    "per": 12.88,
+    "ordinary_revenue": 21694000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03634-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

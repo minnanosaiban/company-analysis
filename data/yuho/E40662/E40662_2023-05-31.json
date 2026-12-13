@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E40662",
+    "sec_code": "372A",
+    "company_name": "株式会社レント",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-09-01",
+    "doc_id": "S100WMBE"
+  },
+  "financials": {
+    "net_sales": 40650969000,
+    "ordinary_income": 2459593000,
+    "net_income": 1764234000,
+    "comprehensive_income": 1781439000,
+    "eps": 560.84,
+    "dps": 70,
+    "operating_cf": 3659896000,
+    "investing_cf": -1907596000,
+    "financing_cf": -1762544000,
+    "net_assets": 10313867000,
+    "total_assets": 44974027000,
+    "bps": 3345.07,
+    "cash_end": 2847116000,
+    "equity_ratio": 0.228,
+    "roe": 0.183
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40662-000_2025-05-31_01_2025-09-01.csv",
+    "parser_version": "0.1.3"
+  }
+}

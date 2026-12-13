@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E39023",
+    "sec_code": "5537",
+    "company_name": "株式会社AlbaLink",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-27",
+    "doc_id": "S100XV4H"
+  },
+  "financials": {
+    "net_sales": 5440231000,
+    "ordinary_income": 521776000,
+    "eps": 47.28,
+    "eps_diluted": 46.6,
+    "operating_cf": 859599000,
+    "investing_cf": -221707000,
+    "financing_cf": -43710000,
+    "net_assets": 910414000,
+    "total_assets": 2646634000,
+    "bps": 113.69,
+    "cash_end": 1405541000,
+    "equity_ratio": 0.344,
+    "roe": 0.525,
+    "per": 5.6,
+    "gross_profit": 2425705000,
+    "operating_income": 552984000,
+    "income_tax_expense": 167738000,
+    "interest_bearing_debt_current": 261316000,
+    "interest_bearing_debt_noncurrent": 481990000,
+    "bonds_payable": 203400000,
+    "current_portion_of_bonds": 46600000,
+    "current_portion_lt_loans": 178894000,
+    "depreciation": 38705000,
+    "capex_ppe": -160171000,
+    "current_assets": 2218132000,
+    "current_liabilities": 970071000,
+    "noncurrent_assets": 428502000,
+    "noncurrent_liabilities": 766148000,
+    "ppe": 248560000,
+    "intangible_assets": 260000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39023-000_2025-12-31_01_2026-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

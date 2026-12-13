@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E04326",
+    "sec_code": "9355",
+    "company_name": "株式会社リンコーコーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TS4N"
+  },
+  "financials": {
+    "net_sales": 14196000000,
+    "ordinary_income": -308000000,
+    "net_income": -1565000000,
+    "comprehensive_income": -887000000,
+    "eps": -580.46,
+    "operating_cf": 685000000,
+    "investing_cf": -233000000,
+    "financing_cf": -280000000,
+    "net_assets": 13755000000,
+    "total_assets": 36726000000,
+    "bps": 5099.2,
+    "cash_end": 610000000,
+    "equity_ratio": 0.375,
+    "roe": -0.11
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04326-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

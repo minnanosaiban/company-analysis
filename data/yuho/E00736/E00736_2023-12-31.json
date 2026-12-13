@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E00736",
+    "sec_code": "7849",
+    "company_name": "スターツ出版株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T54I"
+  },
+  "financials": {
+    "dps": 60,
+    "net_sales": 8341989000,
+    "ordinary_income": 2367502000,
+    "eps": 463.05,
+    "operating_cf": 1698915000,
+    "investing_cf": -92526000,
+    "financing_cf": -115718000,
+    "net_assets": 8170700000,
+    "total_assets": 10587565000,
+    "bps": 2127.97,
+    "cash_end": 4844573000,
+    "equity_ratio": 0.772,
+    "roe": 0.244,
+    "per": 8,
+    "gross_profit": 4547267000,
+    "operating_income": 2273265000,
+    "income_tax_expense": 631465000,
+    "depreciation": 70946000,
+    "capex_ppe": -8586000,
+    "capex_intangible": -60878000,
+    "current_assets": 9399452000,
+    "current_liabilities": 2278376000,
+    "noncurrent_assets": 1188113000,
+    "noncurrent_liabilities": 138488000,
+    "ppe": 51501000,
+    "intangible_assets": 154344000,
+    "investment_securities": 203474000,
+    "treasury_stock": -503000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00736-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

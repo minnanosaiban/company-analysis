@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E37222",
+    "sec_code": "4265",
+    "company_name": "Institution for a Global Society株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TRSU"
+  },
+  "financials": {
+    "net_sales": 916955000,
+    "ordinary_income": -21012000,
+    "net_income": -21171000,
+    "comprehensive_income": -21171000,
+    "eps": -4.71,
+    "operating_cf": -258562000,
+    "investing_cf": -26084000,
+    "financing_cf": 2662000,
+    "net_assets": 1014557000,
+    "total_assets": 1092256000,
+    "bps": 224.97,
+    "cash_end": 631643000,
+    "equity_ratio": 0.929,
+    "gross_profit": 571756000,
+    "operating_income": -21667000,
+    "income_tax_expense": 2290000,
+    "depreciation": 4820000,
+    "current_assets": 1049532000,
+    "current_liabilities": 77699000,
+    "noncurrent_assets": 42724000,
+    "trade_receivables": 407261000,
+    "ppe": 470000,
+    "intangible_assets": 33098000,
+    "investment_securities": 784000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37222-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

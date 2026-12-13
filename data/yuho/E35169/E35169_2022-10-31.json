@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E35169",
+    "sec_code": "4880",
+    "company_name": "セルソース株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-25",
+    "doc_id": "S100SOC8"
+  },
+  "financials": {
+    "net_sales": 4273829000,
+    "ordinary_income": 1583639000,
+    "eps": 54.54,
+    "eps_diluted": 52.98,
+    "operating_cf": 847603000,
+    "investing_cf": -169388000,
+    "financing_cf": 14421000,
+    "net_assets": 3785531000,
+    "total_assets": 4599680000,
+    "bps": 200.37,
+    "cash_end": 3123580000,
+    "equity_ratio": 0.814,
+    "roe": 0.316,
+    "per": 80.6,
+    "gross_profit": 3064300000,
+    "operating_income": 1571052000,
+    "income_tax_expense": 581460000,
+    "depreciation": 45422000,
+    "capex_ppe": -94717000,
+    "capex_intangible": -4450000,
+    "current_assets": 4077393000,
+    "current_liabilities": 814149000,
+    "noncurrent_assets": 522287000,
+    "inventories": 1021000,
+    "ppe": 166262000,
+    "intangible_assets": 10480000,
+    "investment_securities": 171429000,
+    "treasury_stock": -1696000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35169-000_2023-10-31_01_2024-01-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

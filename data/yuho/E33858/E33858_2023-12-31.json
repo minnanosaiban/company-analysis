@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E33858",
+    "sec_code": "9271",
+    "company_name": "株式会社和心",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6SG"
+  },
+  "financials": {
+    "net_sales": 1330928000,
+    "ordinary_income": 11187000,
+    "net_income": -13465000,
+    "comprehensive_income": -10340000,
+    "eps": -2.72,
+    "operating_cf": -345339000,
+    "investing_cf": -26270000,
+    "financing_cf": 533111000,
+    "net_assets": 142975000,
+    "total_assets": 1024704000,
+    "bps": 15.31,
+    "cash_end": 284139000,
+    "equity_ratio": 0.094,
+    "gross_profit": 909201000,
+    "operating_income": 48646000,
+    "income_tax_expense": 21102000,
+    "interest_bearing_debt_current": 79651000,
+    "interest_bearing_debt_noncurrent": 72351000,
+    "current_portion_lt_loans": 375875000,
+    "depreciation": 18768000,
+    "capex_ppe": -65280000,
+    "capex_intangible": -1552000,
+    "current_assets": 669648000,
+    "current_liabilities": 804398000,
+    "noncurrent_assets": 355056000,
+    "noncurrent_liabilities": 77330000,
+    "ppe": 167129000,
+    "intangible_assets": 1604000,
+    "noncontrolling_interests": 18931000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33858-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

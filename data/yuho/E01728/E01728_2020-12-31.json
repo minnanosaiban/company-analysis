@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E01728",
+    "sec_code": "6265",
+    "company_name": "コンバム株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-22",
+    "doc_id": "S100T3ND"
+  },
+  "financials": {
+    "net_sales": 2183479000,
+    "ordinary_income": 357728000,
+    "net_income": 244931000,
+    "comprehensive_income": 228230000,
+    "eps": 157.41,
+    "eps_diluted": 157.39,
+    "dps": 40,
+    "operating_cf": 508705000,
+    "investing_cf": -210374000,
+    "financing_cf": -35053000,
+    "net_assets": 4772841000,
+    "total_assets": 5241407000,
+    "bps": 3048.52,
+    "cash_end": 1889555000,
+    "equity_ratio": 0.905,
+    "roe": 0.053,
+    "per": 10.9
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01728-000_2023-12-31_01_2024-03-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

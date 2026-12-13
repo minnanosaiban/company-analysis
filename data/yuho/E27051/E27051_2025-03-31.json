@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E27051",
+    "sec_code": "3179",
+    "company_name": "シュッピン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W1QS"
+  },
+  "financials": {
+    "dps": 40,
+    "net_sales": 52658393000,
+    "ordinary_income": 3368170000,
+    "eps": 93.01,
+    "eps_diluted": 92.66,
+    "operating_cf": 1207937000,
+    "investing_cf": -847885000,
+    "financing_cf": 52534000,
+    "net_assets": 10168192000,
+    "total_assets": 18088978000,
+    "bps": 466.45,
+    "cash_end": 1733890000,
+    "equity_ratio": 0.562,
+    "roe": 0.219,
+    "per": 12.2,
+    "gross_profit": 9852483000,
+    "operating_income": 3396866000,
+    "income_tax_expense": 905549000,
+    "interest_bearing_debt_current": 1300000000,
+    "interest_bearing_debt_noncurrent": 1543662000,
+    "current_portion_lt_loans": 1650587000,
+    "depreciation": 202889000,
+    "capex_ppe": -311735000,
+    "capex_intangible": -484495000,
+    "current_assets": 15733356000,
+    "current_liabilities": 6270400000,
+    "noncurrent_assets": 2355621000,
+    "noncurrent_liabilities": 1650384000,
+    "ppe": 559766000,
+    "intangible_assets": 834412000,
+    "treasury_stock": -1466832000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27051-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

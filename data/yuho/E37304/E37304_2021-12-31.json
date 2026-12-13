@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E37304",
+    "sec_code": "9213",
+    "company_name": "株式会社セイファート",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6L2"
+  },
+  "financials": {
+    "net_sales": 2284070000,
+    "ordinary_income": 252515000,
+    "net_income": 145107000,
+    "comprehensive_income": 148234000,
+    "eps": 161.23,
+    "dps": 20,
+    "operating_cf": 234278000,
+    "investing_cf": -42592000,
+    "financing_cf": -639867000,
+    "net_assets": 500918000,
+    "total_assets": 1879147000,
+    "bps": 556.58,
+    "cash_end": 1123188000,
+    "equity_ratio": 0.267,
+    "roe": 0.333
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37304-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

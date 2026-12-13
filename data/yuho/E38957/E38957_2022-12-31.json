@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38957",
+    "sec_code": "5590",
+    "company_name": "株式会社ネットスターズ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T640"
+  },
+  "financials": {
+    "net_sales": 2987067000,
+    "ordinary_income": -566377000,
+    "net_income": -572531000,
+    "comprehensive_income": -545928000,
+    "eps": -35.84,
+    "operating_cf": 3216339000,
+    "investing_cf": -377977000,
+    "financing_cf": -600000,
+    "net_assets": 6462962000,
+    "total_assets": 21578918000,
+    "bps": 404.52,
+    "cash_end": 19746334000,
+    "equity_ratio": 0.3,
+    "gross_profit": 1864878000,
+    "operating_income": -554741000,
+    "income_tax_expense": 3800000,
+    "depreciation": 109773000,
+    "capex_ppe": -31725000,
+    "capex_intangible": -371207000,
+    "current_assets": 20406758000,
+    "current_liabilities": 15115955000,
+    "noncurrent_assets": 1172160000,
+    "ppe": 30033000,
+    "goodwill": 20095000,
+    "intangible_assets": 755667000,
+    "investment_securities": 251200000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38957-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

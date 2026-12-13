@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E40423",
+    "sec_code": "341A",
+    "company_name": "株式会社トヨコー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W14V"
+  },
+  "financials": {
+    "net_sales": 2025901000,
+    "ordinary_income": 262852000,
+    "eps": 27.09,
+    "eps_diluted": 26.83,
+    "operating_cf": 179355000,
+    "investing_cf": -521708000,
+    "financing_cf": 1534654000,
+    "net_assets": 2030625000,
+    "total_assets": 3889861000,
+    "bps": 155.88,
+    "cash_end": 1987152000,
+    "equity_ratio": 0.522,
+    "roe": 0.272,
+    "per": 29.53,
+    "gross_profit": 862782000,
+    "operating_income": 301273000,
+    "income_tax_expense": 31217000,
+    "interest_bearing_debt_noncurrent": 1330200000,
+    "current_portion_lt_loans": 129480000,
+    "lease_liabilities_current": 7249000,
+    "lease_liabilities_noncurrent": 5047000,
+    "depreciation": 34856000,
+    "capex_ppe": -402144000,
+    "current_assets": 2823144000,
+    "current_liabilities": 463328000,
+    "noncurrent_assets": 1066716000,
+    "noncurrent_liabilities": 1395908000,
+    "ppe": 533390000,
+    "investment_securities": 420582000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40423-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

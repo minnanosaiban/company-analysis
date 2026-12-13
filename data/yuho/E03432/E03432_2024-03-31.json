@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03432",
+    "sec_code": "3317",
+    "company_name": "株式会社フライングガーデン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TRDK"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 7785235000,
+    "ordinary_income": 576999000,
+    "eps": 274.33,
+    "operating_cf": 644848000,
+    "investing_cf": -355669000,
+    "financing_cf": -36302000,
+    "net_assets": 2950362000,
+    "total_assets": 4454564000,
+    "bps": 2041.52,
+    "cash_end": 1364811000,
+    "equity_ratio": 0.662,
+    "roe": 0.143,
+    "per": 10.64,
+    "gross_profit": 5391028000,
+    "operating_income": 550528000,
+    "income_tax_expense": 183342000,
+    "depreciation": 199621000,
+    "capex_ppe": -335298000,
+    "capex_intangible": -29201000,
+    "current_assets": 1942347000,
+    "current_liabilities": 957047000,
+    "noncurrent_assets": 2512216000,
+    "noncurrent_liabilities": 547154000,
+    "ppe": 1545360000,
+    "intangible_assets": 164635000,
+    "treasury_stock": -6425000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03432-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

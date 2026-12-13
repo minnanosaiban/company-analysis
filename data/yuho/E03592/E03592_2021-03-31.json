@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03592",
+    "sec_code": "8398",
+    "company_name": "株式会社筑邦銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TU37"
+  },
+  "financials": {
+    "ordinary_income": 1744000000,
+    "net_income": 1169000000,
+    "comprehensive_income": 10815000000,
+    "eps": 191.72,
+    "eps_diluted": 190.63,
+    "dps": 50,
+    "operating_cf": 48558000000,
+    "investing_cf": -40626000000,
+    "financing_cf": -451000000,
+    "net_assets": 42440000000,
+    "total_assets": 877316000000,
+    "bps": 6594.35,
+    "cash_end": 67961000000,
+    "equity_ratio": 0.0455,
+    "roe": 0.0336,
+    "per": 9.6,
+    "ordinary_revenue": 17658000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03592-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E39668",
+    "sec_code": "196A",
+    "company_name": "株式会社ＭＦＳ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFDA"
+  },
+  "financials": {
+    "net_sales": 1889942000,
+    "ordinary_income": -144470000,
+    "net_income": -121571000,
+    "comprehensive_income": -121571000,
+    "eps": -18.86,
+    "operating_cf": -70837000,
+    "investing_cf": -91322000,
+    "financing_cf": 556360000,
+    "net_assets": 2060859000,
+    "total_assets": 2421030000,
+    "bps": 227.15,
+    "cash_end": 1871801000,
+    "equity_ratio": 0.851,
+    "gross_profit": 1545238000,
+    "operating_income": -110789000,
+    "income_tax_expense": 2580000,
+    "interest_bearing_debt_current": 8330000,
+    "interest_bearing_debt_noncurrent": 100000000,
+    "depreciation": 23227000,
+    "capex_ppe": -7940000,
+    "capex_intangible": -78269000,
+    "current_assets": 2259557000,
+    "current_liabilities": 260170000,
+    "noncurrent_assets": 155770000,
+    "noncurrent_liabilities": 100000000,
+    "ppe": 11231000,
+    "intangible_assets": 95788000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39668-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

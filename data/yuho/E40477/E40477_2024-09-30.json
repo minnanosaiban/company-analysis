@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E40477",
+    "sec_code": "335A",
+    "company_name": "株式会社ミライロ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-22",
+    "doc_id": "S100XCAD"
+  },
+  "financials": {
+    "net_sales": 709561000,
+    "ordinary_income": 121334000,
+    "eps": 34.23,
+    "operating_cf": 137801000,
+    "investing_cf": -37912000,
+    "financing_cf": -37037000,
+    "net_assets": 337027000,
+    "total_assets": 700818000,
+    "bps": 64.26,
+    "cash_end": 421763000,
+    "equity_ratio": 0.479,
+    "roe": 0.726,
+    "gross_profit": 460162000,
+    "operating_income": 116861000,
+    "income_tax_expense": 1044000,
+    "interest_bearing_debt_current": 95000000,
+    "interest_bearing_debt_noncurrent": 130446000,
+    "current_portion_lt_loans": 34188000,
+    "depreciation": 27673000,
+    "capex_ppe": -2309000,
+    "capex_intangible": -35603000,
+    "current_assets": 538854000,
+    "current_liabilities": 232559000,
+    "noncurrent_assets": 161963000,
+    "noncurrent_liabilities": 131231000,
+    "ppe": 7845000,
+    "intangible_assets": 77434000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40477-000_2025-09-30_01_2025-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

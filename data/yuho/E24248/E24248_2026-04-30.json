@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E24248",
+    "sec_code": "3161",
+    "company_name": "アゼアス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-07-29",
+    "doc_id": "S100YSKW"
+  },
+  "financials": {
+    "net_sales": 8289681000,
+    "ordinary_income": 214141000,
+    "net_income": 138234000,
+    "comprehensive_income": 185773000,
+    "eps": 24.23,
+    "dps": 23,
+    "operating_cf": -28113000,
+    "investing_cf": -266224000,
+    "financing_cf": -229197000,
+    "net_assets": 6826088000,
+    "total_assets": 8458770000,
+    "bps": 1195.49,
+    "cash_end": 2132978000,
+    "equity_ratio": 0.807,
+    "roe": 0.02,
+    "per": 26.3,
+    "gross_profit": 1716715000,
+    "operating_income": 192432000,
+    "income_tax_expense": 66571000,
+    "depreciation": 131482000,
+    "capex_ppe": -32930000,
+    "capex_intangible": -32386000,
+    "current_assets": 6320117000,
+    "current_liabilities": 1515711000,
+    "noncurrent_assets": 2138652000,
+    "noncurrent_liabilities": 116969000,
+    "trade_payables": 491388000,
+    "ppe": 1455890000,
+    "intangible_assets": 245712000,
+    "investment_securities": 232906000,
+    "treasury_stock": -216432000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24248-000_2026-04-30_01_2026-07-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

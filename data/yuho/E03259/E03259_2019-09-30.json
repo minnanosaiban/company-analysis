@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03259",
+    "sec_code": "7494",
+    "company_name": "株式会社コナカ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SHU7"
+  },
+  "financials": {
+    "net_sales": 60698000000,
+    "ordinary_income": 454000000,
+    "net_income": -5344000000,
+    "comprehensive_income": -5241000000,
+    "eps": -183.54,
+    "dps": 20,
+    "operating_cf": 3846000000,
+    "investing_cf": -3809000000,
+    "financing_cf": -1462000000,
+    "net_assets": 42862000000,
+    "total_assets": 67556000000,
+    "bps": 1440.64,
+    "cash_end": 8537000000,
+    "equity_ratio": 0.621
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03259-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

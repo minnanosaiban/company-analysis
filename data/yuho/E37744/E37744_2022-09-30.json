@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37744",
+    "sec_code": "9554",
+    "company_name": "株式会社ＡＶｉＣ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-27",
+    "doc_id": "S100SJT6"
+  },
+  "financials": {
+    "net_sales": 1245789000,
+    "ordinary_income": 305126000,
+    "eps": 40.54,
+    "eps_diluted": 39.68,
+    "operating_cf": 324084000,
+    "investing_cf": -33510000,
+    "financing_cf": 105041000,
+    "net_assets": 713010000,
+    "total_assets": 1455618000,
+    "bps": 124.43,
+    "cash_end": 724130000,
+    "equity_ratio": 0.487,
+    "roe": 0.431,
+    "per": 32.54,
+    "gross_profit": 660899000,
+    "operating_income": 316366000,
+    "income_tax_expense": 83057000,
+    "interest_bearing_debt_noncurrent": 16208000,
+    "current_portion_lt_loans": 24648000,
+    "depreciation": 5434000,
+    "capex_ppe": -5567000,
+    "capex_intangible": -6366000,
+    "current_assets": 1365939000,
+    "current_liabilities": 726400000,
+    "noncurrent_assets": 89678000,
+    "noncurrent_liabilities": 16208000,
+    "ppe": 4444000,
+    "intangible_assets": 9019000,
+    "treasury_stock": -50000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37744-000_2023-09-30_01_2023-12-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

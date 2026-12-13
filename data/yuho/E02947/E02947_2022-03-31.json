@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E02947",
+    "sec_code": "2733",
+    "company_name": "株式会社あらた",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSFC"
+  },
+  "financials": {
+    "net_sales": 857087000000,
+    "ordinary_income": 13745000000,
+    "net_income": 9009000000,
+    "comprehensive_income": 7223000000,
+    "eps": 263.82,
+    "eps_diluted": 250.34,
+    "dps": 121,
+    "operating_cf": 6545000000,
+    "investing_cf": -7205000000,
+    "financing_cf": -911000000,
+    "net_assets": 96172000000,
+    "total_assets": 271315000000,
+    "bps": 2815.68,
+    "cash_end": 19354000000,
+    "equity_ratio": 0.354,
+    "roe": 0.096,
+    "per": 6.91
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02947-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

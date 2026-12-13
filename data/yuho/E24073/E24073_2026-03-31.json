@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E24073",
+    "sec_code": "8715",
+    "company_name": "アニコム ホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YFY1"
+  },
+  "financials": {
+    "ordinary_income": 3543000000,
+    "net_income": 2204000000,
+    "comprehensive_income": 2512000000,
+    "eps": 29.77,
+    "dps": 9,
+    "operating_cf": 4820000000,
+    "investing_cf": -16666000000,
+    "financing_cf": -1672000000,
+    "net_assets": 28942000000,
+    "total_assets": 76693000000,
+    "bps": 395.06,
+    "cash_end": 9092000000,
+    "equity_ratio": 0.379,
+    "roe": 0.077,
+    "per": 46.2,
+    "bonds_payable": 5000000000,
+    "depreciation": 1232000000,
+    "capex_ppe": -4925000000,
+    "capex_intangible": -486000000,
+    "ppe": 6418000000,
+    "goodwill": 2164000000,
+    "intangible_assets": 3659000000,
+    "treasury_stock": -1002000000,
+    "ordinary_revenue": 73846000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24073-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

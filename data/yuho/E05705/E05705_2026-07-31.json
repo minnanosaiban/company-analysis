@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05705",
+    "sec_code": "3854",
+    "company_name": "株式会社アイル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-16",
+    "doc_id": "S100Z8PG"
+  },
+  "financials": {
+    "net_sales": 20889513000,
+    "ordinary_income": 5607639000,
+    "net_income": 4175960000,
+    "comprehensive_income": 4214630000,
+    "eps": 167.01,
+    "dps": 67,
+    "operating_cf": 3455722000,
+    "investing_cf": -3509041000,
+    "financing_cf": -1638203000,
+    "net_assets": 13863762000,
+    "total_assets": 17961865000,
+    "bps": 554.56,
+    "cash_end": 5710837000,
+    "equity_ratio": 0.772,
+    "roe": 0.332,
+    "per": 13.5,
+    "gross_profit": 11991414000,
+    "operating_income": 5565654000,
+    "income_tax_expense": 1719123000,
+    "depreciation": 497506000,
+    "capex_ppe": -395852000,
+    "capex_intangible": -270604000,
+    "current_assets": 14292911000,
+    "current_liabilities": 3238944000,
+    "noncurrent_assets": 3668954000,
+    "noncurrent_liabilities": 859157000,
+    "ppe": 785376000,
+    "intangible_assets": 803544000,
+    "investment_securities": 46716000,
+    "treasury_stock": -97342000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05705-000_2026-07-31_01_2026-10-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05593",
+    "sec_code": "2488",
+    "company_name": "JTP株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-17",
+    "doc_id": "S100YD1Z"
+  },
+  "financials": {
+    "dps": 49,
+    "net_sales": 9897031000,
+    "ordinary_income": 980046000,
+    "eps": 120.65,
+    "operating_cf": 733102000,
+    "investing_cf": -100966000,
+    "financing_cf": -325543000,
+    "net_assets": 4048036000,
+    "total_assets": 6565219000,
+    "bps": 720.21,
+    "cash_end": 3598806000,
+    "equity_ratio": 0.617,
+    "roe": 0.178,
+    "per": 9.6,
+    "gross_profit": 2007095000,
+    "operating_income": 963127000,
+    "income_tax_expense": 282065000,
+    "depreciation": 55364000,
+    "capex_ppe": -41377000,
+    "capex_intangible": -47022000,
+    "current_assets": 5856269000,
+    "current_liabilities": 1736395000,
+    "noncurrent_assets": 708949000,
+    "noncurrent_liabilities": 780787000,
+    "ppe": 105896000,
+    "intangible_assets": 33987000,
+    "treasury_stock": -260190000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05593-000_2026-03-31_01_2026-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

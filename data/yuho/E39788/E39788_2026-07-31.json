@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E39788",
+    "sec_code": "218A",
+    "company_name": "株式会社Liberaware",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-28",
+    "doc_id": "S100ZAH4"
+  },
+  "financials": {
+    "net_sales": 1595120000,
+    "ordinary_income": -807494000,
+    "net_income": -811564000,
+    "comprehensive_income": -809228000,
+    "eps": -42.27,
+    "operating_cf": -624357000,
+    "investing_cf": -143188000,
+    "financing_cf": 845012000,
+    "net_assets": 1291647000,
+    "total_assets": 2029817000,
+    "bps": 62.76,
+    "cash_end": 832230000,
+    "equity_ratio": 0.614,
+    "gross_profit": 676410000,
+    "operating_income": -2397300000,
+    "income_tax_expense": 3428000,
+    "interest_bearing_debt_noncurrent": 119640000,
+    "current_portion_lt_loans": 92210000,
+    "depreciation": 58521000,
+    "capex_ppe": -98776000,
+    "capex_intangible": -1107000,
+    "current_assets": 1660103000,
+    "current_liabilities": 614178000,
+    "noncurrent_assets": 369714000,
+    "noncurrent_liabilities": 123991000,
+    "trade_receivables": 268522000,
+    "ppe": 184868000,
+    "intangible_assets": 3294000,
+    "investment_securities": 29999000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39788-000_2026-07-31_01_2026-10-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

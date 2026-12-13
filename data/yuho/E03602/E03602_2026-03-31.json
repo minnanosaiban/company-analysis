@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03602",
+    "sec_code": "8399",
+    "company_name": "株式会社　琉球銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-17",
+    "doc_id": "S100YCM2"
+  },
+  "financials": {
+    "ordinary_income": 13060000000,
+    "net_income": 9084000000,
+    "comprehensive_income": 7977000000,
+    "eps": 221.5,
+    "eps_diluted": 221.36,
+    "dps": 88,
+    "operating_cf": 21722000000,
+    "investing_cf": -29330000000,
+    "financing_cf": -2581000000,
+    "net_assets": 145524000000,
+    "total_assets": 3108258000000,
+    "bps": 3548,
+    "cash_end": 160634000000,
+    "equity_ratio": 0.0468,
+    "roe": 0.0636,
+    "per": 9.99,
+    "income_tax_expense": 4125000000,
+    "depreciation": 3535000000,
+    "capex_ppe": -7206000000,
+    "capex_intangible": -1304000000,
+    "ppe": 45011000000,
+    "goodwill": 52000000,
+    "intangible_assets": 4370000000,
+    "treasury_stock": -2238000000,
+    "ordinary_revenue": 80322000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03602-000_2026-03-31_01_2026-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

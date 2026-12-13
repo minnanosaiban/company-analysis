@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03054",
+    "sec_code": "8005",
+    "company_name": "株式会社スクロール",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-31",
+    "doc_id": "S100TIOO"
+  },
+  "financials": {
+    "net_sales": 79826000000,
+    "ordinary_income": 5512000000,
+    "net_income": 3649000000,
+    "comprehensive_income": 4256000000,
+    "eps": 105.05,
+    "dps": 42,
+    "operating_cf": 3434000000,
+    "investing_cf": -332000000,
+    "financing_cf": -5969000000,
+    "net_assets": 33383000000,
+    "total_assets": 53258000000,
+    "bps": 974.71,
+    "cash_end": 7396000000,
+    "equity_ratio": 0.627,
+    "roe": 0.112,
+    "per": 9.1,
+    "gross_profit": 31486000000,
+    "operating_income": 5313000000,
+    "income_tax_expense": 2046000000,
+    "interest_bearing_debt_current": 3000000000,
+    "depreciation": 985000000,
+    "capex_ppe": -189000000,
+    "capex_intangible": -264000000,
+    "current_assets": 36212000000,
+    "current_liabilities": 18195000000,
+    "noncurrent_assets": 17046000000,
+    "noncurrent_liabilities": 1679000000,
+    "ppe": 12469000000,
+    "intangible_assets": 691000000,
+    "investment_securities": 2198000000,
+    "treasury_stock": -815000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03054-000_2024-03-31_01_2024-05-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

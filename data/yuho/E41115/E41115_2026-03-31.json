@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E41115",
+    "sec_code": "475A",
+    "company_name": "株式会社ギミック",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YJX2"
+  },
+  "financials": {
+    "net_sales": 3842867000,
+    "ordinary_income": 435277000,
+    "eps": 72.12,
+    "eps_diluted": 71.27,
+    "operating_cf": 402634000,
+    "investing_cf": -30712000,
+    "financing_cf": 1249417000,
+    "net_assets": 2421708000,
+    "total_assets": 3302593000,
+    "bps": 462.56,
+    "cash_end": 2066189000,
+    "equity_ratio": 0.733,
+    "roe": 0.196,
+    "per": 15.4,
+    "gross_profit": 3146813000,
+    "operating_income": 465700000,
+    "income_tax_expense": 133276000,
+    "interest_bearing_debt_noncurrent": 43211000,
+    "current_portion_lt_loans": 61147000,
+    "lease_liabilities_current": 592000,
+    "depreciation": 78751000,
+    "capex_ppe": -19608000,
+    "capex_intangible": -9812000,
+    "current_assets": 2947866000,
+    "current_liabilities": 791775000,
+    "noncurrent_assets": 354727000,
+    "noncurrent_liabilities": 89109000,
+    "ppe": 73948000,
+    "intangible_assets": 86678000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41115-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

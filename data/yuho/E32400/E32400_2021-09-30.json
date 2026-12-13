@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E32400",
+    "sec_code": "6194",
+    "company_name": "株式会社アトラエ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-14",
+    "doc_id": "S100SGON"
+  },
+  "financials": {
+    "net_sales": 4464211000,
+    "ordinary_income": 1005868000,
+    "net_income": 645720000,
+    "comprehensive_income": 645720000,
+    "eps": 24.18,
+    "eps_diluted": 24.01,
+    "operating_cf": 1091757000,
+    "investing_cf": -173938000,
+    "financing_cf": 540000,
+    "net_assets": 5111711000,
+    "total_assets": 6404851000,
+    "bps": 188.23,
+    "cash_end": 4834986000,
+    "equity_ratio": 0.786,
+    "roe": 0.128,
+    "per": 98.64
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32400-000_2023-09-30_01_2023-12-14.csv",
+    "parser_version": "0.1.3"
+  }
+}

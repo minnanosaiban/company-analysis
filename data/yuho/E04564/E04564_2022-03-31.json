@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E04564",
+    "sec_code": "－",
+    "company_name": "株式会社ニュー・オータニ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TPHE"
+  },
+  "financials": {
+    "net_sales": 32475000000,
+    "ordinary_income": -3704000000,
+    "net_income": -4133000000,
+    "comprehensive_income": -4049000000,
+    "eps": -610.07,
+    "dps": 10,
+    "operating_cf": -6319000000,
+    "investing_cf": 359000000,
+    "financing_cf": 8095000000,
+    "net_assets": 67472000000,
+    "total_assets": 201835000000,
+    "bps": 9930.14,
+    "cash_end": 9895000000,
+    "equity_ratio": 0.333
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04564-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

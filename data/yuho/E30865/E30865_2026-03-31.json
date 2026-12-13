@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "edinet_code": "E30865",
+    "sec_code": "4591",
+    "company_name": "株式会社リボミック",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YF0X"
+  },
+  "financials": {
+    "ordinary_income": -1138572000,
+    "eps": -23.07,
+    "operating_cf": -1110863000,
+    "investing_cf": 289832000,
+    "financing_cf": 911054000,
+    "net_assets": 2841122000,
+    "total_assets": 2976215000,
+    "bps": 52.3,
+    "cash_end": 1927180000,
+    "equity_ratio": 0.954,
+    "operating_income": -1207132000,
+    "income_tax_expense": 1210000,
+    "depreciation": 3995000,
+    "capex_ppe": -10167000,
+    "current_assets": 2928156000,
+    "current_liabilities": 135093000,
+    "noncurrent_assets": 48059000,
+    "ppe": 0,
+    "treasury_stock": -2000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30865-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

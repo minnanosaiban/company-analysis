@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38683",
+    "sec_code": "5582",
+    "company_name": "株式会社グリッド",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-09-25",
+    "doc_id": "S100WQ2M"
+  },
+  "financials": {
+    "net_sales": 2063415000,
+    "ordinary_income": 428561000,
+    "eps": 63.02,
+    "eps_diluted": 56.79,
+    "operating_cf": 405952000,
+    "investing_cf": -46237000,
+    "financing_cf": -62411000,
+    "net_assets": 3940043000,
+    "total_assets": 4417657000,
+    "bps": 829.11,
+    "cash_end": 3197791000,
+    "equity_ratio": 0.892,
+    "roe": 0.079,
+    "per": 40.4,
+    "gross_profit": 1515133000,
+    "operating_income": 428297000,
+    "income_tax_expense": 38318000,
+    "current_portion_lt_loans": 5820000,
+    "depreciation": 51079000,
+    "capex_ppe": -2816000,
+    "capex_intangible": -43436000,
+    "current_assets": 4162860000,
+    "current_liabilities": 477613000,
+    "noncurrent_assets": 254796000,
+    "ppe": 5442000,
+    "intangible_assets": 121480000,
+    "treasury_stock": -579000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38683-000_2025-06-30_01_2025-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

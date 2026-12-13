@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04560",
+    "sec_code": "9722",
+    "company_name": "藤田観光株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T41H"
+  },
+  "financials": {
+    "net_sales": 43749000000,
+    "ordinary_income": -4461000000,
+    "net_income": -5789000000,
+    "comprehensive_income": -5864000000,
+    "eps": -483.05,
+    "operating_cf": 645000000,
+    "investing_cf": -6122000000,
+    "financing_cf": -8935000000,
+    "net_assets": 22740000000,
+    "total_assets": 99962000000,
+    "bps": 586.49,
+    "cash_end": 24110000000,
+    "equity_ratio": 0.226,
+    "gross_profit": -1227000000,
+    "operating_income": -4048000000,
+    "income_tax_expense": 34000000,
+    "interest_bearing_debt_current": 10042000000,
+    "interest_bearing_debt_noncurrent": 30673000000,
+    "current_portion_lt_loans": 9016000000,
+    "depreciation": 3613000000,
+    "current_assets": 30947000000,
+    "current_liabilities": 27321000000,
+    "noncurrent_assets": 69015000000,
+    "noncurrent_liabilities": 49901000000,
+    "trade_receivables": 4157000000,
+    "trade_payables": 957000000,
+    "ppe": 49053000000,
+    "intangible_assets": 673000000,
+    "investment_securities": 9794000000,
+    "treasury_stock": -903000000,
+    "noncontrolling_interests": 110000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04560-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

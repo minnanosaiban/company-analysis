@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04246",
+    "sec_code": "9127",
+    "company_name": "玉井商船株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-08",
+    "doc_id": "S100Y90D"
+  },
+  "financials": {
+    "ordinary_income": 642650000,
+    "net_income": 774625000,
+    "comprehensive_income": 701253000,
+    "eps": 404.84,
+    "dps": 125,
+    "operating_cf": 1125728000,
+    "investing_cf": -2581766000,
+    "financing_cf": -1218215000,
+    "net_assets": 8142904000,
+    "total_assets": 12266128000,
+    "bps": 5291.75,
+    "cash_end": 1535063000,
+    "equity_ratio": 0.66,
+    "roe": 0.089,
+    "per": 7.22,
+    "operating_income": 657778000,
+    "income_tax_expense": 343742000,
+    "interest_bearing_debt_noncurrent": 1754889000,
+    "current_portion_lt_loans": 412549000,
+    "depreciation": 777263000,
+    "capex_ppe": -2759653000,
+    "current_assets": 2686781000,
+    "current_liabilities": 1100593000,
+    "noncurrent_assets": 9579346000,
+    "noncurrent_liabilities": 3022630000,
+    "ppe": 8423959000,
+    "intangible_assets": 6203000,
+    "investment_securities": 967716000,
+    "treasury_stock": -1712878000,
+    "noncontrolling_interests": 46685000,
+    "net_sales": 5122027000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04246-000_2026-03-31_01_2026-06-08.csv",
+    "parser_version": "0.1.3"
+  }
+}

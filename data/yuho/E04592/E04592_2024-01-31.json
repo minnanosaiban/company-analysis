@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E04592",
+    "sec_code": "9636",
+    "company_name": "株式会社きんえい",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-26",
+    "doc_id": "S100TAIH"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 3570520000,
+    "ordinary_income": 254382000,
+    "eps": 55.57,
+    "operating_cf": 463038000,
+    "investing_cf": -359869000,
+    "financing_cf": -103542000,
+    "net_assets": 2449703000,
+    "total_assets": 5867556000,
+    "bps": 878.6,
+    "cash_end": 75248000,
+    "equity_ratio": 0.417,
+    "roe": 0.065,
+    "per": 69.7,
+    "operating_income": 255771000,
+    "income_tax_expense": 76678000,
+    "interest_bearing_debt_current": 350000000,
+    "interest_bearing_debt_noncurrent": 243750000,
+    "current_portion_lt_loans": 75000000,
+    "depreciation": 305878000,
+    "capex_ppe": -233312000,
+    "current_assets": 965743000,
+    "current_liabilities": 1263959000,
+    "noncurrent_assets": 4901813000,
+    "noncurrent_liabilities": 2153893000,
+    "ppe": 3989791000,
+    "intangible_assets": 5802000,
+    "investment_securities": 16955000,
+    "treasury_stock": -112167000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04592-000_2024-01-31_01_2024-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37115",
+    "sec_code": "4415",
+    "company_name": "株式会社ブロードエンタープライズ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T53Q"
+  },
+  "financials": {
+    "net_sales": 2992972000,
+    "ordinary_income": 125780000,
+    "eps": 13.37,
+    "eps_diluted": 12.64,
+    "operating_cf": -560943000,
+    "investing_cf": -208009000,
+    "financing_cf": 80726000,
+    "net_assets": 514745000,
+    "total_assets": 5640813000,
+    "bps": 88.13,
+    "cash_end": 951714000,
+    "equity_ratio": 0.091,
+    "roe": 0.164,
+    "per": 46.5,
+    "gross_profit": 1555173000,
+    "operating_income": 289977000,
+    "income_tax_expense": 12497000,
+    "interest_bearing_debt_current": 404000000,
+    "interest_bearing_debt_noncurrent": 870439000,
+    "current_portion_lt_loans": 447389000,
+    "capex_ppe": -45635000,
+    "capex_intangible": -1765000,
+    "current_assets": 4173692000,
+    "current_liabilities": 4109609000,
+    "noncurrent_assets": 1467120000,
+    "noncurrent_liabilities": 1016458000,
+    "ppe": 503769000,
+    "intangible_assets": 12015000,
+    "treasury_stock": -84000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37115-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

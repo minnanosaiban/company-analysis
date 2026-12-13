@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E40354",
+    "sec_code": "323A",
+    "company_name": "株式会社フライヤー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-29",
+    "doc_id": "S100VTM1"
+  },
+  "financials": {
+    "net_sales": 785211000,
+    "ordinary_income": -136139000,
+    "eps": -45.26,
+    "operating_cf": -126104000,
+    "investing_cf": -5518000,
+    "financing_cf": 90237000,
+    "net_assets": 43419000,
+    "total_assets": 432752000,
+    "bps": -213.39,
+    "cash_end": 269369000,
+    "equity_ratio": 0.1,
+    "roe": -1.904,
+    "gross_profit": 586648000,
+    "operating_income": -132970000,
+    "income_tax_expense": 530000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 126174000,
+    "current_portion_lt_loans": 22664000,
+    "depreciation": 6162000,
+    "capex_ppe": -4768000,
+    "current_assets": 353152000,
+    "current_liabilities": 263158000,
+    "noncurrent_assets": 79599000,
+    "noncurrent_liabilities": 126174000,
+    "ppe": 37694000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40354-000_2025-02-28_01_2025-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

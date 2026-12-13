@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01277",
+    "sec_code": "6439",
+    "company_name": "中日本鋳工株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W6DS"
+  },
+  "financials": {
+    "dps": 5,
+    "net_sales": 4857640000,
+    "ordinary_income": -330224000,
+    "eps": -150.47,
+    "operating_cf": -179214000,
+    "investing_cf": -1044630000,
+    "financing_cf": 754914000,
+    "net_assets": 3112977000,
+    "total_assets": 9136253000,
+    "bps": 1386.38,
+    "cash_end": 1883089000,
+    "equity_ratio": 0.3375,
+    "roe": -0.1036,
+    "per": -2.66,
+    "gross_profit": 201281000,
+    "operating_income": -326171000,
+    "income_tax_expense": 2824000,
+    "interest_bearing_debt_current": 10000000,
+    "interest_bearing_debt_noncurrent": 3894351000,
+    "current_portion_lt_loans": 867057000,
+    "lease_liabilities_current": 28107000,
+    "depreciation": 307055000,
+    "capex_ppe": -712617000,
+    "current_assets": 3875515000,
+    "current_liabilities": 1704955000,
+    "noncurrent_assets": 5260737000,
+    "noncurrent_liabilities": 4318320000,
+    "ppe": 4240483000,
+    "intangible_assets": 10945000,
+    "investment_securities": 497999000,
+    "treasury_stock": -44273000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01277-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

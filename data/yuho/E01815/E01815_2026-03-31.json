@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01815",
+    "sec_code": "6804",
+    "company_name": "ホシデン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YI0D"
+  },
+  "financials": {
+    "net_sales": 448250000000,
+    "ordinary_income": 24644000000,
+    "net_income": 16206000000,
+    "comprehensive_income": 17418000000,
+    "eps": 322.65,
+    "eps_diluted": 300.45,
+    "dps": 98,
+    "operating_cf": 34538000000,
+    "investing_cf": -6376000000,
+    "financing_cf": -8636000000,
+    "net_assets": 150243000000,
+    "total_assets": 215281000000,
+    "bps": 3051.7,
+    "cash_end": 66050000000,
+    "equity_ratio": 0.698,
+    "roe": 0.112,
+    "per": 7.9,
+    "gross_profit": 29168000000,
+    "operating_income": 19236000000,
+    "income_tax_expense": 6949000000,
+    "depreciation": 4808000000,
+    "capex_ppe": -7555000000,
+    "capex_intangible": -354000000,
+    "current_assets": 181466000000,
+    "current_liabilities": 48924000000,
+    "noncurrent_assets": 33815000000,
+    "noncurrent_liabilities": 16113000000,
+    "ppe": 21516000000,
+    "intangible_assets": 699000000,
+    "investment_securities": 8079000000,
+    "treasury_stock": -14063000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01815-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

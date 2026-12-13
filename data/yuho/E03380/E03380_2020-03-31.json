@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03380",
+    "sec_code": "2705",
+    "company_name": "株式会社大戸屋ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TO81"
+  },
+  "financials": {
+    "net_sales": 24579000000,
+    "ordinary_income": -569000000,
+    "net_income": -1147000000,
+    "comprehensive_income": -1114000000,
+    "eps": -158.47,
+    "dps": 25,
+    "operating_cf": 231000000,
+    "investing_cf": -756000000,
+    "financing_cf": 70000000,
+    "net_assets": 3347000000,
+    "total_assets": 8816000000,
+    "bps": 452.63,
+    "cash_end": 1916000000,
+    "equity_ratio": 0.372,
+    "roe": -0.292
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03380-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

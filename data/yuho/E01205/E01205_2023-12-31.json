@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E01205",
+    "sec_code": "5216",
+    "company_name": "株式会社倉元製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6GP"
+  },
+  "financials": {
+    "net_sales": 704561000,
+    "ordinary_income": -399169000,
+    "eps": -16.58,
+    "operating_cf": -27090000,
+    "investing_cf": -46127000,
+    "financing_cf": 30615000,
+    "net_assets": 197481000,
+    "total_assets": 1117044000,
+    "bps": 5.87,
+    "cash_end": 51633000,
+    "equity_ratio": 0.176,
+    "gross_profit": -173414000,
+    "operating_income": -407489000,
+    "income_tax_expense": 1063000,
+    "interest_bearing_debt_noncurrent": 280069000,
+    "current_portion_lt_loans": 293788000,
+    "lease_liabilities_current": 13726000,
+    "lease_liabilities_noncurrent": 50500000,
+    "depreciation": 72123000,
+    "capex_ppe": -146084000,
+    "current_assets": 264498000,
+    "current_liabilities": 548250000,
+    "noncurrent_assets": 852545000,
+    "noncurrent_liabilities": 371312000,
+    "ppe": 850781000,
+    "investment_securities": 1049000,
+    "treasury_stock": -104000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01205-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

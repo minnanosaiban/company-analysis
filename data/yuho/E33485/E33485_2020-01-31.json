@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E33485",
+    "sec_code": "7196",
+    "company_name": "株式会社Casa",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-30",
+    "doc_id": "S100TCDI"
+  },
+  "financials": {
+    "net_sales": 9436155000,
+    "ordinary_income": 1577200000,
+    "net_income": 927258000,
+    "comprehensive_income": 913168000,
+    "eps": 90.49,
+    "eps_diluted": 84.82,
+    "dps": 28,
+    "operating_cf": 1193992000,
+    "investing_cf": -311931000,
+    "financing_cf": -597997000,
+    "net_assets": 6610167000,
+    "total_assets": 12671286000,
+    "bps": 647.7,
+    "cash_end": 2989948000,
+    "equity_ratio": 0.521,
+    "roe": 0.144,
+    "per": 17
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33485-000_2024-01-31_01_2024-04-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

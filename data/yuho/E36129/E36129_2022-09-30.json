@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "edinet_code": "E36129",
+    "sec_code": "4884",
+    "company_name": "クリングルファーマ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-25",
+    "doc_id": "S100SJA8"
+  },
+  "financials": {
+    "net_sales": 391829000,
+    "ordinary_income": -330339000,
+    "eps": -68.33,
+    "operating_cf": 15796000,
+    "investing_cf": -254383000,
+    "financing_cf": 603112000,
+    "net_assets": 2789187000,
+    "total_assets": 3208691000,
+    "bps": 517.75,
+    "cash_end": 2502046000,
+    "equity_ratio": 0.868,
+    "gross_profit": 303416000,
+    "operating_income": -426165000,
+    "income_tax_expense": 1490000,
+    "current_assets": 3207651000,
+    "current_liabilities": 162824000,
+    "noncurrent_assets": 1040000,
+    "noncurrent_liabilities": 256679000,
+    "treasury_stock": -75000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36129-000_2023-09-30_01_2023-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

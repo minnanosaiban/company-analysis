@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E05101",
+    "sec_code": "4769",
+    "company_name": "株式会社IC",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-18",
+    "doc_id": "S100SHB9"
+  },
+  "financials": {
+    "net_sales": 8487019000,
+    "ordinary_income": 650735000,
+    "net_income": 643590000,
+    "comprehensive_income": 554575000,
+    "eps": 83.24,
+    "dps": 33,
+    "operating_cf": 583348000,
+    "investing_cf": 392206000,
+    "financing_cf": -159646000,
+    "net_assets": 5264249000,
+    "total_assets": 7520543000,
+    "bps": 680.86,
+    "cash_end": 3995811000,
+    "equity_ratio": 0.7,
+    "roe": 0.127,
+    "per": 10.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05101-000_2023-09-30_01_2023-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

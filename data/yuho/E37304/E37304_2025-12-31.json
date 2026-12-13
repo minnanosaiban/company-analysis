@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E37304",
+    "sec_code": "9213",
+    "company_name": "株式会社セイファート",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-30",
+    "doc_id": "S100XTQ4"
+  },
+  "financials": {
+    "net_sales": 1928222000,
+    "ordinary_income": -109768000,
+    "net_income": -180527000,
+    "comprehensive_income": -180880000,
+    "eps": -136.68,
+    "dps": 12,
+    "operating_cf": -18435000,
+    "investing_cf": -23221000,
+    "financing_cf": -67373000,
+    "net_assets": 852381000,
+    "total_assets": 1473741000,
+    "bps": 645.37,
+    "cash_end": 853625000,
+    "equity_ratio": 0.578,
+    "gross_profit": 1094546000,
+    "operating_income": -113177000,
+    "income_tax_expense": 3532000,
+    "lease_liabilities_current": 3190000,
+    "lease_liabilities_noncurrent": 10167000,
+    "depreciation": 79777000,
+    "capex_ppe": -972000,
+    "capex_intangible": -31247000,
+    "current_assets": 1150442000,
+    "current_liabilities": 434024000,
+    "noncurrent_assets": 323299000,
+    "noncurrent_liabilities": 187335000,
+    "inventories": 8365000,
+    "ppe": 41211000,
+    "intangible_assets": 168115000,
+    "investment_securities": 18252000,
+    "treasury_stock": -38000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37304-000_2025-12-31_01_2026-03-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

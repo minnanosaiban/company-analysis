@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05320",
+    "sec_code": "2345",
+    "company_name": "株式会社クシム",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-26",
+    "doc_id": "S100SOG0"
+  },
+  "financials": {
+    "net_sales": 1616968000,
+    "ordinary_income": 193510000,
+    "net_income": 619019000,
+    "comprehensive_income": 552622000,
+    "eps": 48.54,
+    "operating_cf": -999614000,
+    "investing_cf": 66956000,
+    "financing_cf": 354371000,
+    "net_assets": 5848183000,
+    "total_assets": 6444226000,
+    "bps": 395.48,
+    "cash_end": 1169098000,
+    "equity_ratio": 0.903,
+    "roe": 0.14,
+    "per": 9.4,
+    "gross_profit": 785069000,
+    "operating_income": 199635000,
+    "income_tax_expense": 75957000,
+    "interest_bearing_debt_current": 30000000,
+    "interest_bearing_debt_noncurrent": 221407000,
+    "current_portion_lt_loans": 57428000,
+    "depreciation": 22920000,
+    "current_assets": 2809822000,
+    "current_liabilities": 284245000,
+    "noncurrent_assets": 3634403000,
+    "noncurrent_liabilities": 311796000,
+    "ppe": 4791000,
+    "goodwill": 2127796000,
+    "intangible_assets": 2131457000,
+    "investment_securities": 1358684000,
+    "treasury_stock": -12813000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05320-000_2023-10-31_01_2024-01-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

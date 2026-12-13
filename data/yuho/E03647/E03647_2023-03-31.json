@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "edinet_code": "E03647",
+    "sec_code": "－",
+    "company_name": "株式会社　福邦銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R46O"
+  },
+  "financials": {
+    "ordinary_income": -2395000000,
+    "net_income": -2640000000,
+    "comprehensive_income": -2430000000,
+    "eps": -41.03,
+    "operating_cf": -47219000000,
+    "investing_cf": 51666000000,
+    "financing_cf": -241000000,
+    "net_assets": 13874000000,
+    "total_assets": 452620000000,
+    "bps": 215.62,
+    "cash_end": 88170000000,
+    "equity_ratio": 0.0306,
+    "roe": -0.1738,
+    "income_tax_expense": 14000000,
+    "depreciation": 396000000,
+    "capex_ppe": -189000000,
+    "capex_intangible": -148000000,
+    "ppe": 2875000000,
+    "intangible_assets": 866000000,
+    "treasury_stock": -289000000,
+    "ordinary_revenue": 8188000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03647-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

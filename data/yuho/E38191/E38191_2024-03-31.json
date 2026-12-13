@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38191",
+    "sec_code": "5247",
+    "company_name": "株式会社ＢＴＭ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXOL"
+  },
+  "financials": {
+    "net_sales": 4154597000,
+    "ordinary_income": 150870000,
+    "eps": 78.6,
+    "eps_diluted": 75.04,
+    "operating_cf": 27115000,
+    "investing_cf": 3835000,
+    "financing_cf": -33536000,
+    "net_assets": 604067000,
+    "total_assets": 1380716000,
+    "bps": 427.38,
+    "cash_end": 693529000,
+    "equity_ratio": 0.438,
+    "roe": 0.204,
+    "per": 24.12,
+    "gross_profit": 672990000,
+    "operating_income": 152729000,
+    "income_tax_expense": 39390000,
+    "interest_bearing_debt_current": 90000000,
+    "interest_bearing_debt_noncurrent": 151450000,
+    "current_portion_lt_loans": 40365000,
+    "depreciation": 1113000,
+    "capex_ppe": -1880000,
+    "current_assets": 1333957000,
+    "current_liabilities": 625199000,
+    "noncurrent_assets": 46759000,
+    "noncurrent_liabilities": 151450000,
+    "ppe": 2136000,
+    "treasury_stock": -358000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38191-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

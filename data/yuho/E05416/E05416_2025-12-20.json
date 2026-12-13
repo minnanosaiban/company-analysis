@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05416",
+    "sec_code": "2408",
+    "company_name": "株式会社ＫＧ情報",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-09",
+    "doc_id": "S100XPFN"
+  },
+  "financials": {
+    "ordinary_income": 460267000,
+    "net_income": 335805000,
+    "comprehensive_income": 376006000,
+    "eps": 45.87,
+    "dps": 36,
+    "operating_cf": 349323000,
+    "investing_cf": -130119000,
+    "financing_cf": -262770000,
+    "net_assets": 6022083000,
+    "total_assets": 6889610000,
+    "bps": 822.42,
+    "cash_end": 620946000,
+    "equity_ratio": 0.874,
+    "roe": 0.056,
+    "per": 14.8,
+    "operating_income": 440755000,
+    "income_tax_expense": 120132000,
+    "depreciation": 40104000,
+    "capex_ppe": -115011000,
+    "capex_intangible": -21488000,
+    "current_assets": 5529927000,
+    "current_liabilities": 604316000,
+    "noncurrent_assets": 1359683000,
+    "noncurrent_liabilities": 263210000,
+    "ppe": 1116777000,
+    "intangible_assets": 43944000,
+    "investment_securities": 116280000,
+    "treasury_stock": -36276000,
+    "net_sales": 2736105000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05416-000_2025-12-20_01_2026-03-09.csv",
+    "parser_version": "0.1.3"
+  }
+}

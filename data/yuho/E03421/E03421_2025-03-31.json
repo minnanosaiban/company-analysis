@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03421",
+    "sec_code": "2790",
+    "company_name": "株式会社ナフコ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W89S"
+  },
+  "financials": {
+    "dps": 58,
+    "ordinary_income": 1329000000,
+    "eps": 6.95,
+    "operating_cf": -709000000,
+    "investing_cf": -5945000000,
+    "financing_cf": -7840000000,
+    "net_assets": 153956000000,
+    "total_assets": 225195000000,
+    "bps": 6262.8,
+    "cash_end": 15607000000,
+    "equity_ratio": 0.684,
+    "roe": 0.001,
+    "per": 257.99,
+    "gross_profit": 61392000000,
+    "operating_income": 1266000000,
+    "income_tax_expense": 498000000,
+    "interest_bearing_debt_current": 18355000000,
+    "lease_liabilities_current": 1749000000,
+    "lease_liabilities_noncurrent": 4705000000,
+    "depreciation": 6069000000,
+    "capex_ppe": -5538000000,
+    "capex_intangible": -254000000,
+    "current_assets": 90228000000,
+    "current_liabilities": 55703000000,
+    "noncurrent_assets": 134966000000,
+    "noncurrent_liabilities": 15535000000,
+    "ppe": 120994000000,
+    "intangible_assets": 3651000000,
+    "investment_securities": 405000000,
+    "treasury_stock": -10401000000,
+    "net_sales": 181850000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03421-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

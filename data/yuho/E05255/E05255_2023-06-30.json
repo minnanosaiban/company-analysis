@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05255",
+    "sec_code": "4335",
+    "company_name": "株式会社アイ・ピー・エス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFPF"
+  },
+  "financials": {
+    "net_sales": 2831469000,
+    "ordinary_income": 300478000,
+    "net_income": 212852000,
+    "comprehensive_income": 212990000,
+    "eps": 92.18,
+    "dps": 30,
+    "operating_cf": 492783000,
+    "investing_cf": -10551000,
+    "financing_cf": -87934000,
+    "net_assets": 1325369000,
+    "total_assets": 2276446000,
+    "bps": 568.05,
+    "cash_end": 1189695000,
+    "equity_ratio": 0.568,
+    "roe": 0.173,
+    "per": 13.4,
+    "gross_profit": 919554000,
+    "operating_income": 302867000,
+    "income_tax_expense": 116274000,
+    "depreciation": 11898000,
+    "capex_ppe": -2282000,
+    "current_assets": 1966000000,
+    "current_liabilities": 627471000,
+    "noncurrent_assets": 310446000,
+    "noncurrent_liabilities": 323604000,
+    "ppe": 60101000,
+    "intangible_assets": 2640000,
+    "investment_securities": 3320000,
+    "treasury_stock": -132137000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05255-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

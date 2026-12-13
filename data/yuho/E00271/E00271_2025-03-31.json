@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E00271",
+    "sec_code": "1777",
+    "company_name": "川崎設備工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W1K4"
+  },
+  "financials": {
+    "dps": 50,
+    "ordinary_income": 2733000000,
+    "eps": 163.69,
+    "operating_cf": 0,
+    "investing_cf": -30000000,
+    "financing_cf": -513000000,
+    "net_assets": 13335000000,
+    "total_assets": 24274000000,
+    "bps": 1114.64,
+    "cash_end": 3871000000,
+    "equity_ratio": 0.549,
+    "roe": 0.1569,
+    "per": 5.8,
+    "operating_income": 2713000000,
+    "income_tax_expense": 896000000,
+    "lease_liabilities_current": 196000000,
+    "lease_liabilities_noncurrent": 254000000,
+    "depreciation": 273000000,
+    "capex_ppe": -30000000,
+    "capex_intangible": -2000000,
+    "current_assets": 19644000000,
+    "current_liabilities": 9611000000,
+    "noncurrent_assets": 4630000000,
+    "noncurrent_liabilities": 1327000000,
+    "ppe": 3030000000,
+    "intangible_assets": 401000000,
+    "investment_securities": 311000000,
+    "treasury_stock": -7000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00271-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E03372",
+    "sec_code": "2687",
+    "company_name": "株式会社シー・ヴイ・エス・ベイエリア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIPV"
+  },
+  "financials": {
+    "ordinary_income": 165579000,
+    "net_income": -401320000,
+    "comprehensive_income": -431791000,
+    "eps": -81.3,
+    "dps": 20,
+    "operating_cf": -1745866000,
+    "investing_cf": -1013806000,
+    "financing_cf": 1068852000,
+    "net_assets": 4968257000,
+    "total_assets": 11368615000,
+    "bps": 1006.48,
+    "cash_end": 1605695000,
+    "equity_ratio": 0.437
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03372-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

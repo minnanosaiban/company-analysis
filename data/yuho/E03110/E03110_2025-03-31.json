@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03110",
+    "sec_code": "8209",
+    "company_name": "株式会社フレンドリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W22M"
+  },
+  "financials": {
+    "net_sales": 2103166000,
+    "ordinary_income": -28308000,
+    "eps": -43.95,
+    "operating_cf": -29643000,
+    "investing_cf": -100370000,
+    "financing_cf": 109990000,
+    "net_assets": -40181000,
+    "total_assets": 967114000,
+    "bps": -779.61,
+    "cash_end": 69265000,
+    "equity_ratio": -0.042,
+    "roe": -27.759,
+    "gross_profit": 1611709000,
+    "operating_income": -39559000,
+    "income_tax_expense": 14937000,
+    "interest_bearing_debt_current": 110000000,
+    "depreciation": 18894000,
+    "current_assets": 116052000,
+    "current_liabilities": 386645000,
+    "noncurrent_assets": 851061000,
+    "noncurrent_liabilities": 620649000,
+    "ppe": 549425000,
+    "intangible_assets": 4993000,
+    "investment_securities": 9000000,
+    "treasury_stock": -14449000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03110-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E26703",
+    "sec_code": "3665",
+    "company_name": "株式会社エニグモ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-25",
+    "doc_id": "S100TBJL"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 6868805000,
+    "ordinary_income": 1143091000,
+    "eps": 17.48,
+    "operating_cf": -322765000,
+    "investing_cf": -785261000,
+    "financing_cf": -1422185000,
+    "net_assets": 10145475000,
+    "total_assets": 12684755000,
+    "bps": 253.77,
+    "cash_end": 10315637000,
+    "equity_ratio": 0.797,
+    "roe": 0.068,
+    "per": 35.3,
+    "gross_profit": 5451888000,
+    "operating_income": 1136808000,
+    "income_tax_expense": 293609000,
+    "depreciation": 20747000,
+    "capex_ppe": -26427000,
+    "capex_intangible": -3425000,
+    "current_assets": 11665398000,
+    "current_liabilities": 2530929000,
+    "noncurrent_assets": 1019356000,
+    "noncurrent_liabilities": 8349000,
+    "ppe": 62073000,
+    "intangible_assets": 6306000,
+    "investment_securities": 547865000,
+    "treasury_stock": -1424689000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26703-000_2024-01-31_01_2024-04-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E39449",
+    "sec_code": "248A",
+    "company_name": "株式会社キッズスター",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XTN4"
+  },
+  "financials": {
+    "net_sales": 1157139000,
+    "ordinary_income": 249768000,
+    "net_income": 157967000,
+    "comprehensive_income": 155768000,
+    "eps": 61.67,
+    "eps_diluted": 60.61,
+    "operating_cf": 389851000,
+    "investing_cf": -246887000,
+    "financing_cf": 30406000,
+    "net_assets": 2362899000,
+    "total_assets": 2810760000,
+    "bps": 909.14,
+    "cash_end": 2342354000,
+    "equity_ratio": 0.84,
+    "roe": 0.067,
+    "per": 28.9,
+    "gross_profit": 715642000,
+    "operating_income": 248411000,
+    "income_tax_expense": 93341000,
+    "depreciation": 166587000,
+    "capex_intangible": -246119000,
+    "current_assets": 2429502000,
+    "current_liabilities": 445776000,
+    "noncurrent_assets": 372752000,
+    "noncurrent_liabilities": 2083000,
+    "ppe": 1077000,
+    "intangible_assets": 303739000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39449-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

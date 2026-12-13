@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E34497",
+    "sec_code": "4424",
+    "company_name": "株式会社Amazia",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-25",
+    "doc_id": "S100V0CC"
+  },
+  "financials": {
+    "net_sales": 3586956000,
+    "ordinary_income": -403486000,
+    "net_income": -589444000,
+    "comprehensive_income": -589719000,
+    "eps": -89.62,
+    "operating_cf": -336374000,
+    "investing_cf": -83389000,
+    "financing_cf": 2530000,
+    "net_assets": 1279629000,
+    "total_assets": 1950236000,
+    "bps": 184.85,
+    "cash_end": 928509000,
+    "equity_ratio": 0.623,
+    "roe": -0.485,
+    "gross_profit": 963753000,
+    "operating_income": -400612000,
+    "income_tax_expense": 625000,
+    "depreciation": 11994000,
+    "capex_ppe": -40143000,
+    "current_assets": 1630785000,
+    "current_liabilities": 663356000,
+    "noncurrent_assets": 319451000,
+    "noncurrent_liabilities": 7250000,
+    "investment_securities": 103125000,
+    "treasury_stock": -132346000,
+    "noncontrolling_interests": 844000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34497-000_2024-09-30_01_2024-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01207",
+    "sec_code": "5384",
+    "company_name": "株式会社フジミインコーポレーテッド",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TO1U"
+  },
+  "financials": {
+    "net_sales": 51423000000,
+    "ordinary_income": 8958000000,
+    "net_income": 6499000000,
+    "comprehensive_income": 9100000000,
+    "eps": 87.62,
+    "dps": 73.34,
+    "operating_cf": 7452000000,
+    "investing_cf": -5311000000,
+    "financing_cf": -5636000000,
+    "net_assets": 72576000000,
+    "total_assets": 82999000000,
+    "bps": 978.34,
+    "cash_end": 32645000000,
+    "equity_ratio": 0.8744,
+    "roe": 0.0918,
+    "per": 40.17,
+    "gross_profit": 22345000000,
+    "operating_income": 8251000000,
+    "income_tax_expense": 2243000000,
+    "depreciation": 2053000000,
+    "capex_ppe": -3682000000,
+    "capex_intangible": -56000000,
+    "current_assets": 61855000000,
+    "current_liabilities": 9264000000,
+    "noncurrent_assets": 21144000000,
+    "noncurrent_liabilities": 1158000000,
+    "trade_receivables": 12214000000,
+    "ppe": 16837000000,
+    "intangible_assets": 204000000,
+    "investment_securities": 3232000000,
+    "treasury_stock": -4416000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01207-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

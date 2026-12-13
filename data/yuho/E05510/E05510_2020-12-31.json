@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E05510",
+    "sec_code": "3777",
+    "company_name": "株式会社ＦＨＴホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6LT"
+  },
+  "financials": {
+    "net_sales": 354314000,
+    "ordinary_income": -277015000,
+    "net_income": -1761979000,
+    "comprehensive_income": -3197677000,
+    "eps": -12.71,
+    "operating_cf": -144988000,
+    "investing_cf": 600000,
+    "financing_cf": 9633000,
+    "net_assets": 109143000,
+    "total_assets": 610672000,
+    "bps": 0.6,
+    "cash_end": 120809000,
+    "equity_ratio": 0.137
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05510-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03641",
+    "sec_code": "8544",
+    "company_name": "株式会社　京葉銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W2G3"
+  },
+  "financials": {
+    "ordinary_income": 18214000000,
+    "net_income": 12756000000,
+    "comprehensive_income": -13072000000,
+    "eps": 104.05,
+    "dps": 30,
+    "operating_cf": -83448000000,
+    "investing_cf": -40312000000,
+    "financing_cf": -5139000000,
+    "net_assets": 310724000000,
+    "total_assets": 6561710000000,
+    "bps": 2508.89,
+    "cash_end": 917186000000,
+    "equity_ratio": 0.046,
+    "roe": 0.0407,
+    "per": 8.62,
+    "income_tax_expense": 3844000000,
+    "depreciation": 4317000000,
+    "capex_ppe": -2295000000,
+    "capex_intangible": -3799000000,
+    "ppe": 55896000000,
+    "intangible_assets": 20653000000,
+    "treasury_stock": -7889000000,
+    "noncontrolling_interests": 6742000000,
+    "ordinary_revenue": 80370000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03641-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03762",
+    "sec_code": "8622",
+    "company_name": "水戸証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W2S3"
+  },
+  "financials": {
+    "dps": 30,
+    "ordinary_income": 2328000000,
+    "eps": 38.47,
+    "operating_cf": -467000000,
+    "investing_cf": 963000000,
+    "financing_cf": -3691000000,
+    "net_assets": 40097000000,
+    "total_assets": 63480000000,
+    "bps": 655.37,
+    "cash_end": 24791000000,
+    "equity_ratio": 0.632,
+    "roe": 0.058,
+    "per": 13.8,
+    "operating_income": 1858000000,
+    "income_tax_expense": 831000000,
+    "interest_bearing_debt_current": 2750000000,
+    "lease_liabilities_current": 6000000,
+    "lease_liabilities_noncurrent": 3000000,
+    "depreciation": 334000000,
+    "capex_ppe": -104000000,
+    "capex_intangible": -36000000,
+    "current_assets": 46500000000,
+    "current_liabilities": 19363000000,
+    "noncurrent_assets": 16980000000,
+    "noncurrent_liabilities": 3925000000,
+    "ppe": 3592000000,
+    "intangible_assets": 141000000,
+    "investment_securities": 12602000000,
+    "treasury_stock": -1943000000,
+    "net_sales": 13983000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03762-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

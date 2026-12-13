@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E01059",
+    "sec_code": "4923",
+    "company_name": "コタ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TND3"
+  },
+  "financials": {
+    "dps": 20,
+    "net_sales": 8804510000,
+    "ordinary_income": 2115675000,
+    "eps": 54.67,
+    "operating_cf": 1300885000,
+    "investing_cf": -473399000,
+    "financing_cf": -922496000,
+    "net_assets": 10177412000,
+    "total_assets": 13693029000,
+    "bps": 360.29,
+    "cash_end": 3224210000,
+    "equity_ratio": 0.743,
+    "roe": 0.158,
+    "per": 25.5,
+    "gross_profit": 6279882000,
+    "operating_income": 2020570000,
+    "income_tax_expense": 531882000,
+    "depreciation": 281197000,
+    "capex_ppe": -908685000,
+    "capex_intangible": -32736000,
+    "current_assets": 8667110000,
+    "current_liabilities": 2157731000,
+    "noncurrent_assets": 5025919000,
+    "noncurrent_liabilities": 1357885000,
+    "ppe": 4228762000,
+    "intangible_assets": 90333000,
+    "investment_securities": 42649000,
+    "treasury_stock": -3169785000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01059-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

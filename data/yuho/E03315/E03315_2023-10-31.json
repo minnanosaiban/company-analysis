@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03315",
+    "sec_code": "7605",
+    "company_name": "株式会社フジ・コーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-31",
+    "doc_id": "S100SOOA"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 45091591000,
+    "ordinary_income": 5770060000,
+    "eps": 205.18,
+    "eps_diluted": 204.79,
+    "operating_cf": 4635417000,
+    "investing_cf": -1302926000,
+    "financing_cf": -2167825000,
+    "net_assets": 24502695000,
+    "total_assets": 33684346000,
+    "bps": 1296.89,
+    "cash_end": 1974417000,
+    "equity_ratio": 0.726,
+    "roe": 0.17,
+    "per": 8.2,
+    "gross_profit": 14821541000,
+    "operating_income": 5529280000,
+    "income_tax_expense": 1827560000,
+    "lease_liabilities_current": 41338000,
+    "lease_liabilities_noncurrent": 723949000,
+    "depreciation": 1110156000,
+    "capex_ppe": -1121864000,
+    "capex_intangible": -149636000,
+    "current_assets": 18156778000,
+    "current_liabilities": 7627859000,
+    "noncurrent_assets": 15527567000,
+    "noncurrent_liabilities": 1553792000,
+    "ppe": 13364703000,
+    "intangible_assets": 304256000,
+    "treasury_stock": -548229000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03315-000_2023-10-31_01_2024-01-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

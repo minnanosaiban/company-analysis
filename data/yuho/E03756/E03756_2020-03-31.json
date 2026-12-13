@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03756",
+    "sec_code": "8609",
+    "company_name": "株式会社岡三証券グループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TUCN"
+  },
+  "financials": {
+    "ordinary_income": 5488000000,
+    "net_income": 3626000000,
+    "comprehensive_income": 1016000000,
+    "eps": 18.32,
+    "eps_diluted": 18.25,
+    "dps": 10,
+    "operating_cf": 8453000000,
+    "investing_cf": -2887000000,
+    "financing_cf": -5955000000,
+    "net_assets": 164447000000,
+    "total_assets": 440453000000,
+    "bps": 787.78,
+    "cash_end": 63767000000,
+    "equity_ratio": 0.354,
+    "roe": 0.024,
+    "per": 18.67,
+    "net_sales": 65038000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03756-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

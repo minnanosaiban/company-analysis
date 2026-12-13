@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E35330",
+    "sec_code": "4487",
+    "company_name": "株式会社スペースマーケット",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T65X"
+  },
+  "financials": {
+    "net_sales": 1564029000,
+    "ordinary_income": 113200000,
+    "net_income": -168411000,
+    "comprehensive_income": -168411000,
+    "eps": -14.08,
+    "operating_cf": 215116000,
+    "investing_cf": -89481000,
+    "financing_cf": -12500000,
+    "net_assets": 551926000,
+    "total_assets": 2045032000,
+    "bps": 43.23,
+    "cash_end": 558138000,
+    "equity_ratio": 0.253,
+    "gross_profit": 1238667000,
+    "operating_income": 101707000,
+    "income_tax_expense": 13331000,
+    "interest_bearing_debt_current": 150000000,
+    "interest_bearing_debt_noncurrent": 22747000,
+    "current_portion_lt_loans": 6108000,
+    "depreciation": 47481000,
+    "capex_ppe": -26862000,
+    "capex_intangible": -13706000,
+    "current_assets": 1704437000,
+    "current_liabilities": 1468028000,
+    "noncurrent_assets": 340595000,
+    "noncurrent_liabilities": 25078000,
+    "ppe": 71330000,
+    "goodwill": 97221000,
+    "intangible_assets": 168362000,
+    "investment_securities": 5100000,
+    "treasury_stock": -94000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35330-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

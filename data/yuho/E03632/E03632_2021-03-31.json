@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03632",
+    "sec_code": "8524",
+    "company_name": "株式会社北洋銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TT2K"
+  },
+  "financials": {
+    "ordinary_income": 15767000000,
+    "net_income": 9422000000,
+    "comprehensive_income": 35241000000,
+    "eps": 24.25,
+    "eps_diluted": 24.23,
+    "dps": 10,
+    "operating_cf": 1166084000000,
+    "investing_cf": -171637000000,
+    "financing_cf": -32276000000,
+    "net_assets": 440636000000,
+    "total_assets": 11857562000000,
+    "bps": 1122.97,
+    "cash_end": 2595570000000,
+    "equity_ratio": 0.0367,
+    "roe": 0.0223,
+    "per": 13.19,
+    "ordinary_revenue": 128277000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03632-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

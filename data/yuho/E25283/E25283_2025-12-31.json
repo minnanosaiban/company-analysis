@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E25283",
+    "sec_code": "3649",
+    "company_name": "株式会社ファインデックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XTNK"
+  },
+  "financials": {
+    "net_sales": 6109941000,
+    "ordinary_income": 1840735000,
+    "net_income": 1256970000,
+    "comprehensive_income": 1250714000,
+    "eps": 50.07,
+    "dps": 22,
+    "operating_cf": 1652441000,
+    "investing_cf": -297860000,
+    "financing_cf": -1410085000,
+    "net_assets": 5467095000,
+    "total_assets": 6807858000,
+    "bps": 222.91,
+    "cash_end": 1558886000,
+    "equity_ratio": 0.799,
+    "roe": 0.228,
+    "per": 18.13,
+    "gross_profit": 3984979000,
+    "operating_income": 1790029000,
+    "income_tax_expense": 560226000,
+    "depreciation": 37980000,
+    "capex_ppe": -36906000,
+    "capex_intangible": -259832000,
+    "current_assets": 3743671000,
+    "current_liabilities": 1026550000,
+    "noncurrent_assets": 3064186000,
+    "noncurrent_liabilities": 314213000,
+    "ppe": 85981000,
+    "intangible_assets": 299571000,
+    "investment_securities": 2217610000,
+    "treasury_stock": -1752311000,
+    "noncontrolling_interests": 26138000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25283-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

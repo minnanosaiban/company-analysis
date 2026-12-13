@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E00288",
+    "sec_code": "1757",
+    "company_name": "株式会社創建エース",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R6QC"
+  },
+  "financials": {
+    "net_sales": 2848789000,
+    "ordinary_income": -842314000,
+    "net_income": -914978000,
+    "comprehensive_income": -914978000,
+    "eps": -3.64,
+    "operating_cf": -1196272000,
+    "investing_cf": -14182000,
+    "financing_cf": 532283000,
+    "net_assets": 792308000,
+    "total_assets": 1773795000,
+    "bps": 2.97,
+    "cash_end": 91921000,
+    "equity_ratio": 0.432,
+    "gross_profit": 117537000,
+    "operating_income": -374145000,
+    "income_tax_expense": 6460000,
+    "depreciation": 3909000,
+    "capex_ppe": -7174000,
+    "current_assets": 1743782000,
+    "current_liabilities": 948985000,
+    "noncurrent_assets": 30012000,
+    "noncurrent_liabilities": 32500000,
+    "trade_receivables": 6592000,
+    "ppe": 11482000,
+    "intangible_assets": 1106000,
+    "treasury_stock": -5903000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00288-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

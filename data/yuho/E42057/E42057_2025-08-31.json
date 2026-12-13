@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E42057",
+    "sec_code": "618A",
+    "company_name": "株式会社KOMPEITO",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-24",
+    "doc_id": "S100ZJLJ"
+  },
+  "financials": {
+    "net_sales": 5737362000,
+    "ordinary_income": -245758000,
+    "net_income": -161026000,
+    "comprehensive_income": -161888000,
+    "eps": -16.35,
+    "operating_cf": -341055000,
+    "investing_cf": -193202000,
+    "financing_cf": -249586000,
+    "net_assets": 803380000,
+    "total_assets": 2906559000,
+    "bps": -204.59,
+    "cash_end": 1529241000,
+    "equity_ratio": 0.276,
+    "gross_profit": 3787328000,
+    "operating_income": -225354000,
+    "income_tax_expense": 7946000,
+    "interest_bearing_debt_noncurrent": 813372000,
+    "bonds_payable": 300000000,
+    "current_portion_lt_loans": 185964000,
+    "capex_ppe": -110840000,
+    "capex_intangible": -3238000,
+    "current_assets": 2475532000,
+    "current_liabilities": 973692000,
+    "noncurrent_assets": 431026000,
+    "noncurrent_liabilities": 1129486000,
+    "inventories": 183471000,
+    "ppe": 220131000,
+    "goodwill": 21086000,
+    "intangible_assets": 24306000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E42057-000_2026-08-31_01_2026-11-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

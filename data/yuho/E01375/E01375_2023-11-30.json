@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01375",
+    "sec_code": "－",
+    "company_name": "株式会社山本製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-29",
+    "doc_id": "S100SZ3S"
+  },
+  "financials": {
+    "net_sales": 11231964000,
+    "ordinary_income": -1096750000,
+    "net_income": -1153586000,
+    "comprehensive_income": -519262000,
+    "eps": -185.9,
+    "dps": 3,
+    "operating_cf": 627625000,
+    "investing_cf": 105193000,
+    "financing_cf": -57298000,
+    "net_assets": 11151979000,
+    "total_assets": 14347189000,
+    "bps": 1738.98,
+    "cash_end": 2687573000,
+    "equity_ratio": 0.752,
+    "gross_profit": 216868000,
+    "operating_income": -996877000,
+    "income_tax_expense": 2097000,
+    "lease_liabilities_current": 29253000,
+    "lease_liabilities_noncurrent": 45607000,
+    "depreciation": 440198000,
+    "current_assets": 7211327000,
+    "current_liabilities": 2332712000,
+    "noncurrent_assets": 7135861000,
+    "noncurrent_liabilities": 862497000,
+    "inventories": 1885976000,
+    "trade_payables": 1665165000,
+    "ppe": 4766412000,
+    "intangible_assets": 188905000,
+    "investment_securities": 2039045000,
+    "treasury_stock": -283760000,
+    "noncontrolling_interests": 360923000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01375-000_2023-11-30_01_2024-02-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

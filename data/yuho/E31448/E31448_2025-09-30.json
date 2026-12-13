@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E31448",
+    "sec_code": "6046",
+    "company_name": "株式会社リンクバル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-19",
+    "doc_id": "S100XBUR"
+  },
+  "financials": {
+    "net_sales": 906312000,
+    "ordinary_income": -83662000,
+    "net_income": -197968000,
+    "comprehensive_income": -197968000,
+    "eps": -10.57,
+    "operating_cf": -121542000,
+    "investing_cf": -33377000,
+    "financing_cf": -3324000,
+    "net_assets": 810239000,
+    "total_assets": 1120857000,
+    "bps": 43.23,
+    "cash_end": 914254000,
+    "equity_ratio": 0.723,
+    "roe": -0.218,
+    "per": -12.4,
+    "gross_profit": 688652000,
+    "operating_income": -89033000,
+    "income_tax_expense": 1076000,
+    "interest_bearing_debt_noncurrent": 99209000,
+    "current_portion_lt_loans": 9988000,
+    "depreciation": 13226000,
+    "capex_ppe": -28467000,
+    "current_assets": 1077603000,
+    "current_liabilities": 174233000,
+    "noncurrent_assets": 43254000,
+    "noncurrent_liabilities": 136384000,
+    "ppe": 429000,
+    "treasury_stock": -350306000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31448-000_2025-09-30_01_2025-12-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

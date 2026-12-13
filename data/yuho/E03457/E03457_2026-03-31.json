@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03457",
+    "sec_code": "3372",
+    "company_name": "株式会社　関門海",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YGBF"
+  },
+  "financials": {
+    "net_sales": 5272187000,
+    "ordinary_income": 176691000,
+    "net_income": 123734000,
+    "comprehensive_income": 117945000,
+    "eps": 9.03,
+    "operating_cf": 203787000,
+    "investing_cf": -137442000,
+    "financing_cf": -689980000,
+    "net_assets": 1407767000,
+    "total_assets": 2710971000,
+    "bps": 102.77,
+    "cash_end": 774422000,
+    "equity_ratio": 0.519,
+    "roe": 0.092,
+    "per": 24.3,
+    "gross_profit": 3434270000,
+    "operating_income": 189371000,
+    "income_tax_expense": 2227000,
+    "interest_bearing_debt_current": 350000000,
+    "interest_bearing_debt_noncurrent": 250050000,
+    "current_portion_lt_loans": 139980000,
+    "depreciation": 96941000,
+    "capex_ppe": -127788000,
+    "current_assets": 1719533000,
+    "current_liabilities": 1007462000,
+    "noncurrent_assets": 991438000,
+    "noncurrent_liabilities": 295741000,
+    "ppe": 534932000,
+    "intangible_assets": 10886000,
+    "investment_securities": 11670000,
+    "treasury_stock": -288020000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03457-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

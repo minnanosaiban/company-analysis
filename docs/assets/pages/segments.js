@@ -1,11 +1,11 @@
 // セグメント推移: 1社を選び、セグメントごとの推移を小さなグラフで並べる。
-import { esc } from '../lib/fields.js?v=f8d7b5ad02';
-import { loadSegments } from '../lib/data.js?v=f8d7b5ad02';
-import { optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
-import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
-import { availableMetrics, segmentSeries, METRIC_LABEL } from '../lib/chartdata.js?v=f8d7b5ad02';
-import { searchCompanies } from '../lib/selection.js?v=f8d7b5ad02';
+import { esc, bySec, tagOf } from '../lib/fields.js?v=e38669b0c4';
+import { loadSegments } from '../lib/data.js?v=e38669b0c4';
+import { optionsHtml } from '../lib/ui_common.js?v=e38669b0c4';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=e38669b0c4';
+import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=e38669b0c4';
+import { availableMetrics, segmentSeries, METRIC_LABEL } from '../lib/chartdata.js?v=e38669b0c4';
+import { searchCompanies } from '../lib/selection.js?v=e38669b0c4';
 
 const DEFAULT_COMPANY = 'E02529';   // 三菱商事（初期表示）
 
@@ -55,7 +55,7 @@ export async function render(root, ctx) {
   const q = root$('#s-q'); const sug = root$('#s-sug');
   q.addEventListener('input', () => {
     const hits = searchCompanies(data, q.value, 40).filter((c) => c.g).slice(0, 10);
-    sug.innerHTML = hits.map((c) => `<li><button type="button" data-sc="${esc(c.e)}">${esc(c.n)}<span class="muted small">　${esc(c.s)}・${esc(c.i)}</span></button></li>`).join('');
+    sug.innerHTML = hits.map((c) => `<li><button type="button" data-sc="${esc(c.e)}">${esc(c.n)}<span class="muted small">　${esc(tagOf(c))}</span></button></li>`).join('');
     sug.hidden = hits.length === 0;
     sug.querySelectorAll('[data-sc]').forEach((b) => b.addEventListener('click', () => ctx.update({ sc: b.dataset.sc, mt: '', sind: '' })));
   });

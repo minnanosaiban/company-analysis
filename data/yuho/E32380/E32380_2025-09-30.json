@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E32380",
+    "sec_code": "6196",
+    "company_name": "株式会社ストライク",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-17",
+    "doc_id": "S100XAN1"
+  },
+  "financials": {
+    "dps": 180,
+    "net_sales": 20314153000,
+    "ordinary_income": 6341778000,
+    "eps": 245.8,
+    "operating_cf": 3847407000,
+    "investing_cf": -314302000,
+    "financing_cf": -1742784000,
+    "net_assets": 21474522000,
+    "total_assets": 24763151000,
+    "bps": 1118.3,
+    "cash_end": 20149284000,
+    "equity_ratio": 0.867,
+    "roe": 0.236,
+    "per": 18,
+    "gross_profit": 11918514000,
+    "operating_income": 6332319000,
+    "income_tax_expense": 1653142000,
+    "depreciation": 180888000,
+    "capex_ppe": -246844000,
+    "current_assets": 21150281000,
+    "current_liabilities": 3036412000,
+    "noncurrent_assets": 3612869000,
+    "noncurrent_liabilities": 252216000,
+    "ppe": 1213985000,
+    "intangible_assets": 6083000,
+    "investment_securities": 826717000,
+    "treasury_stock": -682000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32380-000_2025-09-30_01_2025-12-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

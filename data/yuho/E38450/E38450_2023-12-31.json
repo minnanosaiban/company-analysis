@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E38450",
+    "sec_code": "9345",
+    "company_name": "ビズメイツ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5JO"
+  },
+  "financials": {
+    "net_sales": 3135142000,
+    "ordinary_income": 318053000,
+    "net_income": 199393000,
+    "comprehensive_income": 208303000,
+    "eps": 130.1,
+    "eps_diluted": 125.53,
+    "operating_cf": 253674000,
+    "investing_cf": -202576000,
+    "financing_cf": 519933000,
+    "net_assets": 1505620000,
+    "total_assets": 2055247000,
+    "bps": 951.34,
+    "cash_end": 1468408000,
+    "equity_ratio": 0.7321,
+    "roe": 0.181,
+    "per": 10.28,
+    "gross_profit": 2353486000,
+    "operating_income": 348606000,
+    "income_tax_expense": 124848000,
+    "current_portion_lt_loans": 36670000,
+    "depreciation": 71335000,
+    "capex_ppe": -13764000,
+    "capex_intangible": -109435000,
+    "current_assets": 1586605000,
+    "current_liabilities": 536518000,
+    "noncurrent_assets": 468641000,
+    "noncurrent_liabilities": 13108000,
+    "ppe": 46534000,
+    "intangible_assets": 220135000,
+    "noncontrolling_interests": 11000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38450-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

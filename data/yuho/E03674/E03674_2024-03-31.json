@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03674",
+    "sec_code": "8563",
+    "company_name": "株式会社大東銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TONB"
+  },
+  "financials": {
+    "ordinary_income": 1892000000,
+    "net_income": 1255000000,
+    "comprehensive_income": 2110000000,
+    "eps": 99.02,
+    "dps": 30,
+    "operating_cf": -9113000000,
+    "investing_cf": 9423000000,
+    "financing_cf": -361000000,
+    "net_assets": 38515000000,
+    "total_assets": 876894000000,
+    "bps": 2967.02,
+    "cash_end": 71932000000,
+    "equity_ratio": 0.0429,
+    "roe": 0.0341,
+    "per": 7.8,
+    "income_tax_expense": 475000000,
+    "depreciation": 448000000,
+    "capex_ppe": -712000000,
+    "capex_intangible": -351000000,
+    "ppe": 10031000000,
+    "intangible_assets": 645000000,
+    "treasury_stock": -15000000,
+    "noncontrolling_interests": 871000000,
+    "ordinary_revenue": 13579000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03674-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

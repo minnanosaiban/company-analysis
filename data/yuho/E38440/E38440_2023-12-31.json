@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E38440",
+    "sec_code": "9343",
+    "company_name": "株式会社アイビス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T51R"
+  },
+  "financials": {
+    "dps": 14,
+    "net_sales": 4086864000,
+    "ordinary_income": 428041000,
+    "eps": 84.2,
+    "eps_diluted": 81.07,
+    "operating_cf": 307591000,
+    "investing_cf": -192833000,
+    "financing_cf": 520292000,
+    "net_assets": 1289635000,
+    "total_assets": 2109325000,
+    "bps": 353.76,
+    "cash_end": 1229770000,
+    "equity_ratio": 0.61,
+    "roe": 0.337,
+    "per": 18.5,
+    "gross_profit": 2594608000,
+    "operating_income": 434102000,
+    "income_tax_expense": 153669000,
+    "interest_bearing_debt_noncurrent": 43654000,
+    "current_portion_lt_loans": 31090000,
+    "depreciation": 72894000,
+    "capex_ppe": -21992000,
+    "capex_intangible": -91811000,
+    "current_assets": 1746947000,
+    "current_liabilities": 737396000,
+    "noncurrent_assets": 362377000,
+    "noncurrent_liabilities": 82293000,
+    "ppe": 21818000,
+    "intangible_assets": 122603000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38440-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

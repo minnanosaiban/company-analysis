@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E33345",
+    "sec_code": "6695",
+    "company_name": "株式会社キャストリコ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-30",
+    "doc_id": "S100XII9"
+  },
+  "financials": {
+    "dps": 2.5,
+    "net_sales": 3609243000,
+    "ordinary_income": 131380000,
+    "eps": 36.11,
+    "operating_cf": 487534000,
+    "investing_cf": -13019000,
+    "financing_cf": -38312000,
+    "net_assets": 1475287000,
+    "total_assets": 2381344000,
+    "bps": 669.37,
+    "cash_end": 702072000,
+    "equity_ratio": 0.62,
+    "roe": 0.055,
+    "gross_profit": 792162000,
+    "operating_income": 122654000,
+    "income_tax_expense": 90473000,
+    "interest_bearing_debt_noncurrent": 308670000,
+    "current_portion_lt_loans": 39480000,
+    "capex_ppe": -6225000,
+    "capex_intangible": -6708000,
+    "current_assets": 2087087000,
+    "current_liabilities": 529315000,
+    "noncurrent_assets": 294256000,
+    "noncurrent_liabilities": 376740000,
+    "ppe": 137881000,
+    "intangible_assets": 2082000,
+    "investment_securities": 2000000,
+    "treasury_stock": -3520000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33345-000_2025-10-31_01_2026-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

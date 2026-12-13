@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E01598",
+    "sec_code": "6462",
+    "company_name": "株式会社リケン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R3B8"
+  },
+  "financials": {
+    "net_sales": 69720000000,
+    "ordinary_income": 4323000000,
+    "net_income": 1880000000,
+    "comprehensive_income": 5323000000,
+    "eps": 189.05,
+    "eps_diluted": 188.47,
+    "dps": 90,
+    "operating_cf": 7388000000,
+    "investing_cf": -2912000000,
+    "financing_cf": -1515000000,
+    "net_assets": 80142000000,
+    "total_assets": 110544000000,
+    "bps": 7507.92,
+    "cash_end": 12114000000,
+    "equity_ratio": 0.677,
+    "roe": 0.026,
+    "per": 13.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01598-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

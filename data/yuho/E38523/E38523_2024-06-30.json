@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E38523",
+    "sec_code": "2962",
+    "company_name": "株式会社テクニスコ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-27",
+    "doc_id": "S100UG1F"
+  },
+  "financials": {
+    "net_sales": 4683182000,
+    "ordinary_income": -318634000,
+    "net_income": -603632000,
+    "comprehensive_income": -414851000,
+    "eps": -67.48,
+    "operating_cf": -386636000,
+    "investing_cf": -434589000,
+    "financing_cf": 2092750000,
+    "net_assets": 4688215000,
+    "total_assets": 9509373000,
+    "bps": 512.04,
+    "cash_end": 2080097000,
+    "equity_ratio": 0.493,
+    "gross_profit": 1175911000,
+    "operating_income": -476939000,
+    "income_tax_expense": 6892000,
+    "interest_bearing_debt_current": 269800000,
+    "interest_bearing_debt_noncurrent": 2533723000,
+    "current_portion_lt_loans": 1106244000,
+    "lease_liabilities_current": 23738000,
+    "lease_liabilities_noncurrent": 35228000,
+    "depreciation": 542874000,
+    "capex_ppe": -431304000,
+    "current_assets": 5424368000,
+    "current_liabilities": 2074832000,
+    "noncurrent_assets": 4085005000,
+    "noncurrent_liabilities": 2746325000,
+    "trade_payables": 116199000,
+    "ppe": 3588165000,
+    "intangible_assets": 369602000,
+    "investment_securities": 3921000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38523-000_2024-06-30_01_2024-09-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

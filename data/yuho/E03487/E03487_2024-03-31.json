@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03487",
+    "sec_code": "3058",
+    "company_name": "株式会社三洋堂ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTD2"
+  },
+  "financials": {
+    "net_sales": 17297407000,
+    "ordinary_income": 136367000,
+    "net_income": -46500000,
+    "comprehensive_income": 14115000,
+    "eps": -6.38,
+    "operating_cf": 342391000,
+    "investing_cf": -122856000,
+    "financing_cf": -501504000,
+    "net_assets": 2619098000,
+    "total_assets": 12485512000,
+    "bps": 359.6,
+    "cash_end": 2446486000,
+    "equity_ratio": 0.21,
+    "roe": -0.018,
+    "gross_profit": 5439122000,
+    "operating_income": 84311000,
+    "income_tax_expense": 9463000,
+    "interest_bearing_debt_current": 190000000,
+    "interest_bearing_debt_noncurrent": 2013848000,
+    "current_portion_lt_loans": 459956000,
+    "depreciation": 220743000,
+    "capex_ppe": -128412000,
+    "capex_intangible": -11829000,
+    "current_assets": 8516864000,
+    "current_liabilities": 6777660000,
+    "noncurrent_assets": 3968647000,
+    "noncurrent_liabilities": 3088753000,
+    "ppe": 2617257000,
+    "intangible_assets": 106297000,
+    "investment_securities": 280735000,
+    "treasury_stock": -100520000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03487-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

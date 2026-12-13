@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35959",
+    "sec_code": "4012",
+    "company_name": "株式会社アクシス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-19",
+    "doc_id": "S100XS04"
+  },
+  "financials": {
+    "dps": 46,
+    "net_sales": 8134225000,
+    "ordinary_income": 917869000,
+    "eps": 151.03,
+    "eps_diluted": 147.24,
+    "operating_cf": 622420000,
+    "investing_cf": -82094000,
+    "financing_cf": -131913000,
+    "net_assets": 4076267000,
+    "total_assets": 5404122000,
+    "bps": 951.5,
+    "cash_end": 3430614000,
+    "equity_ratio": 0.754,
+    "roe": 0.168,
+    "per": 9.9,
+    "gross_profit": 2037746000,
+    "operating_income": 888319000,
+    "income_tax_expense": 295563000,
+    "depreciation": 16428000,
+    "capex_ppe": -1016000,
+    "capex_intangible": -27653000,
+    "current_assets": 4804343000,
+    "current_liabilities": 985414000,
+    "noncurrent_assets": 599778000,
+    "noncurrent_liabilities": 342439000,
+    "ppe": 52090000,
+    "goodwill": 155907000,
+    "intangible_assets": 191358000,
+    "investment_securities": 50211000,
+    "treasury_stock": -10345000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35959-000_2025-12-31_01_2026-03-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03228",
+    "sec_code": "9993",
+    "company_name": "株式会社ヤマザワ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-28",
+    "doc_id": "S100TICB"
+  },
+  "financials": {
+    "net_sales": 109709000000,
+    "ordinary_income": 698000000,
+    "net_income": -220000000,
+    "comprehensive_income": -205000000,
+    "eps": -20.25,
+    "dps": 27,
+    "operating_cf": 3382000000,
+    "investing_cf": -2433000000,
+    "financing_cf": -136000000,
+    "net_assets": 28162000000,
+    "total_assets": 50284000000,
+    "bps": 2582.3,
+    "cash_end": 6742000000,
+    "equity_ratio": 0.56,
+    "roe": -0.0078
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03228-000_2024-02-29_01_2024-05-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

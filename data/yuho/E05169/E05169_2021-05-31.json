@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05169",
+    "sec_code": "4829",
+    "company_name": "日本エンタープライズ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-29",
+    "doc_id": "S100UABS"
+  },
+  "financials": {
+    "net_sales": 4346995000,
+    "ordinary_income": 355499000,
+    "net_income": 134520000,
+    "comprehensive_income": 160282000,
+    "eps": 3.35,
+    "eps_diluted": 3.35,
+    "dps": 3,
+    "operating_cf": 483810000,
+    "investing_cf": -130755000,
+    "financing_cf": -330628000,
+    "net_assets": 5182093000,
+    "total_assets": 6132776000,
+    "bps": 126.06,
+    "cash_end": 4708390000,
+    "equity_ratio": 0.825,
+    "roe": 0.027,
+    "per": 64.5
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05169-000_2024-05-31_01_2024-08-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

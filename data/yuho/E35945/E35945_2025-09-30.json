@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E35945",
+    "sec_code": "4059",
+    "company_name": "株式会社まぐまぐ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-23",
+    "doc_id": "S100XBZX"
+  },
+  "financials": {
+    "net_sales": 438853000,
+    "ordinary_income": 20573000,
+    "eps": 5.06,
+    "eps_diluted": 4.96,
+    "operating_cf": 100725000,
+    "investing_cf": -23954000,
+    "financing_cf": 21299000,
+    "net_assets": 845330000,
+    "total_assets": 997509000,
+    "bps": 294.38,
+    "cash_end": 928339000,
+    "equity_ratio": 0.8474,
+    "roe": 0.0169,
+    "per": 124.48,
+    "gross_profit": 283936000,
+    "operating_income": 20234000,
+    "income_tax_expense": 950000,
+    "depreciation": 1893000,
+    "capex_ppe": -9295000,
+    "capex_intangible": -9322000,
+    "current_assets": 960806000,
+    "current_liabilities": 152178000,
+    "noncurrent_assets": 36702000,
+    "ppe": 7879000,
+    "intangible_assets": 8845000,
+    "investment_securities": 11182000,
+    "treasury_stock": -35000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35945-000_2025-09-30_01_2025-12-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

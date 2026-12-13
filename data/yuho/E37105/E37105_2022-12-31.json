@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E37105",
+    "sec_code": "4255",
+    "company_name": "THECOO株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T51K"
+  },
+  "financials": {
+    "net_sales": 4279916000,
+    "ordinary_income": -210452000,
+    "eps": -237.37,
+    "operating_cf": 188655000,
+    "investing_cf": -344906000,
+    "financing_cf": -55922000,
+    "net_assets": 1188995000,
+    "total_assets": 3004395000,
+    "bps": 572.65,
+    "cash_end": 1832762000,
+    "equity_ratio": 0.395,
+    "gross_profit": 1671153000,
+    "operating_income": -212572000,
+    "income_tax_expense": 2700000,
+    "interest_bearing_debt_noncurrent": 16800000,
+    "current_portion_lt_loans": 24960000,
+    "lease_liabilities_current": 4475000,
+    "lease_liabilities_noncurrent": 9061000,
+    "depreciation": 74572000,
+    "capex_ppe": -188312000,
+    "capex_intangible": -32032000,
+    "current_assets": 2623881000,
+    "current_liabilities": 1709844000,
+    "noncurrent_assets": 380514000,
+    "noncurrent_liabilities": 105555000,
+    "ppe": 210402000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37105-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

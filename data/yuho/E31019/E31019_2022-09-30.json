@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E31019",
+    "sec_code": "3900",
+    "company_name": "株式会社クラウドワークス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIH4"
+  },
+  "financials": {
+    "net_sales": 10574552000,
+    "ordinary_income": 946817000,
+    "net_income": 802873000,
+    "comprehensive_income": 808682000,
+    "eps": 52.6,
+    "eps_diluted": 51.74,
+    "operating_cf": 1152360000,
+    "investing_cf": -262357000,
+    "financing_cf": 8343000,
+    "net_assets": 4666240000,
+    "total_assets": 7638497000,
+    "bps": 299.66,
+    "cash_end": 5117461000,
+    "equity_ratio": 0.599,
+    "roe": 0.175,
+    "per": 32.6,
+    "gross_profit": 4812836000,
+    "operating_income": 932835000,
+    "income_tax_expense": 177597000,
+    "interest_bearing_debt_current": 103036000,
+    "interest_bearing_debt_noncurrent": 20240000,
+    "depreciation": 28376000,
+    "current_assets": 6888762000,
+    "current_liabilities": 2921266000,
+    "noncurrent_assets": 749734000,
+    "noncurrent_liabilities": 50990000,
+    "ppe": 63697000,
+    "goodwill": 91120000,
+    "intangible_assets": 111116000,
+    "treasury_stock": -120000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31019-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

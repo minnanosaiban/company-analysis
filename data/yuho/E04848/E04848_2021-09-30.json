@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04848",
+    "sec_code": "9699",
+    "company_name": "ニシオホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SHP9"
+  },
+  "financials": {
+    "net_sales": 161756000000,
+    "ordinary_income": 13450000000,
+    "net_income": 8829000000,
+    "comprehensive_income": 10099000000,
+    "eps": 318.18,
+    "eps_diluted": 317.95,
+    "dps": 85,
+    "operating_cf": 21598000000,
+    "investing_cf": -5588000000,
+    "financing_cf": -1974000000,
+    "net_assets": 110788000000,
+    "total_assets": 248933000000,
+    "bps": 3862.22,
+    "cash_end": 47370000000,
+    "equity_ratio": 0.431,
+    "roe": 0.085,
+    "per": 9.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04848-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

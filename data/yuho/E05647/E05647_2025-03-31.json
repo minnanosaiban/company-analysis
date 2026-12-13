@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05647",
+    "sec_code": "4344",
+    "company_name": "ソースネクスト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-19",
+    "doc_id": "S100VZZZ"
+  },
+  "financials": {
+    "net_sales": 11455896000,
+    "ordinary_income": -3925974000,
+    "net_income": -3896757000,
+    "comprehensive_income": -5502891000,
+    "eps": -28.65,
+    "operating_cf": -1857805000,
+    "investing_cf": -1215560000,
+    "financing_cf": 5778374000,
+    "net_assets": 9354476000,
+    "total_assets": 17209423000,
+    "bps": 53.97,
+    "cash_end": 5858654000,
+    "equity_ratio": 0.434,
+    "roe": -0.502,
+    "gross_profit": 5336500000,
+    "operating_income": -3480481000,
+    "income_tax_expense": 6844000,
+    "interest_bearing_debt_current": 3600000000,
+    "interest_bearing_debt_noncurrent": 1259498000,
+    "current_portion_lt_loans": 519312000,
+    "depreciation": 426200000,
+    "capex_ppe": -99686000,
+    "current_assets": 11342672000,
+    "current_liabilities": 6165215000,
+    "noncurrent_assets": 5866750000,
+    "noncurrent_liabilities": 1689730000,
+    "ppe": 101170000,
+    "intangible_assets": 3597334000,
+    "investment_securities": 2152084000,
+    "treasury_stock": -163142000,
+    "noncontrolling_interests": 1467150000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05647-000_2025-03-31_01_2025-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

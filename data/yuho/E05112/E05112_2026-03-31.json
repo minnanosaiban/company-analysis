@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05112",
+    "sec_code": "2656",
+    "company_name": "株式会社ベクターホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YLWG"
+  },
+  "financials": {
+    "net_sales": 156486000,
+    "ordinary_income": -660823000,
+    "net_income": -549757000,
+    "comprehensive_income": -549757000,
+    "eps": -23.04,
+    "operating_cf": -619301000,
+    "investing_cf": -335785000,
+    "financing_cf": 1298234000,
+    "net_assets": 1085858000,
+    "total_assets": 1196439000,
+    "bps": 34.61,
+    "cash_end": 423535000,
+    "equity_ratio": 0.867,
+    "roe": -0.866,
+    "gross_profit": 156390000,
+    "operating_income": -593102000,
+    "income_tax_expense": 1330000,
+    "lease_liabilities_current": 877000,
+    "lease_liabilities_noncurrent": 1741000,
+    "depreciation": 8205000,
+    "capex_ppe": -404827000,
+    "current_assets": 898026000,
+    "current_liabilities": 89838000,
+    "noncurrent_assets": 298412000,
+    "noncurrent_liabilities": 20742000,
+    "ppe": 158950000,
+    "intangible_assets": 46472000,
+    "treasury_stock": -94952000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05112-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

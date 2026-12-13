@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E30126",
+    "sec_code": "1429",
+    "company_name": "株式会社日本アクア",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-27",
+    "doc_id": "S100XUQB"
+  },
+  "financials": {
+    "dps": 35,
+    "net_sales": 33670846000,
+    "ordinary_income": 2794127000,
+    "eps": 59.42,
+    "operating_cf": 1510471000,
+    "investing_cf": -603119000,
+    "financing_cf": -755491000,
+    "net_assets": 11633907000,
+    "total_assets": 25810383000,
+    "bps": 361.17,
+    "cash_end": 2415160000,
+    "equity_ratio": 0.451,
+    "roe": 0.171,
+    "per": 14.5,
+    "gross_profit": 7738522000,
+    "operating_income": 2774429000,
+    "income_tax_expense": 1000242000,
+    "interest_bearing_debt_current": 4800000000,
+    "lease_liabilities_current": 12676000,
+    "depreciation": 214095000,
+    "capex_ppe": -472377000,
+    "capex_intangible": -31432000,
+    "current_assets": 20015299000,
+    "current_liabilities": 14090615000,
+    "noncurrent_assets": 5795084000,
+    "noncurrent_liabilities": 85860000,
+    "ppe": 4480123000,
+    "intangible_assets": 88785000,
+    "investment_securities": 3944000,
+    "treasury_stock": -1536812000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30126-000_2025-12-31_01_2026-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E30119",
+    "sec_code": "6085",
+    "company_name": "アーキテクツ・スタジオ・ジャパン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TODR"
+  },
+  "financials": {
+    "net_sales": 592868000,
+    "ordinary_income": -236217000,
+    "net_income": -361355000,
+    "comprehensive_income": -361355000,
+    "eps": -147.05,
+    "operating_cf": -204231000,
+    "investing_cf": -90719000,
+    "financing_cf": 245026000,
+    "net_assets": 63254000,
+    "total_assets": 544186000,
+    "bps": 20.57,
+    "cash_end": 263120000,
+    "equity_ratio": 0.113,
+    "roe": -3.273,
+    "gross_profit": 509700000,
+    "operating_income": -216506000,
+    "income_tax_expense": 4086000,
+    "interest_bearing_debt_noncurrent": 212459000,
+    "current_portion_lt_loans": 35158000,
+    "depreciation": 19684000,
+    "capex_ppe": -23404000,
+    "capex_intangible": -23020000,
+    "current_assets": 466362000,
+    "current_liabilities": 268472000,
+    "noncurrent_assets": 77824000,
+    "noncurrent_liabilities": 212459000,
+    "investment_securities": 10000000,
+    "treasury_stock": -274000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30119-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

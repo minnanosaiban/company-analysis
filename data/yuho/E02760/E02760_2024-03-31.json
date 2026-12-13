@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02760",
+    "sec_code": "9932",
+    "company_name": "杉本商事株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TPDS"
+  },
+  "financials": {
+    "net_sales": 46636218000,
+    "ordinary_income": 2824067000,
+    "net_income": 1876722000,
+    "comprehensive_income": 2822424000,
+    "eps": 186.22,
+    "dps": 70,
+    "operating_cf": 2523944000,
+    "investing_cf": -1112560000,
+    "financing_cf": -706522000,
+    "net_assets": 35958099000,
+    "total_assets": 42599648000,
+    "bps": 3567.9,
+    "cash_end": 8414882000,
+    "equity_ratio": 0.844,
+    "roe": 0.054,
+    "per": 12.2,
+    "gross_profit": 9293623000,
+    "operating_income": 2281209000,
+    "income_tax_expense": 836740000,
+    "depreciation": 270663000,
+    "capex_ppe": -1002112000,
+    "capex_intangible": -254216000,
+    "current_assets": 26707008000,
+    "current_liabilities": 5424559000,
+    "noncurrent_assets": 15892639000,
+    "noncurrent_liabilities": 1216989000,
+    "ppe": 9413812000,
+    "goodwill": 297625000,
+    "intangible_assets": 822682000,
+    "investment_securities": 4718216000,
+    "treasury_stock": -2550013000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02760-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

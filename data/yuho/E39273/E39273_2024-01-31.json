@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E39273",
+    "sec_code": "168A",
+    "company_name": "株式会社イタミアート",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-30",
+    "doc_id": "S100TBYC"
+  },
+  "financials": {
+    "net_sales": 3112305000,
+    "ordinary_income": 221504000,
+    "eps": 145.9,
+    "operating_cf": 236849000,
+    "investing_cf": -252570000,
+    "financing_cf": 129540000,
+    "net_assets": 421087000,
+    "total_assets": 2526843000,
+    "bps": 401.04,
+    "cash_end": 339276000,
+    "equity_ratio": 0.167,
+    "roe": 0.443,
+    "gross_profit": 1207069000,
+    "operating_income": 192856000,
+    "income_tax_expense": 87485000,
+    "interest_bearing_debt_noncurrent": 1251664000,
+    "current_portion_of_bonds": 100000000,
+    "current_portion_lt_loans": 333354000,
+    "lease_liabilities_current": 17888000,
+    "lease_liabilities_noncurrent": 9873000,
+    "depreciation": 169195000,
+    "capex_ppe": -230430000,
+    "capex_intangible": -8892000,
+    "current_assets": 897785000,
+    "current_liabilities": 810579000,
+    "noncurrent_assets": 1629058000,
+    "noncurrent_liabilities": 1295175000,
+    "ppe": 1527054000,
+    "intangible_assets": 25108000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39273-000_2024-01-31_01_2024-04-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

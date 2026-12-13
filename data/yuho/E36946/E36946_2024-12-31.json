@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36946",
+    "sec_code": "4375",
+    "company_name": "セーフィー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VI1H"
+  },
+  "financials": {
+    "net_sales": 15049858000,
+    "ordinary_income": -623592000,
+    "net_income": -1552485000,
+    "comprehensive_income": -1552232000,
+    "eps": -28.07,
+    "operating_cf": -101078000,
+    "investing_cf": -274539000,
+    "financing_cf": -38717000,
+    "net_assets": 8569167000,
+    "total_assets": 11024087000,
+    "bps": 153.97,
+    "cash_end": 6699232000,
+    "equity_ratio": 0.774,
+    "gross_profit": 7336299000,
+    "operating_income": -580565000,
+    "income_tax_expense": 14585000,
+    "interest_bearing_debt_noncurrent": 892000,
+    "current_portion_lt_loans": 1656000,
+    "depreciation": 2560000,
+    "capex_ppe": -49525000,
+    "current_assets": 10246326000,
+    "current_liabilities": 2408521000,
+    "noncurrent_assets": 777163000,
+    "noncurrent_liabilities": 46399000,
+    "ppe": 487000,
+    "investment_securities": 567842000,
+    "treasury_stock": -216000,
+    "noncontrolling_interests": 22156000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36946-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

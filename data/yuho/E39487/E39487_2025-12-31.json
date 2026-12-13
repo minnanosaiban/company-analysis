@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E39487",
+    "sec_code": "175A",
+    "company_name": "株式会社Will Smart",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-24",
+    "doc_id": "S100XT2X"
+  },
+  "financials": {
+    "net_sales": 805211000,
+    "ordinary_income": -259697000,
+    "eps": -283.2,
+    "operating_cf": -122204000,
+    "investing_cf": -61390000,
+    "financing_cf": 180162000,
+    "net_assets": 3183000,
+    "total_assets": 436972000,
+    "bps": 2.16,
+    "cash_end": 104621000,
+    "equity_ratio": 0.007,
+    "gross_profit": 231157000,
+    "operating_income": -283087000,
+    "income_tax_expense": 1362000,
+    "interest_bearing_debt_current": 326038000,
+    "interest_bearing_debt_noncurrent": 6800000,
+    "current_portion_lt_loans": 2040000,
+    "lease_liabilities_current": 371000,
+    "lease_liabilities_noncurrent": 264000,
+    "depreciation": 32181000,
+    "capex_ppe": -6034000,
+    "capex_intangible": -55434000,
+    "current_assets": 405663000,
+    "current_liabilities": 426724000,
+    "noncurrent_assets": 31308000,
+    "noncurrent_liabilities": 7064000,
+    "inventories": 17727000,
+    "ppe": 4092000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39487-000_2025-12-31_01_2026-03-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E04182",
+    "sec_code": "9067",
+    "company_name": "株式会社丸運",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R2P9"
+  },
+  "financials": {
+    "ordinary_income": 1432000000,
+    "net_income": 1285000000,
+    "comprehensive_income": 1045000000,
+    "eps": 44.5,
+    "dps": 8,
+    "operating_cf": 2525000000,
+    "investing_cf": -1321000000,
+    "financing_cf": -651000000,
+    "net_assets": 22446000000,
+    "total_assets": 38028000000,
+    "bps": 774.07,
+    "cash_end": 2094000000,
+    "equity_ratio": 0.588,
+    "roe": 0.059,
+    "per": 6.6,
+    "net_sales": 51409000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04182-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

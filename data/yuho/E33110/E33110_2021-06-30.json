@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E33110",
+    "sec_code": "6548",
+    "company_name": "株式会社旅工房",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFDI"
+  },
+  "financials": {
+    "net_sales": 918950000,
+    "ordinary_income": -1463649000,
+    "net_income": -1808806000,
+    "comprehensive_income": -1816935000,
+    "eps": -375.65,
+    "operating_cf": -2996912000,
+    "investing_cf": -128204000,
+    "financing_cf": 3882772000,
+    "net_assets": 108071000,
+    "total_assets": 5014137000,
+    "bps": 19.02,
+    "cash_end": 3460508000,
+    "equity_ratio": 0.019,
+    "roe": -2.225
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33110-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

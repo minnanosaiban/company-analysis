@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E41847",
+    "sec_code": "589A",
+    "company_name": "ネイス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-27",
+    "doc_id": "S100ZITA"
+  },
+  "financials": {
+    "net_sales": 3654948000,
+    "ordinary_income": 606311000,
+    "eps": 93.44,
+    "eps_diluted": 87.63,
+    "operating_cf": 833206000,
+    "investing_cf": -254697000,
+    "financing_cf": 290196000,
+    "net_assets": 1080278000,
+    "total_assets": 3222059000,
+    "bps": 241.06,
+    "cash_end": 1944576000,
+    "equity_ratio": 0.335,
+    "roe": 0.547,
+    "per": 14.89,
+    "gross_profit": 1829927000,
+    "operating_income": 511521000,
+    "income_tax_expense": 216633000,
+    "interest_bearing_debt_noncurrent": 85760000,
+    "current_portion_lt_loans": 52427000,
+    "depreciation": 107717000,
+    "capex_ppe": -151208000,
+    "capex_intangible": -3480000,
+    "current_assets": 2306581000,
+    "current_liabilities": 1626797000,
+    "noncurrent_assets": 915477000,
+    "noncurrent_liabilities": 514983000,
+    "ppe": 428985000,
+    "intangible_assets": 13308000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41847-000_2026-08-31_01_2026-11-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

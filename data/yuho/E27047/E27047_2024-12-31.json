@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E27047",
+    "sec_code": "3667",
+    "company_name": "株式会社enish",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VIQU"
+  },
+  "financials": {
+    "net_sales": 3317109000,
+    "ordinary_income": -862336000,
+    "eps": -36.09,
+    "operating_cf": -966899000,
+    "investing_cf": -124754000,
+    "financing_cf": 1146748000,
+    "net_assets": 889460000,
+    "total_assets": 1760793000,
+    "bps": 32.99,
+    "cash_end": 762807000,
+    "equity_ratio": 0.503,
+    "gross_profit": 29525000,
+    "operating_income": -815689000,
+    "income_tax_expense": 3813000,
+    "interest_bearing_debt_current": 300000000,
+    "lease_liabilities_current": 654000,
+    "lease_liabilities_noncurrent": 1691000,
+    "depreciation": 4808000,
+    "capex_ppe": -1566000,
+    "current_assets": 1488477000,
+    "current_liabilities": 867701000,
+    "noncurrent_assets": 272316000,
+    "noncurrent_liabilities": 3631000,
+    "investment_securities": 40659000,
+    "treasury_stock": -191000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27047-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03093",
+    "sec_code": "8166",
+    "company_name": "株式会社タカキュー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TJ94"
+  },
+  "financials": {
+    "net_sales": 10026675000,
+    "ordinary_income": 52407000,
+    "eps": -4.19,
+    "operating_cf": -258383000,
+    "investing_cf": 66012000,
+    "financing_cf": -166155000,
+    "net_assets": -1915660000,
+    "total_assets": 5610794000,
+    "bps": -78.62,
+    "cash_end": 1130438000,
+    "equity_ratio": -0.341,
+    "per": -15.98,
+    "gross_profit": 6156362000,
+    "operating_income": -40608000,
+    "income_tax_expense": 74015000,
+    "interest_bearing_debt_current": 2873000000,
+    "interest_bearing_debt_noncurrent": 996400000,
+    "current_portion_lt_loans": 121950000,
+    "lease_liabilities_current": 40527000,
+    "depreciation": 173167000,
+    "capex_ppe": -15381000,
+    "capex_intangible": -50425000,
+    "current_assets": 3322662000,
+    "current_liabilities": 5472396000,
+    "noncurrent_assets": 2288131000,
+    "noncurrent_liabilities": 2054058000,
+    "ppe": 144011000,
+    "intangible_assets": 281049000,
+    "treasury_stock": -26505000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03093-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

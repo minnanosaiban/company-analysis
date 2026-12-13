@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36398",
+    "sec_code": "4179",
+    "company_name": "株式会社ジーネクスト",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YIOX"
+  },
+  "financials": {
+    "net_sales": 1015668000,
+    "ordinary_income": -71837000,
+    "net_income": -72252000,
+    "comprehensive_income": -72252000,
+    "eps": -13.32,
+    "operating_cf": -162564000,
+    "investing_cf": -37151000,
+    "financing_cf": -31712000,
+    "net_assets": 96891000,
+    "total_assets": 435201000,
+    "bps": 14.01,
+    "cash_end": 182835000,
+    "equity_ratio": 0.175,
+    "gross_profit": 384323000,
+    "operating_income": -70183000,
+    "income_tax_expense": 415000,
+    "interest_bearing_debt_noncurrent": 73420000,
+    "current_portion_lt_loans": 29612000,
+    "depreciation": 521000,
+    "current_assets": 386188000,
+    "current_liabilities": 261611000,
+    "noncurrent_assets": 49012000,
+    "noncurrent_liabilities": 76698000,
+    "trade_payables": 107460000,
+    "ppe": 1216000,
+    "goodwill": 6734000,
+    "intangible_assets": 8288000,
+    "investment_securities": 31978000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36398-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

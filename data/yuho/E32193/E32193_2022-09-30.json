@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E32193",
+    "sec_code": "6198",
+    "company_name": "株式会社キャリア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SI8Q"
+  },
+  "financials": {
+    "net_sales": 16338109000,
+    "ordinary_income": 366031000,
+    "net_income": 195610000,
+    "comprehensive_income": 225020000,
+    "eps": 23,
+    "eps_diluted": 23,
+    "operating_cf": 938025000,
+    "investing_cf": -312197000,
+    "financing_cf": -9803000,
+    "net_assets": 1644749000,
+    "total_assets": 4925630000,
+    "bps": 176.37,
+    "cash_end": 2228724000,
+    "equity_ratio": 0.305,
+    "roe": 0.139,
+    "per": 14.13,
+    "gross_profit": 3633314000,
+    "operating_income": 356181000,
+    "income_tax_expense": 137954000,
+    "interest_bearing_debt_current": 1210335000,
+    "depreciation": 51381000,
+    "capex_ppe": -213806000,
+    "capex_intangible": -22545000,
+    "current_assets": 4262284000,
+    "current_liabilities": 3148691000,
+    "noncurrent_assets": 663346000,
+    "noncurrent_liabilities": 132190000,
+    "ppe": 319829000,
+    "intangible_assets": 57851000,
+    "treasury_stock": -152306000,
+    "noncontrolling_interests": 94823000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32193-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

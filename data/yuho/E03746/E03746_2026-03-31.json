@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03746",
+    "sec_code": "8772",
+    "company_name": "株式会社アサックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YI2V"
+  },
+  "financials": {
+    "ordinary_income": 6084217000,
+    "net_income": 3949447000,
+    "comprehensive_income": 4369628000,
+    "eps": 119.76,
+    "dps": 22,
+    "operating_cf": -6583584000,
+    "investing_cf": -316183000,
+    "financing_cf": 7353789000,
+    "net_assets": 52789007000,
+    "total_assets": 130180783000,
+    "bps": 1600.83,
+    "cash_end": 8106992000,
+    "equity_ratio": 0.406,
+    "roe": 0.0748,
+    "per": 6.87,
+    "operating_income": 5819760000,
+    "income_tax_expense": 2132123000,
+    "interest_bearing_debt_noncurrent": 50694364000,
+    "current_portion_lt_loans": 23747167000,
+    "depreciation": 143643000,
+    "capex_ppe": -26597000,
+    "current_assets": 121566899000,
+    "current_liabilities": 25230727000,
+    "noncurrent_assets": 8613884000,
+    "noncurrent_liabilities": 52161048000,
+    "ppe": 6697947000,
+    "intangible_assets": 98362000,
+    "treasury_stock": -1250000,
+    "net_sales": 8779361000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03746-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

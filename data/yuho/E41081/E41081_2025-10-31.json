@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E41081",
+    "sec_code": "462A",
+    "company_name": "株式会社ＦＵＮＤＩＮＮＯ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-29",
+    "doc_id": "S100XI5B"
+  },
+  "financials": {
+    "ordinary_income": 211363000,
+    "net_income": 395689000,
+    "comprehensive_income": 395689000,
+    "eps": 17.35,
+    "operating_cf": 402075000,
+    "investing_cf": -31559000,
+    "financing_cf": 175230000,
+    "net_assets": 4842127000,
+    "total_assets": 5426528000,
+    "bps": 210.43,
+    "cash_end": 4497445000,
+    "equity_ratio": 0.892,
+    "roe": 0.087,
+    "operating_income": 213722000,
+    "income_tax_expense": 4156000,
+    "current_portion_lt_loans": 1232000,
+    "depreciation": 15609000,
+    "capex_ppe": -4840000,
+    "capex_intangible": -20491000,
+    "current_assets": 5055205000,
+    "current_liabilities": 584327000,
+    "noncurrent_assets": 371323000,
+    "noncurrent_liabilities": 74000,
+    "ppe": 89031000,
+    "intangible_assets": 20109000,
+    "investment_securities": 71000,
+    "net_sales": 2501057000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41081-000_2025-10-31_01_2026-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E03727",
+    "sec_code": "8462",
+    "company_name": "フューチャーベンチャーキャピタル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-22",
+    "doc_id": "S100R1E2"
+  },
+  "financials": {
+    "net_sales": 454000000,
+    "ordinary_income": -14000000,
+    "net_income": -37000000,
+    "comprehensive_income": -20000000,
+    "eps": -4.17,
+    "operating_cf": -290000000,
+    "investing_cf": 9000000,
+    "financing_cf": -64000000,
+    "net_assets": 2731000000,
+    "total_assets": 3046000000,
+    "bps": 291.85,
+    "cash_end": 1794000000,
+    "equity_ratio": 0.853
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03727-000_2023-03-31_01_2023-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

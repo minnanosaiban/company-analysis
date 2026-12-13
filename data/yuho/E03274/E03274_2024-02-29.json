@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03274",
+    "sec_code": "7520",
+    "company_name": "株式会社エコス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-23",
+    "doc_id": "S100TH6K"
+  },
+  "financials": {
+    "net_sales": 126377000000,
+    "ordinary_income": 5928000000,
+    "net_income": 3578000000,
+    "comprehensive_income": 3746000000,
+    "eps": 320.51,
+    "eps_diluted": 320.08,
+    "dps": 60,
+    "operating_cf": 7362000000,
+    "investing_cf": -3289000000,
+    "financing_cf": -423000000,
+    "net_assets": 23274000000,
+    "total_assets": 52179000000,
+    "bps": 2077.85,
+    "cash_end": 12669000000,
+    "equity_ratio": 0.446,
+    "roe": 0.165,
+    "per": 7.1,
+    "gross_profit": 33539000000,
+    "operating_income": 5714000000,
+    "income_tax_expense": 1562000000,
+    "interest_bearing_debt_noncurrent": 6648000000,
+    "current_portion_lt_loans": 5148000000,
+    "depreciation": 1704000000,
+    "current_assets": 22149000000,
+    "current_liabilities": 20417000000,
+    "noncurrent_assets": 30030000000,
+    "noncurrent_liabilities": 8488000000,
+    "ppe": 21039000000,
+    "intangible_assets": 853000000,
+    "investment_securities": 425000000,
+    "treasury_stock": -837000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03274-000_2024-02-29_01_2024-05-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

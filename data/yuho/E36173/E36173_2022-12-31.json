@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36173",
+    "sec_code": "7359",
+    "company_name": "株式会社東京通信グループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T525"
+  },
+  "financials": {
+    "net_sales": 5071918000,
+    "ordinary_income": -45084000,
+    "net_income": -265256000,
+    "comprehensive_income": -267352000,
+    "eps": -26.85,
+    "operating_cf": 257220000,
+    "investing_cf": -307381000,
+    "financing_cf": 36406000,
+    "net_assets": 879146000,
+    "total_assets": 3884705000,
+    "bps": 87.99,
+    "cash_end": 898182000,
+    "equity_ratio": 0.224,
+    "gross_profit": 4221977000,
+    "operating_income": -54522000,
+    "income_tax_expense": 199711000,
+    "interest_bearing_debt_noncurrent": 1515521000,
+    "current_portion_lt_loans": 339016000,
+    "depreciation": 281669000,
+    "capex_ppe": -46333000,
+    "capex_intangible": -76479000,
+    "current_assets": 1677044000,
+    "current_liabilities": 1049036000,
+    "noncurrent_assets": 2207661000,
+    "noncurrent_liabilities": 1956522000,
+    "ppe": 59959000,
+    "goodwill": 660657000,
+    "intangible_assets": 1904938000,
+    "investment_securities": 20000000,
+    "treasury_stock": -171000,
+    "noncontrolling_interests": 9903000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36173-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

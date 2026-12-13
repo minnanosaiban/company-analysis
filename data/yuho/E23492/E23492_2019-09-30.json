@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E23492",
+    "sec_code": "3636",
+    "company_name": "株式会社三菱総合研究所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-19",
+    "doc_id": "S100SHP0"
+  },
+  "financials": {
+    "net_sales": 90029000000,
+    "ordinary_income": 5718000000,
+    "net_income": 3599000000,
+    "comprehensive_income": 3165000000,
+    "eps": 221.58,
+    "dps": 95,
+    "operating_cf": 8726000000,
+    "investing_cf": -2768000000,
+    "financing_cf": -2360000000,
+    "net_assets": 54843000000,
+    "total_assets": 84568000000,
+    "bps": 2950.94,
+    "cash_end": 25657000000,
+    "equity_ratio": 0.567,
+    "roe": 0.076,
+    "per": 16.18
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E23492-000_2023-09-30_01_2023-12-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

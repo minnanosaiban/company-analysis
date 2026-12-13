@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E41108",
+    "sec_code": "478A",
+    "company_name": "株式会社フツパー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XU0K"
+  },
+  "financials": {
+    "net_sales": 1256503000,
+    "ordinary_income": 385738000,
+    "eps": 34.85,
+    "eps_diluted": 31.65,
+    "operating_cf": 205222000,
+    "investing_cf": -23511000,
+    "financing_cf": 1435564000,
+    "net_assets": 2070519000,
+    "total_assets": 2355354000,
+    "bps": 206.23,
+    "cash_end": 1895006000,
+    "equity_ratio": 0.879,
+    "roe": 0.255,
+    "per": 35.87,
+    "gross_profit": 816719000,
+    "operating_income": 396535000,
+    "income_tax_expense": 51727000,
+    "interest_bearing_debt_noncurrent": 46980000,
+    "current_portion_lt_loans": 11020000,
+    "depreciation": 4620000,
+    "capex_ppe": -8559000,
+    "capex_intangible": -9179000,
+    "current_assets": 2305656000,
+    "current_liabilities": 227217000,
+    "noncurrent_assets": 49697000,
+    "noncurrent_liabilities": 57617000,
+    "ppe": 8288000,
+    "intangible_assets": 9457000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41108-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

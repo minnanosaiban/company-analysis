@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05643",
+    "sec_code": "3826",
+    "company_name": "株式会社システムインテグレータ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIQ3"
+  },
+  "financials": {
+    "dps": 8,
+    "net_sales": 4486027000,
+    "ordinary_income": 416189000,
+    "eps": 25.62,
+    "operating_cf": 625565000,
+    "investing_cf": -123683000,
+    "financing_cf": -168944000,
+    "net_assets": 2869261000,
+    "total_assets": 3780088000,
+    "bps": 262.81,
+    "cash_end": 1964228000,
+    "equity_ratio": 0.759,
+    "roe": 0.1,
+    "per": 16.3,
+    "gross_profit": 1576595000,
+    "operating_income": 406848000,
+    "income_tax_expense": 144348000,
+    "depreciation": 227984000,
+    "capex_ppe": -14575000,
+    "capex_intangible": -70053000,
+    "current_assets": 3092768000,
+    "current_liabilities": 910826000,
+    "noncurrent_assets": 687319000,
+    "ppe": 68005000,
+    "intangible_assets": 319033000,
+    "investment_securities": 98222000,
+    "treasury_stock": -90566000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05643-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

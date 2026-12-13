@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00707",
+    "sec_code": "9470",
+    "company_name": "株式会社学研ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIWK"
+  },
+  "financials": {
+    "net_sales": 143564000000,
+    "ordinary_income": 5273000000,
+    "net_income": 2321000000,
+    "comprehensive_income": 2059000000,
+    "eps": 62.7,
+    "eps_diluted": 61.99,
+    "dps": 50,
+    "operating_cf": 5971000000,
+    "investing_cf": -1588000000,
+    "financing_cf": -22000000,
+    "net_assets": 36239000000,
+    "total_assets": 103741000000,
+    "bps": 967.7,
+    "cash_end": 24765000000,
+    "equity_ratio": 0.346,
+    "roe": 0.062,
+    "per": 25.9
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00707-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

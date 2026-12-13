@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E40354",
+    "sec_code": "323A",
+    "company_name": "株式会社フライヤー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-25",
+    "doc_id": "S100Y68H"
+  },
+  "financials": {
+    "net_sales": 1068695000,
+    "ordinary_income": 30410000,
+    "net_income": 13305000,
+    "comprehensive_income": 13305000,
+    "eps": 3.9,
+    "eps_diluted": 3.83,
+    "operating_cf": 34528000,
+    "investing_cf": -379970000,
+    "financing_cf": 397909000,
+    "net_assets": 306806000,
+    "total_assets": 1255616000,
+    "bps": 88.38,
+    "cash_end": 478380000,
+    "equity_ratio": 0.241,
+    "roe": 0.044,
+    "per": 109.5,
+    "gross_profit": 865119000,
+    "operating_income": 30508000,
+    "income_tax_expense": 23602000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 430846000,
+    "current_portion_lt_loans": 60654000,
+    "depreciation": 5309000,
+    "capex_ppe": -8683000,
+    "current_assets": 585531000,
+    "current_liabilities": 517963000,
+    "noncurrent_assets": 670084000,
+    "noncurrent_liabilities": 430846000,
+    "ppe": 35607000,
+    "goodwill": 567392000,
+    "intangible_assets": 568269000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40354-000_2026-02-28_01_2026-05-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

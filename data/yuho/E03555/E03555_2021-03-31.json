@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03555",
+    "sec_code": "8336",
+    "company_name": "株式会社武蔵野銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSOF"
+  },
+  "financials": {
+    "ordinary_income": 12807000000,
+    "net_income": 8022000000,
+    "comprehensive_income": 16406000000,
+    "eps": 239.57,
+    "eps_diluted": 239.46,
+    "dps": 80,
+    "operating_cf": 425702000000,
+    "investing_cf": -57734000000,
+    "financing_cf": -2685000000,
+    "net_assets": 249179000000,
+    "total_assets": 5319971000000,
+    "bps": 7439.22,
+    "cash_end": 739274000000,
+    "equity_ratio": 0.0468,
+    "roe": 0.0331,
+    "per": 7.62,
+    "ordinary_revenue": 71418000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03555-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

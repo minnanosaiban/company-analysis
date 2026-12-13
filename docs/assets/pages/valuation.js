@@ -1,11 +1,11 @@
 // バリュエーション散布図: 財務指標を2軸でプロット。業種などで色分け、中央値の十字線、外れ値の除外、強調表示。
-import { FIELD, esc, fmtValue, isNum, splitCsv } from '../lib/fields.js?v=f8d7b5ad02';
-import { periodRows } from '../lib/data.js?v=f8d7b5ad02';
-import { applyFilters } from '../lib/filters.js?v=f8d7b5ad02';
-import { renderSelector } from '../lib/selector_ui.js?v=f8d7b5ad02';
-import { renderPicker, renderFilterBanner, optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
-import { clipBounds, markerSizes, categoryPalette, quantile } from '../lib/chartdata.js?v=f8d7b5ad02';
+import { FIELD, esc, fmtValue, isNum, splitCsv, bySec } from '../lib/fields.js?v=e38669b0c4';
+import { periodRows } from '../lib/data.js?v=e38669b0c4';
+import { applyFilters } from '../lib/filters.js?v=e38669b0c4';
+import { renderSelector } from '../lib/selector_ui.js?v=e38669b0c4';
+import { renderPicker, renderFilterBanner, optionsHtml } from '../lib/ui_common.js?v=e38669b0c4';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=e38669b0c4';
+import { clipBounds, markerSizes, categoryPalette, quantile } from '../lib/chartdata.js?v=e38669b0c4';
 
 const AXIS_KEYS = ['roe', 'per', 'equity_ratio', 'eps', 'dps', 'bps', 'net_sales', 'net_income', 'gross_profit', 'total_assets', 'net_assets', 'operating_cf'];
 const SIZE_KEYS = ['none', 'net_sales', 'net_income', 'total_assets', 'gross_profit'];
@@ -169,7 +169,7 @@ export async function render(root, ctx) {
   }
 
   // ── 表
-  const tbl = [...rows].sort((a, b) => a.sec.localeCompare(b.sec));
+  const tbl = [...rows].sort((a, b) => bySec(a.sec, b.sec));
   root.querySelector('#table').innerHTML = `
     <div class="table-wrap"><table class="data"><thead><tr>
       <th class="l">会社</th><th class="l">業種</th><th class="l">FY</th><th class="l">基準</th>

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E39171",
+    "sec_code": "5619",
+    "company_name": "マーソ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-26",
+    "doc_id": "S100XU72"
+  },
+  "financials": {
+    "net_sales": 1078086000,
+    "ordinary_income": -33437000,
+    "net_income": -23005000,
+    "comprehensive_income": -24313000,
+    "eps": -6.51,
+    "operating_cf": -25347000,
+    "investing_cf": -50226000,
+    "financing_cf": -56673000,
+    "net_assets": 1948984000,
+    "total_assets": 2116485000,
+    "bps": 555.51,
+    "cash_end": 1675916000,
+    "equity_ratio": 0.921,
+    "gross_profit": 823722000,
+    "operating_income": -33937000,
+    "income_tax_expense": 1969000,
+    "depreciation": 3905000,
+    "capex_ppe": -258000,
+    "capex_intangible": -240000,
+    "current_assets": 1928728000,
+    "current_liabilities": 167500000,
+    "noncurrent_assets": 187756000,
+    "ppe": 362000,
+    "intangible_assets": 3922000,
+    "investment_securities": 109759000,
+    "treasury_stock": -49177000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39171-000_2025-12-31_01_2026-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

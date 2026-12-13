@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E40979",
+    "sec_code": "441A",
+    "company_name": "NE株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-07-23",
+    "doc_id": "S100YRYV"
+  },
+  "financials": {
+    "net_sales": 4068430000,
+    "ordinary_income": 1444435000,
+    "eps": 31.03,
+    "eps_diluted": 30.55,
+    "operating_cf": 1175633000,
+    "investing_cf": -188200000,
+    "financing_cf": 48531000,
+    "net_assets": 4598002000,
+    "total_assets": 5149912000,
+    "bps": 139.06,
+    "cash_end": 3632472000,
+    "equity_ratio": 0.893,
+    "roe": 0.249,
+    "per": 9.89,
+    "gross_profit": 2960198000,
+    "operating_income": 1461233000,
+    "income_tax_expense": 353740000,
+    "depreciation": 168173000,
+    "capex_ppe": -40463000,
+    "capex_intangible": -113757000,
+    "current_assets": 4549154000,
+    "current_liabilities": 513180000,
+    "noncurrent_assets": 600758000,
+    "noncurrent_liabilities": 38729000,
+    "ppe": 257385000,
+    "intangible_assets": 185018000,
+    "treasury_stock": -42000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40979-000_2026-04-30_01_2026-07-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

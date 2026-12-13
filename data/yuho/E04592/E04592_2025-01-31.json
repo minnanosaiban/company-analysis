@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E04592",
+    "sec_code": "9636",
+    "company_name": "株式会社きんえい",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-04-23",
+    "doc_id": "S100VMUV"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 3571956000,
+    "ordinary_income": 292176000,
+    "eps": 55.44,
+    "operating_cf": 526924000,
+    "investing_cf": -311741000,
+    "financing_cf": -203351000,
+    "net_assets": 2580682000,
+    "total_assets": 5923128000,
+    "bps": 925.62,
+    "cash_end": 87080000,
+    "equity_ratio": 0.436,
+    "roe": 0.061,
+    "per": 72.1,
+    "operating_income": 282628000,
+    "income_tax_expense": 87092000,
+    "interest_bearing_debt_current": 250000000,
+    "current_portion_lt_loans": 243750000,
+    "depreciation": 293013000,
+    "capex_ppe": -345098000,
+    "current_assets": 908084000,
+    "current_liabilities": 1284567000,
+    "noncurrent_assets": 5015043000,
+    "noncurrent_liabilities": 2057878000,
+    "ppe": 4052408000,
+    "intangible_assets": 1735000,
+    "investment_securities": 23831000,
+    "treasury_stock": -112637000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04592-000_2025-01-31_01_2025-04-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

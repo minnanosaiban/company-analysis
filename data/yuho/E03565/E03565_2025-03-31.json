@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03565",
+    "sec_code": "8365",
+    "company_name": "株式会社富山銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W4TK"
+  },
+  "financials": {
+    "ordinary_income": 1291000000,
+    "net_income": 954000000,
+    "comprehensive_income": -1518000000,
+    "eps": 177.35,
+    "dps": 50,
+    "operating_cf": -4042000000,
+    "investing_cf": 1867000000,
+    "financing_cf": -454000000,
+    "net_assets": 29352000000,
+    "total_assets": 548418000000,
+    "bps": 5339.53,
+    "cash_end": 29795000000,
+    "equity_ratio": 0.051,
+    "roe": 0.0324,
+    "per": 8.62,
+    "income_tax_expense": 306000000,
+    "depreciation": 496000000,
+    "capex_ppe": -296000000,
+    "capex_intangible": -105000000,
+    "ppe": 8448000000,
+    "intangible_assets": 345000000,
+    "treasury_stock": -195000000,
+    "noncontrolling_interests": 905000000,
+    "ordinary_revenue": 9675000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03565-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

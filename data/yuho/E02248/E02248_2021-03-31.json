@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02248",
+    "sec_code": "7208",
+    "company_name": "株式会社カネミツ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TSP9"
+  },
+  "financials": {
+    "net_sales": 7034151000,
+    "ordinary_income": -398253000,
+    "net_income": -109550000,
+    "comprehensive_income": -131761000,
+    "eps": -21.42,
+    "dps": 26.5,
+    "operating_cf": 563742000,
+    "investing_cf": -434043000,
+    "financing_cf": 885924000,
+    "net_assets": 9147667000,
+    "total_assets": 14146735000,
+    "bps": 1756.25,
+    "cash_end": 2676903000,
+    "equity_ratio": 0.635
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02248-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

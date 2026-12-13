@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E30908",
+    "sec_code": "9467",
+    "company_name": "株式会社アルファポリス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSMY"
+  },
+  "financials": {
+    "net_sales": 9288579000,
+    "ordinary_income": 2426044000,
+    "eps": 155.49,
+    "operating_cf": 1618854000,
+    "investing_cf": 25848000,
+    "financing_cf": 24442000,
+    "net_assets": 10285722000,
+    "total_assets": 12436001000,
+    "bps": 1061.79,
+    "cash_end": 8771740000,
+    "equity_ratio": 0.827,
+    "roe": 0.158,
+    "per": 17.51,
+    "gross_profit": 6998202000,
+    "operating_income": 2417261000,
+    "income_tax_expense": 949625000,
+    "interest_bearing_debt_noncurrent": 37959000,
+    "current_portion_lt_loans": 25040000,
+    "lease_liabilities_current": 1324000,
+    "lease_liabilities_noncurrent": 2369000,
+    "depreciation": 27597000,
+    "capex_ppe": -4849000,
+    "current_assets": 12098101000,
+    "current_liabilities": 2109950000,
+    "noncurrent_assets": 337900000,
+    "noncurrent_liabilities": 40328000,
+    "ppe": 30053000,
+    "intangible_assets": 33842000,
+    "treasury_stock": -637000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30908-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

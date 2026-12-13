@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03597",
+    "sec_code": "8393",
+    "company_name": "株式会社宮崎銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSEZ"
+  },
+  "financials": {
+    "ordinary_income": 10828000000,
+    "net_income": 7125000000,
+    "comprehensive_income": -1565000000,
+    "eps": 413.44,
+    "eps_diluted": 412.01,
+    "dps": 100,
+    "operating_cf": 161683000000,
+    "investing_cf": 44964000000,
+    "financing_cf": -1813000000,
+    "net_assets": 148541000000,
+    "total_assets": 3325076000000,
+    "bps": 8593.83,
+    "cash_end": 559281000000,
+    "equity_ratio": 0.0445,
+    "roe": 0.0475,
+    "per": 5.76,
+    "ordinary_revenue": 56838000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03597-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03993",
+    "sec_code": "8894",
+    "company_name": "株式会社REVOLUTION",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-30",
+    "doc_id": "S100SP0P"
+  },
+  "financials": {
+    "net_sales": 2026016000,
+    "ordinary_income": -67878000,
+    "net_income": 3034000,
+    "comprehensive_income": 17956000,
+    "eps": 0.01,
+    "eps_diluted": 0,
+    "operating_cf": -712345000,
+    "investing_cf": -43932000,
+    "financing_cf": 1213922000,
+    "net_assets": 1677105000,
+    "total_assets": 3598198000,
+    "bps": 4.19,
+    "cash_end": 1186812000,
+    "equity_ratio": 0.466,
+    "roe": 0.002,
+    "per": 1845.7,
+    "gross_profit": 541707000,
+    "operating_income": -69417000,
+    "income_tax_expense": 625000,
+    "interest_bearing_debt_current": 1000000000,
+    "interest_bearing_debt_noncurrent": 400000000,
+    "depreciation": 33839000,
+    "capex_ppe": -11767000,
+    "current_assets": 3484558000,
+    "current_liabilities": 1448614000,
+    "noncurrent_assets": 113639000,
+    "noncurrent_liabilities": 472478000,
+    "ppe": 22269000,
+    "intangible_assets": 8516000,
+    "investment_securities": 6750000,
+    "treasury_stock": -1972000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03993-000_2023-10-31_01_2024-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

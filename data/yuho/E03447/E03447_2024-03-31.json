@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03447",
+    "sec_code": "3352",
+    "company_name": "株式会社バッファロー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-19",
+    "doc_id": "S100TNCN"
+  },
+  "financials": {
+    "net_sales": 11216804000,
+    "ordinary_income": 459607000,
+    "net_income": 114988000,
+    "comprehensive_income": 115152000,
+    "eps": 49.07,
+    "dps": 55,
+    "operating_cf": 543877000,
+    "investing_cf": -131238000,
+    "financing_cf": -138028000,
+    "net_assets": 5994210000,
+    "total_assets": 8493250000,
+    "bps": 2557.88,
+    "cash_end": 2947187000,
+    "equity_ratio": 0.706,
+    "roe": 0.0192,
+    "per": 27.8,
+    "gross_profit": 5326530000,
+    "operating_income": 413180000,
+    "income_tax_expense": 194400000,
+    "interest_bearing_debt_current": 14700000,
+    "lease_liabilities_current": 23115000,
+    "lease_liabilities_noncurrent": 68036000,
+    "depreciation": 169509000,
+    "capex_ppe": -142661000,
+    "current_assets": 5410652000,
+    "current_liabilities": 1618156000,
+    "noncurrent_assets": 3082597000,
+    "noncurrent_liabilities": 880883000,
+    "ppe": 1901913000,
+    "intangible_assets": 9292000,
+    "treasury_stock": -117000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03447-000_2024-03-31_01_2024-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

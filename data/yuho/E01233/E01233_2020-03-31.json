@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E01233",
+    "sec_code": "5632",
+    "company_name": "三菱製鋼株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TPHI"
+  },
+  "financials": {
+    "net_sales": 117138000000,
+    "ordinary_income": -259000000,
+    "net_income": -13932000000,
+    "comprehensive_income": -18522000000,
+    "eps": -905.62,
+    "operating_cf": -924000000,
+    "investing_cf": -7546000000,
+    "financing_cf": 11813000000,
+    "net_assets": 48615000000,
+    "total_assets": 141391000000,
+    "bps": 2789.01,
+    "cash_end": 29281000000,
+    "equity_ratio": 0.304,
+    "roe": -0.273
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01233-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

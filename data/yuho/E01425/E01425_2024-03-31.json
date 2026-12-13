@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01425",
+    "sec_code": "5939",
+    "company_name": "株式会社大谷工業",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TUEM"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 7911545000,
+    "ordinary_income": 426080000,
+    "eps": 429.38,
+    "operating_cf": 183989000,
+    "investing_cf": -241340000,
+    "financing_cf": 451088000,
+    "net_assets": 3726797000,
+    "total_assets": 7189471000,
+    "bps": 4783.03,
+    "cash_end": 1558532000,
+    "equity_ratio": 0.518,
+    "roe": 0.094,
+    "per": 18,
+    "gross_profit": 1547211000,
+    "operating_income": 420285000,
+    "income_tax_expense": 116719000,
+    "interest_bearing_debt_current": 48000000,
+    "interest_bearing_debt_noncurrent": 425000000,
+    "current_portion_lt_loans": 50000000,
+    "lease_liabilities_current": 627000,
+    "lease_liabilities_noncurrent": 2142000,
+    "depreciation": 149819000,
+    "current_assets": 5657751000,
+    "current_liabilities": 2416330000,
+    "noncurrent_assets": 1531720000,
+    "noncurrent_liabilities": 1046344000,
+    "ppe": 1223705000,
+    "intangible_assets": 28364000,
+    "investment_securities": 129602000,
+    "treasury_stock": -2586000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01425-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

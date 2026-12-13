@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E41715",
+    "sec_code": "634A",
+    "company_name": "株式会社レイヤード",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-29",
+    "doc_id": "S100Z4Z3"
+  },
+  "financials": {
+    "net_sales": 1461181000,
+    "ordinary_income": 128737000,
+    "eps": 44.52,
+    "operating_cf": 113900000,
+    "investing_cf": -12876000,
+    "financing_cf": 37188000,
+    "net_assets": 392887000,
+    "total_assets": 776101000,
+    "bps": 174.18,
+    "cash_end": 421375000,
+    "equity_ratio": 0.505,
+    "roe": 0.293,
+    "gross_profit": 914515000,
+    "operating_income": 127305000,
+    "income_tax_expense": 34344000,
+    "interest_bearing_debt_noncurrent": 108000000,
+    "current_portion_lt_loans": 23676000,
+    "lease_liabilities_current": 620000,
+    "lease_liabilities_noncurrent": 1654000,
+    "depreciation": 22194000,
+    "capex_ppe": -2698000,
+    "capex_intangible": -17299000,
+    "current_assets": 654201000,
+    "current_liabilities": 261729000,
+    "noncurrent_assets": 121899000,
+    "noncurrent_liabilities": 121484000,
+    "ppe": 26009000,
+    "intangible_assets": 62040000,
+    "investment_securities": 450000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41715-000_2026-06-30_01_2026-09-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

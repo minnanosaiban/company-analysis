@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05042",
+    "sec_code": "4728",
+    "company_name": "株式会社トーセ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-19",
+    "doc_id": "S100ZIUS"
+  },
+  "financials": {
+    "net_sales": 6316537000,
+    "ordinary_income": 332657000,
+    "net_income": 717444000,
+    "comprehensive_income": 851099000,
+    "eps": 94.66,
+    "dps": 25,
+    "operating_cf": -218943000,
+    "investing_cf": 1365888000,
+    "financing_cf": -189546000,
+    "net_assets": 6823446000,
+    "total_assets": 8198601000,
+    "bps": 894.57,
+    "cash_end": 2356379000,
+    "equity_ratio": 0.827,
+    "roe": 0.111,
+    "per": 6.9,
+    "gross_profit": 1433762000,
+    "operating_income": 284381000,
+    "income_tax_expense": 207485000,
+    "depreciation": 80388000,
+    "capex_ppe": -103343000,
+    "capex_intangible": -4515000,
+    "current_assets": 5323508000,
+    "current_liabilities": 986183000,
+    "noncurrent_assets": 2875092000,
+    "noncurrent_liabilities": 388971000,
+    "ppe": 1437940000,
+    "intangible_assets": 39708000,
+    "investment_securities": 720808000,
+    "treasury_stock": -173586000,
+    "noncontrolling_interests": 43122000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05042-000_2026-08-31_01_2026-11-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05716",
+    "sec_code": "2164",
+    "company_name": "株式会社地域新聞社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-27",
+    "doc_id": "S100UUU5"
+  },
+  "financials": {
+    "net_sales": 2977195000,
+    "ordinary_income": 16988000,
+    "eps": 1.55,
+    "eps_diluted": 1.5,
+    "operating_cf": 127867000,
+    "investing_cf": -59531000,
+    "financing_cf": 29713000,
+    "net_assets": 302271000,
+    "total_assets": 1246599000,
+    "bps": 113.2,
+    "cash_end": 572176000,
+    "equity_ratio": 0.242,
+    "roe": 0.015,
+    "per": 239.56,
+    "gross_profit": 2128158000,
+    "operating_income": 34307000,
+    "income_tax_expense": 2646000,
+    "interest_bearing_debt_current": 200000000,
+    "interest_bearing_debt_noncurrent": 90060000,
+    "current_portion_lt_loans": 75818000,
+    "depreciation": 28556000,
+    "capex_ppe": -18456000,
+    "capex_intangible": -32642000,
+    "current_assets": 1060761000,
+    "current_liabilities": 666278000,
+    "noncurrent_assets": 185837000,
+    "noncurrent_liabilities": 278049000,
+    "ppe": 42206000,
+    "intangible_assets": 62114000,
+    "treasury_stock": -806000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05716-000_2024-08-31_01_2024-11-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

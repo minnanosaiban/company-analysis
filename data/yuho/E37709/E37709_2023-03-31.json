@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37709",
+    "sec_code": "7794",
+    "company_name": "株式会社イーディーピー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TWR1"
+  },
+  "financials": {
+    "net_sales": 2707217000,
+    "ordinary_income": 1280724000,
+    "eps": 72.47,
+    "eps_diluted": 69.21,
+    "operating_cf": 1184225000,
+    "investing_cf": -1886624000,
+    "financing_cf": 1862248000,
+    "net_assets": 4930502000,
+    "total_assets": 6016457000,
+    "bps": 375.74,
+    "cash_end": 2239570000,
+    "equity_ratio": 0.82,
+    "roe": 0.261,
+    "per": 39.38,
+    "gross_profit": 1824825000,
+    "operating_income": 1280928000,
+    "income_tax_expense": 388869000,
+    "interest_bearing_debt_noncurrent": 231630000,
+    "current_portion_lt_loans": 118424000,
+    "depreciation": 317090000,
+    "capex_ppe": -1884391000,
+    "capex_intangible": -2233000,
+    "current_assets": 2962243000,
+    "current_liabilities": 740545000,
+    "noncurrent_assets": 3054213000,
+    "noncurrent_liabilities": 345409000,
+    "ppe": 2965512000,
+    "intangible_assets": 6270000,
+    "treasury_stock": -1674000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37709-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

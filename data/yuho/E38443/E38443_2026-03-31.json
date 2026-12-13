@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E38443",
+    "sec_code": "7120",
+    "company_name": "株式会社ＳＨＩＮＫＯ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-18",
+    "doc_id": "S100YE1C"
+  },
+  "financials": {
+    "dps": 43,
+    "net_sales": 19383783000,
+    "ordinary_income": 926342000,
+    "eps": 143.53,
+    "operating_cf": -435933000,
+    "investing_cf": -64865000,
+    "financing_cf": 461914000,
+    "net_assets": 2273884000,
+    "total_assets": 8768702000,
+    "bps": 483.4,
+    "cash_end": 1495527000,
+    "equity_ratio": 0.259,
+    "roe": 0.336,
+    "per": 6.03,
+    "gross_profit": 4502420000,
+    "operating_income": 913401000,
+    "income_tax_expense": 261129000,
+    "interest_bearing_debt_current": 700000000,
+    "lease_liabilities_current": 120048000,
+    "lease_liabilities_noncurrent": 376068000,
+    "depreciation": 105794000,
+    "capex_ppe": -27496000,
+    "capex_intangible": -18463000,
+    "current_assets": 7392076000,
+    "current_liabilities": 4706927000,
+    "noncurrent_assets": 1376626000,
+    "noncurrent_liabilities": 1787890000,
+    "inventories": 445239000,
+    "ppe": 297997000,
+    "intangible_assets": 84319000,
+    "treasury_stock": -529957000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38443-000_2026-03-31_01_2026-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

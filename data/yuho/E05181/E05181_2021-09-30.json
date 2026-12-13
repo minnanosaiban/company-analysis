@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05181",
+    "sec_code": "9446",
+    "company_name": "株式会社サカイホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIS4"
+  },
+  "financials": {
+    "net_sales": 15133953000,
+    "ordinary_income": 1148727000,
+    "net_income": 742132000,
+    "comprehensive_income": 933780000,
+    "eps": 71.96,
+    "eps_diluted": 71.32,
+    "dps": 25,
+    "operating_cf": 1733701000,
+    "investing_cf": -23968000,
+    "financing_cf": -1863110000,
+    "net_assets": 3228406000,
+    "total_assets": 25907631000,
+    "bps": 310.44,
+    "cash_end": 4726442000,
+    "equity_ratio": 0.124,
+    "roe": 0.259,
+    "per": 10.1
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05181-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

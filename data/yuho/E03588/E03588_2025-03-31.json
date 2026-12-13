@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03588",
+    "sec_code": "8386",
+    "company_name": "株式会社百十四銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W116"
+  },
+  "financials": {
+    "ordinary_income": 19910000000,
+    "net_income": 13700000000,
+    "comprehensive_income": 2823000000,
+    "eps": 481.23,
+    "eps_diluted": 481.16,
+    "dps": 145,
+    "operating_cf": -130700000000,
+    "investing_cf": -94110000000,
+    "financing_cf": -3764000000,
+    "net_assets": 328273000000,
+    "total_assets": 5753583000000,
+    "bps": 11550.34,
+    "cash_end": 817900000000,
+    "equity_ratio": 0.057,
+    "roe": 0.0416,
+    "per": 7.22,
+    "income_tax_expense": 5700000000,
+    "depreciation": 2936000000,
+    "capex_ppe": -2153000000,
+    "capex_intangible": -2005000000,
+    "ppe": 37520000000,
+    "intangible_assets": 5407000000,
+    "treasury_stock": -565000000,
+    "ordinary_revenue": 90007000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03588-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E03286",
+    "sec_code": "7544",
+    "company_name": "株式会社スリーエフ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-30",
+    "doc_id": "S100VTUR"
+  },
+  "financials": {
+    "ordinary_income": 1003000000,
+    "net_income": 289000000,
+    "comprehensive_income": 672000000,
+    "eps": 38.24,
+    "dps": 10,
+    "operating_cf": 519000000,
+    "investing_cf": -40000000,
+    "financing_cf": -397000000,
+    "net_assets": 4440000000,
+    "total_assets": 5113000000,
+    "bps": 508.31,
+    "cash_end": 4157000000,
+    "equity_ratio": 0.753,
+    "roe": 0.077,
+    "per": 11.1,
+    "gross_profit": 1047000000,
+    "operating_income": 997000000,
+    "income_tax_expense": 382000000,
+    "depreciation": 8000000,
+    "capex_ppe": -46000000,
+    "current_assets": 4485000000,
+    "current_liabilities": 642000000,
+    "noncurrent_assets": 628000000,
+    "noncurrent_liabilities": 31000000,
+    "ppe": 358000000,
+    "investment_securities": 38000000,
+    "treasury_stock": -86000000,
+    "noncontrolling_interests": 589000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03286-000_2025-02-28_01_2025-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

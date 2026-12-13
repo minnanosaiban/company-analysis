@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04540",
+    "sec_code": "9713",
+    "company_name": "株式会社ロイヤルホテル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TR81"
+  },
+  "financials": {
+    "net_sales": 26397000000,
+    "ordinary_income": -2129000000,
+    "net_income": 13315000000,
+    "comprehensive_income": 13347000000,
+    "eps": 1252.77,
+    "eps_diluted": 934.58,
+    "operating_cf": 81000000,
+    "investing_cf": 53419000000,
+    "financing_cf": -42698000000,
+    "net_assets": 18942000000,
+    "total_assets": 32105000000,
+    "bps": 829.4,
+    "cash_end": 14361000000,
+    "equity_ratio": 0.59,
+    "roe": 0.76,
+    "per": 1.1,
+    "gross_profit": 20675000000,
+    "operating_income": -2986000000,
+    "income_tax_expense": 13000000,
+    "lease_liabilities_noncurrent": 38000000,
+    "depreciation": 1408000000,
+    "capex_ppe": -479000000,
+    "capex_intangible": -105000000,
+    "current_assets": 17305000000,
+    "current_liabilities": 5387000000,
+    "noncurrent_assets": 14799000000,
+    "noncurrent_liabilities": 7774000000,
+    "ppe": 812000000,
+    "intangible_assets": 266000000,
+    "investment_securities": 221000000,
+    "treasury_stock": -61000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04540-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

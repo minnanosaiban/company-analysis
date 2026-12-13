@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E31291",
+    "sec_code": "3223",
+    "company_name": "株式会社エスエルディー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TINN"
+  },
+  "financials": {
+    "dps": 32000,
+    "net_sales": 3090422000,
+    "ordinary_income": -188354000,
+    "eps": -173.46,
+    "operating_cf": -216067000,
+    "investing_cf": 24580000,
+    "financing_cf": 52336000,
+    "net_assets": 240439000,
+    "total_assets": 1045681000,
+    "bps": -379.67,
+    "cash_end": 338695000,
+    "equity_ratio": 0.229,
+    "gross_profit": 2385069000,
+    "operating_income": -259613000,
+    "income_tax_expense": 5490000,
+    "interest_bearing_debt_current": 63570000,
+    "interest_bearing_debt_noncurrent": 44880000,
+    "current_portion_lt_loans": 76223000,
+    "depreciation": 16913000,
+    "current_assets": 681621000,
+    "current_liabilities": 675478000,
+    "noncurrent_assets": 353414000,
+    "noncurrent_liabilities": 129762000,
+    "ppe": 61355000,
+    "intangible_assets": 1270000,
+    "investment_securities": 1500000,
+    "treasury_stock": -168000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31291-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

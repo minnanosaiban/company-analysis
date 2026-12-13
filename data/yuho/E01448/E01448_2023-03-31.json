@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E01448",
+    "sec_code": "5979",
+    "company_name": "カネソウ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TVRI"
+  },
+  "financials": {
+    "dps": 200,
+    "net_sales": 8096323000,
+    "ordinary_income": 1050932000,
+    "eps": 498.59,
+    "operating_cf": 856899000,
+    "investing_cf": 39138000,
+    "financing_cf": -215866000,
+    "net_assets": 14007625000,
+    "total_assets": 16583421000,
+    "bps": 9838.82,
+    "cash_end": 1084861000,
+    "equity_ratio": 0.845,
+    "roe": 0.052,
+    "per": 7.9,
+    "gross_profit": 3074871000,
+    "operating_income": 1012495000,
+    "income_tax_expense": 353561000,
+    "lease_liabilities_current": 2904000,
+    "lease_liabilities_noncurrent": 10166000,
+    "depreciation": 311203000,
+    "capex_ppe": -553694000,
+    "capex_intangible": -5810000,
+    "current_assets": 12519349000,
+    "current_liabilities": 1102773000,
+    "noncurrent_assets": 4064071000,
+    "noncurrent_liabilities": 1473022000,
+    "ppe": 3588389000,
+    "intangible_assets": 42130000,
+    "investment_securities": 109795000,
+    "treasury_stock": -69828000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01448-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

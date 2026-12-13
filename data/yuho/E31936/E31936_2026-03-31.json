@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E31936",
+    "sec_code": "3926",
+    "company_name": "株式会社オープンドア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YKIK"
+  },
+  "financials": {
+    "net_sales": 2453720000,
+    "ordinary_income": -34159000,
+    "net_income": -1131339000,
+    "comprehensive_income": -868955000,
+    "eps": -36.48,
+    "operating_cf": -11807000,
+    "investing_cf": -59076000,
+    "net_assets": 3477748000,
+    "total_assets": 4065046000,
+    "bps": 111.51,
+    "cash_end": 2136941000,
+    "equity_ratio": 0.851,
+    "roe": -0.291,
+    "per": -8.7,
+    "gross_profit": 1544087000,
+    "operating_income": -45179000,
+    "income_tax_expense": 66938000,
+    "depreciation": 32657000,
+    "capex_ppe": -41105000,
+    "capex_intangible": -8000000,
+    "current_assets": 2748861000,
+    "current_liabilities": 544698000,
+    "noncurrent_assets": 1316185000,
+    "noncurrent_liabilities": 42600000,
+    "ppe": 57000,
+    "investment_securities": 930430000,
+    "treasury_stock": -17666000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31936-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E35554",
+    "sec_code": "7689",
+    "company_name": "株式会社コパ・コーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-29",
+    "doc_id": "S100VUGE"
+  },
+  "financials": {
+    "net_sales": 2052289000,
+    "ordinary_income": -278838000,
+    "eps": -147.75,
+    "operating_cf": -209139000,
+    "investing_cf": -15367000,
+    "financing_cf": -71000,
+    "net_assets": 1039659000,
+    "total_assets": 1272331000,
+    "bps": 350.9,
+    "cash_end": 658733000,
+    "equity_ratio": 0.817,
+    "roe": -0.348,
+    "gross_profit": 889486000,
+    "operating_income": -281839000,
+    "income_tax_expense": 690000,
+    "depreciation": 51235000,
+    "capex_intangible": -18083000,
+    "current_assets": 1265753000,
+    "current_liabilities": 215752000,
+    "noncurrent_assets": 6578000,
+    "noncurrent_liabilities": 16920000,
+    "inventories": 410208000,
+    "treasury_stock": -337000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35554-000_2025-02-28_01_2025-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

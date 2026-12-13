@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E04763",
+    "sec_code": "9734",
+    "company_name": "株式会社精養軒",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-04-26",
+    "doc_id": "S100QN53"
+  },
+  "financials": {
+    "net_sales": 1887583000,
+    "ordinary_income": -303624000,
+    "eps": -118.8,
+    "operating_cf": -251906000,
+    "investing_cf": 570420000,
+    "financing_cf": -3454000,
+    "net_assets": 1744556000,
+    "total_assets": 4919224000,
+    "bps": 670.86,
+    "cash_end": 691816000,
+    "equity_ratio": 0.355,
+    "gross_profit": 949861000,
+    "operating_income": -372136000,
+    "income_tax_expense": 1010000,
+    "lease_liabilities_current": 3722000,
+    "lease_liabilities_noncurrent": 11158000,
+    "depreciation": 44127000,
+    "capex_ppe": -25746000,
+    "current_assets": 3258053000,
+    "current_liabilities": 360801000,
+    "noncurrent_assets": 1661170000,
+    "noncurrent_liabilities": 2813866000,
+    "inventories": 26084000,
+    "ppe": 968370000,
+    "intangible_assets": 2982000,
+    "investment_securities": 667517000,
+    "treasury_stock": -20761000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04763-000_2023-01-31_01_2023-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

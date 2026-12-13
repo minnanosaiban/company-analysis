@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03663",
+    "sec_code": "8541",
+    "company_name": "株式会社　愛媛銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W2BD"
+  },
+  "financials": {
+    "ordinary_income": 7835000000,
+    "net_income": 5715000000,
+    "comprehensive_income": -452000000,
+    "eps": 146.47,
+    "dps": 34,
+    "operating_cf": 44113000000,
+    "investing_cf": 20825000000,
+    "financing_cf": -1250000000,
+    "net_assets": 135716000000,
+    "total_assets": 2962667000000,
+    "bps": 3469.25,
+    "cash_end": 267968000000,
+    "equity_ratio": 0.0457,
+    "roe": 0.0419,
+    "per": 7.32,
+    "income_tax_expense": 2156000000,
+    "depreciation": 1693000000,
+    "capex_ppe": -605000000,
+    "capex_intangible": -983000000,
+    "ppe": 28329000000,
+    "intangible_assets": 2503000000,
+    "treasury_stock": -532000000,
+    "noncontrolling_interests": 260000000,
+    "ordinary_revenue": 66146000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03663-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

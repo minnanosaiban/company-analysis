@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E23250",
+    "sec_code": "8714",
+    "company_name": "株式会社池田泉州ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TNFM"
+  },
+  "financials": {
+    "ordinary_income": 4946000000,
+    "net_income": 3943000000,
+    "comprehensive_income": -1216000000,
+    "eps": 11.4,
+    "eps_diluted": 11.39,
+    "dps": 7.5,
+    "operating_cf": 17352000000,
+    "investing_cf": 50863000000,
+    "financing_cf": -2896000000,
+    "net_assets": 232373000000,
+    "total_assets": 5492164000000,
+    "bps": 729.15,
+    "cash_end": 801973000000,
+    "equity_ratio": 0.0418,
+    "roe": 0.0169,
+    "per": 14.29,
+    "ordinary_revenue": 86062000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E23250-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

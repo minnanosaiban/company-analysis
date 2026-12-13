@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04768",
+    "sec_code": "8584",
+    "company_name": "株式会社ジャックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TUC0"
+  },
+  "financials": {
+    "ordinary_income": 26786000000,
+    "net_income": 18316000000,
+    "comprehensive_income": 22777000000,
+    "eps": 528.97,
+    "eps_diluted": 526.78,
+    "dps": 160,
+    "operating_cf": -152023000000,
+    "investing_cf": -7311000000,
+    "financing_cf": 186121000000,
+    "net_assets": 192217000000,
+    "total_assets": 3215006000000,
+    "bps": 5386.05,
+    "cash_end": 138578000000,
+    "equity_ratio": 0.058,
+    "roe": 0.1029,
+    "per": 5.82,
+    "net_sales": 164070000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04768-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

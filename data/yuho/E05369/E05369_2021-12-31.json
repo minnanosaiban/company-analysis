@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E05369",
+    "sec_code": "3727",
+    "company_name": "株式会社アプリックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T57K"
+  },
+  "financials": {
+    "net_sales": 3504680000,
+    "ordinary_income": -104204000,
+    "net_income": -106739000,
+    "comprehensive_income": -107003000,
+    "eps": -4.83,
+    "operating_cf": 59862000,
+    "investing_cf": -34746000,
+    "financing_cf": 3064000,
+    "net_assets": 2053896000,
+    "total_assets": 2766895000,
+    "bps": 91.81,
+    "cash_end": 1341244000,
+    "equity_ratio": 0.734,
+    "lease_liabilities_current": 8545000,
+    "lease_liabilities_noncurrent": 27772000,
+    "current_assets": 2068819000,
+    "current_liabilities": 708823000,
+    "noncurrent_assets": 756963000,
+    "trade_receivables": 564130000,
+    "inventories": 91927000,
+    "trade_payables": 374850000,
+    "ppe": 5780000,
+    "goodwill": 467796000,
+    "intangible_assets": 155965000,
+    "treasury_stock": -26331000,
+    "noncontrolling_interests": 6259000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05369-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

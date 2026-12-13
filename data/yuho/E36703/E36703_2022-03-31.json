@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E36703",
+    "sec_code": "7380",
+    "company_name": "株式会社十六フィナンシャルグループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TN9I"
+  },
+  "financials": {
+    "ordinary_income": 26798000000,
+    "net_income": 17191000000,
+    "comprehensive_income": 6505000000,
+    "eps": 460.45,
+    "eps_diluted": 459.61,
+    "dps": 70,
+    "operating_cf": 1124175000000,
+    "investing_cf": 82701000000,
+    "financing_cf": -7116000000,
+    "net_assets": 402604000000,
+    "total_assets": 8375332000000,
+    "bps": 10799.17,
+    "cash_end": 2130686000000,
+    "equity_ratio": 0.0476,
+    "roe": 0.0436,
+    "per": 4.71,
+    "ordinary_revenue": 117350000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36703-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03567",
+    "sec_code": "8362",
+    "company_name": "株式会社福井銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-19",
+    "doc_id": "S100VYU1"
+  },
+  "financials": {
+    "ordinary_income": 8701000000,
+    "net_income": 7166000000,
+    "comprehensive_income": -2726000000,
+    "eps": 309.15,
+    "dps": 58,
+    "operating_cf": 112072000000,
+    "investing_cf": -133386000000,
+    "financing_cf": -2357000000,
+    "net_assets": 136450000000,
+    "total_assets": 4286795000000,
+    "bps": 5759.83,
+    "cash_end": 871194000000,
+    "equity_ratio": 0.0318,
+    "roe": 0.0526,
+    "per": 5.81,
+    "income_tax_expense": 1648000000,
+    "depreciation": 1618000000,
+    "capex_ppe": -834000000,
+    "capex_intangible": -392000000,
+    "ppe": 29843000000,
+    "intangible_assets": 1234000000,
+    "treasury_stock": -826000000,
+    "noncontrolling_interests": 71000000,
+    "ordinary_revenue": 64366000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03567-000_2025-03-31_01_2025-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E02371",
+    "sec_code": "7972",
+    "company_name": "株式会社イトーキ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T4WS"
+  },
+  "financials": {
+    "net_sales": 115905000000,
+    "ordinary_income": 2437000000,
+    "net_income": 1166000000,
+    "comprehensive_income": 1441000000,
+    "eps": 25.82,
+    "eps_diluted": 25.67,
+    "dps": 15,
+    "operating_cf": 2774000000,
+    "investing_cf": -1170000000,
+    "financing_cf": -2658000000,
+    "net_assets": 45076000000,
+    "total_assets": 103898000000,
+    "bps": 992.89,
+    "cash_end": 15797000000,
+    "equity_ratio": 0.432,
+    "roe": 0.026,
+    "per": 14
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02371-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

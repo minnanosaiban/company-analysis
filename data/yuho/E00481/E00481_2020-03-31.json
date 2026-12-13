@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00481",
+    "sec_code": "2908",
+    "company_name": "フジッコ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TRGI"
+  },
+  "financials": {
+    "net_sales": 66171000000,
+    "ordinary_income": 4838000000,
+    "net_income": 3100000000,
+    "comprehensive_income": 2572000000,
+    "eps": 103.58,
+    "eps_diluted": 103.53,
+    "dps": 40,
+    "operating_cf": 5427000000,
+    "investing_cf": -4419000000,
+    "financing_cf": -1625000000,
+    "net_assets": 68376000000,
+    "total_assets": 81068000000,
+    "bps": 2282.9,
+    "cash_end": 14605000000,
+    "equity_ratio": 0.843,
+    "roe": 0.046,
+    "per": 18.8
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00481-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

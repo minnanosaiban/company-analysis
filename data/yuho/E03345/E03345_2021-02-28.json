@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03345",
+    "sec_code": "2651",
+    "company_name": "株式会社ローソン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-05-25",
+    "doc_id": "S100QTB3"
+  },
+  "financials": {
+    "ordinary_income": 37610000000,
+    "net_income": 8689000000,
+    "comprehensive_income": 10046000000,
+    "eps": 86.84,
+    "eps_diluted": 86.78,
+    "dps": 150,
+    "operating_cf": 227954000000,
+    "investing_cf": -29983000000,
+    "financing_cf": -140642000000,
+    "net_assets": 272931000000,
+    "total_assets": 1365430000000,
+    "bps": 2674.53,
+    "cash_end": 401136000000,
+    "equity_ratio": 0.196,
+    "roe": 0.0323,
+    "per": 57.29,
+    "lease_liabilities_noncurrent": 886605000000,
+    "current_assets": 669298000000,
+    "current_liabilities": 853385000000,
+    "noncurrent_assets": 1502788000000,
+    "trade_receivables": 207273000000,
+    "inventories": 22539000000,
+    "trade_payables": 213398000000,
+    "ppe": 166829000000,
+    "goodwill": 39224000000,
+    "intangible_assets": 56044000000,
+    "equity_method_investments": 6592000000,
+    "treasury_stock": -991000000,
+    "noncontrolling_interests": 3634000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03345-000_2023-02-28_01_2023-05-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

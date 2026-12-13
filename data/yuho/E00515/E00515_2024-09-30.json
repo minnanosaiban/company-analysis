@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E00515",
+    "sec_code": "2926",
+    "company_name": "株式会社　篠崎屋",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-19",
+    "doc_id": "S100UYYA"
+  },
+  "financials": {
+    "net_sales": 2785774000,
+    "ordinary_income": -6056000,
+    "eps": -2,
+    "operating_cf": -117881000,
+    "investing_cf": 28680000,
+    "financing_cf": -18750000,
+    "net_assets": 1010671000,
+    "total_assets": 1285082000,
+    "bps": 71.39,
+    "cash_end": 518524000,
+    "equity_ratio": 0.786,
+    "gross_profit": 789330000,
+    "operating_income": -9349000,
+    "income_tax_expense": 12976000,
+    "capex_ppe": -10205000,
+    "capex_intangible": -319000,
+    "current_assets": 683364000,
+    "current_liabilities": 271710000,
+    "noncurrent_assets": 601717000,
+    "noncurrent_liabilities": 2700000,
+    "ppe": 220829000,
+    "intangible_assets": 3129000,
+    "treasury_stock": -40896000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00515-000_2024-09-30_01_2024-12-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

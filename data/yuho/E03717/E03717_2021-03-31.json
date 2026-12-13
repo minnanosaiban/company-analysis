@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03717",
+    "sec_code": "8746",
+    "company_name": "第一商品株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TY5B"
+  },
+  "financials": {
+    "net_sales": 6901538000,
+    "ordinary_income": -1370947000,
+    "net_income": -996135000,
+    "comprehensive_income": -902228000,
+    "eps": -60.17,
+    "operating_cf": -2204639000,
+    "investing_cf": 195561000,
+    "financing_cf": -79195000,
+    "net_assets": 5501802000,
+    "total_assets": 9763869000,
+    "bps": 285.25,
+    "cash_end": 1888940000,
+    "equity_ratio": 0.563,
+    "roe": -0.175
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03717-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

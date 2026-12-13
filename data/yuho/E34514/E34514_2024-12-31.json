@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E34514",
+    "sec_code": "6232",
+    "company_name": "株式会社ＡＣＳＬ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VITW"
+  },
+  "financials": {
+    "net_sales": 2655602000,
+    "ordinary_income": -2188320000,
+    "net_income": -2371396000,
+    "comprehensive_income": -2366980000,
+    "eps": -159.94,
+    "operating_cf": -1902755000,
+    "investing_cf": -46895000,
+    "financing_cf": 1691498000,
+    "net_assets": 194605000,
+    "total_assets": 4563259000,
+    "bps": 6.14,
+    "cash_end": 1243580000,
+    "equity_ratio": 0.02,
+    "gross_profit": 150895000,
+    "operating_income": -2293221000,
+    "income_tax_expense": 2423000,
+    "interest_bearing_debt_current": 1320097000,
+    "interest_bearing_debt_noncurrent": 1440000000,
+    "depreciation": 140916000,
+    "capex_ppe": -21964000,
+    "capex_intangible": -60088000,
+    "current_assets": 3877782000,
+    "current_liabilities": 2129691000,
+    "noncurrent_assets": 685476000,
+    "noncurrent_liabilities": 2238962000,
+    "ppe": 3724000,
+    "intangible_assets": 111643000,
+    "investment_securities": 197577000,
+    "treasury_stock": -414000,
+    "noncontrolling_interests": 382000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34514-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

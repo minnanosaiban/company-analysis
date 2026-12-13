@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03599",
+    "sec_code": "8395",
+    "company_name": "株式会社佐賀銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W553"
+  },
+  "financials": {
+    "ordinary_income": 11001000000,
+    "net_income": 7496000000,
+    "comprehensive_income": -5078000000,
+    "eps": 444.35,
+    "eps_diluted": 441.27,
+    "dps": 90,
+    "operating_cf": -23726000000,
+    "investing_cf": 95407000000,
+    "financing_cf": -1433000000,
+    "net_assets": 116374000000,
+    "total_assets": 3177787000000,
+    "bps": 6879.45,
+    "cash_end": 270425000000,
+    "equity_ratio": 0.0365,
+    "roe": 0.0627,
+    "per": 5.19,
+    "income_tax_expense": 2301000000,
+    "depreciation": 1248000000,
+    "capex_ppe": -2581000000,
+    "capex_intangible": -1354000000,
+    "ppe": 25384000000,
+    "intangible_assets": 2335000000,
+    "treasury_stock": -121000000,
+    "ordinary_revenue": 55231000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03599-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

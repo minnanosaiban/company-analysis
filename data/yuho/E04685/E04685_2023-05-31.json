@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E04685",
+    "sec_code": "－",
+    "company_name": "株式会社金太郎温泉",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-29",
+    "doc_id": "S100UADM"
+  },
+  "financials": {
+    "net_sales": 1231000000,
+    "ordinary_income": 46000000,
+    "eps": 1019,
+    "operating_cf": 304000000,
+    "investing_cf": -206000000,
+    "financing_cf": -121000000,
+    "net_assets": 889000000,
+    "total_assets": 2374000000,
+    "bps": 8114,
+    "cash_end": 489000000,
+    "equity_ratio": 0.374,
+    "roe": 0.125,
+    "gross_profit": 941885000,
+    "operating_income": 53270000,
+    "income_tax_expense": 616000,
+    "interest_bearing_debt_current": 150000000,
+    "interest_bearing_debt_noncurrent": 993535000,
+    "current_portion_lt_loans": 134238000,
+    "depreciation": 132071000,
+    "capex_ppe": -206862000,
+    "current_assets": 588977000,
+    "current_liabilities": 437932000,
+    "noncurrent_assets": 1785721000,
+    "noncurrent_liabilities": 1047382000,
+    "ppe": 1770707000,
+    "intangible_assets": 4017000,
+    "investment_securities": 4071000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04685-000_2024-05-31_01_2024-08-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

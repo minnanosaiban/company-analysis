@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E35163",
+    "sec_code": "4477",
+    "company_name": "BASE株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T57E"
+  },
+  "financials": {
+    "net_sales": 11680000000,
+    "ordinary_income": -409000000,
+    "net_income": -606000000,
+    "comprehensive_income": -608000000,
+    "eps": -5.31,
+    "operating_cf": -80000000,
+    "investing_cf": -53000000,
+    "financing_cf": 16000000,
+    "net_assets": 13000000000,
+    "total_assets": 37297000000,
+    "bps": 112.87,
+    "cash_end": 22227000000,
+    "equity_ratio": 0.349,
+    "gross_profit": 5033000000,
+    "operating_income": -425000000,
+    "income_tax_expense": 4000000,
+    "depreciation": 2000000,
+    "capex_ppe": -53000000,
+    "current_assets": 36965000000,
+    "current_liabilities": 24244000000,
+    "noncurrent_assets": 331000000,
+    "noncurrent_liabilities": 52000000,
+    "investment_securities": 36000000,
+    "treasury_stock": 0
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35163-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

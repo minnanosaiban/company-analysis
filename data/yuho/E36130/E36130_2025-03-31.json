@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36130",
+    "sec_code": "4169",
+    "company_name": "ENECHANGE株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W43H"
+  },
+  "financials": {
+    "net_sales": 6715556000,
+    "ordinary_income": -2081198000,
+    "net_income": -1273466000,
+    "comprehensive_income": -971999000,
+    "eps": -36.27,
+    "operating_cf": 220927000,
+    "investing_cf": -3397103000,
+    "financing_cf": 5283334000,
+    "net_assets": 4551681000,
+    "total_assets": 7411744000,
+    "bps": 106.5,
+    "cash_end": 4263507000,
+    "equity_ratio": 0.612,
+    "gross_profit": 5242125000,
+    "operating_income": -3630553000,
+    "income_tax_expense": 6016000,
+    "interest_bearing_debt_current": 200000000,
+    "interest_bearing_debt_noncurrent": 466362000,
+    "current_portion_lt_loans": 447988000,
+    "depreciation": 108292000,
+    "capex_ppe": -4587987000,
+    "capex_intangible": -296968000,
+    "current_assets": 5475642000,
+    "current_liabilities": 2393447000,
+    "noncurrent_assets": 1936102000,
+    "noncurrent_liabilities": 466615000,
+    "ppe": 31892000,
+    "goodwill": 130204000,
+    "intangible_assets": 132601000,
+    "investment_securities": 1419994000,
+    "treasury_stock": -551000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36130-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

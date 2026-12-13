@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E27062",
+    "sec_code": "3668",
+    "company_name": "株式会社コロプラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-23",
+    "doc_id": "S100UZW1"
+  },
+  "financials": {
+    "net_sales": 25975000000,
+    "ordinary_income": -947000000,
+    "net_income": -1866000000,
+    "comprehensive_income": -2144000000,
+    "eps": -14.55,
+    "dps": 20,
+    "operating_cf": 237000000,
+    "investing_cf": -8087000000,
+    "financing_cf": -896000000,
+    "net_assets": 71387000000,
+    "total_assets": 79805000000,
+    "bps": 556.07,
+    "cash_end": 49454000000,
+    "equity_ratio": 0.894,
+    "gross_profit": 6758000000,
+    "operating_income": -1208000000,
+    "income_tax_expense": 654000000,
+    "interest_bearing_debt_noncurrent": 999000000,
+    "depreciation": 283000000,
+    "capex_ppe": -145000000,
+    "capex_intangible": -9000000,
+    "current_assets": 67267000000,
+    "current_liabilities": 6567000000,
+    "noncurrent_assets": 12537000000,
+    "noncurrent_liabilities": 1849000000,
+    "ppe": 1641000000,
+    "intangible_assets": 15000000,
+    "investment_securities": 7588000000,
+    "treasury_stock": -4645000000,
+    "noncontrolling_interests": 7000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27062-000_2024-09-30_01_2024-12-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

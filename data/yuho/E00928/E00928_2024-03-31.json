@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00928",
+    "sec_code": "4512",
+    "company_name": "わかもと製薬株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TTRJ"
+  },
+  "financials": {
+    "dps": 3,
+    "net_sales": 7738426000,
+    "ordinary_income": -161857000,
+    "eps": 3.13,
+    "operating_cf": -107338000,
+    "investing_cf": -2352000,
+    "financing_cf": -104986000,
+    "net_assets": 12026073000,
+    "total_assets": 15421054000,
+    "bps": 346.5,
+    "cash_end": 3664647000,
+    "equity_ratio": 0.7798,
+    "roe": 0.0091,
+    "per": 72.52,
+    "gross_profit": 3599724000,
+    "operating_income": -195511000,
+    "income_tax_expense": 17961000,
+    "interest_bearing_debt_current": 100000000,
+    "lease_liabilities_current": 529000,
+    "depreciation": 411587000,
+    "capex_ppe": -330750000,
+    "capex_intangible": -224936000,
+    "current_assets": 8969821000,
+    "current_liabilities": 1808142000,
+    "noncurrent_assets": 6451232000,
+    "noncurrent_liabilities": 1586838000,
+    "ppe": 3027908000,
+    "intangible_assets": 357049000,
+    "investment_securities": 2442113000,
+    "treasury_stock": -36391000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00928-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

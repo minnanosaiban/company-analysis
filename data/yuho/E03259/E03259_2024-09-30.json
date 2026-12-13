@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03259",
+    "sec_code": "7494",
+    "company_name": "株式会社コナカ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-24",
+    "doc_id": "S100UZV0"
+  },
+  "financials": {
+    "net_sales": 62217000000,
+    "ordinary_income": -1159000000,
+    "net_income": -3062000000,
+    "comprehensive_income": -2524000000,
+    "eps": -101.13,
+    "operating_cf": -228000000,
+    "investing_cf": 2019000000,
+    "financing_cf": -4809000000,
+    "net_assets": 16234000000,
+    "total_assets": 44458000000,
+    "bps": 484.2,
+    "cash_end": 2176000000,
+    "equity_ratio": 0.365,
+    "gross_profit": 36038000000,
+    "operating_income": -1348000000,
+    "income_tax_expense": 247000000,
+    "interest_bearing_debt_current": 7455000000,
+    "interest_bearing_debt_noncurrent": 6885000000,
+    "current_portion_lt_loans": 1056000000,
+    "depreciation": 843000000,
+    "capex_ppe": -1238000000,
+    "capex_intangible": -759000000,
+    "current_assets": 19369000000,
+    "current_liabilities": 15940000000,
+    "noncurrent_assets": 25089000000,
+    "noncurrent_liabilities": 12283000000,
+    "trade_payables": 1112000000,
+    "ppe": 10451000000,
+    "intangible_assets": 426000000,
+    "investment_securities": 4144000000,
+    "treasury_stock": -2939000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03259-000_2024-09-30_01_2024-12-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

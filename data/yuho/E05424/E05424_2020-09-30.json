@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E05424",
+    "sec_code": "3747",
+    "company_name": "株式会社インタートレード",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SILE"
+  },
+  "financials": {
+    "net_sales": 2195658000,
+    "ordinary_income": -83626000,
+    "net_income": 50660000,
+    "comprehensive_income": 18557000,
+    "eps": 7.05,
+    "operating_cf": -307552000,
+    "investing_cf": -20858000,
+    "financing_cf": 262789000,
+    "net_assets": 909619000,
+    "total_assets": 1420243000,
+    "bps": 126.29,
+    "cash_end": 527223000,
+    "equity_ratio": 0.639,
+    "roe": 0.062,
+    "per": 75.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05424-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

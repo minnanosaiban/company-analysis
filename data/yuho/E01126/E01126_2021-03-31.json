@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E01126",
+    "sec_code": "5210",
+    "company_name": "日本山村硝子株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TUKA"
+  },
+  "financials": {
+    "net_sales": 57136000000,
+    "ordinary_income": -5478000000,
+    "net_income": -5313000000,
+    "comprehensive_income": -4573000000,
+    "eps": -520.24,
+    "dps": 40,
+    "operating_cf": 4822000000,
+    "investing_cf": -5113000000,
+    "financing_cf": -2554000000,
+    "net_assets": 48580000000,
+    "total_assets": 98490000000,
+    "bps": 4721.55,
+    "cash_end": 9945000000,
+    "equity_ratio": 0.4896,
+    "roe": -0.1048
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01126-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

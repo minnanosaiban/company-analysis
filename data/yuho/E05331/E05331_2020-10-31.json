@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05331",
+    "sec_code": "2315",
+    "company_name": "株式会社ＣＡＩＣＡ ＤＩＧＩＴＡＬ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-30",
+    "doc_id": "S100SOJG"
+  },
+  "financials": {
+    "net_sales": 6003323000,
+    "ordinary_income": -903881000,
+    "net_income": -557819000,
+    "comprehensive_income": -604095000,
+    "eps": -13.79,
+    "operating_cf": -591209000,
+    "investing_cf": 446550000,
+    "financing_cf": 2540213000,
+    "net_assets": 9239217000,
+    "total_assets": 11297215000,
+    "bps": 145.5,
+    "cash_end": 4960433000,
+    "equity_ratio": 0.818,
+    "roe": -0.076
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05331-000_2023-10-31_01_2024-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E01378",
+    "sec_code": "5981",
+    "company_name": "東京製綱株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TTTU"
+  },
+  "financials": {
+    "net_sales": 63090000000,
+    "ordinary_income": 446000000,
+    "net_income": -2434000000,
+    "comprehensive_income": -3769000000,
+    "eps": -151.11,
+    "operating_cf": 559000000,
+    "investing_cf": -2116000000,
+    "financing_cf": 4460000000,
+    "net_assets": 21819000000,
+    "total_assets": 85019000000,
+    "bps": 1267.88,
+    "cash_end": 6259000000,
+    "equity_ratio": 0.24
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01378-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

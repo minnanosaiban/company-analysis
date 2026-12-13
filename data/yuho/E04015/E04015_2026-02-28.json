@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04015",
+    "sec_code": "8918",
+    "company_name": "株式会社ランド",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-28",
+    "doc_id": "S100Y721"
+  },
+  "financials": {
+    "net_sales": 3007169000,
+    "ordinary_income": 478530000,
+    "net_income": 444478000,
+    "comprehensive_income": 444478000,
+    "eps": 0.29,
+    "eps_diluted": 0.29,
+    "operating_cf": -949733000,
+    "investing_cf": -12978000,
+    "financing_cf": -104843000,
+    "net_assets": 9193589000,
+    "total_assets": 10356755000,
+    "bps": 5.97,
+    "cash_end": 2910636000,
+    "equity_ratio": 0.887,
+    "roe": 0.049,
+    "per": 34.6,
+    "gross_profit": 1101271000,
+    "operating_income": 425685000,
+    "income_tax_expense": 35188000,
+    "interest_bearing_debt_current": 240000000,
+    "interest_bearing_debt_noncurrent": 77686000,
+    "current_portion_lt_loans": 303963000,
+    "depreciation": 7746000,
+    "current_assets": 10280398000,
+    "current_liabilities": 1085479000,
+    "noncurrent_assets": 76357000,
+    "noncurrent_liabilities": 77686000,
+    "ppe": 9580000,
+    "intangible_assets": 1186000,
+    "investment_securities": 45000000,
+    "treasury_stock": -524261000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04015-000_2026-02-28_01_2026-05-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

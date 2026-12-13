@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E41030",
+    "sec_code": "442A",
+    "company_name": "クラシコ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-30",
+    "doc_id": "S100XI7V"
+  },
+  "financials": {
+    "net_sales": 3086141000,
+    "ordinary_income": 54589000,
+    "eps": 24.13,
+    "eps_diluted": 18.97,
+    "operating_cf": -106710000,
+    "investing_cf": -50926000,
+    "financing_cf": 121512000,
+    "net_assets": 569449000,
+    "total_assets": 1917630000,
+    "bps": -27.36,
+    "cash_end": 213453000,
+    "equity_ratio": 0.297,
+    "roe": 0.051,
+    "gross_profit": 1617940000,
+    "operating_income": 65547000,
+    "income_tax_expense": 12660000,
+    "interest_bearing_debt_current": 570000000,
+    "interest_bearing_debt_noncurrent": 30366000,
+    "current_portion_lt_loans": 39345000,
+    "depreciation": 30475000,
+    "capex_ppe": -24996000,
+    "current_assets": 1757038000,
+    "current_liabilities": 1317814000,
+    "noncurrent_assets": 160592000,
+    "noncurrent_liabilities": 30366000,
+    "ppe": 9338000,
+    "intangible_assets": 2685000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41030-000_2025-10-31_01_2026-01-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

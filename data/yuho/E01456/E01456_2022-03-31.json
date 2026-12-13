@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E01456",
+    "sec_code": "6467",
+    "company_name": "株式会社ニチダイ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TOX2"
+  },
+  "financials": {
+    "net_sales": 12301330000,
+    "ordinary_income": 264889000,
+    "net_income": -619352000,
+    "comprehensive_income": -640519000,
+    "eps": -68.43,
+    "dps": 8,
+    "operating_cf": 699448000,
+    "investing_cf": -586672000,
+    "financing_cf": 504362000,
+    "net_assets": 11439554000,
+    "total_assets": 15327365000,
+    "bps": 1144.98,
+    "cash_end": 3767933000,
+    "equity_ratio": 0.676,
+    "roe": -0.058
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01456-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

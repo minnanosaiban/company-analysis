@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01875",
+    "sec_code": "6659",
+    "company_name": "株式会社メディアリンクス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W7PS"
+  },
+  "financials": {
+    "net_sales": 2789756000,
+    "ordinary_income": -522886000,
+    "net_income": -561936000,
+    "comprehensive_income": -583192000,
+    "eps": -12.06,
+    "operating_cf": -764625000,
+    "investing_cf": -90029000,
+    "financing_cf": 268006000,
+    "net_assets": 2442924000,
+    "total_assets": 3668153000,
+    "bps": 51.47,
+    "cash_end": 350687000,
+    "equity_ratio": 0.655,
+    "gross_profit": 1562464000,
+    "operating_income": -522882000,
+    "income_tax_expense": 11944000,
+    "interest_bearing_debt_noncurrent": 23768000,
+    "current_portion_of_bonds": 300000000,
+    "current_portion_lt_loans": 291591000,
+    "lease_liabilities_noncurrent": 31241000,
+    "depreciation": 48358000,
+    "capex_ppe": -88940000,
+    "capex_intangible": -1628000,
+    "current_assets": 3423745000,
+    "current_liabilities": 1111387000,
+    "noncurrent_assets": 244408000,
+    "noncurrent_liabilities": 113843000,
+    "ppe": 112078000,
+    "intangible_assets": 2806000,
+    "investment_securities": 0,
+    "treasury_stock": -34957000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01875-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

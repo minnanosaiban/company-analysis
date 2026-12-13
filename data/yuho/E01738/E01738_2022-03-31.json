@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E01738",
+    "sec_code": "6502",
+    "company_name": "株式会社　東芝",
+    "accounting_standard": "US",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R88O"
+  },
+  "financials": {
+    "dps": 220,
+    "net_sales": 3336967000000,
+    "profit_before_tax": 239105000000,
+    "net_income": 194651000000,
+    "comprehensive_income": 242947000000,
+    "net_assets": 1206634000000,
+    "total_assets": 3734519000000,
+    "bps": 2788.95,
+    "eps": 442.05,
+    "eps_diluted": 440.87,
+    "equity_ratio": 0.323,
+    "roe": 0.164,
+    "per": 10.52,
+    "operating_cf": 249244000000,
+    "investing_cf": -124521000000,
+    "financing_cf": -216832000000,
+    "cash_end": 421219000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01738-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

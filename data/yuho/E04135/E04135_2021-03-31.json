@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E04135",
+    "sec_code": "－",
+    "company_name": "関東鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-29",
+    "doc_id": "S100R23V"
+  },
+  "financials": {
+    "ordinary_income": -1070048000,
+    "net_income": 121099000,
+    "comprehensive_income": -838257000,
+    "eps": 11.94,
+    "dps": 5,
+    "operating_cf": -187890000,
+    "investing_cf": 1789116000,
+    "financing_cf": -270141000,
+    "net_assets": 8229433000,
+    "total_assets": 26360563000,
+    "bps": 809.73,
+    "cash_end": 2932959000,
+    "equity_ratio": 0.312,
+    "roe": 0.014,
+    "net_sales": 10915810000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04135-000_2023-03-31_01_2023-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

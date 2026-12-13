@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00288",
+    "sec_code": "1757",
+    "company_name": "株式会社創建エース",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TY1S",
+    "amendment_doc_id": "S100WHKS"
+  },
+  "financials": {
+    "net_sales": 962688000,
+    "ordinary_income": -595221000,
+    "net_income": -590830000,
+    "comprehensive_income": -590830000,
+    "eps": -2.22,
+    "operating_cf": -804304000,
+    "investing_cf": -497798000,
+    "financing_cf": 1467140000,
+    "net_assets": 324015000,
+    "total_assets": 1362051000,
+    "bps": 1.11,
+    "cash_end": 232144000,
+    "equity_ratio": 0.226,
+    "gross_profit": 47129000,
+    "operating_income": -572527000,
+    "income_tax_expense": 2215000,
+    "interest_bearing_debt_current": 203000000,
+    "interest_bearing_debt_noncurrent": 650000000,
+    "depreciation": 6051000,
+    "capex_ppe": -38738000,
+    "current_assets": 862388000,
+    "current_liabilities": 359008000,
+    "noncurrent_assets": 499457000,
+    "noncurrent_liabilities": 679027000,
+    "trade_receivables": 42660000,
+    "ppe": 37068000,
+    "goodwill": 392635000,
+    "intangible_assets": 393011000,
+    "treasury_stock": -5948000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00288-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

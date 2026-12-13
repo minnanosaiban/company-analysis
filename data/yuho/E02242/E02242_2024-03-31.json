@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E02242",
+    "sec_code": "7217",
+    "company_name": "株式会社テイン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TQU3"
+  },
+  "financials": {
+    "net_sales": 4865893000,
+    "ordinary_income": 668892000,
+    "net_income": 468723000,
+    "comprehensive_income": 733295000,
+    "eps": 90.25,
+    "dps": 36,
+    "operating_cf": 583432000,
+    "investing_cf": -289745000,
+    "financing_cf": -456881000,
+    "net_assets": 6372418000,
+    "total_assets": 8456274000,
+    "bps": 1227,
+    "cash_end": 1414226000,
+    "equity_ratio": 0.754,
+    "roe": 0.077,
+    "per": 11.1,
+    "gross_profit": 2179510000,
+    "operating_income": 521547000,
+    "income_tax_expense": 247910000,
+    "interest_bearing_debt_noncurrent": 450887000,
+    "current_portion_lt_loans": 167487000,
+    "depreciation": 401784000,
+    "capex_ppe": -292578000,
+    "current_assets": 4119333000,
+    "current_liabilities": 1110494000,
+    "noncurrent_assets": 4336940000,
+    "noncurrent_liabilities": 973360000,
+    "ppe": 3759995000,
+    "intangible_assets": 40682000,
+    "treasury_stock": -67053000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02242-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

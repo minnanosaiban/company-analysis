@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E05550",
+    "sec_code": "2469",
+    "company_name": "ヒビノ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVMD"
+  },
+  "financials": {
+    "net_sales": 30523479000,
+    "ordinary_income": -2636905000,
+    "net_income": -2423170000,
+    "comprehensive_income": -2183846000,
+    "eps": -244.76,
+    "dps": 10,
+    "operating_cf": -1097171000,
+    "investing_cf": -2174173000,
+    "financing_cf": 4307370000,
+    "net_assets": 7771484000,
+    "total_assets": 35135942000,
+    "bps": 764.75,
+    "cash_end": 3816134000,
+    "equity_ratio": 0.215,
+    "roe": -0.273
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05550-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

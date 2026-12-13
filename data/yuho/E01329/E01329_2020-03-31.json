@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E01329",
+    "sec_code": "5856",
+    "company_name": "株式会社エルアイイーエイチ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXA1"
+  },
+  "financials": {
+    "net_sales": 15935406000,
+    "ordinary_income": -188450000,
+    "net_income": -315965000,
+    "comprehensive_income": -629686000,
+    "eps": -3.69,
+    "dps": 1,
+    "operating_cf": 461400000,
+    "investing_cf": -115012000,
+    "financing_cf": -949250000,
+    "net_assets": 2753708000,
+    "total_assets": 5195482000,
+    "bps": 36.77,
+    "cash_end": 1407685000,
+    "equity_ratio": 0.53,
+    "roe": -0.092
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01329-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

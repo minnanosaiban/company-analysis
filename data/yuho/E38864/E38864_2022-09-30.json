@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38864",
+    "sec_code": "5587",
+    "company_name": "株式会社インバウンドプラットフォーム",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIPM"
+  },
+  "financials": {
+    "net_sales": 1138803000,
+    "ordinary_income": 130594000,
+    "eps": 30.99,
+    "operating_cf": 121478000,
+    "investing_cf": -132109000,
+    "financing_cf": -64096000,
+    "net_assets": 364842000,
+    "total_assets": 919352000,
+    "bps": 116.69,
+    "cash_end": 521446000,
+    "equity_ratio": 0.397,
+    "roe": 0.306,
+    "gross_profit": 727683000,
+    "operating_income": 130931000,
+    "income_tax_expense": 9434000,
+    "interest_bearing_debt_noncurrent": 265348000,
+    "current_portion_lt_loans": 55662000,
+    "depreciation": 36717000,
+    "capex_ppe": -46511000,
+    "capex_intangible": -98574000,
+    "current_assets": 570129000,
+    "current_liabilities": 282862000,
+    "noncurrent_assets": 349222000,
+    "noncurrent_liabilities": 271648000,
+    "ppe": 186996000,
+    "intangible_assets": 130070000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38864-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

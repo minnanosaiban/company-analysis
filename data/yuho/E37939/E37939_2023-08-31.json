@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37939",
+    "sec_code": "5127",
+    "company_name": "株式会社グッピーズ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-11-30",
+    "doc_id": "S100SDW7"
+  },
+  "financials": {
+    "net_sales": 2395113000,
+    "ordinary_income": 650995000,
+    "eps": 120.24,
+    "eps_diluted": 112.6,
+    "operating_cf": 503053000,
+    "investing_cf": -84161000,
+    "financing_cf": 778646000,
+    "net_assets": 2051233000,
+    "total_assets": 2875199000,
+    "bps": 564.65,
+    "cash_end": 2305906000,
+    "equity_ratio": 0.713,
+    "roe": 0.293,
+    "per": 21.5,
+    "gross_profit": 2261325000,
+    "operating_income": 653800000,
+    "income_tax_expense": 226306000,
+    "current_portion_lt_loans": 1854000,
+    "lease_liabilities_current": 1065000,
+    "lease_liabilities_noncurrent": 3622000,
+    "depreciation": 14731000,
+    "capex_ppe": -2248000,
+    "current_assets": 2613443000,
+    "current_liabilities": 789733000,
+    "noncurrent_assets": 261756000,
+    "noncurrent_liabilities": 34232000,
+    "ppe": 74205000,
+    "intangible_assets": 71666000,
+    "treasury_stock": -67000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37939-000_2023-08-31_01_2023-11-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

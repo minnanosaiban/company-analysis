@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03587",
+    "sec_code": "8388",
+    "company_name": "株式会社阿波銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-12",
+    "doc_id": "S100YAMP"
+  },
+  "financials": {
+    "ordinary_income": 21825000000,
+    "net_income": 15527000000,
+    "comprehensive_income": 72285000000,
+    "eps": 396.84,
+    "dps": 142.5,
+    "operating_cf": 13580000000,
+    "investing_cf": -62941000000,
+    "financing_cf": -6885000000,
+    "net_assets": 399617000000,
+    "total_assets": 4171990000000,
+    "bps": 10279.14,
+    "cash_end": 345180000000,
+    "equity_ratio": 0.0957,
+    "roe": 0.0423,
+    "per": 14.33,
+    "income_tax_expense": 5633000000,
+    "bonds_payable": 387000000,
+    "depreciation": 2914000000,
+    "capex_ppe": -2368000000,
+    "capex_intangible": -724000000,
+    "ppe": 39290000000,
+    "intangible_assets": 3276000000,
+    "treasury_stock": -3683000000,
+    "ordinary_revenue": 95363000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03587-000_2026-03-31_01_2026-06-12.csv",
+    "parser_version": "0.1.3"
+  }
+}

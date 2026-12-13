@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "edinet_code": "E03566",
+    "sec_code": "－",
+    "company_name": "株式会社　北國銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-13",
+    "doc_id": "S100VXDY"
+  },
+  "financials": {
+    "dps": 300,
+    "ordinary_income": 11511000000,
+    "eps": 298.25,
+    "operating_cf": 490942000000,
+    "investing_cf": -413674000000,
+    "financing_cf": -5584000000,
+    "net_assets": 177137000000,
+    "total_assets": 6370731000000,
+    "bps": 6347.05,
+    "cash_end": 1642236000000,
+    "equity_ratio": 0.0278,
+    "roe": 0.0428,
+    "income_tax_expense": 2832000000,
+    "bonds_payable": 20000000000,
+    "depreciation": 4621000000,
+    "capex_ppe": -9448000000,
+    "capex_intangible": -6302000000,
+    "ppe": 43441000000,
+    "goodwill": 30000000,
+    "intangible_assets": 13151000000,
+    "ordinary_revenue": 72862000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03566-000_2025-03-31_01_2025-06-13.csv",
+    "parser_version": "0.1.3"
+  }
+}

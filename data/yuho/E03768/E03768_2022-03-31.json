@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03768",
+    "sec_code": "8614",
+    "company_name": "東洋証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TRBW"
+  },
+  "financials": {
+    "ordinary_income": 579000000,
+    "net_income": 875000000,
+    "comprehensive_income": 335000000,
+    "eps": 11.09,
+    "dps": 6,
+    "operating_cf": -4071000000,
+    "investing_cf": 70000000,
+    "financing_cf": -495000000,
+    "net_assets": 38437000000,
+    "total_assets": 80374000000,
+    "bps": 486.86,
+    "cash_end": 28286000000,
+    "equity_ratio": 0.478,
+    "roe": 0.022,
+    "per": 13.5,
+    "net_sales": 10864000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03768-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

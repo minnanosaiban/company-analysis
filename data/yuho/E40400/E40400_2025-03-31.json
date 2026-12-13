@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E40400",
+    "sec_code": "332A",
+    "company_name": "ミーク株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W8RB"
+  },
+  "financials": {
+    "net_sales": 5974401000,
+    "ordinary_income": 910048000,
+    "eps": 64.78,
+    "eps_diluted": 57.54,
+    "operating_cf": 897856000,
+    "investing_cf": -317847000,
+    "financing_cf": 1191827000,
+    "net_assets": 5043220000,
+    "total_assets": 6774918000,
+    "bps": 436.56,
+    "cash_end": 4032062000,
+    "equity_ratio": 0.734,
+    "roe": 0.157,
+    "per": 11.39,
+    "gross_profit": 2155845000,
+    "operating_income": 929644000,
+    "income_tax_expense": 277232000,
+    "lease_liabilities_current": 34008000,
+    "lease_liabilities_noncurrent": 67882000,
+    "depreciation": 180071000,
+    "capex_ppe": -98613000,
+    "capex_intangible": -219233000,
+    "current_assets": 5931616000,
+    "current_liabilities": 1652006000,
+    "noncurrent_assets": 843302000,
+    "noncurrent_liabilities": 79692000,
+    "ppe": 353422000,
+    "intangible_assets": 409056000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40400-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

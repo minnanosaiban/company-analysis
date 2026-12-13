@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E31354",
+    "sec_code": "3913",
+    "company_name": "株式会社sＭedio",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T450"
+  },
+  "financials": {
+    "net_sales": 813670000,
+    "ordinary_income": 3021000,
+    "net_income": -163678000,
+    "comprehensive_income": -159910000,
+    "eps": -72.58,
+    "operating_cf": -108893000,
+    "investing_cf": -5324000,
+    "net_assets": 1064132000,
+    "total_assets": 1189656000,
+    "bps": 471.56,
+    "cash_end": 781347000,
+    "equity_ratio": 0.894,
+    "roe": -0.143,
+    "gross_profit": 362857000,
+    "operating_income": -41891000,
+    "income_tax_expense": 21029000,
+    "depreciation": 8372000,
+    "capex_ppe": -4179000,
+    "capex_intangible": -1145000,
+    "current_assets": 1144828000,
+    "current_liabilities": 114546000,
+    "noncurrent_assets": 44828000,
+    "noncurrent_liabilities": 10977000,
+    "ppe": 13069000,
+    "intangible_assets": 3258000,
+    "treasury_stock": -166943000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31354-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

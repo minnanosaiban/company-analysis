@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E36107",
+    "sec_code": "4168",
+    "company_name": "株式会社ヤプリ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6RK"
+  },
+  "financials": {
+    "net_sales": 4142434000,
+    "ordinary_income": -824984000,
+    "eps": -74.87,
+    "operating_cf": -926634000,
+    "investing_cf": -19577000,
+    "financing_cf": 729032000,
+    "net_assets": 1344026000,
+    "total_assets": 2843568000,
+    "bps": 106.24,
+    "cash_end": 1650737000,
+    "equity_ratio": 0.472,
+    "gross_profit": 2751879000,
+    "operating_income": -818800000,
+    "income_tax_expense": 8752000,
+    "interest_bearing_debt_noncurrent": 793750000,
+    "current_portion_lt_loans": 125000000,
+    "depreciation": 34486000,
+    "capex_ppe": -20971000,
+    "current_assets": 2443987000,
+    "current_liabilities": 705791000,
+    "noncurrent_assets": 399580000,
+    "noncurrent_liabilities": 793750000,
+    "ppe": 136191000,
+    "goodwill": 32803000,
+    "intangible_assets": 32803000,
+    "treasury_stock": -245000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36107-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

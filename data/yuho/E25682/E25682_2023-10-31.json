@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E25682",
+    "sec_code": "3653",
+    "company_name": "株式会社モルフォ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-31",
+    "doc_id": "S100SPDF"
+  },
+  "financials": {
+    "net_sales": 2383343000,
+    "ordinary_income": -192951000,
+    "net_income": -300183000,
+    "comprehensive_income": -250631000,
+    "eps": -58.53,
+    "operating_cf": -267617000,
+    "investing_cf": -92497000,
+    "financing_cf": -16211000,
+    "net_assets": 3148866000,
+    "total_assets": 3707458000,
+    "bps": 613.93,
+    "cash_end": 2712474000,
+    "equity_ratio": 0.849,
+    "gross_profit": 1357074000,
+    "operating_income": -244356000,
+    "income_tax_expense": 42349000,
+    "depreciation": 30890000,
+    "capex_ppe": -59704000,
+    "capex_intangible": -37898000,
+    "current_assets": 3330145000,
+    "current_liabilities": 508962000,
+    "noncurrent_assets": 377313000,
+    "noncurrent_liabilities": 49630000,
+    "ppe": 52467000,
+    "intangible_assets": 12539000,
+    "investment_securities": 266838000,
+    "treasury_stock": -370999000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25682-000_2023-10-31_01_2024-01-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03507",
+    "sec_code": "3075",
+    "company_name": "株式会社銚子丸",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-05-15",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-09",
+    "doc_id": "S100U7FG"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 19310000000,
+    "ordinary_income": 794000000,
+    "eps": 40.75,
+    "eps_diluted": 40.73,
+    "operating_cf": 430000000,
+    "investing_cf": -1023000000,
+    "financing_cf": -14000000,
+    "net_assets": 8367000000,
+    "total_assets": 11402000000,
+    "bps": 609,
+    "cash_end": 5773000000,
+    "equity_ratio": 0.732,
+    "roe": 0.069,
+    "per": 29.2,
+    "gross_profit": 11133934000,
+    "operating_income": 669387000,
+    "income_tax_expense": 187117000,
+    "interest_bearing_debt_current": 192000000,
+    "depreciation": 382505000,
+    "capex_ppe": -923025000,
+    "capex_intangible": -61059000,
+    "current_assets": 7670576000,
+    "current_liabilities": 2562259000,
+    "noncurrent_assets": 3732264000,
+    "noncurrent_liabilities": 472808000,
+    "ppe": 2195184000,
+    "intangible_assets": 106639000,
+    "treasury_stock": -697275000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03507-000_2024-05-15_01_2024-08-09.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E32108",
+    "sec_code": "3931",
+    "company_name": "株式会社バリューゴルフ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-30",
+    "doc_id": "S100TCBQ"
+  },
+  "financials": {
+    "net_sales": 4271320000,
+    "ordinary_income": 87582000,
+    "net_income": -48110000,
+    "comprehensive_income": -48072000,
+    "eps": -26.84,
+    "dps": 10,
+    "operating_cf": 365796000,
+    "investing_cf": -3739000,
+    "financing_cf": -50205000,
+    "net_assets": 981435000,
+    "total_assets": 2059684000,
+    "bps": 546.18,
+    "cash_end": 947784000,
+    "equity_ratio": 0.475
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32108-000_2024-01-31_01_2024-04-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

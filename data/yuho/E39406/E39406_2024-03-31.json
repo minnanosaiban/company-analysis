@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E39406",
+    "sec_code": "143A",
+    "company_name": "イシン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TWXR",
+    "amendment_doc_id": "S100X3IX"
+  },
+  "financials": {
+    "net_sales": 1280091000,
+    "ordinary_income": 190220000,
+    "net_income": 126318000,
+    "comprehensive_income": 111479000,
+    "eps": 78.63,
+    "eps_diluted": 75.58,
+    "operating_cf": 225831000,
+    "investing_cf": -24302000,
+    "financing_cf": 208739000,
+    "net_assets": 1483984000,
+    "total_assets": 1996995000,
+    "bps": 514.36,
+    "cash_end": 1324180000,
+    "equity_ratio": 0.474,
+    "roe": 0.166,
+    "per": 24.16,
+    "gross_profit": 964497000,
+    "operating_income": 200958000,
+    "income_tax_expense": 43096000,
+    "depreciation": 13168000,
+    "capex_ppe": -902000,
+    "capex_intangible": -2068000,
+    "current_assets": 1515493000,
+    "current_liabilities": 508739000,
+    "noncurrent_assets": 481501000,
+    "noncurrent_liabilities": 4271000,
+    "ppe": 10036000,
+    "intangible_assets": 17270000,
+    "investment_securities": 403657000,
+    "noncontrolling_interests": 537568000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39406-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

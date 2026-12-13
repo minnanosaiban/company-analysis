@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03670",
+    "sec_code": "8554",
+    "company_name": "株式会社南日本銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YGBN"
+  },
+  "financials": {
+    "ordinary_income": 2922000000,
+    "net_income": 2800000000,
+    "comprehensive_income": 4338000000,
+    "eps": 344.05,
+    "eps_diluted": 199.33,
+    "dps": 50,
+    "operating_cf": 8207000000,
+    "investing_cf": 5119000000,
+    "financing_cf": -656000000,
+    "net_assets": 44444000000,
+    "total_assets": 865370000000,
+    "bps": 4742.89,
+    "cash_end": 145338000000,
+    "equity_ratio": 0.0513,
+    "roe": 0.0657,
+    "per": 4.06,
+    "income_tax_expense": 358000000,
+    "depreciation": 1060000000,
+    "capex_ppe": -319000000,
+    "capex_intangible": -292000000,
+    "ppe": 11271000000,
+    "intangible_assets": 653000000,
+    "treasury_stock": -245000000,
+    "noncontrolling_interests": 2000000,
+    "ordinary_revenue": 17141000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03670-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

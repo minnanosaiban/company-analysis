@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35150",
+    "sec_code": "4475",
+    "company_name": "HENNGE株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-24",
+    "doc_id": "S100V02M"
+  },
+  "financials": {
+    "net_sales": 8364548000,
+    "ordinary_income": 999781000,
+    "net_income": 827410000,
+    "comprehensive_income": 668273000,
+    "eps": 25.67,
+    "eps_diluted": 25.64,
+    "dps": 3,
+    "operating_cf": 1929844000,
+    "investing_cf": -34828000,
+    "financing_cf": -150979000,
+    "net_assets": 2986668000,
+    "total_assets": 8285227000,
+    "bps": 91.22,
+    "cash_end": 6327872000,
+    "equity_ratio": 0.354,
+    "roe": 0.311,
+    "per": 45.3,
+    "gross_profit": 7035383000,
+    "operating_income": 1014909000,
+    "income_tax_expense": 366017000,
+    "depreciation": 40014000,
+    "capex_ppe": -61363000,
+    "current_assets": 6919552000,
+    "current_liabilities": 5092752000,
+    "noncurrent_assets": 1365675000,
+    "noncurrent_liabilities": 205807000,
+    "ppe": 290064000,
+    "intangible_assets": 43083000,
+    "investment_securities": 460110000,
+    "treasury_stock": -384662000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35150-000_2024-09-30_01_2024-12-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

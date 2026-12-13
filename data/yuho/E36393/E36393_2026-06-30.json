@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E36393",
+    "sec_code": "9346",
+    "company_name": "株式会社ココルポート",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-18",
+    "doc_id": "S100Z37I"
+  },
+  "financials": {
+    "dps": 64,
+    "net_sales": 7112619000,
+    "ordinary_income": 831989000,
+    "eps": 158.4,
+    "eps_diluted": 156.5,
+    "operating_cf": 668031000,
+    "investing_cf": -203668000,
+    "financing_cf": -235263000,
+    "net_assets": 3289008000,
+    "total_assets": 4475015000,
+    "bps": 894.32,
+    "cash_end": 1957219000,
+    "equity_ratio": 0.735,
+    "roe": 0.188,
+    "per": 10.25,
+    "gross_profit": 1997593000,
+    "operating_income": 813567000,
+    "income_tax_expense": 254403000,
+    "depreciation": 97886000,
+    "capex_ppe": -109898000,
+    "capex_intangible": -5567000,
+    "current_assets": 3406139000,
+    "current_liabilities": 835964000,
+    "noncurrent_assets": 1068875000,
+    "noncurrent_liabilities": 350042000,
+    "ppe": 507293000,
+    "intangible_assets": 10301000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36393-000_2026-06-30_01_2026-09-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

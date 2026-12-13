@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E02293",
+    "sec_code": "6966",
+    "company_name": "株式会社三井ハイテック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-22",
+    "doc_id": "S100TAPP"
+  },
+  "financials": {
+    "net_sales": 86970000000,
+    "ordinary_income": 153000000,
+    "net_income": -624000000,
+    "comprehensive_income": -837000000,
+    "eps": -16.86,
+    "dps": 6,
+    "operating_cf": 6453000000,
+    "investing_cf": -10426000000,
+    "financing_cf": 3660000000,
+    "net_assets": 45859000000,
+    "total_assets": 89507000000,
+    "bps": 1248.29,
+    "cash_end": 19111000000,
+    "equity_ratio": 0.51,
+    "roe": -0.013
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02293-000_2024-01-31_01_2024-04-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

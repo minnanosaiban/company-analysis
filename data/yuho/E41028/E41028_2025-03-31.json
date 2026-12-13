@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E41028",
+    "sec_code": "438A",
+    "company_name": "株式会社インフキュリオン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YL3J"
+  },
+  "financials": {
+    "net_sales": 7174418000,
+    "ordinary_income": 107626000,
+    "net_income": 74724000,
+    "comprehensive_income": 74818000,
+    "eps": 4.13,
+    "operating_cf": -336453000,
+    "investing_cf": -283221000,
+    "financing_cf": 829059000,
+    "net_assets": 2413775000,
+    "total_assets": 5233717000,
+    "bps": -111.81,
+    "cash_end": 1615931000,
+    "equity_ratio": 0.461,
+    "roe": 0.048,
+    "gross_profit": 3189275000,
+    "operating_income": 143189000,
+    "income_tax_expense": 138026000,
+    "interest_bearing_debt_noncurrent": 1159200000,
+    "current_portion_lt_loans": 20400000,
+    "current_assets": 4002119000,
+    "current_liabilities": 1660741000,
+    "noncurrent_assets": 1231597000,
+    "noncurrent_liabilities": 1159200000,
+    "ppe": 4051000,
+    "intangible_assets": 714695000,
+    "investment_securities": 14488000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41028-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

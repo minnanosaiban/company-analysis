@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00378",
+    "sec_code": "2216",
+    "company_name": "カンロ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T57Y"
+  },
+  "financials": {
+    "dps": 44,
+    "net_sales": 25118401000,
+    "ordinary_income": 2001122000,
+    "eps": 96.08,
+    "operating_cf": 2373795000,
+    "investing_cf": -1116310000,
+    "financing_cf": -1106393000,
+    "net_assets": 12555023000,
+    "total_assets": 22315222000,
+    "bps": 905.23,
+    "cash_end": 2250808000,
+    "equity_ratio": 0.563,
+    "roe": 0.111,
+    "per": 11.5,
+    "gross_profit": 9674350000,
+    "operating_income": 1933193000,
+    "income_tax_expense": 547310000,
+    "lease_liabilities_current": 26900000,
+    "lease_liabilities_noncurrent": 34415000,
+    "depreciation": 1149855000,
+    "capex_ppe": -1034525000,
+    "capex_intangible": -95745000,
+    "current_assets": 11351510000,
+    "current_liabilities": 7207523000,
+    "noncurrent_assets": 10963711000,
+    "noncurrent_liabilities": 2552674000,
+    "ppe": 9068880000,
+    "intangible_assets": 228469000,
+    "investment_securities": 174451000,
+    "treasury_stock": -883467000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00378-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

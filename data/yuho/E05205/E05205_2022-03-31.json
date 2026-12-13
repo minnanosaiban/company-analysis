@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05205",
+    "sec_code": "4290",
+    "company_name": "株式会社プレステージ・インターナショナル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TST4"
+  },
+  "financials": {
+    "net_sales": 46744300000,
+    "ordinary_income": 7151973000,
+    "net_income": 4357165000,
+    "comprehensive_income": 5354424000,
+    "eps": 34.02,
+    "eps_diluted": 33.85,
+    "dps": 8.5,
+    "operating_cf": 6610466000,
+    "investing_cf": -4345946000,
+    "financing_cf": -763858000,
+    "net_assets": 36566228000,
+    "total_assets": 54028751000,
+    "bps": 268.86,
+    "cash_end": 18218367000,
+    "equity_ratio": 0.635,
+    "roe": 0.134,
+    "per": 21.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05205-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

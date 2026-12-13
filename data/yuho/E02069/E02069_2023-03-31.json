@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02069",
+    "sec_code": "6737",
+    "company_name": "EIZO株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TP46"
+  },
+  "financials": {
+    "net_sales": 80849000000,
+    "ordinary_income": 6126000000,
+    "net_income": 5862000000,
+    "comprehensive_income": 7336000000,
+    "eps": 280.97,
+    "dps": 125,
+    "operating_cf": -7592000000,
+    "investing_cf": 853000000,
+    "financing_cf": -6351000000,
+    "net_assets": 120580000000,
+    "total_assets": 155935000000,
+    "bps": 5861.22,
+    "cash_end": 9557000000,
+    "equity_ratio": 0.773,
+    "roe": 0.049,
+    "per": 14.6,
+    "gross_profit": 25243000000,
+    "operating_income": 5002000000,
+    "income_tax_expense": 2331000000,
+    "interest_bearing_debt_current": 1575000000,
+    "interest_bearing_debt_noncurrent": 947000000,
+    "depreciation": 2316000000,
+    "capex_ppe": -1962000000,
+    "current_assets": 79904000000,
+    "current_liabilities": 19717000000,
+    "noncurrent_assets": 76031000000,
+    "noncurrent_liabilities": 15638000000,
+    "ppe": 21988000000,
+    "intangible_assets": 748000000,
+    "investment_securities": 52190000000,
+    "treasury_stock": -3998000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02069-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

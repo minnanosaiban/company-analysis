@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03565",
+    "sec_code": "8365",
+    "company_name": "株式会社富山銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TX2X"
+  },
+  "financials": {
+    "ordinary_income": 1602000000,
+    "net_income": 972000000,
+    "comprehensive_income": -1795000000,
+    "eps": 179.72,
+    "dps": 50,
+    "operating_cf": -19220000000,
+    "investing_cf": 13789000000,
+    "financing_cf": -272000000,
+    "net_assets": 30255000000,
+    "total_assets": 551290000000,
+    "bps": 5430.82,
+    "cash_end": 29082000000,
+    "equity_ratio": 0.053,
+    "roe": 0.0319,
+    "per": 9.46,
+    "income_tax_expense": 517000000,
+    "depreciation": 490000000,
+    "capex_ppe": -419000000,
+    "capex_intangible": -202000000,
+    "ppe": 8608000000,
+    "intangible_assets": 335000000,
+    "treasury_stock": -72000000,
+    "noncontrolling_interests": 854000000,
+    "ordinary_revenue": 10821000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03565-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

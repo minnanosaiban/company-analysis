@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E35989",
+    "sec_code": "4014",
+    "company_name": "株式会社カラダノート",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-10-21",
+    "doc_id": "S100WW86"
+  },
+  "financials": {
+    "net_sales": 1270151000,
+    "ordinary_income": -43837000,
+    "eps": -11.07,
+    "operating_cf": -115413000,
+    "investing_cf": 143389000,
+    "financing_cf": 84631000,
+    "net_assets": 480455000,
+    "total_assets": 768597000,
+    "bps": 71.85,
+    "cash_end": 596082000,
+    "equity_ratio": 0.625,
+    "roe": -0.168,
+    "gross_profit": 619240000,
+    "operating_income": -34721000,
+    "income_tax_expense": 311000,
+    "interest_bearing_debt_noncurrent": 100000000,
+    "current_portion_lt_loans": 100000000,
+    "depreciation": 736000,
+    "capex_ppe": -1826000,
+    "current_assets": 743798000,
+    "current_liabilities": 184273000,
+    "noncurrent_assets": 24798000,
+    "noncurrent_liabilities": 103868000,
+    "ppe": 1689000,
+    "intangible_assets": 2100000,
+    "treasury_stock": -9069000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35989-000_2025-07-31_01_2025-10-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

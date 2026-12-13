@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E31035",
+    "sec_code": "2586",
+    "company_name": "株式会社フルッタフルッタ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YKRG"
+  },
+  "financials": {
+    "net_sales": 3142522000,
+    "ordinary_income": 126023000,
+    "eps": 0.92,
+    "eps_diluted": 0.79,
+    "operating_cf": -1234655000,
+    "investing_cf": -4678000,
+    "financing_cf": 4028630000,
+    "net_assets": 7077723000,
+    "total_assets": 7699573000,
+    "bps": 66.52,
+    "cash_end": 4716262000,
+    "equity_ratio": 0.919,
+    "roe": 0.017,
+    "per": 121.73,
+    "gross_profit": 1288109000,
+    "operating_income": 94467000,
+    "income_tax_expense": 22337000,
+    "depreciation": 3779000,
+    "capex_ppe": -3934000,
+    "current_assets": 7575877000,
+    "current_liabilities": 618076000,
+    "noncurrent_assets": 123696000,
+    "noncurrent_liabilities": 3773000,
+    "ppe": 2721000,
+    "intangible_assets": 290000,
+    "treasury_stock": -5000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31035-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

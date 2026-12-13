@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E33392",
+    "sec_code": "7809",
+    "company_name": "株式会社壽屋",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-09-25",
+    "doc_id": "S100WQU3"
+  },
+  "financials": {
+    "dps": 40,
+    "net_sales": 16502743000,
+    "ordinary_income": 1585846000,
+    "eps": 136.72,
+    "eps_diluted": 135.91,
+    "operating_cf": 1984443000,
+    "investing_cf": -1666804000,
+    "financing_cf": -105770000,
+    "net_assets": 8039669000,
+    "total_assets": 13449270000,
+    "bps": 999.85,
+    "cash_end": 1368860000,
+    "equity_ratio": 0.598,
+    "roe": 0.143,
+    "per": 11.2,
+    "gross_profit": 5365890000,
+    "operating_income": 1610468000,
+    "income_tax_expense": 510007000,
+    "interest_bearing_debt_current": 1100000000,
+    "interest_bearing_debt_noncurrent": 1689778000,
+    "current_portion_lt_loans": 439138000,
+    "depreciation": 1172879000,
+    "capex_ppe": -1141501000,
+    "capex_intangible": -63481000,
+    "current_assets": 9093700000,
+    "current_liabilities": 3153684000,
+    "noncurrent_assets": 4355569000,
+    "noncurrent_liabilities": 2255916000,
+    "ppe": 3183403000,
+    "intangible_assets": 163742000,
+    "treasury_stock": -305485000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33392-000_2025-06-30_01_2025-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

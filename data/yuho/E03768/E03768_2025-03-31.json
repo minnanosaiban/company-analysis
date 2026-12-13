@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03768",
+    "sec_code": "8614",
+    "company_name": "東洋証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W34W"
+  },
+  "financials": {
+    "ordinary_income": 1036000000,
+    "net_income": 2653000000,
+    "comprehensive_income": -625000000,
+    "eps": 34.45,
+    "dps": 50,
+    "operating_cf": 853000000,
+    "investing_cf": 2295000000,
+    "financing_cf": -5460000000,
+    "net_assets": 30122000000,
+    "total_assets": 69387000000,
+    "bps": 443.61,
+    "cash_end": 22181000000,
+    "equity_ratio": 0.434,
+    "roe": 0.076,
+    "per": 14.8,
+    "operating_income": 694000000,
+    "income_tax_expense": 274000000,
+    "interest_bearing_debt_current": 6550000000,
+    "interest_bearing_debt_noncurrent": 4800000000,
+    "lease_liabilities_current": 2000000,
+    "lease_liabilities_noncurrent": 5000000,
+    "depreciation": 215000000,
+    "current_assets": 53473000000,
+    "current_liabilities": 31443000000,
+    "noncurrent_assets": 15913000000,
+    "noncurrent_liabilities": 7734000000,
+    "ppe": 2749000000,
+    "intangible_assets": 56000000,
+    "investment_securities": 7050000000,
+    "treasury_stock": -2348000000,
+    "net_sales": 11289000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03768-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

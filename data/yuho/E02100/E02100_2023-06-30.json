@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E02100",
+    "sec_code": "6662",
+    "company_name": "株式会社ユビテック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFKH"
+  },
+  "financials": {
+    "net_sales": 985094000,
+    "ordinary_income": -228048000,
+    "net_income": -289053000,
+    "comprehensive_income": -288770000,
+    "eps": -19.54,
+    "operating_cf": -90174000,
+    "investing_cf": -110661000,
+    "financing_cf": -15000,
+    "net_assets": 2352662000,
+    "total_assets": 2626505000,
+    "bps": 156.87,
+    "cash_end": 1517194000,
+    "equity_ratio": 0.883,
+    "roe": -0.117,
+    "gross_profit": 184536000,
+    "operating_income": -226917000,
+    "income_tax_expense": 2470000,
+    "depreciation": 87522000,
+    "capex_ppe": -65984000,
+    "capex_intangible": -45057000,
+    "current_assets": 2438629000,
+    "current_liabilities": 268588000,
+    "noncurrent_assets": 187876000,
+    "noncurrent_liabilities": 5254000,
+    "trade_payables": 46179000,
+    "ppe": 105672000,
+    "intangible_assets": 49827000,
+    "noncontrolling_interests": 32317000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02100-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

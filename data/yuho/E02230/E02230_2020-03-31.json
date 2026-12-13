@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02230",
+    "sec_code": "7268",
+    "company_name": "株式会社タツミ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-21",
+    "doc_id": "S100QZWX"
+  },
+  "financials": {
+    "net_sales": 6347667000,
+    "ordinary_income": -305728000,
+    "net_income": -516494000,
+    "comprehensive_income": -818754000,
+    "eps": -86.15,
+    "operating_cf": 2516000,
+    "investing_cf": -816134000,
+    "financing_cf": -90345000,
+    "net_assets": 4103026000,
+    "total_assets": 8287644000,
+    "bps": 522.71,
+    "cash_end": 825492000,
+    "equity_ratio": 0.3781,
+    "roe": -0.1476
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02230-000_2023-03-31_01_2023-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

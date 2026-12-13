@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E05587",
+    "sec_code": "3808",
+    "company_name": "株式会社オウケイウェイヴ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-27",
+    "doc_id": "S100UFOA"
+  },
+  "financials": {
+    "net_sales": 146557000,
+    "ordinary_income": -799355000,
+    "net_income": -1066368000,
+    "comprehensive_income": -1078594000,
+    "eps": -79.25,
+    "operating_cf": -523180000,
+    "investing_cf": 60312000,
+    "financing_cf": 459670000,
+    "net_assets": -98562000,
+    "total_assets": 1744463000,
+    "bps": -3.83,
+    "cash_end": 155662000,
+    "equity_ratio": -0.057,
+    "roe": -4.503,
+    "gross_profit": -235822000,
+    "operating_income": -709993000,
+    "income_tax_expense": 1056000,
+    "interest_bearing_debt_current": 460000000,
+    "capex_ppe": -12208000,
+    "current_assets": 675289000,
+    "current_liabilities": 1843026000,
+    "noncurrent_assets": 1069174000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "investment_securities": 42946000,
+    "treasury_stock": -85000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05587-000_2024-06-30_01_2024-09-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

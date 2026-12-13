@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E41086",
+    "sec_code": "460A",
+    "company_name": "ＢＲＡＮＵ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-27",
+    "doc_id": "S100XHL0"
+  },
+  "financials": {
+    "net_sales": 2122790000,
+    "ordinary_income": 328732000,
+    "eps": 60.49,
+    "operating_cf": 246530000,
+    "investing_cf": -138148000,
+    "financing_cf": -38878000,
+    "net_assets": 414040000,
+    "total_assets": 1219169000,
+    "bps": 103.51,
+    "cash_end": 786171000,
+    "equity_ratio": 0.34,
+    "roe": 0.826,
+    "gross_profit": 1729869000,
+    "operating_income": 331550000,
+    "income_tax_expense": 101625000,
+    "interest_bearing_debt_noncurrent": 375971000,
+    "current_portion_lt_loans": 78048000,
+    "depreciation": 10609000,
+    "capex_ppe": -60385000,
+    "current_assets": 1042193000,
+    "current_liabilities": 419211000,
+    "noncurrent_assets": 176975000,
+    "noncurrent_liabilities": 385917000,
+    "ppe": 62233000,
+    "intangible_assets": 4562000,
+    "investment_securities": 9811000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41086-000_2025-10-31_01_2026-01-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

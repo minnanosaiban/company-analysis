@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E02425",
+    "sec_code": "7908",
+    "company_name": "株式会社きもと",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-31",
+    "doc_id": "S100TIRP"
+  },
+  "financials": {
+    "net_sales": 9623000000,
+    "ordinary_income": -512000000,
+    "net_income": -567000000,
+    "comprehensive_income": -392000000,
+    "eps": -12.18,
+    "dps": 6,
+    "operating_cf": -190000000,
+    "investing_cf": -528000000,
+    "financing_cf": -576000000,
+    "net_assets": 17693000000,
+    "total_assets": 21560000000,
+    "bps": 383.38,
+    "cash_end": 12792000000,
+    "equity_ratio": 0.821,
+    "gross_profit": 2288000000,
+    "operating_income": -626000000,
+    "income_tax_expense": 45000000,
+    "depreciation": 508000000,
+    "capex_ppe": -365000000,
+    "current_assets": 16626000000,
+    "current_liabilities": 1828000000,
+    "noncurrent_assets": 4933000000,
+    "noncurrent_liabilities": 2038000000,
+    "trade_receivables": 1568000000,
+    "ppe": 3681000000,
+    "intangible_assets": 256000000,
+    "investment_securities": 887000000,
+    "treasury_stock": -2099000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02425-000_2024-03-31_01_2024-05-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

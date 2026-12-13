@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E24465",
+    "sec_code": "7371",
+    "company_name": "Zenken株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-27",
+    "doc_id": "S100UFUD"
+  },
+  "financials": {
+    "net_sales": 5827437000,
+    "ordinary_income": 754598000,
+    "net_income": 377223000,
+    "comprehensive_income": 371249000,
+    "eps": 33.65,
+    "dps": 2,
+    "operating_cf": 702639000,
+    "investing_cf": -450129000,
+    "financing_cf": -147438000,
+    "net_assets": 8982478000,
+    "total_assets": 11570092000,
+    "bps": 801.29,
+    "cash_end": 2233291000,
+    "equity_ratio": 0.776,
+    "roe": 0.043
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24465-000_2024-06-30_01_2024-09-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E40500",
+    "sec_code": "402A",
+    "company_name": "株式会社アクセルスペースホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-08-27",
+    "doc_id": "S100WLO0"
+  },
+  "financials": {
+    "net_sales": 2110676000,
+    "ordinary_income": -2509711000,
+    "net_income": -3174278000,
+    "comprehensive_income": -3174278000,
+    "eps": -85.72,
+    "operating_cf": -2579367000,
+    "investing_cf": -980814000,
+    "financing_cf": 6434453000,
+    "net_assets": 4976627000,
+    "total_assets": 7353280000,
+    "bps": -213.36,
+    "cash_end": 4242383000,
+    "equity_ratio": 0.677,
+    "gross_profit": -269353000,
+    "operating_income": -2538094000,
+    "income_tax_expense": 14597000,
+    "interest_bearing_debt_current": 338218000,
+    "interest_bearing_debt_noncurrent": 550000000,
+    "depreciation": 355973000,
+    "capex_ppe": -178889000,
+    "capex_intangible": -1924000,
+    "current_assets": 7316173000,
+    "current_liabilities": 1826652000,
+    "noncurrent_assets": 37107000,
+    "noncurrent_liabilities": 550000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40500-000_2025-05-31_01_2025-08-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

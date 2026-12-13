@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03568",
+    "sec_code": "8361",
+    "company_name": "株式会社大垣共立銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-19",
+    "doc_id": "S100TNH2"
+  },
+  "financials": {
+    "ordinary_income": 9376000000,
+    "net_income": 4825000000,
+    "comprehensive_income": -22995000000,
+    "eps": 115.93,
+    "eps_diluted": 115.81,
+    "dps": 70,
+    "operating_cf": -1243066000000,
+    "investing_cf": 93751000000,
+    "financing_cf": -12273000000,
+    "net_assets": 288073000000,
+    "total_assets": 6671147000000,
+    "bps": 6918.58,
+    "cash_end": 499393000000,
+    "equity_ratio": 0.0431,
+    "roe": 0.0161,
+    "per": 15.4,
+    "income_tax_expense": 3919000000,
+    "bonds_payable": 3000000000,
+    "depreciation": 3162000000,
+    "capex_ppe": -1969000000,
+    "capex_intangible": -2645000000,
+    "ppe": 31284000000,
+    "intangible_assets": 5752000000,
+    "treasury_stock": -402000000,
+    "ordinary_revenue": 122762000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03568-000_2024-03-31_01_2024-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05151",
+    "sec_code": "4814",
+    "company_name": "ネクストウェア株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-30",
+    "doc_id": "S100W94E"
+  },
+  "financials": {
+    "net_sales": 3009759000,
+    "ordinary_income": -77724000,
+    "net_income": -105947000,
+    "comprehensive_income": -105947000,
+    "eps": -8.34,
+    "operating_cf": 2686000,
+    "investing_cf": -138327000,
+    "financing_cf": -6604000,
+    "net_assets": 1222641000,
+    "total_assets": 1546199000,
+    "bps": 96.22,
+    "cash_end": 443298000,
+    "equity_ratio": 0.791,
+    "roe": -0.0831,
+    "gross_profit": 782194000,
+    "operating_income": -75503000,
+    "income_tax_expense": 5207000,
+    "current_portion_lt_loans": 1950000,
+    "depreciation": 58069000,
+    "capex_ppe": -56730000,
+    "capex_intangible": -73598000,
+    "current_assets": 1017014000,
+    "current_liabilities": 313543000,
+    "noncurrent_assets": 529185000,
+    "noncurrent_liabilities": 10015000,
+    "ppe": 120337000,
+    "intangible_assets": 105470000,
+    "investment_securities": 140211000,
+    "treasury_stock": -104625000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05151-000_2025-03-31_01_2025-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

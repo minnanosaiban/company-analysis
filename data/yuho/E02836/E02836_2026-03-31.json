@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02836",
+    "sec_code": "7477",
+    "company_name": "ムラキ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-16",
+    "doc_id": "S100YCAP"
+  },
+  "financials": {
+    "net_sales": 7825424000,
+    "ordinary_income": 158763000,
+    "net_income": 65897000,
+    "comprehensive_income": 113159000,
+    "eps": 46.42,
+    "dps": 30,
+    "operating_cf": 176887000,
+    "investing_cf": -18500000,
+    "financing_cf": -48268000,
+    "net_assets": 2756571000,
+    "total_assets": 4104066000,
+    "bps": 1941.77,
+    "cash_end": 1517180000,
+    "equity_ratio": 0.672,
+    "roe": 0.024,
+    "per": 40.2,
+    "gross_profit": 1819336000,
+    "operating_income": 137105000,
+    "income_tax_expense": 103400000,
+    "depreciation": 52638000,
+    "capex_ppe": -21803000,
+    "current_assets": 2811371000,
+    "current_liabilities": 1023137000,
+    "noncurrent_assets": 1292695000,
+    "noncurrent_liabilities": 324357000,
+    "trade_payables": 573066000,
+    "ppe": 542715000,
+    "goodwill": 41620000,
+    "intangible_assets": 107869000,
+    "investment_securities": 289384000,
+    "treasury_stock": -71460000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02836-000_2026-03-31_01_2026-06-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

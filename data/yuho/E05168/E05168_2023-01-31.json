@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05168",
+    "sec_code": "4813",
+    "company_name": "株式会社ＡＣＣＥＳＳ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-25",
+    "doc_id": "S100TBTR"
+  },
+  "financials": {
+    "net_sales": 13060092000,
+    "ordinary_income": -1337681000,
+    "net_income": -2684122000,
+    "comprehensive_income": -2093930000,
+    "eps": -69.9,
+    "operating_cf": 953690000,
+    "investing_cf": -2920128000,
+    "financing_cf": -1322915000,
+    "net_assets": 22062800000,
+    "total_assets": 25240301000,
+    "bps": 588.39,
+    "cash_end": 11584273000,
+    "equity_ratio": 0.872,
+    "roe": -0.113,
+    "gross_profit": 3518402000,
+    "operating_income": -1707056000,
+    "income_tax_expense": 111018000,
+    "depreciation": 3884025000,
+    "capex_ppe": -188222000,
+    "capex_intangible": -2608265000,
+    "current_assets": 17756469000,
+    "current_liabilities": 2412216000,
+    "noncurrent_assets": 7483832000,
+    "noncurrent_liabilities": 765284000,
+    "ppe": 807082000,
+    "goodwill": 497430000,
+    "intangible_assets": 5396123000,
+    "investment_securities": 634371000,
+    "treasury_stock": -1533797000,
+    "noncontrolling_interests": 5332000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05168-000_2024-01-31_01_2024-04-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

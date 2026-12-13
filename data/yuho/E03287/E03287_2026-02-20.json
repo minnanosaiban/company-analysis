@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03287",
+    "sec_code": "7545",
+    "company_name": "株式会社西松屋チェーン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-13",
+    "doc_id": "S100Y3CW"
+  },
+  "financials": {
+    "net_sales": 193365000000,
+    "ordinary_income": 10566000000,
+    "net_income": 6847000000,
+    "comprehensive_income": 9610000000,
+    "eps": 114.17,
+    "eps_diluted": 113.7,
+    "dps": 32,
+    "operating_cf": 10566000000,
+    "investing_cf": -2474000000,
+    "financing_cf": -2671000000,
+    "net_assets": 98669000000,
+    "total_assets": 160251000000,
+    "bps": 1639.57,
+    "cash_end": 72932000000,
+    "equity_ratio": 0.613,
+    "roe": 0.072,
+    "per": 18.9,
+    "gross_profit": 64723000000,
+    "operating_income": 9941000000,
+    "income_tax_expense": 3406000000,
+    "lease_liabilities_current": 64000000,
+    "lease_liabilities_noncurrent": 183000000,
+    "depreciation": 1715000000,
+    "current_assets": 118000000000,
+    "current_liabilities": 56454000000,
+    "noncurrent_assets": 42250000000,
+    "noncurrent_liabilities": 5127000000,
+    "ppe": 18725000000,
+    "intangible_assets": 1033000000,
+    "investment_securities": 14913000000,
+    "treasury_stock": -11927000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03287-000_2026-02-20_01_2026-05-13.csv",
+    "parser_version": "0.1.3"
+  }
+}

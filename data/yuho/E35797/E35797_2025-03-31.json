@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E35797",
+    "sec_code": "9223",
+    "company_name": "株式会社ASNOVA",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W52G"
+  },
+  "financials": {
+    "net_sales": 4266335000,
+    "ordinary_income": 45540000,
+    "net_income": -24765000,
+    "comprehensive_income": -23458000,
+    "eps": -1.99,
+    "dps": 2,
+    "operating_cf": 1481905000,
+    "investing_cf": -2962375000,
+    "financing_cf": 3724035000,
+    "net_assets": 2979071000,
+    "total_assets": 12958939000,
+    "bps": 239.52,
+    "cash_end": 3182773000,
+    "equity_ratio": 0.23,
+    "roe": -0.008,
+    "gross_profit": 1007744000,
+    "operating_income": 48769000,
+    "income_tax_expense": 113692000,
+    "interest_bearing_debt_current": 2200000000,
+    "interest_bearing_debt_noncurrent": 5308718000,
+    "current_portion_lt_loans": 2091058000,
+    "depreciation": 1817685000,
+    "capex_ppe": -2983199000,
+    "capex_intangible": -10075000,
+    "current_assets": 4186659000,
+    "current_liabilities": 4631051000,
+    "noncurrent_assets": 8772280000,
+    "noncurrent_liabilities": 5348816000,
+    "ppe": 8520167000,
+    "intangible_assets": 44374000,
+    "treasury_stock": -126000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35797-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E02848",
+    "sec_code": "7501",
+    "company_name": "株式会社ティムコ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-28",
+    "doc_id": "S100SYOB"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 3290029000,
+    "ordinary_income": 119885000,
+    "eps": 50.89,
+    "operating_cf": 221049000,
+    "investing_cf": 46960000,
+    "financing_cf": -19857000,
+    "net_assets": 4597799000,
+    "total_assets": 5727429000,
+    "bps": 1856.56,
+    "cash_end": 882843000,
+    "equity_ratio": 0.803,
+    "roe": 0.028,
+    "per": 15.4,
+    "gross_profit": 1510802000,
+    "operating_income": 113365000,
+    "income_tax_expense": 23742000,
+    "lease_liabilities_current": 5520000,
+    "lease_liabilities_noncurrent": 6446000,
+    "depreciation": 61247000,
+    "capex_ppe": -28484000,
+    "capex_intangible": -4030000,
+    "current_assets": 4009939000,
+    "current_liabilities": 893225000,
+    "noncurrent_assets": 1717489000,
+    "noncurrent_liabilities": 236404000,
+    "ppe": 1134881000,
+    "intangible_assets": 23410000,
+    "investment_securities": 427871000,
+    "treasury_stock": -478060000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02848-000_2023-11-30_01_2024-02-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

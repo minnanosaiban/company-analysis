@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36322",
+    "sec_code": "4175",
+    "company_name": "株式会社coly",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-04-28",
+    "doc_id": "S100VOFV"
+  },
+  "financials": {
+    "net_sales": 6500875000,
+    "ordinary_income": -510947000,
+    "eps": -99.27,
+    "operating_cf": -413218000,
+    "investing_cf": -1411959000,
+    "financing_cf": 96664000,
+    "net_assets": 5254140000,
+    "total_assets": 6283221000,
+    "bps": 954.81,
+    "cash_end": 3357555000,
+    "equity_ratio": 0.836,
+    "roe": -0.099,
+    "gross_profit": 2394896000,
+    "operating_income": -516473000,
+    "income_tax_expense": 7066000,
+    "interest_bearing_debt_current": 70000000,
+    "interest_bearing_debt_noncurrent": 16656000,
+    "depreciation": 15914000,
+    "capex_ppe": -14133000,
+    "capex_intangible": -31959000,
+    "current_assets": 4071095000,
+    "current_liabilities": 997722000,
+    "noncurrent_assets": 2212126000,
+    "noncurrent_liabilities": 31358000,
+    "ppe": 38750000,
+    "intangible_assets": 31012000,
+    "investment_securities": 1740664000,
+    "treasury_stock": -203000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36322-000_2025-01-31_01_2025-04-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E39846",
+    "sec_code": "228A",
+    "company_name": "株式会社オプロ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-02-28",
+    "doc_id": "S100VBKN"
+  },
+  "financials": {
+    "net_sales": 2104685000,
+    "ordinary_income": 210739000,
+    "eps": 83.16,
+    "eps_diluted": 79.16,
+    "operating_cf": 438878000,
+    "investing_cf": -69930000,
+    "financing_cf": 771300000,
+    "net_assets": 1079425000,
+    "total_assets": 2294527000,
+    "bps": 472.33,
+    "cash_end": 1766770000,
+    "equity_ratio": 0.4704,
+    "roe": 0.244,
+    "per": 17.08,
+    "gross_profit": 1038486000,
+    "operating_income": 214215000,
+    "income_tax_expense": 54671000,
+    "depreciation": 30992000,
+    "capex_ppe": -3762000,
+    "capex_intangible": -65927000,
+    "current_assets": 1993565000,
+    "current_liabilities": 1215101000,
+    "noncurrent_assets": 300962000,
+    "ppe": 53987000,
+    "intangible_assets": 113794000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39846-000_2024-11-30_01_2025-02-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

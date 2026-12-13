@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E31905",
+    "sec_code": "7183",
+    "company_name": "あんしん保証株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-18",
+    "doc_id": "S100YCZS"
+  },
+  "financials": {
+    "ordinary_income": 415342000,
+    "eps": 16.81,
+    "operating_cf": -61138000,
+    "investing_cf": -55533000,
+    "financing_cf": 97819000,
+    "net_assets": 2600985000,
+    "total_assets": 14803736000,
+    "bps": 149.53,
+    "cash_end": 910462000,
+    "equity_ratio": 0.175,
+    "roe": 0.118,
+    "per": 11.4,
+    "operating_income": 258997000,
+    "income_tax_expense": 240302000,
+    "interest_bearing_debt_current": 750000000,
+    "depreciation": 63685000,
+    "capex_ppe": -3812000,
+    "capex_intangible": -49785000,
+    "current_assets": 13283819000,
+    "current_liabilities": 12202750000,
+    "noncurrent_assets": 1519917000,
+    "ppe": 40622000,
+    "intangible_assets": 133240000,
+    "investment_securities": 619000,
+    "treasury_stock": -161001000,
+    "net_sales": 6162390000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31905-000_2026-03-31_01_2026-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

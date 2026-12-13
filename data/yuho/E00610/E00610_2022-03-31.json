@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E00610",
+    "sec_code": "3600",
+    "company_name": "株式会社フジックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TR4L"
+  },
+  "financials": {
+    "net_sales": 5417452000,
+    "ordinary_income": -168631000,
+    "net_income": -164221000,
+    "comprehensive_income": 162487000,
+    "eps": -119.29,
+    "dps": 50,
+    "operating_cf": 127284000,
+    "investing_cf": -13093000,
+    "financing_cf": -103425000,
+    "net_assets": 9445808000,
+    "total_assets": 10775810000,
+    "bps": 6318.49,
+    "cash_end": 2170714000,
+    "equity_ratio": 0.807,
+    "roe": -0.019,
+    "per": -12.83
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00610-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

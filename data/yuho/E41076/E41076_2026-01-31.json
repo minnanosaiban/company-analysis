@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E41076",
+    "sec_code": "456A",
+    "company_name": "HUMAN MADE株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-04-28",
+    "doc_id": "S100Y17X"
+  },
+  "financials": {
+    "net_sales": 14273231000,
+    "ordinary_income": 4333919000,
+    "eps": 132.78,
+    "eps_diluted": 129.59,
+    "operating_cf": 3125080000,
+    "investing_cf": -1303848000,
+    "financing_cf": 2642981000,
+    "net_assets": 11800295000,
+    "total_assets": 14514263000,
+    "bps": 515.01,
+    "cash_end": 9973282000,
+    "equity_ratio": 0.813,
+    "roe": 0.328,
+    "per": 29,
+    "gross_profit": 9332474000,
+    "operating_income": 4531009000,
+    "income_tax_expense": 1289326000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 33344000,
+    "current_portion_lt_loans": 199992000,
+    "depreciation": 202353000,
+    "capex_ppe": -891190000,
+    "capex_intangible": -97557000,
+    "current_assets": 12209198000,
+    "current_liabilities": 2572321000,
+    "noncurrent_assets": 2305064000,
+    "noncurrent_liabilities": 141646000,
+    "ppe": 1011117000,
+    "intangible_assets": 141167000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41076-000_2026-01-31_01_2026-04-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

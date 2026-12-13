@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E00563",
+    "sec_code": "3577",
+    "company_name": "東海染工株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TRFD"
+  },
+  "financials": {
+    "net_sales": 14010280000,
+    "ordinary_income": 604070000,
+    "net_income": -551146000,
+    "comprehensive_income": -522491000,
+    "eps": -168.52,
+    "dps": 20,
+    "operating_cf": 1118233000,
+    "investing_cf": -742967000,
+    "financing_cf": 10942000,
+    "net_assets": 7195808000,
+    "total_assets": 13927316000,
+    "bps": 1896.36,
+    "cash_end": 2326872000,
+    "equity_ratio": 0.442,
+    "roe": -0.083
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00563-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E26032",
+    "sec_code": "6054",
+    "company_name": "株式会社リブセンス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-26",
+    "doc_id": "S100XSWS"
+  },
+  "financials": {
+    "net_sales": 5639875000,
+    "ordinary_income": -294871000,
+    "net_income": -22266000,
+    "comprehensive_income": -4308000,
+    "eps": -0.81,
+    "operating_cf": -652481000,
+    "investing_cf": 376150000,
+    "financing_cf": -9800000,
+    "net_assets": 4210000000,
+    "total_assets": 4733562000,
+    "bps": 151.37,
+    "cash_end": 3639547000,
+    "equity_ratio": 0.881,
+    "roe": -0.005,
+    "gross_profit": 4210415000,
+    "operating_income": -368801000,
+    "income_tax_expense": 2573000,
+    "depreciation": 2100000,
+    "capex_ppe": -266000,
+    "capex_intangible": -1680000,
+    "current_assets": 4638608000,
+    "current_liabilities": 512885000,
+    "noncurrent_assets": 94954000,
+    "noncurrent_liabilities": 10676000,
+    "ppe": 232000,
+    "intangible_assets": 5189000,
+    "investment_securities": 53863000,
+    "treasury_stock": -164469000,
+    "noncontrolling_interests": 37448000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26032-000_2025-12-31_01_2026-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

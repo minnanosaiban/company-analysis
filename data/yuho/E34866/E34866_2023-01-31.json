@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E34866",
+    "sec_code": "7064",
+    "company_name": "株式会社ハウテレビジョン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-26",
+    "doc_id": "S100TAG0"
+  },
+  "financials": {
+    "net_sales": 1543162000,
+    "ordinary_income": 395718000,
+    "eps": 212.01,
+    "eps_diluted": 209.94,
+    "operating_cf": 468630000,
+    "investing_cf": -69157000,
+    "financing_cf": -76336000,
+    "net_assets": 740002000,
+    "total_assets": 1107858000,
+    "bps": 547.21,
+    "cash_end": 632607000,
+    "equity_ratio": 0.667,
+    "roe": 0.504,
+    "per": 19.2,
+    "gross_profit": 1245811000,
+    "operating_income": 396384000,
+    "income_tax_expense": 81777000,
+    "interest_bearing_debt_current": 70000000,
+    "current_portion_lt_loans": 10255000,
+    "depreciation": 75737000,
+    "capex_ppe": -2204000,
+    "capex_intangible": -66952000,
+    "current_assets": 799919000,
+    "current_liabilities": 359168000,
+    "noncurrent_assets": 307939000,
+    "noncurrent_liabilities": 8687000,
+    "ppe": 98852000,
+    "intangible_assets": 99220000,
+    "treasury_stock": -375000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34866-000_2024-01-31_01_2024-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03807",
+    "sec_code": "8628",
+    "company_name": "松井証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-17",
+    "doc_id": "S100TMKM"
+  },
+  "financials": {
+    "dps": 45,
+    "ordinary_income": 9016000000,
+    "eps": 23.89,
+    "eps_diluted": 23.86,
+    "operating_cf": 60195000000,
+    "investing_cf": -2749000000,
+    "financing_cf": -41209000000,
+    "net_assets": 80285000000,
+    "total_assets": 708314000000,
+    "bps": 311.72,
+    "cash_end": 55345000000,
+    "equity_ratio": 0.113,
+    "roe": 0.07,
+    "per": 33.19,
+    "net_sales": 24150000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03807-000_2024-03-31_01_2024-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

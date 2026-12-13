@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03723",
+    "sec_code": "8742",
+    "company_name": "株式会社小林洋行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YJB4"
+  },
+  "financials": {
+    "ordinary_income": 279752000,
+    "net_income": 280054000,
+    "comprehensive_income": 566806000,
+    "eps": 22.75,
+    "dps": 6,
+    "operating_cf": 575399000,
+    "investing_cf": -179180000,
+    "financing_cf": -332626000,
+    "net_assets": 10071963000,
+    "total_assets": 24023984000,
+    "bps": 843.08,
+    "cash_end": 1785686000,
+    "equity_ratio": 0.419,
+    "roe": 0.0282,
+    "per": 20,
+    "operating_income": 182347000,
+    "income_tax_expense": 98729000,
+    "depreciation": 125593000,
+    "capex_ppe": -164821000,
+    "capex_intangible": -7479000,
+    "current_assets": 17174473000,
+    "current_liabilities": 13079799000,
+    "noncurrent_assets": 6849510000,
+    "noncurrent_liabilities": 850335000,
+    "ppe": 3782960000,
+    "goodwill": 574000,
+    "intangible_assets": 111133000,
+    "investment_securities": 2695559000,
+    "treasury_stock": -271600000,
+    "net_sales": 5047625000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03723-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

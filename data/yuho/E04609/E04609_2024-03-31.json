@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E04609",
+    "sec_code": "9664",
+    "company_name": "株式会社御園座",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TSZM"
+  },
+  "financials": {
+    "net_sales": 3610000000,
+    "ordinary_income": 207000000,
+    "eps": 35.76,
+    "operating_cf": 532000000,
+    "investing_cf": -41000000,
+    "financing_cf": -233000000,
+    "net_assets": 4575000000,
+    "total_assets": 6133000000,
+    "bps": 919,
+    "cash_end": 1081000000,
+    "equity_ratio": 0.746,
+    "roe": 0.04,
+    "per": 52.1,
+    "gross_profit": 857235000,
+    "operating_income": 217016000,
+    "income_tax_expense": 39978000,
+    "interest_bearing_debt_noncurrent": 600000000,
+    "current_portion_lt_loans": 200000000,
+    "lease_liabilities_current": 7427000,
+    "depreciation": 244637000,
+    "capex_ppe": -11363000,
+    "current_assets": 1206187000,
+    "current_liabilities": 680715000,
+    "noncurrent_assets": 4927316000,
+    "noncurrent_liabilities": 876882000,
+    "ppe": 4849491000,
+    "intangible_assets": 5701000,
+    "investment_securities": 57074000,
+    "treasury_stock": -39994000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04609-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

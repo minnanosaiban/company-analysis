@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05674",
+    "sec_code": "3840",
+    "company_name": "パス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W8O6"
+  },
+  "financials": {
+    "net_sales": 2253739000,
+    "ordinary_income": -228919000,
+    "net_income": -276771000,
+    "comprehensive_income": -276771000,
+    "eps": -4.36,
+    "operating_cf": -538514000,
+    "investing_cf": -525282000,
+    "financing_cf": 914000000,
+    "net_assets": 2474877000,
+    "total_assets": 3252288000,
+    "bps": 33.47,
+    "cash_end": 154663000,
+    "equity_ratio": 0.755,
+    "gross_profit": 1173916000,
+    "operating_income": -208368000,
+    "income_tax_expense": 7815000,
+    "interest_bearing_debt_current": 95000000,
+    "interest_bearing_debt_noncurrent": 156606000,
+    "current_portion_lt_loans": 41786000,
+    "depreciation": 16709000,
+    "capex_ppe": -519397000,
+    "capex_intangible": -3500000,
+    "current_assets": 1540257000,
+    "current_liabilities": 557829000,
+    "noncurrent_assets": 1712030000,
+    "noncurrent_liabilities": 219581000,
+    "trade_receivables": 233472000,
+    "trade_payables": 182128000,
+    "ppe": 1424918000,
+    "goodwill": 241056000,
+    "intangible_assets": 247428000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05674-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

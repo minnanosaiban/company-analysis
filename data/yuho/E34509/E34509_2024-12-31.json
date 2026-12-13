@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E34509",
+    "sec_code": "4428",
+    "company_name": "株式会社シノプス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-27",
+    "doc_id": "S100VHQF"
+  },
+  "financials": {
+    "dps": 15,
+    "net_sales": 1776478000,
+    "ordinary_income": 154773000,
+    "eps": 17.4,
+    "eps_diluted": 17.38,
+    "operating_cf": 115918000,
+    "investing_cf": -211235000,
+    "financing_cf": -122680000,
+    "net_assets": 1765194000,
+    "total_assets": 2165231000,
+    "bps": 283.36,
+    "cash_end": 612550000,
+    "equity_ratio": 0.8151,
+    "roe": 0.0613,
+    "per": 44.31,
+    "gross_profit": 725990000,
+    "operating_income": 154914000,
+    "income_tax_expense": 55758000,
+    "depreciation": 120571000,
+    "capex_ppe": -43023000,
+    "capex_intangible": -168912000,
+    "current_assets": 976318000,
+    "current_liabilities": 395363000,
+    "noncurrent_assets": 1188912000,
+    "noncurrent_liabilities": 4672000,
+    "ppe": 44238000,
+    "intangible_assets": 356830000,
+    "investment_securities": 99180000,
+    "treasury_stock": -30802000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34509-000_2024-12-31_01_2025-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E02722",
+    "sec_code": "9872",
+    "company_name": "北恵株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-11-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-02-18",
+    "doc_id": "S100XM1D"
+  },
+  "financials": {
+    "dps": 28,
+    "net_sales": 58977000000,
+    "ordinary_income": 906000000,
+    "eps": 59.38,
+    "operating_cf": -471000000,
+    "investing_cf": -14000000,
+    "financing_cf": -258000000,
+    "net_assets": 14058000000,
+    "total_assets": 27849000000,
+    "bps": 1514.55,
+    "cash_end": 11103000000,
+    "equity_ratio": 0.505,
+    "roe": 0.04,
+    "per": 14.4,
+    "gross_profit": 6468000000,
+    "operating_income": 713000000,
+    "income_tax_expense": 351000000,
+    "depreciation": 117000000,
+    "capex_ppe": -31000000,
+    "capex_intangible": -80000000,
+    "current_assets": 24213000000,
+    "current_liabilities": 12729000000,
+    "noncurrent_assets": 3635000000,
+    "noncurrent_liabilities": 1061000000,
+    "ppe": 1646000000,
+    "intangible_assets": 214000000,
+    "investment_securities": 678000000,
+    "treasury_stock": -205000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02722-000_2025-11-20_01_2026-02-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

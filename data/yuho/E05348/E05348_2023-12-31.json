@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E05348",
+    "sec_code": "3719",
+    "company_name": "株式会社ジェクシード",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5IZ",
+    "amendment_doc_id": "S100ZIOI"
+  },
+  "financials": {
+    "net_sales": 668081000,
+    "ordinary_income": -756000,
+    "eps": -3.09,
+    "operating_cf": -115549000,
+    "investing_cf": -188179000,
+    "financing_cf": 285835000,
+    "net_assets": 1101750000,
+    "total_assets": 1197376000,
+    "bps": 45.36,
+    "cash_end": 680583000,
+    "equity_ratio": 0.913,
+    "roe": -0.074,
+    "gross_profit": 151980000,
+    "operating_income": -1302000,
+    "income_tax_expense": 2533000,
+    "depreciation": 774000,
+    "capex_ppe": -246961000,
+    "current_assets": 920461000,
+    "current_liabilities": 71676000,
+    "noncurrent_assets": 276915000,
+    "noncurrent_liabilities": 23949000,
+    "ppe": 248785000,
+    "intangible_assets": 0,
+    "investment_securities": 18459000,
+    "treasury_stock": -29000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05348-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

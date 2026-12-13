@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E34498",
+    "sec_code": "7043",
+    "company_name": "アルー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T5C5"
+  },
+  "financials": {
+    "net_sales": 1819626000,
+    "ordinary_income": -216934000,
+    "net_income": -191464000,
+    "comprehensive_income": -196465000,
+    "eps": -75.94,
+    "operating_cf": -266307000,
+    "investing_cf": -25713000,
+    "financing_cf": 860480000,
+    "net_assets": 844345000,
+    "total_assets": 1945584000,
+    "bps": 334.58,
+    "cash_end": 1255024000,
+    "equity_ratio": 0.434,
+    "roe": -0.202
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34498-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

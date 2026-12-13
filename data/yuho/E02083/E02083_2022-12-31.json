@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E02083",
+    "sec_code": "6721",
+    "company_name": "ウインテスト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6T5"
+  },
+  "financials": {
+    "net_sales": 210315000,
+    "ordinary_income": -683764000,
+    "net_income": -686241000,
+    "comprehensive_income": -652516000,
+    "eps": -19.87,
+    "operating_cf": -613481000,
+    "investing_cf": 3880000,
+    "financing_cf": 667984000,
+    "net_assets": 1352717000,
+    "total_assets": 1902244000,
+    "bps": 37.24,
+    "cash_end": 278480000,
+    "equity_ratio": 0.706,
+    "roe": -0.469,
+    "gross_profit": 62158000,
+    "operating_income": -693502000,
+    "income_tax_expense": 2476000,
+    "interest_bearing_debt_current": 157030000,
+    "interest_bearing_debt_noncurrent": 169030000,
+    "current_portion_lt_loans": 32064000,
+    "lease_liabilities_noncurrent": 343000,
+    "current_assets": 1877301000,
+    "current_liabilities": 373734000,
+    "noncurrent_assets": 24943000,
+    "noncurrent_liabilities": 175791000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02083-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

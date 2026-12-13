@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E02912",
+    "sec_code": "7647",
+    "company_name": "株式会社音通",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-23",
+    "doc_id": "S100R1VV"
+  },
+  "financials": {
+    "net_sales": 14883642000,
+    "ordinary_income": 65457000,
+    "net_income": -737221000,
+    "comprehensive_income": -737221000,
+    "eps": -3.77,
+    "dps": 0.12,
+    "operating_cf": 951498000,
+    "investing_cf": -376870000,
+    "financing_cf": -197535000,
+    "net_assets": 2582833000,
+    "total_assets": 10669827000,
+    "bps": 12.92,
+    "cash_end": 1810920000,
+    "equity_ratio": 0.237,
+    "roe": -0.253
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02912-000_2023-03-31_01_2023-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

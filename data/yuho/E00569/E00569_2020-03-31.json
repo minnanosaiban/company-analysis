@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E00569",
+    "sec_code": "3571",
+    "company_name": "株式会社ソトー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TRAW"
+  },
+  "financials": {
+    "net_sales": 11219207000,
+    "ordinary_income": 358176000,
+    "net_income": -97755000,
+    "comprehensive_income": -329668000,
+    "eps": -7.68,
+    "dps": 35,
+    "operating_cf": 1083940000,
+    "investing_cf": -534829000,
+    "financing_cf": -520274000,
+    "net_assets": 13746362000,
+    "total_assets": 16362649000,
+    "bps": 1080.11,
+    "cash_end": 2203899000,
+    "equity_ratio": 0.84,
+    "roe": -0.007
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00569-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

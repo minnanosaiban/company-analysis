@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00142",
+    "sec_code": "1929",
+    "company_name": "日特建設株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TRAE"
+  },
+  "financials": {
+    "net_sales": 72918000000,
+    "ordinary_income": 5462000000,
+    "net_income": 3526000000,
+    "comprehensive_income": 3686000000,
+    "eps": 84.56,
+    "dps": 45,
+    "operating_cf": 2659000000,
+    "investing_cf": -1788000000,
+    "financing_cf": -2171000000,
+    "net_assets": 32127000000,
+    "total_assets": 52809000000,
+    "bps": 763.67,
+    "cash_end": 19457000000,
+    "equity_ratio": 0.603,
+    "roe": 0.113,
+    "per": 11.5,
+    "gross_profit": 13685000000,
+    "operating_income": 5451000000,
+    "income_tax_expense": 1827000000,
+    "depreciation": 583000000,
+    "capex_ppe": -1130000000,
+    "capex_intangible": -62000000,
+    "current_assets": 42431000000,
+    "current_liabilities": 16559000000,
+    "noncurrent_assets": 10377000000,
+    "noncurrent_liabilities": 4122000000,
+    "ppe": 6430000000,
+    "intangible_assets": 578000000,
+    "investment_securities": 1040000000,
+    "treasury_stock": -2000000,
+    "noncontrolling_interests": 278000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00142-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

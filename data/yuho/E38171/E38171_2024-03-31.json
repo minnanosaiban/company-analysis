@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38171",
+    "sec_code": "5138",
+    "company_name": "株式会社Rebase",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTDK"
+  },
+  "financials": {
+    "net_sales": 1490080000,
+    "ordinary_income": 336468000,
+    "eps": 49.67,
+    "eps_diluted": 46.46,
+    "operating_cf": 374765000,
+    "investing_cf": -43559000,
+    "financing_cf": 1090000,
+    "net_assets": 970728000,
+    "total_assets": 1466299000,
+    "bps": 210.68,
+    "cash_end": 1124927000,
+    "equity_ratio": 0.662,
+    "roe": 0.267,
+    "per": 20.4,
+    "gross_profit": 1432271000,
+    "operating_income": 335109000,
+    "income_tax_expense": 118125000,
+    "depreciation": 33823000,
+    "capex_ppe": -17501000,
+    "capex_intangible": -23606000,
+    "current_assets": 1278745000,
+    "current_liabilities": 491315000,
+    "noncurrent_assets": 187553000,
+    "noncurrent_liabilities": 4254000,
+    "ppe": 60670000,
+    "intangible_assets": 59180000,
+    "treasury_stock": -62000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38171-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

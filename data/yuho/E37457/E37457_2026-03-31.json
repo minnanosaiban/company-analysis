@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E37457",
+    "sec_code": "7138",
+    "company_name": "株式会社TORICO",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YNOG"
+  },
+  "financials": {
+    "net_sales": 3187521000,
+    "ordinary_income": -340151000,
+    "net_income": -364998000,
+    "comprehensive_income": -366253000,
+    "eps": -33.64,
+    "operating_cf": 49866000,
+    "investing_cf": -1089163000,
+    "financing_cf": 1063914000,
+    "net_assets": 1634967000,
+    "total_assets": 2239977000,
+    "bps": 103.73,
+    "cash_end": 660604000,
+    "equity_ratio": 0.723,
+    "gross_profit": 1258474000,
+    "operating_income": -67788000,
+    "income_tax_expense": 5641000,
+    "interest_bearing_debt_noncurrent": 69828000,
+    "current_portion_lt_loans": 92855000,
+    "depreciation": 129000,
+    "capex_ppe": -2793000,
+    "capex_intangible": -7703000,
+    "current_assets": 1358563000,
+    "current_liabilities": 535182000,
+    "noncurrent_assets": 881414000,
+    "noncurrent_liabilities": 69828000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "treasury_stock": -40626000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37457-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

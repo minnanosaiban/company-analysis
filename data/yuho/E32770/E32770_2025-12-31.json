@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E32770",
+    "sec_code": "5704",
+    "company_name": "株式会社ＪＭＣ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-24",
+    "doc_id": "S100XSBE"
+  },
+  "financials": {
+    "net_sales": 3223030000,
+    "ordinary_income": 101212000,
+    "eps": -227.76,
+    "operating_cf": 667253000,
+    "investing_cf": -168395000,
+    "financing_cf": -493566000,
+    "net_assets": 1647455000,
+    "total_assets": 2863023000,
+    "bps": 296.64,
+    "cash_end": 425004000,
+    "equity_ratio": 0.575,
+    "gross_profit": 1036643000,
+    "operating_income": 103588000,
+    "income_tax_expense": 32997000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 286934000,
+    "current_portion_lt_loans": 326012000,
+    "lease_liabilities_current": 44198000,
+    "lease_liabilities_noncurrent": 42043000,
+    "depreciation": 381464000,
+    "capex_ppe": -160735000,
+    "capex_intangible": -9950000,
+    "current_assets": 1295686000,
+    "current_liabilities": 787872000,
+    "noncurrent_assets": 1567336000,
+    "noncurrent_liabilities": 427695000,
+    "ppe": 1462334000,
+    "intangible_assets": 31589000,
+    "treasury_stock": -21520000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32770-000_2025-12-31_01_2026-03-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

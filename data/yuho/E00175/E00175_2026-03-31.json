@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00175",
+    "sec_code": "1866",
+    "company_name": "北野建設株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-26",
+    "doc_id": "S100YM22"
+  },
+  "financials": {
+    "net_sales": 78791000000,
+    "ordinary_income": 5006000000,
+    "net_income": 3490000000,
+    "comprehensive_income": 5563000000,
+    "eps": 143.54,
+    "dps": 30,
+    "operating_cf": -4164000000,
+    "investing_cf": -1280000000,
+    "financing_cf": -682000000,
+    "net_assets": 52150000000,
+    "total_assets": 80330000000,
+    "bps": 2120.6,
+    "cash_end": 11884000000,
+    "equity_ratio": 0.642,
+    "roe": 0.071,
+    "per": 8.5,
+    "gross_profit": 11690000000,
+    "operating_income": 4640000000,
+    "income_tax_expense": 1884000000,
+    "depreciation": 871000000,
+    "capex_ppe": -837000000,
+    "capex_intangible": -441000000,
+    "current_assets": 43748000000,
+    "current_liabilities": 23183000000,
+    "noncurrent_assets": 36581000000,
+    "noncurrent_liabilities": 4996000000,
+    "ppe": 18986000000,
+    "intangible_assets": 741000000,
+    "investment_securities": 13349000000,
+    "treasury_stock": -873000000,
+    "noncontrolling_interests": 576000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00175-000_2026-03-31_01_2026-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

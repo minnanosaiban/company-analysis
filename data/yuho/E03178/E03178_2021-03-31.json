@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03178",
+    "sec_code": "9900",
+    "company_name": "株式会社サガミホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVLS"
+  },
+  "financials": {
+    "net_sales": 20344856000,
+    "ordinary_income": -1625823000,
+    "net_income": -2478691000,
+    "comprehensive_income": -2537947000,
+    "eps": -93.41,
+    "operating_cf": -1158962000,
+    "investing_cf": -465624000,
+    "financing_cf": 5022009000,
+    "net_assets": 11395875000,
+    "total_assets": 20895571000,
+    "bps": 412.32,
+    "cash_end": 7882563000,
+    "equity_ratio": 0.544,
+    "roe": -0.207
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03178-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

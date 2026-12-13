@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E04509",
+    "sec_code": "9511",
+    "company_name": "沖縄電力株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TTSF"
+  },
+  "financials": {
+    "net_sales": 223517000000,
+    "ordinary_income": -48799000000,
+    "net_income": -45457000000,
+    "comprehensive_income": -45146000000,
+    "eps": -836.98,
+    "operating_cf": -38062000000,
+    "investing_cf": -38485000000,
+    "financing_cf": 75043000000,
+    "net_assets": 114495000000,
+    "total_assets": 480546000000,
+    "bps": 2073.44,
+    "cash_end": 18869000000,
+    "equity_ratio": 0.234,
+    "roe": -0.334,
+    "operating_income": -48406000000,
+    "income_tax_expense": 1040000000,
+    "interest_bearing_debt_current": 2220000000,
+    "interest_bearing_debt_noncurrent": 129769000000,
+    "bonds_payable": 135000000000,
+    "lease_liabilities_noncurrent": 18591000000,
+    "depreciation": 19937000000,
+    "current_assets": 78331000000,
+    "current_liabilities": 69713000000,
+    "noncurrent_assets": 402215000000,
+    "noncurrent_liabilities": 296337000000,
+    "trade_receivables": 13521000000,
+    "inventories": 20058000000,
+    "trade_payables": 16801000000,
+    "treasury_stock": -5395000000,
+    "noncontrolling_interests": 1884000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04509-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

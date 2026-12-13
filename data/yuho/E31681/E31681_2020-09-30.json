@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E31681",
+    "sec_code": "3461",
+    "company_name": "株式会社パルマ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-20",
+    "doc_id": "S100SHLE"
+  },
+  "financials": {
+    "dps": 8,
+    "net_sales": 4547082000,
+    "ordinary_income": 311279000,
+    "eps": 34.5,
+    "eps_diluted": 31.56,
+    "operating_cf": 556120000,
+    "investing_cf": -60874000,
+    "financing_cf": 563130000,
+    "net_assets": 2120999000,
+    "total_assets": 5177322000,
+    "bps": 341.34,
+    "cash_end": 3267296000,
+    "equity_ratio": 0.4095,
+    "roe": 0.1052,
+    "per": 23.8
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31681-000_2023-09-30_01_2023-12-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

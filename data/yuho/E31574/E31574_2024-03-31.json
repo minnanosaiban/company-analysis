@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E31574",
+    "sec_code": "3137",
+    "company_name": "株式会社ファンデリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTEN"
+  },
+  "financials": {
+    "net_sales": 2646721000,
+    "ordinary_income": 55900000,
+    "eps": 10.49,
+    "eps_diluted": 10.47,
+    "operating_cf": 71343000,
+    "investing_cf": 3091000,
+    "financing_cf": -268680000,
+    "net_assets": 405573000,
+    "total_assets": 4629318000,
+    "bps": 64,
+    "cash_end": 781536000,
+    "equity_ratio": 0.088,
+    "roe": 0.179,
+    "per": 39.6,
+    "gross_profit": 1299610000,
+    "operating_income": 58710000,
+    "income_tax_expense": 1530000,
+    "interest_bearing_debt_noncurrent": 3715790000,
+    "current_portion_lt_loans": 270360000,
+    "depreciation": 241219000,
+    "current_assets": 1372278000,
+    "current_liabilities": 502460000,
+    "noncurrent_assets": 3257040000,
+    "noncurrent_liabilities": 3721284000,
+    "ppe": 3215455000,
+    "intangible_assets": 2720000,
+    "treasury_stock": -96299000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31574-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

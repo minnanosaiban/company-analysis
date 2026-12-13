@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02922",
+    "sec_code": "2667",
+    "company_name": "株式会社イメージワン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-23",
+    "doc_id": "S100XAH7"
+  },
+  "financials": {
+    "net_sales": 866599000,
+    "ordinary_income": -447838000,
+    "eps": -50.46,
+    "operating_cf": -447479000,
+    "investing_cf": -61028000,
+    "financing_cf": 517374000,
+    "net_assets": 717698000,
+    "total_assets": 1392535000,
+    "bps": 52.56,
+    "cash_end": 562690000,
+    "equity_ratio": 0.489,
+    "roe": -0.79,
+    "gross_profit": 250236000,
+    "operating_income": -410383000,
+    "income_tax_expense": 4476000,
+    "current_portion_lt_loans": 6160000,
+    "depreciation": 5120000,
+    "capex_ppe": -1801000,
+    "capex_intangible": -10150000,
+    "current_assets": 1100148000,
+    "current_liabilities": 670565000,
+    "noncurrent_assets": 292386000,
+    "noncurrent_liabilities": 4270000,
+    "ppe": 0,
+    "intangible_assets": 2497000,
+    "investment_securities": 253804000,
+    "treasury_stock": -111977000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02922-000_2025-09-30_01_2025-12-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

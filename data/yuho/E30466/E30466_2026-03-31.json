@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E30466",
+    "sec_code": "3686",
+    "company_name": "株式会社ディー・エル・イー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YNSR"
+  },
+  "financials": {
+    "net_sales": 1463177000,
+    "ordinary_income": -595172000,
+    "net_income": -497994000,
+    "comprehensive_income": -670531000,
+    "eps": -11.53,
+    "operating_cf": -716491000,
+    "investing_cf": 543992000,
+    "financing_cf": 402455000,
+    "net_assets": 1330854000,
+    "total_assets": 1829480000,
+    "bps": 30.46,
+    "cash_end": 818328000,
+    "equity_ratio": 0.723,
+    "gross_profit": 562267000,
+    "operating_income": -595127000,
+    "income_tax_expense": 3178000,
+    "depreciation": 19338000,
+    "capex_ppe": -5059000,
+    "current_assets": 1208433000,
+    "current_liabilities": 144704000,
+    "noncurrent_assets": 621047000,
+    "noncurrent_liabilities": 353922000,
+    "ppe": 0,
+    "investment_securities": 578755000,
+    "noncontrolling_interests": 4290000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30466-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

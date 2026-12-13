@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03666",
+    "sec_code": "8540",
+    "company_name": "株式会社 福岡中央銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-29",
+    "doc_id": "S100R90U"
+  },
+  "financials": {
+    "dps": 50,
+    "ordinary_income": 1257000000,
+    "eps": 362.49,
+    "eps_diluted": 264.16,
+    "operating_cf": -2832000000,
+    "investing_cf": -9704000000,
+    "financing_cf": -210000000,
+    "net_assets": 30489000000,
+    "total_assets": 556476000000,
+    "bps": 10197.3,
+    "cash_end": 24369000000,
+    "equity_ratio": 0.0547,
+    "roe": 0.0338,
+    "per": 5.55,
+    "income_tax_expense": 33000000,
+    "depreciation": 415000000,
+    "capex_ppe": -437000000,
+    "capex_intangible": -65000000,
+    "ppe": 12894000000,
+    "intangible_assets": 313000000,
+    "treasury_stock": -118000000,
+    "ordinary_revenue": 8737000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03666-000_2023-03-31_01_2023-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

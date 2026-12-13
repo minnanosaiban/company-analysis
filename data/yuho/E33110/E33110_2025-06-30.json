@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E33110",
+    "sec_code": "6548",
+    "company_name": "株式会社旅工房",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-10-31",
+    "doc_id": "S100WY01"
+  },
+  "financials": {
+    "net_sales": 3722853000,
+    "ordinary_income": -108419000,
+    "net_income": -767900000,
+    "comprehensive_income": -770019000,
+    "eps": -38.86,
+    "operating_cf": 128481000,
+    "investing_cf": -1287000,
+    "financing_cf": 10000,
+    "net_assets": 619677000,
+    "total_assets": 3720931000,
+    "bps": 29.77,
+    "cash_end": 2603535000,
+    "equity_ratio": 0.158,
+    "roe": -0.788,
+    "gross_profit": 909191000,
+    "operating_income": -111626000,
+    "income_tax_expense": 6873000,
+    "interest_bearing_debt_noncurrent": 500000000,
+    "depreciation": 42000,
+    "current_assets": 3444176000,
+    "current_liabilities": 2565875000,
+    "noncurrent_assets": 276754000,
+    "noncurrent_liabilities": 535378000,
+    "ppe": 189000,
+    "intangible_assets": 0,
+    "treasury_stock": -128000,
+    "noncontrolling_interests": 31290000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33110-000_2025-06-30_01_2025-10-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

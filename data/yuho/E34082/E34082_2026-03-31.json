@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E34082",
+    "sec_code": "6579",
+    "company_name": "ログリー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YNSQ"
+  },
+  "financials": {
+    "net_sales": 1423872000,
+    "ordinary_income": -50110000,
+    "net_income": -73484000,
+    "comprehensive_income": -62725000,
+    "eps": -19.32,
+    "operating_cf": -111135000,
+    "investing_cf": -24729000,
+    "financing_cf": -160038000,
+    "net_assets": 415249000,
+    "total_assets": 913179000,
+    "bps": 109.19,
+    "cash_end": 449064000,
+    "equity_ratio": 0.455,
+    "gross_profit": 346304000,
+    "operating_income": -45038000,
+    "income_tax_expense": 10399000,
+    "interest_bearing_debt_current": 89998000,
+    "current_portion_lt_loans": 13156000,
+    "depreciation": 104000,
+    "capex_ppe": -1310000,
+    "current_assets": 733963000,
+    "current_liabilities": 491617000,
+    "noncurrent_assets": 179216000,
+    "noncurrent_liabilities": 6312000,
+    "goodwill": 59649000,
+    "intangible_assets": 59649000,
+    "investment_securities": 96647000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34082-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

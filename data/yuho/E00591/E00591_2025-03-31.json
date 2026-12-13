@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00591",
+    "sec_code": "3580",
+    "company_name": "小松マテーレ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-19",
+    "doc_id": "S100W06K"
+  },
+  "financials": {
+    "net_sales": 39526000000,
+    "ordinary_income": 2838000000,
+    "net_income": 2934000000,
+    "comprehensive_income": 2998000000,
+    "eps": 73.42,
+    "dps": 25,
+    "operating_cf": 4793000000,
+    "investing_cf": -5693000000,
+    "financing_cf": -1347000000,
+    "net_assets": 39701000000,
+    "total_assets": 53026000000,
+    "bps": 998.19,
+    "cash_end": 9430000000,
+    "equity_ratio": 0.746,
+    "roe": 0.076,
+    "per": 10.7,
+    "gross_profit": 8360000000,
+    "operating_income": 2181000000,
+    "income_tax_expense": 938000000,
+    "depreciation": 1339000000,
+    "current_assets": 25885000000,
+    "current_liabilities": 9171000000,
+    "noncurrent_assets": 27140000000,
+    "noncurrent_liabilities": 4153000000,
+    "trade_payables": 5508000000,
+    "ppe": 8009000000,
+    "goodwill": 303000000,
+    "intangible_assets": 1800000000,
+    "investment_securities": 16185000000,
+    "treasury_stock": -3830000000,
+    "noncontrolling_interests": 142000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00591-000_2025-03-31_01_2025-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E03406",
+    "sec_code": "2764",
+    "company_name": "株式会社ひらまつ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TUS4"
+  },
+  "financials": {
+    "net_sales": 13859262000,
+    "ordinary_income": 175738000,
+    "net_income": -153108000,
+    "comprehensive_income": -174890000,
+    "eps": -2.17,
+    "operating_cf": 1151947000,
+    "investing_cf": -744948000,
+    "financing_cf": -38237000,
+    "net_assets": 4347062000,
+    "total_assets": 21872280000,
+    "bps": 61.28,
+    "cash_end": 5630366000,
+    "equity_ratio": 0.198,
+    "roe": -0.0347,
+    "gross_profit": 8092545000,
+    "operating_income": 266893000,
+    "income_tax_expense": 32424000,
+    "interest_bearing_debt_noncurrent": 14423881000,
+    "current_portion_of_bonds": 100000000,
+    "lease_liabilities_noncurrent": 57376000,
+    "depreciation": 777129000,
+    "current_assets": 8370655000,
+    "current_liabilities": 2420825000,
+    "noncurrent_assets": 13500292000,
+    "noncurrent_liabilities": 15104392000,
+    "ppe": 12393107000,
+    "intangible_assets": 28568000,
+    "treasury_stock": -2066387000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03406-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

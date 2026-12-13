@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36840",
+    "sec_code": "4076",
+    "company_name": "株式会社シイエヌエス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-29",
+    "doc_id": "S100UAM9"
+  },
+  "financials": {
+    "net_sales": 6657083000,
+    "ordinary_income": 650255000,
+    "net_income": 461328000,
+    "comprehensive_income": 461328000,
+    "eps": 158.75,
+    "dps": 48,
+    "operating_cf": 564567000,
+    "investing_cf": -80653000,
+    "financing_cf": -133523000,
+    "net_assets": 3671667000,
+    "total_assets": 4933509000,
+    "bps": 1263.48,
+    "cash_end": 2933565000,
+    "equity_ratio": 0.744,
+    "roe": 0.132,
+    "per": 10.65,
+    "gross_profit": 1639419000,
+    "operating_income": 619974000,
+    "income_tax_expense": 186673000,
+    "lease_liabilities_current": 2824000,
+    "lease_liabilities_noncurrent": 7826000,
+    "depreciation": 34405000,
+    "capex_ppe": -10752000,
+    "current_assets": 4349090000,
+    "current_liabilities": 834210000,
+    "noncurrent_assets": 584419000,
+    "noncurrent_liabilities": 427632000,
+    "inventories": 4243000,
+    "ppe": 64981000,
+    "intangible_assets": 49375000,
+    "investment_securities": 5000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36840-000_2024-05-31_01_2024-08-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

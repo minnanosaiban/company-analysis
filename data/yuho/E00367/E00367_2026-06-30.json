@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E00367",
+    "sec_code": "－",
+    "company_name": "久米島製糖株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-30",
+    "doc_id": "S100Z5HU"
+  },
+  "financials": {
+    "net_sales": 1310000000,
+    "ordinary_income": -123000000,
+    "eps": -221.19,
+    "operating_cf": 59000000,
+    "investing_cf": -257000000,
+    "financing_cf": 91000000,
+    "net_assets": 800000000,
+    "total_assets": 2542000000,
+    "bps": 3203.48,
+    "cash_end": 263000000,
+    "equity_ratio": 0.315,
+    "roe": -0.069,
+    "gross_profit": 6239000,
+    "operating_income": -134538000,
+    "income_tax_expense": 3436000,
+    "interest_bearing_debt_current": 700000000,
+    "interest_bearing_debt_noncurrent": 641677000,
+    "current_portion_lt_loans": 136527000,
+    "depreciation": 159591000,
+    "capex_ppe": -157584000,
+    "capex_intangible": -180000,
+    "current_assets": 312874000,
+    "current_liabilities": 888810000,
+    "noncurrent_assets": 2229431000,
+    "noncurrent_liabilities": 852624000,
+    "ppe": 857479000,
+    "intangible_assets": 2034000,
+    "investment_securities": 848617000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00367-000_2026-06-30_01_2026-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

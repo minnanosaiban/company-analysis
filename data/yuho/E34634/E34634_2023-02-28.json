@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34634",
+    "sec_code": "7049",
+    "company_name": "株式会社識学",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIWV"
+  },
+  "financials": {
+    "net_sales": 4458325000,
+    "ordinary_income": -73095000,
+    "net_income": -252103000,
+    "comprehensive_income": -353446000,
+    "eps": -31.18,
+    "operating_cf": -939726000,
+    "investing_cf": -148145000,
+    "financing_cf": 1100268000,
+    "net_assets": 2962264000,
+    "total_assets": 4724968000,
+    "bps": 266.49,
+    "cash_end": 2637895000,
+    "equity_ratio": 0.4956,
+    "gross_profit": 3437648000,
+    "operating_income": -57459000,
+    "income_tax_expense": 36716000,
+    "interest_bearing_debt_noncurrent": 640615000,
+    "current_portion_lt_loans": 365476000,
+    "depreciation": 40428000,
+    "capex_ppe": -66760000,
+    "capex_intangible": -24132000,
+    "current_assets": 4023419000,
+    "current_liabilities": 1112926000,
+    "noncurrent_assets": 701548000,
+    "noncurrent_liabilities": 649776000,
+    "ppe": 149669000,
+    "goodwill": 54797000,
+    "intangible_assets": 177354000,
+    "investment_securities": 101820000,
+    "treasury_stock": -290245000,
+    "noncontrolling_interests": 568677000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34634-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E32225",
+    "sec_code": "3936",
+    "company_name": "株式会社グローバルウェイ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TOWR"
+  },
+  "financials": {
+    "net_sales": 2456194000,
+    "ordinary_income": -335701000,
+    "net_income": -199141000,
+    "comprehensive_income": -346853000,
+    "eps": -5.47,
+    "operating_cf": -505912000,
+    "investing_cf": 53059000,
+    "financing_cf": 488704000,
+    "net_assets": 1481244000,
+    "total_assets": 1948345000,
+    "bps": 28.59,
+    "cash_end": 985766000,
+    "equity_ratio": 0.5344,
+    "roe": -0.1847,
+    "gross_profit": 1235415000,
+    "operating_income": -380497000,
+    "income_tax_expense": -2717000,
+    "interest_bearing_debt_current": 30000000,
+    "interest_bearing_debt_noncurrent": 6640000,
+    "current_portion_lt_loans": 14456000,
+    "depreciation": 9435000,
+    "capex_ppe": -14969000,
+    "current_assets": 1722670000,
+    "current_liabilities": 459679000,
+    "noncurrent_assets": 225674000,
+    "noncurrent_liabilities": 7421000,
+    "investment_securities": 174880000,
+    "treasury_stock": -525000,
+    "noncontrolling_interests": 439460000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32225-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

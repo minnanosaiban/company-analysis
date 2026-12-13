@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E22049",
+    "sec_code": "2186",
+    "company_name": "ソーバル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TJ42"
+  },
+  "financials": {
+    "net_sales": 8159159000,
+    "ordinary_income": 657019000,
+    "net_income": 683224000,
+    "comprehensive_income": 683224000,
+    "eps": 86.84,
+    "dps": 33,
+    "operating_cf": 525461000,
+    "investing_cf": 400460000,
+    "financing_cf": -262372000,
+    "net_assets": 3910850000,
+    "total_assets": 5181708000,
+    "bps": 495.21,
+    "cash_end": 3125306000,
+    "equity_ratio": 0.752,
+    "roe": 0.185,
+    "per": 11.8,
+    "gross_profit": 1623907000,
+    "operating_income": 643410000,
+    "income_tax_expense": 363016000,
+    "depreciation": 13371000,
+    "capex_ppe": -9710000,
+    "current_assets": 4390078000,
+    "current_liabilities": 1125496000,
+    "noncurrent_assets": 791630000,
+    "noncurrent_liabilities": 145362000,
+    "ppe": 471877000,
+    "intangible_assets": 4666000,
+    "treasury_stock": -341854000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E22049-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

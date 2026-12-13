@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E01164",
+    "sec_code": "7995",
+    "company_name": "株式会社バルカー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TNTM"
+  },
+  "financials": {
+    "net_sales": 48212000000,
+    "ordinary_income": 4256000000,
+    "net_income": 2918000000,
+    "comprehensive_income": 2267000000,
+    "eps": 165.85,
+    "dps": 100,
+    "operating_cf": 5121000000,
+    "investing_cf": -2799000000,
+    "financing_cf": -2769000000,
+    "net_assets": 34930000000,
+    "total_assets": 48128000000,
+    "bps": 1893.45,
+    "cash_end": 6571000000,
+    "equity_ratio": 0.693,
+    "roe": 0.088,
+    "per": 10.55
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01164-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

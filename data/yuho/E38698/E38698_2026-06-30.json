@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E38698",
+    "sec_code": "9162",
+    "company_name": "株式会社ブリーチ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-29",
+    "doc_id": "S100Z50D"
+  },
+  "financials": {
+    "net_sales": 17179669000,
+    "ordinary_income": -331426000,
+    "net_income": -293727000,
+    "comprehensive_income": -307126000,
+    "eps": -11.43,
+    "operating_cf": -1404753000,
+    "investing_cf": 7641000,
+    "financing_cf": -716373000,
+    "net_assets": 9231371000,
+    "total_assets": 12729720000,
+    "bps": 358.67,
+    "cash_end": 6770133000,
+    "equity_ratio": 0.725,
+    "roe": -0.031,
+    "gross_profit": 1742500000,
+    "operating_income": -330916000,
+    "income_tax_expense": 2889000,
+    "interest_bearing_debt_noncurrent": 360000000,
+    "current_portion_lt_loans": 720000000,
+    "capex_ppe": -13632000,
+    "capex_intangible": -15185000,
+    "current_assets": 12101515000,
+    "current_liabilities": 3138348000,
+    "noncurrent_assets": 626796000,
+    "noncurrent_liabilities": 360000000,
+    "ppe": 161793000,
+    "intangible_assets": 95431000,
+    "investment_securities": 196422000,
+    "treasury_stock": -3000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38698-000_2026-06-30_01_2026-09-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

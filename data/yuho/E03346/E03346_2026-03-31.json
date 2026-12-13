@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E03346",
+    "sec_code": "6836",
+    "company_name": "ぷらっとホーム株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YHPG"
+  },
+  "financials": {
+    "net_sales": 1298947000,
+    "ordinary_income": 26548000,
+    "net_income": 22628000,
+    "comprehensive_income": 22628000,
+    "eps": 4.77,
+    "eps_diluted": 4.77,
+    "operating_cf": -140655000,
+    "investing_cf": -1991000,
+    "net_assets": 445567000,
+    "total_assets": 862001000,
+    "bps": 92.31,
+    "cash_end": 212706000,
+    "equity_ratio": 0.508,
+    "roe": 0.052,
+    "per": 211.9,
+    "gross_profit": 562225000,
+    "operating_income": 12628000,
+    "income_tax_expense": 3920000,
+    "depreciation": 619000,
+    "capex_ppe": -1780000,
+    "current_assets": 811224000,
+    "current_liabilities": 379422000,
+    "noncurrent_assets": 50776000,
+    "noncurrent_liabilities": 37011000,
+    "ppe": 1435000,
+    "intangible_assets": 193000,
+    "investment_securities": 1400000,
+    "treasury_stock": -22767000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03346-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

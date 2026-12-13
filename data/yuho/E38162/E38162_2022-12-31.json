@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38162",
+    "sec_code": "9337",
+    "company_name": "株式会社トリドリ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6MU"
+  },
+  "financials": {
+    "net_sales": 2054814000,
+    "ordinary_income": -393476000,
+    "net_income": -565223000,
+    "comprehensive_income": -565223000,
+    "eps": -203.41,
+    "operating_cf": -454045000,
+    "investing_cf": -10273000,
+    "financing_cf": 1429977000,
+    "net_assets": 1056315000,
+    "total_assets": 2238601000,
+    "bps": 340.31,
+    "cash_end": 1181798000,
+    "equity_ratio": 0.47,
+    "gross_profit": 1883658000,
+    "operating_income": -370842000,
+    "income_tax_expense": 2470000,
+    "interest_bearing_debt_noncurrent": 207774000,
+    "current_portion_lt_loans": 145407000,
+    "depreciation": 15239000,
+    "capex_ppe": -11722000,
+    "current_assets": 2136193000,
+    "current_liabilities": 954334000,
+    "noncurrent_assets": 102407000,
+    "noncurrent_liabilities": 227950000,
+    "inventories": 9524000,
+    "ppe": 36151000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38162-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

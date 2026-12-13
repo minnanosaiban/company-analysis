@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "edinet_code": "E27047",
+    "sec_code": "3667",
+    "company_name": "株式会社enish",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6IG"
+  },
+  "financials": {
+    "net_sales": 3892929000,
+    "ordinary_income": -267969000,
+    "eps": -20.27,
+    "operating_cf": -526595000,
+    "investing_cf": -49217000,
+    "financing_cf": -172120000,
+    "net_assets": 561748000,
+    "total_assets": 1536406000,
+    "bps": 40.25,
+    "cash_end": 365244000,
+    "equity_ratio": 0.363
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27047-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

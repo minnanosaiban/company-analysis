@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E01000",
+    "sec_code": "4218",
+    "company_name": "ニチバン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSWN"
+  },
+  "financials": {
+    "net_sales": 41528000000,
+    "ordinary_income": 2070000000,
+    "net_income": 1350000000,
+    "comprehensive_income": 1543000000,
+    "eps": 65.15,
+    "dps": 30,
+    "operating_cf": 5911000000,
+    "investing_cf": -3067000000,
+    "financing_cf": -772000000,
+    "net_assets": 38078000000,
+    "total_assets": 61214000000,
+    "bps": 1837.64,
+    "cash_end": 13344000000,
+    "equity_ratio": 0.622,
+    "roe": 0.036,
+    "per": 29.4
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01000-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

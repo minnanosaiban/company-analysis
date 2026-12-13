@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02373",
+    "sec_code": "7981",
+    "company_name": "タカラスタンダード株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W088"
+  },
+  "financials": {
+    "net_sales": 243380000000,
+    "ordinary_income": 16005000000,
+    "net_income": 11090000000,
+    "comprehensive_income": 12719000000,
+    "eps": 163.15,
+    "dps": 78,
+    "operating_cf": 23365000000,
+    "investing_cf": -8465000000,
+    "financing_cf": -6506000000,
+    "net_assets": 194509000000,
+    "total_assets": 276914000000,
+    "bps": 2892.64,
+    "cash_end": 68059000000,
+    "equity_ratio": 0.702,
+    "roe": 0.058,
+    "per": 10.8,
+    "gross_profit": 84507000000,
+    "operating_income": 15635000000,
+    "income_tax_expense": 5143000000,
+    "interest_bearing_debt_current": 6750000000,
+    "depreciation": 7540000000,
+    "capex_ppe": -9660000000,
+    "capex_intangible": -809000000,
+    "current_assets": 160391000000,
+    "current_liabilities": 63067000000,
+    "noncurrent_assets": 116522000000,
+    "noncurrent_liabilities": 19337000000,
+    "ppe": 92198000000,
+    "intangible_assets": 2280000000,
+    "investment_securities": 14745000000,
+    "treasury_stock": -17000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02373-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

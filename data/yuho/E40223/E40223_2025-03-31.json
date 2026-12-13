@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E40223",
+    "sec_code": "303A",
+    "company_name": "株式会社ｖｉｓｕｍｏ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-19",
+    "doc_id": "S100W0HC"
+  },
+  "financials": {
+    "net_sales": 829121000,
+    "ordinary_income": 67772000,
+    "eps": 31.83,
+    "eps_diluted": 31.45,
+    "operating_cf": 125765000,
+    "investing_cf": -107259000,
+    "financing_cf": 97050000,
+    "net_assets": 520609000,
+    "total_assets": 695904000,
+    "bps": 317.62,
+    "cash_end": 347308000,
+    "equity_ratio": 0.747,
+    "roe": 0.109,
+    "per": 36.5,
+    "gross_profit": 557841000,
+    "operating_income": 79987000,
+    "income_tax_expense": 23513000,
+    "depreciation": 57173000,
+    "capex_ppe": -1143000,
+    "capex_intangible": -106116000,
+    "current_assets": 453359000,
+    "current_liabilities": 151327000,
+    "noncurrent_assets": 242545000,
+    "noncurrent_liabilities": 23967000,
+    "ppe": 10559000,
+    "intangible_assets": 196992000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40223-000_2025-03-31_01_2025-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

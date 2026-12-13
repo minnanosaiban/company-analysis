@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E04824",
+    "sec_code": "9733",
+    "company_name": "株式会社ナガセ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TSOJ"
+  },
+  "financials": {
+    "ordinary_income": 4250000000,
+    "net_income": 2926000000,
+    "comprehensive_income": 3709000000,
+    "eps": 110.85,
+    "dps": 130,
+    "operating_cf": 7409000000,
+    "investing_cf": -2827000000,
+    "financing_cf": -5157000000,
+    "net_assets": 19104000000,
+    "total_assets": 66812000000,
+    "bps": 725.67,
+    "cash_end": 14542000000,
+    "equity_ratio": 0.286,
+    "roe": 0.162,
+    "per": 15.5,
+    "net_sales": 45182000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04824-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

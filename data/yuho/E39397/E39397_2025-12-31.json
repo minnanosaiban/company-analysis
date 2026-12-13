@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E39397",
+    "sec_code": "153A",
+    "company_name": "株式会社カウリス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-30",
+    "doc_id": "S100XV0K"
+  },
+  "financials": {
+    "dps": 4.8,
+    "net_sales": 1400716000,
+    "ordinary_income": 409921000,
+    "eps": 42.9,
+    "eps_diluted": 41.1,
+    "operating_cf": 208971000,
+    "investing_cf": -373803000,
+    "financing_cf": -81199000,
+    "net_assets": 1656542000,
+    "total_assets": 2182217000,
+    "bps": 253.76,
+    "cash_end": 1487072000,
+    "equity_ratio": 0.759,
+    "roe": 0.186,
+    "per": 27.39,
+    "gross_profit": 817282000,
+    "operating_income": 408097000,
+    "income_tax_expense": 168092000,
+    "current_portion_lt_loans": 100000000,
+    "depreciation": 7051000,
+    "capex_ppe": -3548000,
+    "capex_intangible": -65077000,
+    "current_assets": 1596763000,
+    "current_liabilities": 525674000,
+    "noncurrent_assets": 585453000,
+    "ppe": 3409000,
+    "intangible_assets": 60739000,
+    "investment_securities": 297500000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39397-000_2025-12-31_01_2026-03-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

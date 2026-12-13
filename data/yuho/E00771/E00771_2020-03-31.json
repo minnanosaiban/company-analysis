@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00771",
+    "sec_code": "4046",
+    "company_name": "株式会社大阪ソーダ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TWSX"
+  },
+  "financials": {
+    "net_sales": 105477000000,
+    "ordinary_income": 10321000000,
+    "net_income": 6506000000,
+    "comprehensive_income": 4714000000,
+    "eps": 276.14,
+    "eps_diluted": 244.16,
+    "dps": 65,
+    "operating_cf": 10336000000,
+    "investing_cf": -4092000000,
+    "financing_cf": -1677000000,
+    "net_assets": 69121000000,
+    "total_assets": 110851000000,
+    "bps": 2912.98,
+    "cash_end": 28899000000,
+    "equity_ratio": 0.624,
+    "roe": 0.097,
+    "per": 9.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00771-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

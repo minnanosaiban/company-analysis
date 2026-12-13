@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E33777",
+    "sec_code": "3446",
+    "company_name": "株式会社ジェイテックコーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-30",
+    "doc_id": "S100UGCE"
+  },
+  "financials": {
+    "net_sales": 1150981000,
+    "ordinary_income": -26981000,
+    "net_income": -32127000,
+    "comprehensive_income": -32127000,
+    "eps": -5.48,
+    "operating_cf": 284185000,
+    "investing_cf": -132592000,
+    "financing_cf": -273583000,
+    "net_assets": 2227717000,
+    "total_assets": 3227032000,
+    "bps": 379.91,
+    "cash_end": 732324000,
+    "equity_ratio": 0.69,
+    "roe": -0.014
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33777-000_2024-06-30_01_2024-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

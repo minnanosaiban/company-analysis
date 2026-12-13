@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E31012",
+    "sec_code": "2883",
+    "company_name": "株式会社大冷",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-19",
+    "doc_id": "S100TNWB"
+  },
+  "financials": {
+    "dps": 60,
+    "net_sales": 27239662000,
+    "ordinary_income": 1537291000,
+    "eps": 173.26,
+    "operating_cf": 322668000,
+    "investing_cf": -316749000,
+    "financing_cf": -93058000,
+    "net_assets": 9310244000,
+    "total_assets": 12826813000,
+    "bps": 1575.42,
+    "cash_end": 2657108000,
+    "equity_ratio": 0.726,
+    "roe": 0.114,
+    "per": 11,
+    "gross_profit": 4800477000,
+    "operating_income": 1525232000,
+    "income_tax_expense": 536540000,
+    "interest_bearing_debt_current": 300000000,
+    "lease_liabilities_current": 11652000,
+    "lease_liabilities_noncurrent": 31418000,
+    "depreciation": 25982000,
+    "capex_ppe": -44759000,
+    "capex_intangible": -713000,
+    "current_assets": 11630308000,
+    "current_liabilities": 3117617000,
+    "noncurrent_assets": 1196504000,
+    "noncurrent_liabilities": 398951000,
+    "ppe": 685338000,
+    "intangible_assets": 16813000,
+    "investment_securities": 24228000,
+    "treasury_stock": -200091000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31012-000_2024-03-31_01_2024-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

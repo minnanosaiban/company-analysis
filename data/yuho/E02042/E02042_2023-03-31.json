@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02042",
+    "sec_code": "6875",
+    "company_name": "株式会社メガチップス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TMJN"
+  },
+  "financials": {
+    "net_sales": 70722656000,
+    "ordinary_income": 7311611000,
+    "net_income": 7086161000,
+    "comprehensive_income": 8775845000,
+    "eps": 369.4,
+    "dps": 90,
+    "operating_cf": 1241438000,
+    "investing_cf": -5520446000,
+    "financing_cf": -1738167000,
+    "net_assets": 74535052000,
+    "total_assets": 89021044000,
+    "bps": 3883.46,
+    "cash_end": 20717240000,
+    "equity_ratio": 0.837,
+    "roe": 0.1,
+    "per": 8.85,
+    "gross_profit": 12049983000,
+    "operating_income": 6029846000,
+    "income_tax_expense": 2595127000,
+    "depreciation": 405517000,
+    "capex_ppe": -789124000,
+    "capex_intangible": -156990000,
+    "current_assets": 48752371000,
+    "current_liabilities": 13902436000,
+    "noncurrent_assets": 40268672000,
+    "noncurrent_liabilities": 583555000,
+    "trade_payables": 7344452000,
+    "ppe": 1837045000,
+    "intangible_assets": 457482000,
+    "investment_securities": 14214221000,
+    "treasury_stock": -8298764000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02042-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

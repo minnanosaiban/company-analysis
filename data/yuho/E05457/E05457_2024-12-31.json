@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05457",
+    "sec_code": "3807",
+    "company_name": "株式会社フィスコ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VI09",
+    "amendment_doc_id": "S100WNNM"
+  },
+  "financials": {
+    "net_sales": 867965000,
+    "ordinary_income": -92622000,
+    "eps": -6.49,
+    "operating_cf": -39918000,
+    "investing_cf": 90361000,
+    "financing_cf": -102038000,
+    "net_assets": 236769000,
+    "total_assets": 1781010000,
+    "bps": 5.03,
+    "cash_end": 167197000,
+    "equity_ratio": 0.1295,
+    "roe": -2.1171,
+    "gross_profit": 440242000,
+    "operating_income": -94321000,
+    "income_tax_expense": 2440000,
+    "interest_bearing_debt_current": 8000000,
+    "depreciation": 2349000,
+    "capex_intangible": -36925000,
+    "current_assets": 384580000,
+    "current_liabilities": 112028000,
+    "noncurrent_assets": 1396429000,
+    "noncurrent_liabilities": 1432212000,
+    "ppe": 17096000,
+    "intangible_assets": 1167000,
+    "investment_securities": 1337683000,
+    "treasury_stock": -10351000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05457-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

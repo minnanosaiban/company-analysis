@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E27877",
+    "sec_code": "3677",
+    "company_name": "株式会社システム情報",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIUK"
+  },
+  "financials": {
+    "net_sales": 12311641000,
+    "ordinary_income": 1361149000,
+    "net_income": 917115000,
+    "comprehensive_income": 842382000,
+    "eps": 38.79,
+    "eps_diluted": 38.78,
+    "dps": 14,
+    "operating_cf": 1084368000,
+    "investing_cf": -110535000,
+    "financing_cf": -633740000,
+    "net_assets": 3261198000,
+    "total_assets": 5093642000,
+    "bps": 139.53,
+    "cash_end": 2097241000,
+    "equity_ratio": 0.64,
+    "roe": 0.293,
+    "per": 25.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27877-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

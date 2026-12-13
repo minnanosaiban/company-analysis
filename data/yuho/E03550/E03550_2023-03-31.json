@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E03550",
+    "sec_code": "8346",
+    "company_name": "株式会社 東邦銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TU1D"
+  },
+  "financials": {
+    "ordinary_income": 6699000000,
+    "net_income": 4493000000,
+    "comprehensive_income": 162000000,
+    "eps": 17.82,
+    "dps": 7,
+    "operating_cf": -759846000000,
+    "investing_cf": -49661000000,
+    "financing_cf": -1903000000,
+    "net_assets": 191012000000,
+    "total_assets": 6613120000000,
+    "bps": 757.81,
+    "cash_end": 1984960000000,
+    "equity_ratio": 0.0288,
+    "roe": 0.0234,
+    "per": 12.17,
+    "income_tax_expense": 2993000000,
+    "depreciation": 2454000000,
+    "capex_ppe": -4180000000,
+    "capex_intangible": -3976000000,
+    "ppe": 36111000000,
+    "intangible_assets": 12302000000,
+    "treasury_stock": -145000000,
+    "ordinary_revenue": 58703000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03550-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

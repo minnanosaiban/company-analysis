@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E34484",
+    "sec_code": "7044",
+    "company_name": "株式会社ピアラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T59Y"
+  },
+  "financials": {
+    "net_sales": 11676909000,
+    "ordinary_income": -111504000,
+    "net_income": -259815000,
+    "comprehensive_income": -174192000,
+    "eps": -36.65,
+    "dps": 5,
+    "operating_cf": -430205000,
+    "investing_cf": -396579000,
+    "financing_cf": 515059000,
+    "net_assets": 1932764000,
+    "total_assets": 5028694000,
+    "bps": 265.76,
+    "cash_end": 1955840000,
+    "equity_ratio": 0.368,
+    "roe": -0.128
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34484-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

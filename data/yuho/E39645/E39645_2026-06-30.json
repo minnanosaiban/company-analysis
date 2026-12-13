@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E39645",
+    "sec_code": "197A",
+    "company_name": "株式会社タウンズ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-24",
+    "doc_id": "S100Z3TC"
+  },
+  "financials": {
+    "dps": 28,
+    "net_sales": 14369220000,
+    "ordinary_income": 3952604000,
+    "eps": 52.28,
+    "eps_diluted": 51.08,
+    "operating_cf": -2825376000,
+    "investing_cf": -6175220000,
+    "financing_cf": 3297547000,
+    "net_assets": 19420533000,
+    "total_assets": 44620588000,
+    "bps": 182.01,
+    "cash_end": 3563581000,
+    "equity_ratio": 0.435,
+    "roe": 0.298,
+    "per": 9.03,
+    "gross_profit": 8821472000,
+    "operating_income": 4200408000,
+    "income_tax_expense": 1288135000,
+    "interest_bearing_debt_current": 7500000000,
+    "interest_bearing_debt_noncurrent": 8026906000,
+    "current_portion_lt_loans": 5732766000,
+    "depreciation": 1125023000,
+    "capex_ppe": -3788808000,
+    "capex_intangible": -226471000,
+    "current_assets": 19264600000,
+    "current_liabilities": 15253516000,
+    "noncurrent_assets": 25355988000,
+    "noncurrent_liabilities": 9946539000,
+    "ppe": 15247649000,
+    "intangible_assets": 3591520000,
+    "investment_securities": 6076316000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39645-000_2026-06-30_01_2026-09-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

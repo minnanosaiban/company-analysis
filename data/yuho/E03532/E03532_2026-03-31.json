@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E03532",
+    "sec_code": "－",
+    "company_name": "株式会社みずほ銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YFAH"
+  },
+  "financials": {
+    "ordinary_income": 1294510000000,
+    "net_income": 1033486000000,
+    "comprehensive_income": 1382478000000,
+    "eps": 63986.73,
+    "eps_diluted": 63986.63,
+    "dps": 37149,
+    "operating_cf": -5044304000000,
+    "investing_cf": -6686166000000,
+    "financing_cf": 490240000000,
+    "net_assets": 9356566000000,
+    "total_assets": 271746785000000,
+    "bps": 575666.36,
+    "cash_end": 58348167000000,
+    "equity_ratio": 0.0342,
+    "roe": 0.1166,
+    "income_tax_expense": 355082000000,
+    "bonds_payable": 2891736000000,
+    "commercial_papers": 1921799000000,
+    "depreciation": 190211000000,
+    "capex_ppe": -80471000000,
+    "capex_intangible": -181950000000,
+    "ppe": 977373000000,
+    "goodwill": 95245000000,
+    "intangible_assets": 717621000000,
+    "noncontrolling_interests": 57441000000,
+    "ordinary_revenue": 7993235000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03532-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

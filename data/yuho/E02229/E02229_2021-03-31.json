@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02229",
+    "sec_code": "7212",
+    "company_name": "株式会社エフテック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TO1I"
+  },
+  "financials": {
+    "net_sales": 183647000000,
+    "ordinary_income": 2383000000,
+    "net_income": -1165000000,
+    "comprehensive_income": 1961000000,
+    "eps": -62.58,
+    "dps": 8,
+    "operating_cf": 9956000000,
+    "investing_cf": -10726000000,
+    "financing_cf": -4363000000,
+    "net_assets": 55032000000,
+    "total_assets": 136714000000,
+    "bps": 2168.91,
+    "cash_end": 3708000000,
+    "equity_ratio": 0.295
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02229-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

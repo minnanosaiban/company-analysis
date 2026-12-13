@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E25665",
+    "sec_code": "6620",
+    "company_name": "宮越ホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TUOL"
+  },
+  "financials": {
+    "ordinary_income": 769000000,
+    "net_income": 536000000,
+    "comprehensive_income": 968000000,
+    "eps": 13.4,
+    "operating_cf": 744000000,
+    "investing_cf": -258000000,
+    "financing_cf": 0,
+    "net_assets": 26646000000,
+    "total_assets": 27709000000,
+    "bps": 628.68,
+    "cash_end": 3261000000,
+    "equity_ratio": 0.908,
+    "roe": 0.022,
+    "per": 102.5,
+    "operating_income": 421000000,
+    "income_tax_expense": 280000000,
+    "depreciation": 67000000,
+    "capex_ppe": -42000000,
+    "current_assets": 11891000000,
+    "current_liabilities": 274000000,
+    "noncurrent_assets": 15818000000,
+    "noncurrent_liabilities": 787000000,
+    "ppe": 261000000,
+    "goodwill": 39000000,
+    "intangible_assets": 966000000,
+    "treasury_stock": 0,
+    "noncontrolling_interests": 1490000000,
+    "net_sales": 1137000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25665-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

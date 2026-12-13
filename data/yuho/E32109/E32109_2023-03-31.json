@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E32109",
+    "sec_code": "7185",
+    "company_name": "ヒロセ通商株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TRSS"
+  },
+  "financials": {
+    "ordinary_income": 3585491000,
+    "net_income": 2407574000,
+    "comprehensive_income": 2430315000,
+    "eps": 380.17,
+    "eps_diluted": 377.45,
+    "dps": 39,
+    "operating_cf": 126804000,
+    "investing_cf": -32974000,
+    "financing_cf": -1143667000,
+    "net_assets": 15217884000,
+    "total_assets": 103724771000,
+    "bps": 2447.01,
+    "cash_end": 5997112000,
+    "equity_ratio": 0.146,
+    "roe": 0.165,
+    "per": 7,
+    "operating_income": 3586414000,
+    "income_tax_expense": 1201433000,
+    "interest_bearing_debt_current": 5800000000,
+    "current_portion_lt_loans": 500000000,
+    "depreciation": 49684000,
+    "capex_ppe": -12420000,
+    "capex_intangible": -15964000,
+    "current_assets": 103433110000,
+    "current_liabilities": 87714511000,
+    "noncurrent_assets": 291660000,
+    "noncurrent_liabilities": 792375000,
+    "ppe": 107067000,
+    "intangible_assets": 37184000,
+    "treasury_stock": -1361557000,
+    "net_sales": 10318279000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32109-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

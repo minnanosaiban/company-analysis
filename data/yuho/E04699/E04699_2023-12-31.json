@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E04699",
+    "sec_code": "－",
+    "company_name": "山陽開発株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T3WA"
+  },
+  "financials": {
+    "net_sales": 475368000,
+    "ordinary_income": -10704000,
+    "eps": -3910.44,
+    "operating_cf": 78000,
+    "investing_cf": -44660000,
+    "financing_cf": -14944000,
+    "net_assets": 1603592000,
+    "total_assets": 1799284000,
+    "bps": 463064.56,
+    "cash_end": 437059000,
+    "equity_ratio": 0.891,
+    "roe": -0.008,
+    "gross_profit": 119163000,
+    "operating_income": -88559000,
+    "income_tax_expense": 2694000,
+    "depreciation": 40911000,
+    "capex_ppe": -44660000,
+    "current_assets": 471772000,
+    "current_liabilities": 100597000,
+    "noncurrent_assets": 1327511000,
+    "noncurrent_liabilities": 95094000,
+    "ppe": 1307512000,
+    "intangible_assets": 7738000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04699-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03422",
+    "sec_code": "2789",
+    "company_name": "株式会社カルラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THNN"
+  },
+  "financials": {
+    "net_sales": 7736022000,
+    "ordinary_income": 81749000,
+    "net_income": -15636000,
+    "comprehensive_income": -15283000,
+    "eps": -2.6,
+    "dps": 10,
+    "operating_cf": 432019000,
+    "investing_cf": -216482000,
+    "financing_cf": -328909000,
+    "net_assets": 2985536000,
+    "total_assets": 5959612000,
+    "bps": 495.81,
+    "cash_end": 568804000,
+    "equity_ratio": 0.5
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03422-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

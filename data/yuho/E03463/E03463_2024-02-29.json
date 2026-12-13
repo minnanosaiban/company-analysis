@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03463",
+    "sec_code": "7829",
+    "company_name": "株式会社サマンサタバサジャパンリミテッド",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIGC"
+  },
+  "financials": {
+    "net_sales": 22724000000,
+    "ordinary_income": -1216000000,
+    "net_income": -1600000000,
+    "comprehensive_income": -1527000000,
+    "eps": -24.3,
+    "operating_cf": -637000000,
+    "investing_cf": 808000000,
+    "financing_cf": -374000000,
+    "net_assets": 751000000,
+    "total_assets": 13723000000,
+    "bps": -23.34,
+    "cash_end": 1806000000,
+    "equity_ratio": 0.019,
+    "gross_profit": 12267000000,
+    "operating_income": -1027000000,
+    "income_tax_expense": 26000000,
+    "interest_bearing_debt_current": 2170000000,
+    "interest_bearing_debt_noncurrent": 1300000000,
+    "current_portion_lt_loans": 7259000000,
+    "depreciation": 331000000,
+    "capex_ppe": -652000000,
+    "capex_intangible": -303000000,
+    "current_assets": 8632000000,
+    "current_liabilities": 11307000000,
+    "noncurrent_assets": 5091000000,
+    "noncurrent_liabilities": 1664000000,
+    "trade_payables": 675000000,
+    "ppe": 3355000000,
+    "intangible_assets": 53000000,
+    "treasury_stock": 0,
+    "noncontrolling_interests": 488000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03463-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

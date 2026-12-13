@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02902",
+    "sec_code": "7619",
+    "company_name": "田中商事株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YDHJ"
+  },
+  "financials": {
+    "net_sales": 44048218000,
+    "ordinary_income": 1384665000,
+    "net_income": 934572000,
+    "comprehensive_income": 954651000,
+    "eps": 115.27,
+    "dps": 31,
+    "operating_cf": 460809000,
+    "investing_cf": -278809000,
+    "financing_cf": -352305000,
+    "net_assets": 15644694000,
+    "total_assets": 30861664000,
+    "bps": 1920.45,
+    "cash_end": 2905122000,
+    "equity_ratio": 0.507,
+    "roe": 0.061,
+    "per": 7.4,
+    "gross_profit": 6550031000,
+    "operating_income": 1351208000,
+    "income_tax_expense": 516754000,
+    "interest_bearing_debt_current": 3900000000,
+    "interest_bearing_debt_noncurrent": 20831000,
+    "current_portion_lt_loans": 16668000,
+    "depreciation": 365175000,
+    "current_assets": 18072583000,
+    "current_liabilities": 13056902000,
+    "noncurrent_assets": 12789081000,
+    "noncurrent_liabilities": 2160067000,
+    "trade_payables": 7902653000,
+    "ppe": 10931908000,
+    "intangible_assets": 449637000,
+    "treasury_stock": -498670000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02902-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

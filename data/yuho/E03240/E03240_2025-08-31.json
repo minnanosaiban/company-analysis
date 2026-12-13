@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E03240",
+    "sec_code": "7445",
+    "company_name": "株式会社ライトオン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-11-27",
+    "doc_id": "S100X6V7"
+  },
+  "financials": {
+    "net_sales": 28130000000,
+    "ordinary_income": -752000000,
+    "eps": -13.19,
+    "operating_cf": -4225000000,
+    "investing_cf": 769000000,
+    "financing_cf": 3079000000,
+    "net_assets": 496000000,
+    "total_assets": 11994000000,
+    "bps": 12.85,
+    "cash_end": 578000000,
+    "equity_ratio": 0.038,
+    "roe": -1.2705,
+    "gross_profit": 14617000000,
+    "operating_income": -454000000,
+    "income_tax_expense": 49000000,
+    "interest_bearing_debt_current": 2300000000,
+    "current_portion_lt_loans": 1341000000,
+    "lease_liabilities_current": 0,
+    "capex_ppe": -172000000,
+    "capex_intangible": -45000000,
+    "current_assets": 6986000000,
+    "current_liabilities": 7831000000,
+    "noncurrent_assets": 5008000000,
+    "noncurrent_liabilities": 3666000000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "investment_securities": 4000000,
+    "treasury_stock": -66000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03240-000_2025-08-31_01_2025-11-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

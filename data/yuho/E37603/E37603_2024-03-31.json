@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E37603",
+    "sec_code": "5029",
+    "company_name": "サークレイス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTG9"
+  },
+  "financials": {
+    "net_sales": 2900796000,
+    "ordinary_income": -51178000,
+    "net_income": -39166000,
+    "comprehensive_income": -64010000,
+    "eps": -9.19,
+    "operating_cf": 105349000,
+    "investing_cf": -102164000,
+    "financing_cf": 126061000,
+    "net_assets": 791426000,
+    "total_assets": 1543403000,
+    "bps": 183.55,
+    "cash_end": 807961000,
+    "equity_ratio": 0.5086,
+    "gross_profit": 1450790000,
+    "operating_income": -85321000,
+    "income_tax_expense": 40324000,
+    "interest_bearing_debt_noncurrent": 14570000,
+    "current_portion_lt_loans": 61230000,
+    "depreciation": 9801000,
+    "capex_ppe": -4158000,
+    "capex_intangible": -7999000,
+    "current_assets": 1205155000,
+    "current_liabilities": 586286000,
+    "noncurrent_assets": 338247000,
+    "noncurrent_liabilities": 165690000,
+    "ppe": 58480000,
+    "goodwill": 133510000,
+    "intangible_assets": 152750000,
+    "investment_securities": 4470000,
+    "noncontrolling_interests": 5561000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37603-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

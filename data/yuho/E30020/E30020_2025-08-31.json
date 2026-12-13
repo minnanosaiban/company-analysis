@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E30020",
+    "sec_code": "3189",
+    "company_name": "株式会社ANAPホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-01",
+    "doc_id": "S100X7OR"
+  },
+  "financials": {
+    "net_sales": 1774723000,
+    "ordinary_income": -316625000,
+    "net_income": -2660020000,
+    "comprehensive_income": -2660020000,
+    "eps": -153.95,
+    "operating_cf": -1948390000,
+    "investing_cf": -10681459000,
+    "financing_cf": 13207082000,
+    "net_assets": 12644935000,
+    "total_assets": 18320042000,
+    "bps": 336.04,
+    "cash_end": 748005000,
+    "equity_ratio": 0.689,
+    "roe": -0.211,
+    "gross_profit": 884607000,
+    "operating_income": -1456570000,
+    "income_tax_expense": 103560000,
+    "interest_bearing_debt_current": 5000000000,
+    "depreciation": 816000,
+    "capex_ppe": -547707000,
+    "current_assets": 17952466000,
+    "current_liabilities": 5505791000,
+    "noncurrent_assets": 367575000,
+    "noncurrent_liabilities": 169314000,
+    "ppe": 44844000,
+    "intangible_assets": 0,
+    "treasury_stock": -195430000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30020-000_2025-08-31_01_2025-12-01.csv",
+    "parser_version": "0.1.3"
+  }
+}

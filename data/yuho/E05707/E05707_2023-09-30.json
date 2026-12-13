@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E05707",
+    "sec_code": "3624",
+    "company_name": "アクセルマーク株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIWP"
+  },
+  "financials": {
+    "net_sales": 2144815000,
+    "ordinary_income": -100621000,
+    "eps": -9.63,
+    "operating_cf": -172862000,
+    "investing_cf": -162208000,
+    "financing_cf": 1012000,
+    "net_assets": 854087000,
+    "total_assets": 1422460000,
+    "bps": 79.57,
+    "cash_end": 906037000,
+    "equity_ratio": 0.595,
+    "gross_profit": 221570000,
+    "operating_income": -98874000,
+    "income_tax_expense": 950000,
+    "depreciation": 7253000,
+    "capex_intangible": -102461000,
+    "current_assets": 1182243000,
+    "current_liabilities": 211726000,
+    "noncurrent_assets": 240216000,
+    "noncurrent_liabilities": 356646000,
+    "ppe": 11101000,
+    "intangible_assets": 99884000,
+    "investment_securities": 152705000,
+    "treasury_stock": -25000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05707-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

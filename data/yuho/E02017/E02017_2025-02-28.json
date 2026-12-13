@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02017",
+    "sec_code": "6897",
+    "company_name": "株式会社ツインバード",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-29",
+    "doc_id": "S100VU9O"
+  },
+  "financials": {
+    "dps": 13,
+    "net_sales": 10056718000,
+    "ordinary_income": 42803000,
+    "eps": -9.55,
+    "operating_cf": -213244000,
+    "investing_cf": -391888000,
+    "financing_cf": 365696000,
+    "net_assets": 7743534000,
+    "total_assets": 10868491000,
+    "bps": 726.43,
+    "cash_end": 255667000,
+    "equity_ratio": 0.712,
+    "gross_profit": 2980657000,
+    "operating_income": 4825000,
+    "income_tax_expense": 11090000,
+    "interest_bearing_debt_current": 1500000000,
+    "interest_bearing_debt_noncurrent": 230000000,
+    "current_portion_lt_loans": 230000000,
+    "lease_liabilities_current": 38836000,
+    "lease_liabilities_noncurrent": 43451000,
+    "depreciation": 360646000,
+    "capex_ppe": -207687000,
+    "capex_intangible": -313062000,
+    "current_assets": 6087988000,
+    "current_liabilities": 2560504000,
+    "noncurrent_assets": 4780502000,
+    "noncurrent_liabilities": 564452000,
+    "ppe": 3572721000,
+    "intangible_assets": 676854000,
+    "investment_securities": 238610000,
+    "treasury_stock": -107007000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02017-000_2025-02-28_01_2025-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

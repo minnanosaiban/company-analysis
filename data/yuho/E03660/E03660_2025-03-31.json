@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03660",
+    "sec_code": "－",
+    "company_name": "株式会社西京銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W0NM"
+  },
+  "financials": {
+    "ordinary_income": 7843000000,
+    "net_income": 5953000000,
+    "comprehensive_income": 3448000000,
+    "eps": 50.19,
+    "dps": 7,
+    "operating_cf": 65333000000,
+    "investing_cf": -32376000000,
+    "financing_cf": -920000000,
+    "net_assets": 93337000000,
+    "total_assets": 2599887000000,
+    "bps": 719.5,
+    "cash_end": 319360000000,
+    "equity_ratio": 0.0359,
+    "roe": 0.0646,
+    "income_tax_expense": 3188000000,
+    "depreciation": 1270000000,
+    "capex_ppe": -2603000000,
+    "capex_intangible": -958000000,
+    "ppe": 13437000000,
+    "intangible_assets": 5800000000,
+    "treasury_stock": -142000000,
+    "ordinary_revenue": 38696000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03660-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

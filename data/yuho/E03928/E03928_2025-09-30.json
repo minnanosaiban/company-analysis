@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03928",
+    "sec_code": "－",
+    "company_name": "KONOIKE Co.株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-25",
+    "doc_id": "S100X8UN"
+  },
+  "financials": {
+    "dps": 1,
+    "net_sales": 3318000000,
+    "ordinary_income": 103000000,
+    "eps": 3.49,
+    "operating_cf": 140000000,
+    "investing_cf": -7000000,
+    "financing_cf": -31000000,
+    "net_assets": 361000000,
+    "total_assets": 1961000000,
+    "bps": 27.74,
+    "cash_end": 828000000,
+    "equity_ratio": 0.184,
+    "roe": 0.132,
+    "gross_profit": 479256000,
+    "operating_income": 102069000,
+    "income_tax_expense": 37090000,
+    "interest_bearing_debt_noncurrent": 671490000,
+    "bonds_payable": 266800000,
+    "current_portion_of_bonds": 33200000,
+    "current_portion_lt_loans": 120909000,
+    "depreciation": 25155000,
+    "capex_ppe": -7861000,
+    "capex_intangible": -400000,
+    "current_assets": 924702000,
+    "current_liabilities": 578693000,
+    "noncurrent_assets": 1032634000,
+    "noncurrent_liabilities": 1021265000,
+    "ppe": 983647000,
+    "intangible_assets": 5468000,
+    "investment_securities": 6151000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03928-000_2025-09-30_01_2025-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

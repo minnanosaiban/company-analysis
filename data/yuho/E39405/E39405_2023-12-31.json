@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E39405",
+    "sec_code": "155A",
+    "company_name": "株式会社情報戦略テクノロジー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6PP"
+  },
+  "financials": {
+    "net_sales": 5298404000,
+    "ordinary_income": 385057000,
+    "eps": 32.41,
+    "operating_cf": 292204000,
+    "investing_cf": -7327000,
+    "financing_cf": -196602000,
+    "net_assets": 713885000,
+    "total_assets": 1837854000,
+    "bps": 83.94,
+    "cash_end": 1155771000,
+    "equity_ratio": 0.388,
+    "roe": 0.478,
+    "gross_profit": 1547459000,
+    "operating_income": 388134000,
+    "income_tax_expense": 99834000,
+    "interest_bearing_debt_current": 150000000,
+    "interest_bearing_debt_noncurrent": 173768000,
+    "current_portion_lt_loans": 181404000,
+    "depreciation": 7880000,
+    "capex_ppe": -7071000,
+    "current_assets": 1719358000,
+    "current_liabilities": 950201000,
+    "noncurrent_assets": 118496000,
+    "noncurrent_liabilities": 173768000,
+    "ppe": 20453000,
+    "intangible_assets": 4336000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39405-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

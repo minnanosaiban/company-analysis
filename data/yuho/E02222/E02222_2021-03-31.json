@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E02222",
+    "sec_code": "5989",
+    "company_name": "株式会社エイチワン",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTMV"
+  },
+  "financials": {
+    "dps": 26,
+    "net_sales": 163927000000,
+    "net_income": 2838000000,
+    "comprehensive_income": 10180000000,
+    "net_assets": 67285000000,
+    "total_assets": 163975000000,
+    "equity_ratio": 0.41,
+    "bps": 2397.48,
+    "eps": 101.14,
+    "eps_diluted": 99.97,
+    "roe": 0.045,
+    "per": 7.9,
+    "operating_cf": 14576000000,
+    "investing_cf": -12215000000,
+    "financing_cf": -11646000000,
+    "cash_end": 3595000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02222-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

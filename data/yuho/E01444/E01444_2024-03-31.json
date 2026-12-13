@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01444",
+    "sec_code": "5909",
+    "company_name": "株式会社コロナ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TQMD"
+  },
+  "financials": {
+    "net_sales": 82046000000,
+    "ordinary_income": 1767000000,
+    "net_income": 1306000000,
+    "comprehensive_income": 3107000000,
+    "eps": 44.76,
+    "dps": 28,
+    "operating_cf": -210000000,
+    "investing_cf": -345000000,
+    "financing_cf": -863000000,
+    "net_assets": 75184000000,
+    "total_assets": 103294000000,
+    "bps": 2576.89,
+    "cash_end": 17224000000,
+    "equity_ratio": 0.728,
+    "roe": 0.018,
+    "per": 21.5,
+    "gross_profit": 18040000000,
+    "operating_income": 1355000000,
+    "income_tax_expense": 520000000,
+    "depreciation": 2192000000,
+    "capex_ppe": -1758000000,
+    "capex_intangible": -98000000,
+    "current_assets": 57032000000,
+    "current_liabilities": 25476000000,
+    "noncurrent_assets": 46261000000,
+    "noncurrent_liabilities": 2633000000,
+    "trade_payables": 19373000000,
+    "ppe": 16317000000,
+    "intangible_assets": 405000000,
+    "investment_securities": 21450000000,
+    "treasury_stock": -162000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01444-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

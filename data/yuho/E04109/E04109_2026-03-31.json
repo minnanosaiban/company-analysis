@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E04109",
+    "sec_code": "9046",
+    "company_name": "神戸電鉄株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-12",
+    "doc_id": "S100YAZT"
+  },
+  "financials": {
+    "ordinary_income": 1861000000,
+    "net_income": 1462000000,
+    "comprehensive_income": 1906000000,
+    "eps": 184.83,
+    "dps": 25,
+    "operating_cf": 3840000000,
+    "investing_cf": -2390000000,
+    "financing_cf": -1181000000,
+    "net_assets": 25286000000,
+    "total_assets": 93493000000,
+    "bps": 3196.05,
+    "cash_end": 1322000000,
+    "equity_ratio": 0.27,
+    "roe": 0.06,
+    "per": 13.2,
+    "operating_income": 2421000000,
+    "income_tax_expense": 545000000,
+    "interest_bearing_debt_current": 19994000000,
+    "interest_bearing_debt_noncurrent": 33905000000,
+    "depreciation": 2231000000,
+    "capex_ppe": -3993000000,
+    "current_assets": 6452000000,
+    "current_liabilities": 27941000000,
+    "noncurrent_assets": 87041000000,
+    "noncurrent_liabilities": 40265000000,
+    "ppe": 80983000000,
+    "intangible_assets": 821000000,
+    "investment_securities": 2335000000,
+    "treasury_stock": -393000000,
+    "net_sales": 23347000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04109-000_2026-03-31_01_2026-06-12.csv",
+    "parser_version": "0.1.3"
+  }
+}

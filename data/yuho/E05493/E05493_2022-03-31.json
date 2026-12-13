@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05493",
+    "sec_code": "2445",
+    "company_name": "株式会社タカミヤ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSYT"
+  },
+  "financials": {
+    "net_sales": 39800000000,
+    "ordinary_income": 1954000000,
+    "net_income": 965000000,
+    "comprehensive_income": 1189000000,
+    "eps": 20.73,
+    "eps_diluted": 20.1,
+    "dps": 14,
+    "operating_cf": 4294000000,
+    "investing_cf": -2979000000,
+    "financing_cf": -588000000,
+    "net_assets": 19337000000,
+    "total_assets": 59081000000,
+    "bps": 403.04,
+    "cash_end": 8516000000,
+    "equity_ratio": 0.318,
+    "roe": 0.052,
+    "per": 17.9
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05493-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

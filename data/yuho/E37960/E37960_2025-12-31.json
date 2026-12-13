@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E37960",
+    "sec_code": "7112",
+    "company_name": "株式会社キューブ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XTL6"
+  },
+  "financials": {
+    "net_sales": 4863553000,
+    "ordinary_income": 63987000,
+    "eps": 5.7,
+    "operating_cf": -254381000,
+    "investing_cf": -1238961000,
+    "net_assets": 4042438000,
+    "total_assets": 4611489000,
+    "bps": 658.42,
+    "cash_end": 930062000,
+    "equity_ratio": 0.877,
+    "roe": 0.009,
+    "per": 104.9,
+    "gross_profit": 2941217000,
+    "operating_income": 59324000,
+    "income_tax_expense": 26515000,
+    "depreciation": 134291000,
+    "capex_ppe": -122805000,
+    "capex_intangible": -36024000,
+    "current_assets": 3258676000,
+    "current_liabilities": 405271000,
+    "noncurrent_assets": 1352812000,
+    "noncurrent_liabilities": 163778000,
+    "trade_receivables": 464369000,
+    "ppe": 409607000,
+    "intangible_assets": 59043000,
+    "treasury_stock": -25000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37960-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

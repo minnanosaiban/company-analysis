@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E33601",
+    "sec_code": "6563",
+    "company_name": "株式会社みらいワークス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-23",
+    "doc_id": "S100UZOF"
+  },
+  "financials": {
+    "net_sales": 10608091000,
+    "ordinary_income": 583028000,
+    "eps": 12.65,
+    "eps_diluted": 12.43,
+    "operating_cf": 748308000,
+    "investing_cf": -80399000,
+    "financing_cf": 18900000,
+    "net_assets": 1300306000,
+    "total_assets": 3320161000,
+    "bps": 244.99,
+    "cash_end": 1571864000,
+    "equity_ratio": 0.3916,
+    "roe": 0.0529,
+    "per": 89.11,
+    "gross_profit": 2726141000,
+    "operating_income": 573401000,
+    "income_tax_expense": 185482000,
+    "depreciation": 22479000,
+    "capex_ppe": -286000,
+    "capex_intangible": -27102000,
+    "current_assets": 2950249000,
+    "current_liabilities": 2019854000,
+    "noncurrent_assets": 369911000,
+    "ppe": 65919000,
+    "goodwill": 135114000,
+    "intangible_assets": 172313000,
+    "investment_securities": 0,
+    "treasury_stock": -24910000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33601-000_2024-09-30_01_2024-12-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

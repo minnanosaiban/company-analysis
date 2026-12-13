@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E04914",
+    "sec_code": "9612",
+    "company_name": "株式会社ラックランド",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-14",
+    "doc_id": "S100TMIB"
+  },
+  "financials": {
+    "net_sales": 37253893000,
+    "ordinary_income": -299736000,
+    "net_income": -447430000,
+    "comprehensive_income": -442223000,
+    "eps": -46.66,
+    "dps": 25,
+    "operating_cf": -200903000,
+    "investing_cf": -538342000,
+    "financing_cf": -2427363000,
+    "net_assets": 9783834000,
+    "total_assets": 26072628000,
+    "bps": 1016.68,
+    "cash_end": 5019462000,
+    "equity_ratio": 0.374,
+    "roe": -0.044
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04914-000_2023-12-31_01_2024-06-14.csv",
+    "parser_version": "0.1.3"
+  }
+}

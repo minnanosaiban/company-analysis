@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03652",
+    "sec_code": "8522",
+    "company_name": "株式会社　名古屋銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TPKP"
+  },
+  "financials": {
+    "ordinary_income": 11495000000,
+    "net_income": 8377000000,
+    "comprehensive_income": -9071000000,
+    "eps": 483.98,
+    "eps_diluted": 483.6,
+    "dps": 120,
+    "operating_cf": -339738000000,
+    "investing_cf": -65091000000,
+    "financing_cf": 6660000000,
+    "net_assets": 245329000000,
+    "total_assets": 5098245000000,
+    "bps": 14200.93,
+    "cash_end": 446600000000,
+    "equity_ratio": 0.0481,
+    "roe": 0.0333,
+    "per": 6.51,
+    "income_tax_expense": 2728000000,
+    "bonds_payable": 20000000000,
+    "depreciation": 2515000000,
+    "capex_ppe": -1586000000,
+    "capex_intangible": -296000000,
+    "ppe": 36976000000,
+    "intangible_assets": 2229000000,
+    "treasury_stock": -232000000,
+    "ordinary_revenue": 79765000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03652-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

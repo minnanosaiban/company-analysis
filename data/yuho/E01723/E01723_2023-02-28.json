@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01723",
+    "sec_code": "6432",
+    "company_name": "株式会社竹内製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TISJ"
+  },
+  "financials": {
+    "net_sales": 178966000000,
+    "ordinary_income": 21379000000,
+    "net_income": 15979000000,
+    "comprehensive_income": 21012000000,
+    "eps": 335.19,
+    "dps": 98,
+    "operating_cf": 8537000000,
+    "investing_cf": -8863000000,
+    "financing_cf": -3320000000,
+    "net_assets": 121802000000,
+    "total_assets": 158785000000,
+    "bps": 2555.26,
+    "cash_end": 43519000000,
+    "equity_ratio": 0.767,
+    "roe": 0.141,
+    "per": 8.7,
+    "gross_profit": 43037000000,
+    "operating_income": 21221000000,
+    "income_tax_expense": 5855000000,
+    "depreciation": 2039000000,
+    "capex_ppe": -8766000000,
+    "capex_intangible": -235000000,
+    "current_assets": 130459000000,
+    "current_liabilities": 36376000000,
+    "noncurrent_assets": 28326000000,
+    "noncurrent_liabilities": 606000000,
+    "trade_receivables": 35739000000,
+    "ppe": 22721000000,
+    "intangible_assets": 759000000,
+    "investment_securities": 1008000000,
+    "treasury_stock": -2032000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01723-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

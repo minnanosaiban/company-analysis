@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E37979",
+    "sec_code": "9561",
+    "company_name": "株式会社グラッドキューブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-27",
+    "doc_id": "S100XV2A"
+  },
+  "financials": {
+    "net_sales": 1755413000,
+    "ordinary_income": -37666000,
+    "net_income": -31658000,
+    "comprehensive_income": -35172000,
+    "eps": -3.76,
+    "operating_cf": -24705000,
+    "investing_cf": -11087000,
+    "financing_cf": -255278000,
+    "net_assets": 717501000,
+    "total_assets": 2174023000,
+    "bps": 85.08,
+    "cash_end": 1370213000,
+    "equity_ratio": 0.33,
+    "roe": -0.044,
+    "gross_profit": 1233224000,
+    "operating_income": -33683000,
+    "income_tax_expense": 945000,
+    "interest_bearing_debt_noncurrent": 345664000,
+    "bonds_payable": 20000000,
+    "current_portion_lt_loans": 241243000,
+    "depreciation": 25973000,
+    "capex_ppe": -377000,
+    "capex_intangible": -10709000,
+    "current_assets": 1921483000,
+    "current_liabilities": 1062770000,
+    "noncurrent_assets": 237275000,
+    "noncurrent_liabilities": 393751000,
+    "ppe": 26600000,
+    "intangible_assets": 59005000,
+    "investment_securities": 81676000,
+    "treasury_stock": -32000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37979-000_2025-12-31_01_2026-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01262",
+    "sec_code": "5449",
+    "company_name": "大阪製鐵株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSE0"
+  },
+  "financials": {
+    "net_sales": 117127000000,
+    "ordinary_income": 6304000000,
+    "net_income": 3121000000,
+    "comprehensive_income": 2260000000,
+    "eps": 80.21,
+    "dps": 24.5,
+    "operating_cf": -1067000000,
+    "investing_cf": -2923000000,
+    "financing_cf": -16633000000,
+    "net_assets": 154389000000,
+    "total_assets": 204737000000,
+    "bps": 3910.35,
+    "cash_end": 43111000000,
+    "equity_ratio": 0.743,
+    "roe": 0.021,
+    "per": 27.7,
+    "gross_profit": 14087000000,
+    "operating_income": 7013000000,
+    "income_tax_expense": 2157000000,
+    "interest_bearing_debt_current": 16665000000,
+    "depreciation": 4443000000,
+    "current_assets": 115074000000,
+    "current_liabilities": 45340000000,
+    "noncurrent_assets": 89662000000,
+    "noncurrent_liabilities": 5006000000,
+    "trade_payables": 21580000000,
+    "ppe": 76734000000,
+    "intangible_assets": 18000000,
+    "investment_securities": 669000000,
+    "treasury_stock": -4538000000,
+    "noncontrolling_interests": 2201000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01262-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

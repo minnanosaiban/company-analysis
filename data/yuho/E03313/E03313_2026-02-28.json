@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03313",
+    "sec_code": "7603",
+    "company_name": "ジーイエット株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-22",
+    "doc_id": "S100Y5TM"
+  },
+  "financials": {
+    "net_sales": 11590000000,
+    "ordinary_income": -2644000000,
+    "eps": -138.51,
+    "operating_cf": -4065000000,
+    "investing_cf": 236000000,
+    "financing_cf": 3623000000,
+    "net_assets": 1797000000,
+    "total_assets": 7093000000,
+    "bps": 70.19,
+    "cash_end": 1756000000,
+    "equity_ratio": 0.253,
+    "roe": -2.029,
+    "gross_profit": 4356000000,
+    "operating_income": -2383000000,
+    "income_tax_expense": 113000000,
+    "interest_bearing_debt_noncurrent": 900000000,
+    "lease_liabilities_current": 7000000,
+    "lease_liabilities_noncurrent": 6000000,
+    "depreciation": 100000000,
+    "capex_ppe": -7000000,
+    "capex_intangible": -23000000,
+    "current_assets": 5769000000,
+    "current_liabilities": 2470000000,
+    "noncurrent_assets": 1323000000,
+    "noncurrent_liabilities": 2824000000,
+    "ppe": 42000000,
+    "treasury_stock": -80000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03313-000_2026-02-28_01_2026-05-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

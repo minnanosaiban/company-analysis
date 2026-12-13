@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00520",
+    "sec_code": "3002",
+    "company_name": "グンゼ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TOJH"
+  },
+  "financials": {
+    "net_sales": 123649000000,
+    "ordinary_income": 5094000000,
+    "net_income": 2147000000,
+    "comprehensive_income": 8334000000,
+    "eps": 120.94,
+    "eps_diluted": 120.51,
+    "dps": 115,
+    "operating_cf": 8595000000,
+    "investing_cf": 1169000000,
+    "financing_cf": -9335000000,
+    "net_assets": 115178000000,
+    "total_assets": 159629000000,
+    "bps": 6419.62,
+    "cash_end": 9717000000,
+    "equity_ratio": 0.711,
+    "roe": 0.019,
+    "per": 34.4
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00520-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E31131",
+    "sec_code": "3905",
+    "company_name": "データセクション株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TWV7"
+  },
+  "financials": {
+    "net_sales": 1168871000,
+    "ordinary_income": 5945000,
+    "net_income": -17448000,
+    "comprehensive_income": -15370000,
+    "eps": -1.4,
+    "operating_cf": 44033000,
+    "investing_cf": -87806000,
+    "financing_cf": 228839000,
+    "net_assets": 2800179000,
+    "total_assets": 4081570000,
+    "bps": 203.55,
+    "cash_end": 1688094000,
+    "equity_ratio": 0.679,
+    "roe": -0.0075
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31131-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

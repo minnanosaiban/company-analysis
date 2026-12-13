@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03637",
+    "sec_code": "8562",
+    "company_name": "株式会社福島銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W0W6"
+  },
+  "financials": {
+    "ordinary_income": -1175000000,
+    "net_income": -1252000000,
+    "comprehensive_income": -2799000000,
+    "eps": -39.26,
+    "dps": 5,
+    "operating_cf": -15199000000,
+    "investing_cf": -9516000000,
+    "financing_cf": 1770000000,
+    "net_assets": 24057000000,
+    "total_assets": 805096000000,
+    "bps": 685.63,
+    "cash_end": 54961000000,
+    "equity_ratio": 0.0296,
+    "roe": -0.0512,
+    "per": -5.73,
+    "income_tax_expense": 54000000,
+    "depreciation": 593000000,
+    "capex_ppe": -1287000000,
+    "capex_intangible": -62000000,
+    "ppe": 9974000000,
+    "intangible_assets": 296000000,
+    "treasury_stock": -20000000,
+    "noncontrolling_interests": 147000000,
+    "ordinary_revenue": 13417000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03637-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

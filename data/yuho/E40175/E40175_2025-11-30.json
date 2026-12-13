@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E40175",
+    "sec_code": "280A",
+    "company_name": "株式会社ＴＭＨ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-02-27",
+    "doc_id": "S100XNNH"
+  },
+  "financials": {
+    "net_sales": 8628372000,
+    "ordinary_income": 338459000,
+    "net_income": 249244000,
+    "comprehensive_income": 244318000,
+    "eps": 67.73,
+    "eps_diluted": 66.1,
+    "operating_cf": -2369693000,
+    "investing_cf": 286000,
+    "financing_cf": 472604000,
+    "net_assets": 1424266000,
+    "total_assets": 2770148000,
+    "bps": 385.13,
+    "cash_end": 633871000,
+    "equity_ratio": 0.5141,
+    "roe": 0.175,
+    "per": 13.8,
+    "gross_profit": 970174000,
+    "operating_income": 355605000,
+    "income_tax_expense": 86149000,
+    "interest_bearing_debt_current": 200000000,
+    "interest_bearing_debt_noncurrent": 142436000,
+    "current_portion_lt_loans": 31288000,
+    "depreciation": 10585000,
+    "capex_ppe": -6030000,
+    "capex_intangible": -16854000,
+    "current_assets": 2484114000,
+    "current_liabilities": 1200998000,
+    "noncurrent_assets": 286034000,
+    "noncurrent_liabilities": 144883000,
+    "ppe": 213183000,
+    "intangible_assets": 23985000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40175-000_2025-11-30_01_2026-02-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

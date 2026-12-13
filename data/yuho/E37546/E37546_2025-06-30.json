@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E37546",
+    "sec_code": "9219",
+    "company_name": "株式会社ギックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-09-24",
+    "doc_id": "S100WQMM"
+  },
+  "financials": {
+    "net_sales": 2398476000,
+    "ordinary_income": -101164000,
+    "net_income": -99975000,
+    "comprehensive_income": -99975000,
+    "eps": -17.91,
+    "dps": 53.5,
+    "operating_cf": -319688000,
+    "investing_cf": -107434000,
+    "financing_cf": -160384000,
+    "net_assets": 1816640000,
+    "total_assets": 2110925000,
+    "bps": 316.53,
+    "cash_end": 1184841000,
+    "equity_ratio": 0.837,
+    "gross_profit": 732030000,
+    "operating_income": -99659000,
+    "income_tax_expense": 8814000,
+    "depreciation": 12109000,
+    "capex_ppe": -32393000,
+    "current_assets": 1873027000,
+    "current_liabilities": 250116000,
+    "noncurrent_assets": 237898000,
+    "noncurrent_liabilities": 44168000,
+    "ppe": 78188000,
+    "intangible_assets": 175000,
+    "investment_securities": 52500000,
+    "treasury_stock": -292000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37546-000_2025-06-30_01_2025-09-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E37333",
+    "sec_code": "5031",
+    "company_name": "モイ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-26",
+    "doc_id": "S100TBZG"
+  },
+  "financials": {
+    "net_sales": 6607710000,
+    "ordinary_income": 105310000,
+    "eps": 3.97,
+    "eps_diluted": 3.88,
+    "operating_cf": -8060000,
+    "investing_cf": -163028000,
+    "financing_cf": 638582000,
+    "net_assets": 1638699000,
+    "total_assets": 3375069000,
+    "bps": 121.73,
+    "cash_end": 1775817000,
+    "equity_ratio": 0.486,
+    "roe": 0.041,
+    "per": 95.5,
+    "gross_profit": 3302955000,
+    "operating_income": 104354000,
+    "income_tax_expense": 23056000,
+    "lease_liabilities_current": 120000,
+    "lease_liabilities_noncurrent": 110000,
+    "depreciation": 84754000,
+    "capex_ppe": -142630000,
+    "current_assets": 2951986000,
+    "current_liabilities": 1736259000,
+    "noncurrent_assets": 423082000,
+    "noncurrent_liabilities": 110000,
+    "inventories": 111000,
+    "ppe": 250847000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37333-000_2024-01-31_01_2024-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

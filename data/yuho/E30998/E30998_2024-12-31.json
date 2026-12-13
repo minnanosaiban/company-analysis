@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E30998",
+    "sec_code": "6029",
+    "company_name": "アトラグループ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VI0R"
+  },
+  "financials": {
+    "net_sales": 4234433000,
+    "ordinary_income": 987000,
+    "net_income": -36736000,
+    "comprehensive_income": -29666000,
+    "eps": -3.59,
+    "operating_cf": 200852000,
+    "investing_cf": -31160000,
+    "financing_cf": -259743000,
+    "net_assets": 1436577000,
+    "total_assets": 4114261000,
+    "bps": 139.83,
+    "cash_end": 1049977000,
+    "equity_ratio": 0.349,
+    "gross_profit": 1335361000,
+    "operating_income": 5683000,
+    "income_tax_expense": 20422000,
+    "interest_bearing_debt_noncurrent": 1005842000,
+    "current_portion_lt_loans": 273443000,
+    "depreciation": 154345000,
+    "capex_ppe": -41138000,
+    "capex_intangible": -37357000,
+    "current_assets": 2734438000,
+    "current_liabilities": 1460684000,
+    "noncurrent_assets": 1379822000,
+    "noncurrent_liabilities": 1217000000,
+    "ppe": 150971000,
+    "intangible_assets": 149017000,
+    "investment_securities": 696650000,
+    "treasury_stock": -159000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30998-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

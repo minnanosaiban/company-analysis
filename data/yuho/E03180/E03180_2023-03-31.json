@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E03180",
+    "sec_code": "7937",
+    "company_name": "株式会社ツツミ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TLUD"
+  },
+  "financials": {
+    "dps": 40,
+    "net_sales": 18119000000,
+    "ordinary_income": 1507000000,
+    "eps": 58.2,
+    "operating_cf": 643000000,
+    "investing_cf": -536000000,
+    "financing_cf": -469000000,
+    "net_assets": 66534000000,
+    "total_assets": 68344000000,
+    "bps": 4257.64,
+    "cash_end": 38502000000,
+    "equity_ratio": 0.974,
+    "roe": 0.014,
+    "per": 39.8,
+    "gross_profit": 9554000000,
+    "operating_income": 1465000000,
+    "income_tax_expense": 541000000,
+    "depreciation": 195000000,
+    "capex_ppe": -537000000,
+    "capex_intangible": -35000000,
+    "current_assets": 55245000000,
+    "current_liabilities": 1722000000,
+    "noncurrent_assets": 13098000000,
+    "noncurrent_liabilities": 86000000,
+    "ppe": 6272000000,
+    "intangible_assets": 235000000,
+    "investment_securities": 58000000,
+    "treasury_stock": -7000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03180-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

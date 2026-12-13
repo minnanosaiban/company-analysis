@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01350",
+    "sec_code": "5819",
+    "company_name": "カナレ電気株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-18",
+    "doc_id": "S100XRBT"
+  },
+  "financials": {
+    "net_sales": 13114992000,
+    "ordinary_income": 1677682000,
+    "net_income": 1200929000,
+    "comprehensive_income": 1432342000,
+    "eps": 175.74,
+    "dps": 66,
+    "operating_cf": 1760538000,
+    "investing_cf": -3609583000,
+    "financing_cf": -464070000,
+    "net_assets": 19048821000,
+    "total_assets": 21075153000,
+    "bps": 2784.46,
+    "cash_end": 7606012000,
+    "equity_ratio": 0.904,
+    "roe": 0.0649,
+    "per": 10.64,
+    "gross_profit": 5559165000,
+    "operating_income": 1582802000,
+    "income_tax_expense": 532516000,
+    "depreciation": 226024000,
+    "capex_ppe": -76771000,
+    "capex_intangible": -17567000,
+    "current_assets": 14144179000,
+    "current_liabilities": 1700822000,
+    "noncurrent_assets": 6930973000,
+    "noncurrent_liabilities": 325509000,
+    "trade_receivables": 1294497000,
+    "ppe": 2215642000,
+    "intangible_assets": 27251000,
+    "investment_securities": 2425898000,
+    "treasury_stock": -222680000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01350-000_2025-12-31_01_2026-03-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

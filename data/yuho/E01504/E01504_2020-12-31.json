@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E01504",
+    "sec_code": "6143",
+    "company_name": "株式会社ソディック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5TC"
+  },
+  "financials": {
+    "net_sales": 58030000000,
+    "ordinary_income": 2046000000,
+    "net_income": 1346000000,
+    "comprehensive_income": 398000000,
+    "eps": 28.63,
+    "eps_diluted": 24.59,
+    "dps": 25,
+    "operating_cf": 5270000000,
+    "investing_cf": -1410000000,
+    "financing_cf": 1665000000,
+    "net_assets": 57976000000,
+    "total_assets": 116117000000,
+    "bps": 1230.53,
+    "cash_end": 38255000000,
+    "equity_ratio": 0.499,
+    "roe": 0.023,
+    "per": 30.77
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01504-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

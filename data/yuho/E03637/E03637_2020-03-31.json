@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03637",
+    "sec_code": "8562",
+    "company_name": "株式会社福島銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TODH"
+  },
+  "financials": {
+    "ordinary_income": 494000000,
+    "net_income": 409000000,
+    "comprehensive_income": -2136000000,
+    "eps": 17.2,
+    "dps": 2,
+    "operating_cf": -39120000000,
+    "investing_cf": 15236000000,
+    "financing_cf": 1063000000,
+    "net_assets": 27151000000,
+    "total_assets": 755605000000,
+    "bps": 964.37,
+    "cash_end": 74555000000,
+    "equity_ratio": 0.0357,
+    "roe": 0.0148,
+    "per": 9.24,
+    "ordinary_revenue": 13475000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03637-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

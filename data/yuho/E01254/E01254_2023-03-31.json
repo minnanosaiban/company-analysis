@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E01254",
+    "sec_code": "5541",
+    "company_name": "大平洋金属株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TO74"
+  },
+  "financials": {
+    "net_sales": 34852000000,
+    "ordinary_income": -4960000000,
+    "net_income": -5026000000,
+    "comprehensive_income": -5095000000,
+    "eps": -257.75,
+    "operating_cf": -7516000000,
+    "investing_cf": 974000000,
+    "financing_cf": -3006000000,
+    "net_assets": 72034000000,
+    "total_assets": 78825000000,
+    "bps": 3678.9,
+    "cash_end": 17248000000,
+    "equity_ratio": 0.9102,
+    "gross_profit": -10292000000,
+    "operating_income": -12588000000,
+    "income_tax_expense": 501000000,
+    "depreciation": 289000000,
+    "capex_ppe": -942000000,
+    "capex_intangible": -129000000,
+    "current_assets": 44247000000,
+    "current_liabilities": 2539000000,
+    "noncurrent_assets": 34577000000,
+    "noncurrent_liabilities": 4252000000,
+    "trade_payables": 760000000,
+    "ppe": 8383000000,
+    "intangible_assets": 239000000,
+    "investment_securities": 25518000000,
+    "treasury_stock": -452000000,
+    "noncontrolling_interests": 287000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01254-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

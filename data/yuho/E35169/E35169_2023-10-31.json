@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E35169",
+    "sec_code": "4880",
+    "company_name": "セルソース株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-25",
+    "doc_id": "S100SOC8"
+  },
+  "financials": {
+    "dps": 20,
+    "net_sales": 4510544000,
+    "ordinary_income": 1194268000,
+    "eps": 48.88,
+    "eps_diluted": 47.93,
+    "operating_cf": 846691000,
+    "investing_cf": -624080000,
+    "financing_cf": 1449123000,
+    "net_assets": 6201999000,
+    "total_assets": 6879736000,
+    "bps": 311.25,
+    "cash_end": 4781022000,
+    "equity_ratio": 0.894,
+    "roe": 0.187,
+    "per": 36.5,
+    "gross_profit": 3185000000,
+    "operating_income": 1221499000,
+    "income_tax_expense": 308353000,
+    "lease_liabilities_current": 20251000,
+    "lease_liabilities_noncurrent": 77291000,
+    "depreciation": 63851000,
+    "capex_ppe": -348072000,
+    "capex_intangible": -10930000,
+    "current_assets": 5589181000,
+    "current_liabilities": 452156000,
+    "noncurrent_assets": 1290555000,
+    "noncurrent_liabilities": 225581000,
+    "ppe": 658740000,
+    "intangible_assets": 19809000,
+    "investment_securities": 152040000,
+    "treasury_stock": -1696000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35169-000_2023-10-31_01_2024-01-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "edinet_code": "E39268",
+    "sec_code": "130A",
+    "company_name": "株式会社Ｖｅｒｉｔａｓ　Ｉｎ　Ｓｉｌｉｃｏ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-15",
+    "doc_id": "S100T209"
+  },
+  "financials": {
+    "ordinary_income": -138455000,
+    "eps": -25.7,
+    "operating_cf": -148780000,
+    "investing_cf": -55547000,
+    "net_assets": 1542590000,
+    "total_assets": 1598576000,
+    "bps": 280.4,
+    "cash_end": 1484432000,
+    "equity_ratio": 0.965,
+    "operating_income": -138909000,
+    "income_tax_expense": 2851000,
+    "depreciation": 30484000,
+    "capex_ppe": -54939000,
+    "capex_intangible": -575000,
+    "current_assets": 1547181000,
+    "current_liabilities": 55986000,
+    "noncurrent_assets": 51394000,
+    "ppe": 47682000,
+    "intangible_assets": 2289000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39268-000_2023-12-31_01_2024-03-15.csv",
+    "parser_version": "0.1.3"
+  }
+}

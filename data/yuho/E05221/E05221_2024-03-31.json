@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05221",
+    "sec_code": "4310",
+    "company_name": "株式会社ドリームインキュベータ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-17",
+    "doc_id": "S100TMCR"
+  },
+  "financials": {
+    "net_sales": 5378000000,
+    "ordinary_income": -1992000000,
+    "net_income": -1847000000,
+    "comprehensive_income": -2022000000,
+    "eps": -202.26,
+    "dps": 128,
+    "operating_cf": -7458000000,
+    "investing_cf": 8161000000,
+    "financing_cf": -4751000000,
+    "net_assets": 15182000000,
+    "total_assets": 17454000000,
+    "bps": 1714.41,
+    "cash_end": 6245000000,
+    "equity_ratio": 0.86,
+    "gross_profit": 452000000,
+    "operating_income": -1966000000,
+    "income_tax_expense": 67000000,
+    "depreciation": 66000000,
+    "capex_ppe": -245000000,
+    "capex_intangible": -3000000,
+    "current_assets": 16965000000,
+    "current_liabilities": 866000000,
+    "noncurrent_assets": 489000000,
+    "noncurrent_liabilities": 1405000000,
+    "ppe": 259000000,
+    "intangible_assets": 6000000,
+    "investment_securities": 65000000,
+    "treasury_stock": -4155000000,
+    "noncontrolling_interests": 165000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05221-000_2024-03-31_01_2024-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04641",
+    "sec_code": "－",
+    "company_name": "株式会社日高カントリー倶楽部",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-31",
+    "doc_id": "S100VERO"
+  },
+  "financials": {
+    "net_sales": 1017981000,
+    "ordinary_income": -74575000,
+    "eps": -47943.05,
+    "operating_cf": 6856000,
+    "investing_cf": 78009000,
+    "financing_cf": -153866000,
+    "net_assets": 1130916000,
+    "total_assets": 3520727000,
+    "bps": 572036.8,
+    "cash_end": 409562000,
+    "equity_ratio": 0.321,
+    "roe": -0.087,
+    "gross_profit": 7020000,
+    "operating_income": -97601000,
+    "income_tax_expense": 5554000,
+    "lease_liabilities_current": 9442000,
+    "lease_liabilities_noncurrent": 11064000,
+    "depreciation": 90015000,
+    "capex_ppe": -105040000,
+    "current_assets": 960273000,
+    "current_liabilities": 111010000,
+    "noncurrent_assets": 2560453000,
+    "noncurrent_liabilities": 2278800000,
+    "ppe": 2112475000,
+    "intangible_assets": 6888000,
+    "investment_securities": 400546000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04641-000_2024-12-31_01_2025-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

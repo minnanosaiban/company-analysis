@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E34514",
+    "sec_code": "6232",
+    "company_name": "株式会社ＡＣＳＬ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T5GY"
+  },
+  "financials": {
+    "net_sales": 1635192000,
+    "ordinary_income": -2174230000,
+    "net_income": -2591834000,
+    "comprehensive_income": -2544096000,
+    "eps": -209.77,
+    "operating_cf": -2148199000,
+    "investing_cf": -271208000,
+    "financing_cf": 1013910000,
+    "net_assets": 2938782000,
+    "total_assets": 4976675000,
+    "bps": 229.66,
+    "cash_end": 1356252000,
+    "equity_ratio": 0.571,
+    "gross_profit": -124212000,
+    "operating_income": -2203696000,
+    "income_tax_expense": 5090000,
+    "interest_bearing_debt_current": 1000000000,
+    "depreciation": 73372000,
+    "capex_ppe": -83093000,
+    "capex_intangible": -127090000,
+    "current_assets": 3572926000,
+    "current_liabilities": 2003534000,
+    "noncurrent_assets": 1403749000,
+    "noncurrent_liabilities": 34358000,
+    "ppe": 57834000,
+    "intangible_assets": 216198000,
+    "investment_securities": 775885000,
+    "treasury_stock": -382000,
+    "noncontrolling_interests": 3510000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34514-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

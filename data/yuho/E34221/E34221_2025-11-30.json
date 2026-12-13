@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E34221",
+    "sec_code": "4250",
+    "company_name": "株式会社フロンティア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-02-25",
+    "doc_id": "S100XMWH"
+  },
+  "financials": {
+    "net_sales": 1686930000,
+    "ordinary_income": 118857000,
+    "net_income": 81966000,
+    "comprehensive_income": 91024000,
+    "eps": 59,
+    "dps": 35,
+    "operating_cf": 159165000,
+    "investing_cf": -8019000,
+    "financing_cf": -178381000,
+    "net_assets": 538331000,
+    "total_assets": 954083000,
+    "bps": 387.51,
+    "cash_end": 394565000,
+    "equity_ratio": 0.564,
+    "roe": 0.163,
+    "per": 11.2,
+    "gross_profit": 721629000,
+    "operating_income": 123866000,
+    "income_tax_expense": 44203000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 128335000,
+    "current_portion_lt_loans": 43004000,
+    "depreciation": 17885000,
+    "capex_ppe": -15446000,
+    "current_assets": 866048000,
+    "current_liabilities": 280213000,
+    "noncurrent_assets": 88035000,
+    "noncurrent_liabilities": 135537000,
+    "ppe": 74757000,
+    "intangible_assets": 656000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34221-000_2025-11-30_01_2026-02-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

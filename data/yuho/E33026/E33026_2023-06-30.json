@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E33026",
+    "sec_code": "3984",
+    "company_name": "株式会社ユーザーローカル",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-20",
+    "doc_id": "S100UEMA"
+  },
+  "financials": {
+    "dps": 4,
+    "net_sales": 3288826000,
+    "ordinary_income": 1357584000,
+    "eps": 59.8,
+    "eps_diluted": 59.21,
+    "operating_cf": 1313447000,
+    "investing_cf": -28034000,
+    "financing_cf": -238220000,
+    "net_assets": 6340233000,
+    "total_assets": 7211745000,
+    "bps": 396.97,
+    "cash_end": 6366856000,
+    "equity_ratio": 0.879,
+    "roe": 0.161,
+    "per": 42.93,
+    "gross_profit": 3052158000,
+    "operating_income": 1372366000,
+    "income_tax_expense": 350289000,
+    "depreciation": 24656000,
+    "capex_ppe": -23397000,
+    "current_assets": 6810242000,
+    "current_liabilities": 871512000,
+    "noncurrent_assets": 401502000,
+    "ppe": 50318000,
+    "investment_securities": 0,
+    "treasury_stock": -194202000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33026-000_2024-06-30_01_2024-09-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

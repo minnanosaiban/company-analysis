@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02679",
+    "sec_code": "8040",
+    "company_name": "株式会社東京ソワール",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6FJ"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 15026978000,
+    "ordinary_income": 617823000,
+    "eps": 233.35,
+    "operating_cf": -93973000,
+    "investing_cf": 767698000,
+    "financing_cf": -264365000,
+    "net_assets": 9364399000,
+    "total_assets": 14714695000,
+    "bps": 2729.79,
+    "cash_end": 2760383000,
+    "equity_ratio": 0.636,
+    "roe": 0.089,
+    "per": 3.5,
+    "gross_profit": 7830090000,
+    "operating_income": 520090000,
+    "income_tax_expense": 143501000,
+    "interest_bearing_debt_noncurrent": 610000000,
+    "current_portion_lt_loans": 40000000,
+    "lease_liabilities_current": 157873000,
+    "lease_liabilities_noncurrent": 125364000,
+    "depreciation": 301856000,
+    "capex_ppe": -30335000,
+    "current_assets": 9673856000,
+    "current_liabilities": 3853716000,
+    "noncurrent_assets": 5040838000,
+    "noncurrent_liabilities": 1496579000,
+    "ppe": 2273462000,
+    "intangible_assets": 307219000,
+    "investment_securities": 1235293000,
+    "treasury_stock": -567034000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02679-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

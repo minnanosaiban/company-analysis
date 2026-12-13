@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E40640",
+    "sec_code": "373A",
+    "company_name": "株式会社リップス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-11-26",
+    "doc_id": "S100X6NP"
+  },
+  "financials": {
+    "net_sales": 3760918000,
+    "ordinary_income": 719441000,
+    "eps": 169.48,
+    "operating_cf": -21129000,
+    "investing_cf": -94368000,
+    "net_assets": 2823430000,
+    "total_assets": 3252877000,
+    "bps": 1128.56,
+    "cash_end": 1864803000,
+    "equity_ratio": 0.867,
+    "roe": 0.162,
+    "gross_profit": 2227213000,
+    "operating_income": 720970000,
+    "income_tax_expense": 221431000,
+    "depreciation": 51535000,
+    "capex_ppe": -47104000,
+    "capex_intangible": -68615000,
+    "current_assets": 3058625000,
+    "current_liabilities": 402947000,
+    "noncurrent_assets": 194251000,
+    "noncurrent_liabilities": 26500000,
+    "ppe": 43405000,
+    "intangible_assets": 25512000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40640-000_2025-08-31_01_2025-11-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

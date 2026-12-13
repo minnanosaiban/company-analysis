@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E38755",
+    "sec_code": "5586",
+    "company_name": "株式会社Laboro.AI",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SHZH"
+  },
+  "financials": {
+    "net_sales": 1369186000,
+    "ordinary_income": 193950000,
+    "eps": 9.7,
+    "eps_diluted": 9.41,
+    "operating_cf": 116534000,
+    "investing_cf": -15464000,
+    "financing_cf": 876729000,
+    "net_assets": 2248267000,
+    "total_assets": 2490752000,
+    "bps": 141.96,
+    "cash_end": 1943577000,
+    "equity_ratio": 0.903,
+    "roe": 0.082,
+    "per": 100.4,
+    "gross_profit": 888115000,
+    "operating_income": 206271000,
+    "income_tax_expense": 42806000,
+    "depreciation": 17616000,
+    "capex_ppe": -15464000,
+    "current_assets": 2414933000,
+    "current_liabilities": 242484000,
+    "noncurrent_assets": 75819000,
+    "ppe": 41238000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38755-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

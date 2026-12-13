@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03231",
+    "sec_code": "7412",
+    "company_name": "株式会社アトム",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TR1Y"
+  },
+  "financials": {
+    "net_sales": 31098000000,
+    "ordinary_income": -1347000000,
+    "net_income": 322000000,
+    "comprehensive_income": 311000000,
+    "eps": 1.5,
+    "operating_cf": 1526000000,
+    "investing_cf": 884000000,
+    "financing_cf": -666000000,
+    "net_assets": 10384000000,
+    "total_assets": 24276000000,
+    "bps": 42.21,
+    "cash_end": 7067000000,
+    "equity_ratio": 0.428,
+    "roe": 0.031,
+    "per": 500
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03231-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

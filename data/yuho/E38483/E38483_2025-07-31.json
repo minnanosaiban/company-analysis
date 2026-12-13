@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38483",
+    "sec_code": "6225",
+    "company_name": "株式会社エコム",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-10-24",
+    "doc_id": "S100WWVI"
+  },
+  "financials": {
+    "dps": 32,
+    "net_sales": 2639951000,
+    "ordinary_income": 376151000,
+    "eps": 143.88,
+    "operating_cf": 554301000,
+    "investing_cf": -58437000,
+    "financing_cf": -243958000,
+    "net_assets": 3279144000,
+    "total_assets": 4050186000,
+    "bps": 1796.79,
+    "cash_end": 1698318000,
+    "equity_ratio": 0.81,
+    "roe": 0.083,
+    "per": 9.6,
+    "gross_profit": 892685000,
+    "operating_income": 374049000,
+    "income_tax_expense": 133247000,
+    "depreciation": 64358000,
+    "capex_ppe": -974000,
+    "current_assets": 2780326000,
+    "current_liabilities": 548682000,
+    "noncurrent_assets": 1269860000,
+    "noncurrent_liabilities": 222359000,
+    "ppe": 1147923000,
+    "goodwill": 18333000,
+    "intangible_assets": 19575000,
+    "investment_securities": 40000000,
+    "treasury_stock": -123500000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38483-000_2025-07-31_01_2025-10-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

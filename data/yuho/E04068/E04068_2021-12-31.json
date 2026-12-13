@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04068",
+    "sec_code": "3241",
+    "company_name": "株式会社ウィル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T4JE"
+  },
+  "financials": {
+    "net_sales": 8681000000,
+    "ordinary_income": 802000000,
+    "net_income": 577000000,
+    "comprehensive_income": 577000000,
+    "eps": 50.9,
+    "eps_diluted": 50.75,
+    "dps": 15.5,
+    "operating_cf": -401000000,
+    "investing_cf": -1641000000,
+    "financing_cf": 1685000000,
+    "net_assets": 3658000000,
+    "total_assets": 12150000000,
+    "bps": 319.93,
+    "cash_end": 1871000000,
+    "equity_ratio": 0.299,
+    "roe": 0.169,
+    "per": 6.8
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04068-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

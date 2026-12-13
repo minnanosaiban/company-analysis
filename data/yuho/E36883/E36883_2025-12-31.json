@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36883",
+    "sec_code": "9245",
+    "company_name": "株式会社リベロ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-23",
+    "doc_id": "S100XS3W"
+  },
+  "financials": {
+    "net_sales": 4364484000,
+    "ordinary_income": 765416000,
+    "net_income": 531616000,
+    "comprehensive_income": 531616000,
+    "eps": 100.96,
+    "eps_diluted": 90.81,
+    "dps": 30,
+    "operating_cf": 963787000,
+    "investing_cf": -480147000,
+    "financing_cf": -117076000,
+    "net_assets": 2658990000,
+    "total_assets": 7488144000,
+    "bps": 498.75,
+    "cash_end": 2320408000,
+    "equity_ratio": 0.353,
+    "roe": 0.217,
+    "per": 22.01,
+    "gross_profit": 3135768000,
+    "operating_income": 760303000,
+    "income_tax_expense": 253347000,
+    "depreciation": 78609000,
+    "capex_ppe": -11043000,
+    "capex_intangible": -103471000,
+    "current_assets": 5257242000,
+    "current_liabilities": 2960855000,
+    "noncurrent_assets": 2230902000,
+    "noncurrent_liabilities": 1868299000,
+    "ppe": 35145000,
+    "intangible_assets": 273801000,
+    "investment_securities": 1650000,
+    "treasury_stock": -103981000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36883-000_2025-12-31_01_2026-03-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

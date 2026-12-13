@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E04093",
+    "sec_code": "9010",
+    "company_name": "富士急行株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TOFS"
+  },
+  "financials": {
+    "ordinary_income": -3415355000,
+    "net_income": -2786229000,
+    "comprehensive_income": -2171625000,
+    "eps": -52.47,
+    "dps": 6,
+    "operating_cf": 2888989000,
+    "investing_cf": -4004874000,
+    "financing_cf": 4452842000,
+    "net_assets": 24682183000,
+    "total_assets": 101601653000,
+    "bps": 448.89,
+    "cash_end": 17729690000,
+    "equity_ratio": 0.235,
+    "net_sales": 30451499000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04093-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

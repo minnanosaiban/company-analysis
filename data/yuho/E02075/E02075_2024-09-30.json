@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E02075",
+    "sec_code": "6731",
+    "company_name": "株式会社ピクセラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-27",
+    "doc_id": "S100V0YN"
+  },
+  "financials": {
+    "net_sales": 1163136000,
+    "ordinary_income": -846965000,
+    "net_income": -1202239000,
+    "comprehensive_income": -1202239000,
+    "eps": -64.35,
+    "operating_cf": -655234000,
+    "investing_cf": -43453000,
+    "financing_cf": 750529000,
+    "net_assets": 200220000,
+    "total_assets": 619161000,
+    "bps": 7.26,
+    "cash_end": 94828000,
+    "equity_ratio": 0.321,
+    "gross_profit": 230365000,
+    "operating_income": -846674000,
+    "income_tax_expense": 3680000,
+    "depreciation": 12227000,
+    "capex_ppe": -46169000,
+    "current_assets": 578957000,
+    "current_liabilities": 345440000,
+    "noncurrent_assets": 31513000,
+    "noncurrent_liabilities": 73500000,
+    "trade_payables": 56949000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "treasury_stock": -133380000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02075-000_2024-09-30_01_2024-12-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

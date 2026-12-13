@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E02858",
+    "sec_code": "7527",
+    "company_name": "株式会社システムソフト",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-20",
+    "doc_id": "S100SHSD"
+  },
+  "financials": {
+    "net_sales": 4920126000,
+    "ordinary_income": 342682000,
+    "net_income": 483312000,
+    "comprehensive_income": 472802000,
+    "eps": 6.15,
+    "eps_diluted": 6.06,
+    "dps": 2,
+    "operating_cf": 115417000,
+    "investing_cf": -200323000,
+    "financing_cf": 228968000,
+    "net_assets": 5838523000,
+    "total_assets": 7467478000,
+    "bps": 68.9,
+    "cash_end": 2081361000,
+    "equity_ratio": 0.776,
+    "roe": 0.099,
+    "per": 25.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02858-000_2023-09-30_01_2023-12-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

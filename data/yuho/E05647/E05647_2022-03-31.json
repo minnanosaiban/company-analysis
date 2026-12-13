@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05647",
+    "sec_code": "4344",
+    "company_name": "ソースネクスト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-20",
+    "doc_id": "S100TOC0"
+  },
+  "financials": {
+    "net_sales": 10307741000,
+    "ordinary_income": -2128061000,
+    "net_income": -3502838000,
+    "comprehensive_income": -3435064000,
+    "eps": -25.77,
+    "operating_cf": -330875000,
+    "investing_cf": -2938066000,
+    "financing_cf": 3820313000,
+    "net_assets": 9959260000,
+    "total_assets": 19981406000,
+    "bps": 70.72,
+    "cash_end": 5451092000,
+    "equity_ratio": 0.48,
+    "roe": -0.321
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05647-000_2024-03-31_01_2024-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

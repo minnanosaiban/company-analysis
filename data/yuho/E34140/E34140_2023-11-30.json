@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34140",
+    "sec_code": "4394",
+    "company_name": "株式会社エクスモーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-29",
+    "doc_id": "S100SZ8N"
+  },
+  "financials": {
+    "net_sales": 1105430000,
+    "ordinary_income": 134717000,
+    "net_income": 6661000,
+    "comprehensive_income": 6661000,
+    "eps": 2.24,
+    "eps_diluted": 2.21,
+    "dps": 18,
+    "operating_cf": 24652000,
+    "investing_cf": -163390000,
+    "financing_cf": -42581000,
+    "net_assets": 1553287000,
+    "total_assets": 1701791000,
+    "bps": 515.08,
+    "cash_end": 1278218000,
+    "equity_ratio": 0.913,
+    "roe": 0.004,
+    "per": 395.78,
+    "gross_profit": 477270000,
+    "operating_income": 131712000,
+    "income_tax_expense": 34856000,
+    "depreciation": 17860000,
+    "capex_ppe": -7714000,
+    "capex_intangible": -325000,
+    "current_assets": 1491161000,
+    "current_liabilities": 148503000,
+    "noncurrent_assets": 210630000,
+    "inventories": 368000,
+    "ppe": 16290000,
+    "goodwill": 128849000,
+    "intangible_assets": 141174000,
+    "treasury_stock": -91000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34140-000_2023-11-30_01_2024-02-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

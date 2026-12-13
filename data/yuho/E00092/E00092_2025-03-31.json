@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00092",
+    "sec_code": "1945",
+    "company_name": "株式会社東京エネシス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W2UG"
+  },
+  "financials": {
+    "net_sales": 67722000000,
+    "ordinary_income": 3342000000,
+    "net_income": 2900000000,
+    "comprehensive_income": 1773000000,
+    "eps": 86.65,
+    "dps": 52,
+    "operating_cf": -15229000000,
+    "investing_cf": -90000000,
+    "financing_cf": 10655000000,
+    "net_assets": 68427000000,
+    "total_assets": 108081000000,
+    "bps": 2054.31,
+    "cash_end": 7648000000,
+    "equity_ratio": 0.633,
+    "roe": 0.042,
+    "per": 12.6,
+    "operating_income": 2665000000,
+    "income_tax_expense": 554000000,
+    "interest_bearing_debt_current": 14468000000,
+    "interest_bearing_debt_noncurrent": 5134000000,
+    "depreciation": 1947000000,
+    "capex_ppe": -758000000,
+    "current_assets": 58018000000,
+    "current_liabilities": 28347000000,
+    "noncurrent_assets": 50063000000,
+    "noncurrent_liabilities": 11306000000,
+    "ppe": 27739000000,
+    "goodwill": 89000000,
+    "intangible_assets": 2072000000,
+    "investment_securities": 15427000000,
+    "treasury_stock": -1287000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00092-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

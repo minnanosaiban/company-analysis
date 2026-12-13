@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03021",
+    "sec_code": "8244",
+    "company_name": "株式会社近鉄百貨店",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THNX"
+  },
+  "financials": {
+    "net_sales": 98146000000,
+    "ordinary_income": -572000000,
+    "net_income": -775000000,
+    "comprehensive_income": -686000000,
+    "eps": -19.21,
+    "operating_cf": 2505000000,
+    "investing_cf": -3304000000,
+    "financing_cf": -715000000,
+    "net_assets": 33311000000,
+    "total_assets": 119384000000,
+    "bps": 825.03,
+    "cash_end": 4104000000,
+    "equity_ratio": 0.279,
+    "roe": -0.023
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03021-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

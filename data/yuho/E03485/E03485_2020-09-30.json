@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03485",
+    "sec_code": "3067",
+    "company_name": "株式会社東京一番フーズ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-27",
+    "doc_id": "S100SJUT"
+  },
+  "financials": {
+    "net_sales": 3975098000,
+    "ordinary_income": -447581000,
+    "net_income": -617764000,
+    "comprehensive_income": -615181000,
+    "eps": -69.9,
+    "dps": 0,
+    "operating_cf": -487481000,
+    "investing_cf": -675679000,
+    "financing_cf": 1484216000,
+    "net_assets": 1250133000,
+    "total_assets": 4026877000,
+    "bps": 136.48,
+    "cash_end": 1263471000,
+    "equity_ratio": 0.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03485-000_2023-09-30_01_2023-12-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

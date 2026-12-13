@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E38205",
+    "sec_code": "5137",
+    "company_name": "株式会社スマートドライブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-25",
+    "doc_id": "S100SJ2W"
+  },
+  "financials": {
+    "net_sales": 827667000,
+    "ordinary_income": -321728000,
+    "net_income": -327893000,
+    "comprehensive_income": -326847000,
+    "eps": -57.99,
+    "operating_cf": -268266000,
+    "investing_cf": 3333000,
+    "financing_cf": 1116985000,
+    "net_assets": 563240000,
+    "total_assets": 1510282000,
+    "bps": -940.38,
+    "cash_end": 1307149000,
+    "equity_ratio": 0.368
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38205-000_2023-09-30_01_2023-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

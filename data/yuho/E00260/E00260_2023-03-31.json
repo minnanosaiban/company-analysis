@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E00260",
+    "sec_code": "1787",
+    "company_name": "株式会社ナカボーテック",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TUAD"
+  },
+  "financials": {
+    "dps": 255,
+    "net_sales": 14158351000,
+    "ordinary_income": 1273214000,
+    "eps": 365,
+    "operating_cf": 822736000,
+    "investing_cf": -185321000,
+    "financing_cf": -544419000,
+    "net_assets": 8008953000,
+    "total_assets": 11419156000,
+    "bps": 3252.3,
+    "cash_end": 3418339000,
+    "equity_ratio": 0.701,
+    "roe": 0.115,
+    "per": 13.75,
+    "gross_profit": 3415873000,
+    "operating_income": 1246816000,
+    "income_tax_expense": 390795000,
+    "depreciation": 147384000,
+    "capex_ppe": -181589000,
+    "capex_intangible": -3073000,
+    "current_assets": 9510699000,
+    "current_liabilities": 2326113000,
+    "noncurrent_assets": 1908457000,
+    "noncurrent_liabilities": 1084090000,
+    "ppe": 749236000,
+    "intangible_assets": 23033000,
+    "investment_securities": 313095000,
+    "treasury_stock": -489298000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00260-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E36700",
+    "sec_code": "7381",
+    "company_name": "株式会社北國フィナンシャルホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-18",
+    "doc_id": "S100TN26"
+  },
+  "financials": {
+    "ordinary_income": 14461000000,
+    "net_income": 9055000000,
+    "comprehensive_income": 27067000000,
+    "eps": 378.34,
+    "eps_diluted": 378.23,
+    "dps": 110,
+    "operating_cf": 183653000000,
+    "investing_cf": 51406000000,
+    "financing_cf": -12522000000,
+    "net_assets": 252954000000,
+    "total_assets": 5758652000000,
+    "bps": 10533.34,
+    "cash_end": 1570556000000,
+    "equity_ratio": 0.0424,
+    "roe": 0.0382,
+    "per": 13.4,
+    "income_tax_expense": 3587000000,
+    "bonds_payable": 20000000000,
+    "depreciation": 4021000000,
+    "capex_ppe": -9334000000,
+    "capex_intangible": -2742000000,
+    "ppe": 37903000000,
+    "goodwill": 1016000000,
+    "intangible_assets": 10269000000,
+    "treasury_stock": -9814000000,
+    "noncontrolling_interests": 8735000000,
+    "ordinary_revenue": 90839000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36700-000_2024-03-31_01_2024-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

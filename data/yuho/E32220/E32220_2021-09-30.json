@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E32220",
+    "sec_code": "6192",
+    "company_name": "ハイアス・アンド・カンパニー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SIGA"
+  },
+  "financials": {
+    "net_sales": 3759448000,
+    "ordinary_income": 290274000,
+    "net_income": 198973000,
+    "comprehensive_income": 203638000,
+    "eps": 5.89,
+    "eps_diluted": 5.82,
+    "operating_cf": 363783000,
+    "investing_cf": -84816000,
+    "financing_cf": 1278006000,
+    "net_assets": 2227920000,
+    "total_assets": 5491361000,
+    "bps": 58.71,
+    "cash_end": 3020665000,
+    "equity_ratio": 0.396,
+    "roe": 0.144,
+    "per": 36.86
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32220-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E39222",
+    "sec_code": "5892",
+    "company_name": "株式会社yutori",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TW59"
+  },
+  "financials": {
+    "net_sales": 4320169000,
+    "ordinary_income": 378685000,
+    "eps": 49.91,
+    "eps_diluted": 47.77,
+    "operating_cf": 521195000,
+    "investing_cf": -332081000,
+    "financing_cf": 179288000,
+    "net_assets": 684467000,
+    "total_assets": 1903977000,
+    "bps": 138.88,
+    "cash_end": 613090000,
+    "equity_ratio": 0.343,
+    "roe": 0.51,
+    "per": 56.6,
+    "gross_profit": 2588788000,
+    "operating_income": 383802000,
+    "income_tax_expense": 120692000,
+    "interest_bearing_debt_current": 300000000,
+    "interest_bearing_debt_noncurrent": 241199000,
+    "current_portion_lt_loans": 100410000,
+    "depreciation": 15308000,
+    "capex_ppe": -88855000,
+    "current_assets": 1414321000,
+    "current_liabilities": 963431000,
+    "noncurrent_assets": 489656000,
+    "noncurrent_liabilities": 256079000,
+    "ppe": 135251000,
+    "goodwill": 246524000,
+    "intangible_assets": 250941000,
+    "treasury_stock": -306000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39222-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E34082",
+    "sec_code": "6579",
+    "company_name": "ログリー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TYCD"
+  },
+  "financials": {
+    "net_sales": 3961168000,
+    "ordinary_income": 205452000,
+    "net_income": -25945000,
+    "comprehensive_income": -32197000,
+    "eps": -7.09,
+    "operating_cf": 241691000,
+    "investing_cf": -55042000,
+    "financing_cf": -107288000,
+    "net_assets": 1229203000,
+    "total_assets": 2268035000,
+    "bps": 327.24,
+    "cash_end": 1629249000,
+    "equity_ratio": 0.534
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34082-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

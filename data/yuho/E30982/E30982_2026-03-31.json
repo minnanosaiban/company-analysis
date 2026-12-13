@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E30982",
+    "sec_code": "7175",
+    "company_name": "今村証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-18",
+    "doc_id": "S100YCMX"
+  },
+  "financials": {
+    "dps": 73,
+    "ordinary_income": 1466925000,
+    "eps": 206.29,
+    "operating_cf": 3307376000,
+    "investing_cf": -349933000,
+    "financing_cf": -255625000,
+    "net_assets": 13184589000,
+    "total_assets": 26594462000,
+    "bps": 2576.79,
+    "cash_end": 8927128000,
+    "equity_ratio": 0.496,
+    "roe": 0.084,
+    "per": 6.3,
+    "operating_income": 1407456000,
+    "income_tax_expense": 511714000,
+    "depreciation": 140246000,
+    "capex_ppe": -222091000,
+    "capex_intangible": -5715000,
+    "current_assets": 20973432000,
+    "current_liabilities": 12681613000,
+    "noncurrent_assets": 5621029000,
+    "noncurrent_liabilities": 689609000,
+    "ppe": 2781062000,
+    "intangible_assets": 29611000,
+    "investment_securities": 2756874000,
+    "treasury_stock": -229059000,
+    "net_sales": 4914495000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30982-000_2026-03-31_01_2026-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

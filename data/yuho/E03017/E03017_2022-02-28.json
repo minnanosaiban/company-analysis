@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03017",
+    "sec_code": "8237",
+    "company_name": "株式会社松屋",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THKV"
+  },
+  "financials": {
+    "net_sales": 65039000000,
+    "ordinary_income": -2107000000,
+    "net_income": 1000000000,
+    "comprehensive_income": 1002000000,
+    "eps": 18.85,
+    "operating_cf": -1247000000,
+    "investing_cf": 5380000000,
+    "financing_cf": -4707000000,
+    "net_assets": 18007000000,
+    "total_assets": 54262000000,
+    "bps": 325.05,
+    "cash_end": 2391000000,
+    "equity_ratio": 0.318,
+    "roe": 0.06,
+    "per": 36.6
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03017-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

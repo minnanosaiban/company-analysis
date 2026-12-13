@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E39410",
+    "sec_code": "148A",
+    "company_name": "株式会社ハッチ・ワーク",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T3CC"
+  },
+  "financials": {
+    "net_sales": 1647992000,
+    "ordinary_income": -394634000,
+    "eps": -225.78,
+    "operating_cf": -190104000,
+    "investing_cf": -14481000,
+    "financing_cf": -23890000,
+    "net_assets": 173651000,
+    "total_assets": 1748655000,
+    "bps": -535.15,
+    "cash_end": 1105268000,
+    "equity_ratio": 0.099,
+    "gross_profit": 695500000,
+    "operating_income": -389768000,
+    "income_tax_expense": 6816000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 307226000,
+    "bonds_payable": 150000000,
+    "current_portion_of_bonds": 85000000,
+    "current_portion_lt_loans": 70766000,
+    "lease_liabilities_current": 4118000,
+    "lease_liabilities_noncurrent": 8645000,
+    "depreciation": 25858000,
+    "capex_ppe": -6158000,
+    "capex_intangible": -2290000,
+    "current_assets": 1480049000,
+    "current_liabilities": 1090577000,
+    "noncurrent_assets": 268606000,
+    "noncurrent_liabilities": 484426000,
+    "ppe": 98383000,
+    "intangible_assets": 11784000,
+    "treasury_stock": -7203000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39410-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

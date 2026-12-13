@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E40164",
+    "sec_code": "296A",
+    "company_name": "令和アカウンティング・ホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-17",
+    "doc_id": "S100VYST"
+  },
+  "financials": {
+    "net_sales": 4423406000,
+    "ordinary_income": 824014000,
+    "net_income": 574964000,
+    "comprehensive_income": 580685000,
+    "eps": 15.33,
+    "dps": 11.5,
+    "operating_cf": 607375000,
+    "investing_cf": -37448000,
+    "financing_cf": -247495000,
+    "net_assets": 2372278000,
+    "total_assets": 5695308000,
+    "bps": 62.48,
+    "cash_end": 1677200000,
+    "equity_ratio": 0.4114,
+    "roe": 0.2644,
+    "gross_profit": 2153535000,
+    "operating_income": 822693000,
+    "income_tax_expense": 279411000,
+    "lease_liabilities_current": 7627000,
+    "lease_liabilities_noncurrent": 13463000,
+    "depreciation": 36528000,
+    "capex_ppe": -35299000,
+    "capex_intangible": -2670000,
+    "current_assets": 5175564000,
+    "current_liabilities": 3309565000,
+    "noncurrent_assets": 519743000,
+    "noncurrent_liabilities": 13463000,
+    "ppe": 101156000,
+    "intangible_assets": 5549000,
+    "investment_securities": 6742000,
+    "noncontrolling_interests": 29163000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40164-000_2025-03-31_01_2025-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03401",
+    "sec_code": "2754",
+    "company_name": "株式会社東葛ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R3S1"
+  },
+  "financials": {
+    "net_sales": 7787209000,
+    "ordinary_income": 406687000,
+    "net_income": 255294000,
+    "comprehensive_income": 255294000,
+    "eps": 52.76,
+    "eps_diluted": 51.13,
+    "dps": 10,
+    "operating_cf": 611509000,
+    "investing_cf": -33463000,
+    "financing_cf": -268036000,
+    "net_assets": 4219806000,
+    "total_assets": 6511059000,
+    "bps": 865.42,
+    "cash_end": 1975522000,
+    "equity_ratio": 0.643,
+    "roe": 0.063,
+    "per": 8.68
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03401-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

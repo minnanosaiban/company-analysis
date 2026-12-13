@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E32989",
+    "sec_code": "4881",
+    "company_name": "株式会社ファンペップ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-24",
+    "doc_id": "S100XTDT"
+  },
+  "financials": {
+    "ordinary_income": -1633572000,
+    "net_income": -1911527000,
+    "comprehensive_income": -1911527000,
+    "eps": -50.2,
+    "operating_cf": -1387571000,
+    "investing_cf": -993000,
+    "financing_cf": 810930000,
+    "net_assets": 1464133000,
+    "total_assets": 1980860000,
+    "bps": 35.52,
+    "cash_end": 1768476000,
+    "equity_ratio": 0.7274,
+    "operating_income": -1648668000,
+    "income_tax_expense": 3425000,
+    "depreciation": 32059000,
+    "capex_ppe": -348000,
+    "current_assets": 1934954000,
+    "current_liabilities": 516727000,
+    "noncurrent_assets": 45906000,
+    "intangible_assets": 8752000,
+    "investment_securities": 29970000,
+    "treasury_stock": -1000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32989-000_2025-12-31_01_2026-03-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

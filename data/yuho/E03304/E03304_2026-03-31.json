@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03304",
+    "sec_code": "7578",
+    "company_name": "株式会社ニチリョク",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YN6A"
+  },
+  "financials": {
+    "net_sales": 1725508000,
+    "ordinary_income": -689505000,
+    "eps": -7.76,
+    "operating_cf": -453696000,
+    "investing_cf": 1231926000,
+    "financing_cf": -632037000,
+    "net_assets": 2915598000,
+    "total_assets": 5076810000,
+    "bps": 167.71,
+    "cash_end": 253258000,
+    "equity_ratio": 0.574,
+    "roe": -0.045,
+    "gross_profit": 1176933000,
+    "operating_income": -420577000,
+    "income_tax_expense": 98092000,
+    "interest_bearing_debt_current": 417741000,
+    "interest_bearing_debt_noncurrent": 42500000,
+    "current_portion_lt_loans": 990481000,
+    "capex_ppe": -50964000,
+    "current_assets": 592405000,
+    "current_liabilities": 1908734000,
+    "noncurrent_assets": 4476570000,
+    "noncurrent_liabilities": 252476000,
+    "ppe": 740851000,
+    "intangible_assets": 5964000,
+    "investment_securities": 10570000,
+    "treasury_stock": -2790000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03304-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

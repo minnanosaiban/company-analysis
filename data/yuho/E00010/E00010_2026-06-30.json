@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E00010",
+    "sec_code": "1382",
+    "company_name": "株式会社ホーブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-28",
+    "doc_id": "S100Z3MP"
+  },
+  "financials": {
+    "net_sales": 2372498000,
+    "ordinary_income": -18370000,
+    "net_income": -27958000,
+    "comprehensive_income": -27958000,
+    "eps": -36.71,
+    "dps": 50,
+    "operating_cf": 155208000,
+    "investing_cf": -13802000,
+    "financing_cf": -41958000,
+    "net_assets": 690108000,
+    "total_assets": 1097957000,
+    "bps": 906.11,
+    "cash_end": 405552000,
+    "equity_ratio": 0.629,
+    "gross_profit": 519198000,
+    "operating_income": -22339000,
+    "income_tax_expense": 6448000,
+    "depreciation": 21482000,
+    "capex_ppe": -14551000,
+    "current_assets": 976574000,
+    "current_liabilities": 244276000,
+    "noncurrent_assets": 121382000,
+    "noncurrent_liabilities": 163571000,
+    "inventories": 44648000,
+    "ppe": 85993000,
+    "treasury_stock": -517000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00010-000_2026-06-30_01_2026-09-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35289",
+    "sec_code": "7082",
+    "company_name": "株式会社ジモティー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-27",
+    "doc_id": "S100VHTA"
+  },
+  "financials": {
+    "net_sales": 1774017000,
+    "ordinary_income": 564091000,
+    "eps": 95.48,
+    "eps_diluted": 95.1,
+    "operating_cf": 396450000,
+    "investing_cf": -33531000,
+    "financing_cf": -180579000,
+    "net_assets": 1340563000,
+    "total_assets": 1720187000,
+    "bps": 270.58,
+    "cash_end": 1302500000,
+    "equity_ratio": 0.779,
+    "roe": 0.4054,
+    "per": 14.5,
+    "gross_profit": 1590678000,
+    "operating_income": 559693000,
+    "income_tax_expense": 90055000,
+    "interest_bearing_debt_noncurrent": 15000000,
+    "current_portion_lt_loans": 60000000,
+    "depreciation": 11560000,
+    "capex_ppe": -20501000,
+    "capex_intangible": -16226000,
+    "current_assets": 1543351000,
+    "current_liabilities": 356677000,
+    "noncurrent_assets": 176836000,
+    "noncurrent_liabilities": 22947000,
+    "ppe": 24884000,
+    "intangible_assets": 16304000,
+    "investment_securities": 2369000,
+    "treasury_stock": -50133000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35289-000_2024-12-31_01_2025-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

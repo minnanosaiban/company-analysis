@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03646",
+    "sec_code": "7184",
+    "company_name": "株式会社富山第一銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TO04"
+  },
+  "financials": {
+    "ordinary_income": 9223000000,
+    "net_income": 5284000000,
+    "comprehensive_income": 35743000000,
+    "eps": 83.02,
+    "dps": 25,
+    "operating_cf": 8204000000,
+    "investing_cf": -12512000000,
+    "financing_cf": -2038000000,
+    "net_assets": 156011000000,
+    "total_assets": 1580805000000,
+    "bps": 2345.88,
+    "cash_end": 67925000000,
+    "equity_ratio": 0.094,
+    "roe": 0.04,
+    "per": 11.49,
+    "income_tax_expense": 3138000000,
+    "depreciation": 988000000,
+    "capex_ppe": -569000000,
+    "capex_intangible": -430000000,
+    "ppe": 7851000000,
+    "intangible_assets": 881000000,
+    "treasury_stock": -586000000,
+    "noncontrolling_interests": 7334000000,
+    "ordinary_revenue": 38678000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03646-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

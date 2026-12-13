@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E32215",
+    "sec_code": "－",
+    "company_name": "東京電力パワーグリッド株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YIEP"
+  },
+  "financials": {
+    "net_sales": 2294368000000,
+    "ordinary_income": 81716000000,
+    "net_income": 133851000000,
+    "comprehensive_income": 134873000000,
+    "eps": 2872.34,
+    "dps": 961.85,
+    "operating_cf": 287079000000,
+    "investing_cf": -290531000000,
+    "financing_cf": -73568000000,
+    "net_assets": 1193886000000,
+    "total_assets": 7404013000000,
+    "bps": 25555.63,
+    "cash_end": 1515203000000,
+    "equity_ratio": 0.161,
+    "roe": 0.117,
+    "operating_income": 102890000000,
+    "income_tax_expense": 48031000000,
+    "interest_bearing_debt_current": 1687750000000,
+    "interest_bearing_debt_noncurrent": 1040000000,
+    "bonds_payable": 3181000000000,
+    "depreciation": 250836000000,
+    "current_assets": 1961768000000,
+    "current_liabilities": 2792668000000,
+    "noncurrent_assets": 5442244000000,
+    "noncurrent_liabilities": 3417458000000,
+    "inventories": 73631000000,
+    "trade_payables": 102326000000,
+    "noncontrolling_interests": 2990000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32215-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E22049",
+    "sec_code": "2186",
+    "company_name": "ソーバル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-22",
+    "doc_id": "S100Y5RH"
+  },
+  "financials": {
+    "net_sales": 8976977000,
+    "ordinary_income": 680894000,
+    "net_income": 460210000,
+    "comprehensive_income": 460210000,
+    "eps": 58.5,
+    "dps": 33,
+    "operating_cf": 372350000,
+    "investing_cf": -118262000,
+    "financing_cf": -258861000,
+    "net_assets": 4537349000,
+    "total_assets": 5889273000,
+    "bps": 574.91,
+    "cash_end": 3796259000,
+    "equity_ratio": 0.768,
+    "roe": 0.104,
+    "per": 15.5,
+    "gross_profit": 1711020000,
+    "operating_income": 662044000,
+    "income_tax_expense": 193136000,
+    "depreciation": 13525000,
+    "capex_ppe": -11855000,
+    "capex_intangible": -345000,
+    "current_assets": 5272968000,
+    "current_liabilities": 1205218000,
+    "noncurrent_assets": 616304000,
+    "noncurrent_liabilities": 146705000,
+    "ppe": 164769000,
+    "goodwill": 82084000,
+    "intangible_assets": 83738000,
+    "investment_securities": 0,
+    "treasury_stock": -341874000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E22049-000_2026-02-28_01_2026-05-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

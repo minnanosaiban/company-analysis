@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05293",
+    "sec_code": "2311",
+    "company_name": "株式会社エプコ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T4B4"
+  },
+  "financials": {
+    "net_sales": 4818253000,
+    "ordinary_income": 216976000,
+    "net_income": 359247000,
+    "comprehensive_income": -368464000,
+    "eps": 40.28,
+    "dps": 32,
+    "operating_cf": -167992000,
+    "investing_cf": -330107000,
+    "financing_cf": -298672000,
+    "net_assets": 4391458000,
+    "total_assets": 5077822000,
+    "bps": 492.11,
+    "cash_end": 1025175000,
+    "equity_ratio": 0.865,
+    "roe": 0.076,
+    "per": 17.5,
+    "gross_profit": 1210131000,
+    "operating_income": 65761000,
+    "income_tax_expense": 89163000,
+    "depreciation": 144216000,
+    "capex_ppe": -217674000,
+    "capex_intangible": -15682000,
+    "current_assets": 2408225000,
+    "current_liabilities": 423360000,
+    "noncurrent_assets": 2669596000,
+    "noncurrent_liabilities": 263003000,
+    "trade_receivables": 626688000,
+    "ppe": 616674000,
+    "intangible_assets": 108062000,
+    "investment_securities": 775360000,
+    "treasury_stock": -196969000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05293-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

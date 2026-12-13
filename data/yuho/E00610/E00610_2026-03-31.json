@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00610",
+    "sec_code": "3600",
+    "company_name": "株式会社フジックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YHMW"
+  },
+  "financials": {
+    "net_sales": 5474552000,
+    "ordinary_income": -122383000,
+    "net_income": -123715000,
+    "comprehensive_income": 472585000,
+    "eps": -89.88,
+    "dps": 50,
+    "operating_cf": 67759000,
+    "investing_cf": 663213000,
+    "financing_cf": -114056000,
+    "net_assets": 10538772000,
+    "total_assets": 12501084000,
+    "bps": 7144.91,
+    "cash_end": 2415053000,
+    "equity_ratio": 0.787,
+    "roe": -0.013,
+    "per": -19.13,
+    "gross_profit": 1238266000,
+    "operating_income": -222124000,
+    "income_tax_expense": 30430000,
+    "depreciation": 220257000,
+    "capex_ppe": -50356000,
+    "capex_intangible": -1869000,
+    "current_assets": 6717900000,
+    "current_liabilities": 650816000,
+    "noncurrent_assets": 5783184000,
+    "noncurrent_liabilities": 1311495000,
+    "ppe": 2325625000,
+    "intangible_assets": 231288000,
+    "investment_securities": 2674844000,
+    "treasury_stock": -109611000,
+    "noncontrolling_interests": 703929000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00610-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

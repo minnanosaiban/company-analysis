@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E33323",
+    "sec_code": "6696",
+    "company_name": "株式会社トラース・オン・プロダクト",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-04-25",
+    "doc_id": "S100VOBL"
+  },
+  "financials": {
+    "net_sales": 411492000,
+    "ordinary_income": 6919000,
+    "eps": 0.49,
+    "eps_diluted": 0.48,
+    "operating_cf": 28017000,
+    "investing_cf": -45200000,
+    "financing_cf": 1387000,
+    "net_assets": 412073000,
+    "total_assets": 542471000,
+    "bps": 85.15,
+    "cash_end": 314851000,
+    "equity_ratio": 0.757,
+    "roe": 0.006,
+    "per": 828.6,
+    "gross_profit": 240831000,
+    "operating_income": 5269000,
+    "income_tax_expense": 4435000,
+    "interest_bearing_debt_noncurrent": 60000000,
+    "depreciation": 23788000,
+    "capex_ppe": -3622000,
+    "capex_intangible": -41578000,
+    "current_assets": 461103000,
+    "current_liabilities": 70398000,
+    "noncurrent_assets": 81368000,
+    "noncurrent_liabilities": 60000000,
+    "ppe": 14292000,
+    "intangible_assets": 62146000,
+    "treasury_stock": -246000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33323-000_2025-01-31_01_2025-04-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

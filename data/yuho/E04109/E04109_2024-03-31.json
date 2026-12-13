@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E04109",
+    "sec_code": "9046",
+    "company_name": "神戸電鉄株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-14",
+    "doc_id": "S100TM9D"
+  },
+  "financials": {
+    "ordinary_income": 1358000000,
+    "net_income": 1024000000,
+    "comprehensive_income": 1702000000,
+    "eps": 127.46,
+    "dps": 10,
+    "operating_cf": 3780000000,
+    "investing_cf": -1319000000,
+    "financing_cf": -2437000000,
+    "net_assets": 22942000000,
+    "total_assets": 90451000000,
+    "bps": 2855.47,
+    "cash_end": 1460000000,
+    "equity_ratio": 0.254,
+    "roe": 0.046,
+    "per": 21.8,
+    "operating_income": 1859000000,
+    "income_tax_expense": 182000000,
+    "interest_bearing_debt_current": 17803000000,
+    "interest_bearing_debt_noncurrent": 37079000000,
+    "depreciation": 2282000000,
+    "capex_ppe": -1854000000,
+    "current_assets": 5299000000,
+    "current_liabilities": 24226000000,
+    "noncurrent_assets": 85151000000,
+    "noncurrent_liabilities": 43282000000,
+    "ppe": 80264000000,
+    "intangible_assets": 688000000,
+    "investment_securities": 1579000000,
+    "treasury_stock": -95000000,
+    "net_sales": 22313000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04109-000_2024-03-31_01_2024-06-14.csv",
+    "parser_version": "0.1.3"
+  }
+}

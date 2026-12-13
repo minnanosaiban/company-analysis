@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E31817",
+    "sec_code": "6177",
+    "company_name": "ＡｐｐＢａｎｋ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-30",
+    "doc_id": "S100XVHM"
+  },
+  "financials": {
+    "net_sales": 1242240000,
+    "ordinary_income": -185601000,
+    "net_income": -519247000,
+    "comprehensive_income": -519247000,
+    "eps": -29.27,
+    "operating_cf": -179408000,
+    "investing_cf": 34420000,
+    "financing_cf": 724412000,
+    "net_assets": 918851000,
+    "total_assets": 1226527000,
+    "bps": 35.91,
+    "cash_end": 735756000,
+    "equity_ratio": 0.731,
+    "roe": -0.579,
+    "gross_profit": 120446000,
+    "operating_income": -170888000,
+    "income_tax_expense": 5507000,
+    "interest_bearing_debt_current": 36531000,
+    "interest_bearing_debt_noncurrent": 44000000,
+    "depreciation": 1349000,
+    "capex_ppe": -1135000,
+    "current_assets": 933517000,
+    "current_liabilities": 263676000,
+    "noncurrent_assets": 293009000,
+    "noncurrent_liabilities": 44000000,
+    "ppe": 776000,
+    "goodwill": 267939000,
+    "intangible_assets": 268369000,
+    "treasury_stock": -574000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31817-000_2025-12-31_01_2026-03-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

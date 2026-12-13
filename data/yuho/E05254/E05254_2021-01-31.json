@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E05254",
+    "sec_code": "4334",
+    "company_name": "株式会社ユークス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-26",
+    "doc_id": "S100TBVM"
+  },
+  "financials": {
+    "net_sales": 2650178000,
+    "ordinary_income": -329125000,
+    "net_income": -415810000,
+    "comprehensive_income": -414255000,
+    "eps": -48.06,
+    "dps": 10,
+    "operating_cf": -281363000,
+    "investing_cf": 33180000,
+    "financing_cf": -1434637000,
+    "net_assets": 2599194000,
+    "total_assets": 7465387000,
+    "bps": 299.03,
+    "cash_end": 6208076000,
+    "equity_ratio": 0.347,
+    "roe": -0.147
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05254-000_2024-01-31_01_2024-04-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

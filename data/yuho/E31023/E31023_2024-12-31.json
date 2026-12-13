@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E31023",
+    "sec_code": "3901",
+    "company_name": "マークラインズ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-25",
+    "doc_id": "S100VG5E"
+  },
+  "financials": {
+    "net_sales": 5562104000,
+    "ordinary_income": 2227234000,
+    "net_income": 1577957000,
+    "comprehensive_income": 1586076000,
+    "eps": 119.35,
+    "eps_diluted": 119.29,
+    "dps": 48,
+    "operating_cf": 1540774000,
+    "investing_cf": -564328000,
+    "financing_cf": -473150000,
+    "net_assets": 6617038000,
+    "total_assets": 8753470000,
+    "bps": 500.22,
+    "cash_end": 6060545000,
+    "equity_ratio": 0.756,
+    "roe": 0.26,
+    "per": 18.2,
+    "gross_profit": 3618968000,
+    "operating_income": 2216105000,
+    "income_tax_expense": 650823000,
+    "depreciation": 52189000,
+    "capex_ppe": -584643000,
+    "capex_intangible": -49685000,
+    "current_assets": 6661368000,
+    "current_liabilities": 2125337000,
+    "noncurrent_assets": 2092101000,
+    "noncurrent_liabilities": 11093000,
+    "ppe": 1200161000,
+    "intangible_assets": 87265000,
+    "investment_securities": 567243000,
+    "treasury_stock": -896000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31023-000_2024-12-31_01_2025-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E34116",
+    "sec_code": "4393",
+    "company_name": "株式会社バンク・オブ・イノベーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-25",
+    "doc_id": "S100SJB0"
+  },
+  "financials": {
+    "net_sales": 2428000000,
+    "ordinary_income": -1015000000,
+    "net_income": -838000000,
+    "comprehensive_income": -838000000,
+    "eps": -217.96,
+    "operating_cf": -974000000,
+    "investing_cf": 96000000,
+    "financing_cf": 349000000,
+    "net_assets": 399000000,
+    "total_assets": 2039000000,
+    "bps": 95.54,
+    "cash_end": 822000000,
+    "equity_ratio": 0.187,
+    "roe": -1.518,
+    "gross_profit": 47000000,
+    "operating_income": -1008000000,
+    "income_tax_expense": 3000000,
+    "interest_bearing_debt_current": 300000000,
+    "interest_bearing_debt_noncurrent": 555000000,
+    "current_portion_lt_loans": 424000000,
+    "depreciation": 4000000,
+    "capex_ppe": 0,
+    "capex_intangible": -2000000,
+    "current_assets": 1422000000,
+    "current_liabilities": 1084000000,
+    "noncurrent_assets": 617000000,
+    "noncurrent_liabilities": 555000000,
+    "ppe": 5000000,
+    "intangible_assets": 6000000,
+    "treasury_stock": 0
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34116-000_2023-09-30_01_2023-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38688",
+    "sec_code": "4894",
+    "company_name": "クオリプス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YIP2"
+  },
+  "financials": {
+    "net_sales": 212332000,
+    "ordinary_income": -1028528000,
+    "net_income": -1022640000,
+    "comprehensive_income": -1043947000,
+    "eps": -124.54,
+    "operating_cf": -1059895000,
+    "investing_cf": -34956000,
+    "financing_cf": 204205000,
+    "net_assets": 4769290000,
+    "total_assets": 5123122000,
+    "bps": 568.01,
+    "cash_end": 3900064000,
+    "equity_ratio": 0.916,
+    "gross_profit": 130352000,
+    "operating_income": -1081266000,
+    "income_tax_expense": 4365000,
+    "depreciation": 84452000,
+    "capex_ppe": -43006000,
+    "capex_intangible": -6769000,
+    "current_assets": 4420792000,
+    "current_liabilities": 277523000,
+    "noncurrent_assets": 702329000,
+    "noncurrent_liabilities": 76308000,
+    "inventories": 64632000,
+    "ppe": 502763000,
+    "intangible_assets": 128007000,
+    "treasury_stock": -12849000,
+    "noncontrolling_interests": 18887000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38688-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

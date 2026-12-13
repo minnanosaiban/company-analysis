@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05400",
+    "sec_code": "3741",
+    "company_name": "株式会社セック",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YIG2"
+  },
+  "financials": {
+    "dps": 60,
+    "net_sales": 11220208000,
+    "ordinary_income": 2062700000,
+    "eps": 147.89,
+    "operating_cf": 1697892000,
+    "investing_cf": -46883000,
+    "financing_cf": -561115000,
+    "net_assets": 10313074000,
+    "total_assets": 12435014000,
+    "bps": 1010.13,
+    "cash_end": 3321583000,
+    "equity_ratio": 0.829,
+    "roe": 0.154,
+    "per": 19.48,
+    "gross_profit": 3326607000,
+    "operating_income": 1879769000,
+    "income_tax_expense": 525617000,
+    "interest_bearing_debt_current": 36000000,
+    "depreciation": 60913000,
+    "capex_ppe": -100192000,
+    "capex_intangible": -9351000,
+    "current_assets": 9924701000,
+    "current_liabilities": 1928071000,
+    "noncurrent_assets": 2510313000,
+    "noncurrent_liabilities": 193868000,
+    "ppe": 228890000,
+    "intangible_assets": 12809000,
+    "investment_securities": 1094129000,
+    "treasury_stock": -36857000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05400-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

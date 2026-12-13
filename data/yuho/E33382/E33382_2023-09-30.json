@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E33382",
+    "sec_code": "4124",
+    "company_name": "大阪油化工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIRA"
+  },
+  "financials": {
+    "net_sales": 1235059000,
+    "ordinary_income": 110934000,
+    "net_income": -8671000,
+    "comprehensive_income": -8671000,
+    "eps": -8.38,
+    "dps": 35,
+    "operating_cf": 210853000,
+    "investing_cf": -112064000,
+    "financing_cf": -85947000,
+    "net_assets": 1738647000,
+    "total_assets": 1890856000,
+    "bps": 1679.54,
+    "cash_end": 814203000,
+    "equity_ratio": 0.92,
+    "roe": -0.005,
+    "gross_profit": 545336000,
+    "operating_income": 115369000,
+    "income_tax_expense": 9341000,
+    "depreciation": 126594000,
+    "capex_ppe": -110438000,
+    "current_assets": 1051354000,
+    "current_liabilities": 145132000,
+    "noncurrent_assets": 839501000,
+    "noncurrent_liabilities": 7076000,
+    "ppe": 792980000,
+    "intangible_assets": 3606000,
+    "treasury_stock": -56773000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33382-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

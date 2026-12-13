@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00372",
+    "sec_code": "2204",
+    "company_name": "株式会社中村屋",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TQKM"
+  },
+  "financials": {
+    "dps": 50,
+    "net_sales": 35554311000,
+    "ordinary_income": -77641000,
+    "eps": -4.73,
+    "operating_cf": 658084000,
+    "investing_cf": -605147000,
+    "financing_cf": -17355000,
+    "net_assets": 25742043000,
+    "total_assets": 42480364000,
+    "bps": 4318.94,
+    "cash_end": 1217826000,
+    "equity_ratio": 0.606,
+    "roe": -0.0011,
+    "gross_profit": 12331966000,
+    "operating_income": -245541000,
+    "income_tax_expense": 24492000,
+    "interest_bearing_debt_current": 6300000000,
+    "lease_liabilities_current": 96897000,
+    "lease_liabilities_noncurrent": 447629000,
+    "depreciation": 1603356000,
+    "capex_ppe": -748667000,
+    "capex_intangible": -31088000,
+    "current_assets": 9567166000,
+    "current_liabilities": 10369403000,
+    "noncurrent_assets": 32913197000,
+    "noncurrent_liabilities": 6368918000,
+    "ppe": 26753237000,
+    "intangible_assets": 217086000,
+    "investment_securities": 4754453000,
+    "treasury_stock": -67771000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00372-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05492",
+    "sec_code": "8789",
+    "company_name": "フィンテック　グローバル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-25",
+    "doc_id": "S100SJC1"
+  },
+  "financials": {
+    "net_sales": 9175148000,
+    "ordinary_income": -1850684000,
+    "net_income": -1586671000,
+    "comprehensive_income": -1768686000,
+    "eps": -8.08,
+    "operating_cf": -2604667000,
+    "investing_cf": -4543561000,
+    "financing_cf": 5710304000,
+    "net_assets": 8873170000,
+    "total_assets": 19025014000,
+    "bps": 37.03,
+    "cash_end": 2513187000,
+    "equity_ratio": 0.3914,
+    "roe": -0.215
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05492-000_2023-09-30_01_2023-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

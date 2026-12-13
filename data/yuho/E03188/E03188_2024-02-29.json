@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03188",
+    "sec_code": "9946",
+    "company_name": "ミニストップ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-27",
+    "doc_id": "S100TI2Y"
+  },
+  "financials": {
+    "ordinary_income": 10000000,
+    "net_income": -468000000,
+    "comprehensive_income": -509000000,
+    "eps": -16.14,
+    "dps": 20,
+    "operating_cf": 585000000,
+    "investing_cf": -7780000000,
+    "financing_cf": -795000000,
+    "net_assets": 40681000000,
+    "total_assets": 77900000000,
+    "bps": 1366.28,
+    "cash_end": 22416000000,
+    "equity_ratio": 0.509,
+    "roe": -0.012,
+    "operating_income": -609000000,
+    "income_tax_expense": 96000000,
+    "lease_liabilities_current": 151000000,
+    "lease_liabilities_noncurrent": 33000000,
+    "depreciation": 3467000000,
+    "capex_ppe": -2868000000,
+    "capex_intangible": -1718000000,
+    "current_assets": 51030000000,
+    "current_liabilities": 31005000000,
+    "noncurrent_assets": 26870000000,
+    "noncurrent_liabilities": 6214000000,
+    "ppe": 10641000000,
+    "intangible_assets": 3656000000,
+    "investment_securities": 907000000,
+    "treasury_stock": -642000000,
+    "noncontrolling_interests": 1043000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03188-000_2024-02-29_01_2024-05-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

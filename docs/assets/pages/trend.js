@@ -1,10 +1,10 @@
 // 財務の推移: 会社ごとの時系列。1社は指標ごとの小さなグラフ、複数社（最大5社）は重ねて比べる。
-import { esc, splitCsv, isNum } from '../lib/fields.js?v=f8d7b5ad02';
-import { renderPicker, optionsHtml } from '../lib/ui_common.js?v=f8d7b5ad02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
-import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=f8d7b5ad02';
-import { metricCell, unitLabel } from '../lib/export.js?v=f8d7b5ad02';
-import { TREND_METRICS, TREND_GROUPS, trendData, indexSeries, hasValues, standardChange } from '../lib/chartdata.js?v=f8d7b5ad02';
+import { esc, splitCsv, isNum, bySec } from '../lib/fields.js?v=e38669b0c4';
+import { renderPicker, optionsHtml } from '../lib/ui_common.js?v=e38669b0c4';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=e38669b0c4';
+import { addImageButton, addTableButtons } from '../lib/download_ui.js?v=e38669b0c4';
+import { metricCell, unitLabel } from '../lib/export.js?v=e38669b0c4';
+import { TREND_METRICS, TREND_GROUPS, trendData, indexSeries, hasValues, standardChange } from '../lib/chartdata.js?v=e38669b0c4';
 
 const DEFAULT_COMPANY = 'E02529';   // 三菱商事（初期表示）
 const MAX_COMPANIES = 5;
@@ -75,7 +75,7 @@ export async function render(root, ctx) {
   const out = root.querySelector('#out');
   const title = multi
     ? companies.map((c) => c.n).join(' ／ ')
-    : `${companies[0].n}（${companies[0].s}）／ ${companies[0].i} ／ ${companies[0].a} ／ ${companies[0].c ? '連結' : '個別財務諸表のみ'}`;
+    : `${companies[0].n}（${companies[0].s || '非上場'}）／ ${companies[0].i} ／ ${data.classes.get(companies[0].k)?.name || ''} ／ ${companies[0].a} ／ ${companies[0].c ? '連結' : '個別財務諸表のみ'}`;
   out.innerHTML = `<h2 style="margin-top:2rem">${esc(title)}</h2>`;
 
   const tooltipSingle = (m, td, key) => (ps) => {
@@ -160,7 +160,7 @@ export async function render(root, ctx) {
   if (!anyChart) out.innerHTML += '<div class="empty">表示できる財務の値がありません。</div>';
 
   // ── 次に見る
-  const peers = multi ? [] : data.companies.filter((c) => c.i === companies[0].i && c.e !== codes[0]).sort((x, y) => x.s.localeCompare(y.s)).slice(0, 2).map((c) => c.e);
+  const peers = multi ? [] : data.companies.filter((c) => c.k === companies[0].k && c.e !== codes[0]).sort((x, y) => bySec(x.s, y.s)).slice(0, 2).map((c) => c.e);
   const nextLinks = [`<li><a href="${ctx.link('compare', { cc: [...codes, ...peers].join(',') })}">${multi ? `この${codes.length}社の最新期を、表で並べて比べる` : `${esc(companies[0].n)}を、${peers.length ? '同じ業種の会社と' : '他の会社と'}比べる`} →</a></li>`];
   if (!multi && companies[0].g) nextLinks.push(`<li><a href="${ctx.link('segments', { sc: codes[0] })}">${esc(companies[0].n)}の事業セグメント別の推移を見る →</a></li>`);
   const next = document.createElement('section');
@@ -178,7 +178,7 @@ export async function render(root, ctx) {
   root.querySelector('#table').innerHTML = companies.map((c, i) => {
     const td = tds[i];
     const keys = Object.keys(TREND_METRICS).filter((k) => hasValues(td.series[k]));
-    return `<h4 style="margin:1rem 0 .3rem">${esc(c.n)}（${esc(c.s)}）</h4>
+    return `<h4 style="margin:1rem 0 .3rem">${esc(c.n)}（${esc(c.s || '非上場')}）</h4>
       <div class="table-wrap"><table class="data"><thead><tr><th class="l sticky-col">指標</th>${td.fys.map((f) => `<th>${ym(f)}</th>`).join('')}</tr></thead><tbody>
       ${keys.map((k) => { const m = TREND_METRICS[k]; return `<tr><td class="l name sticky-col">${esc(m.label)}<span class="sec">${esc(m.unit)}</span></td>${td.series[k].map((v) => `<td class="${isNum(v) && v < 0 ? 'neg' : ''}">${fmt(m, v)}</td>`).join('')}</tr>`; }).join('')}
       </tbody></table></div>`;

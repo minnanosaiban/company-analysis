@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36368",
+    "sec_code": "6614",
+    "company_name": "株式会社シキノハイテック",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YHLM"
+  },
+  "financials": {
+    "dps": 15,
+    "net_sales": 6485529000,
+    "ordinary_income": -165510000,
+    "eps": -24.92,
+    "operating_cf": -960622000,
+    "investing_cf": 6143000,
+    "financing_cf": 615702000,
+    "net_assets": 2291801000,
+    "total_assets": 5765610000,
+    "bps": 521.91,
+    "cash_end": 218367000,
+    "equity_ratio": 0.3975,
+    "gross_profit": 961257000,
+    "operating_income": -169825000,
+    "income_tax_expense": 3443000,
+    "interest_bearing_debt_current": 1000000000,
+    "interest_bearing_debt_noncurrent": 194265000,
+    "current_portion_lt_loans": 183336000,
+    "lease_liabilities_current": 5667000,
+    "lease_liabilities_noncurrent": 18093000,
+    "depreciation": 139643000,
+    "capex_ppe": -44997000,
+    "capex_intangible": -11878000,
+    "current_assets": 3961084000,
+    "current_liabilities": 2219389000,
+    "noncurrent_assets": 1804525000,
+    "noncurrent_liabilities": 1254419000,
+    "ppe": 992768000,
+    "intangible_assets": 208343000,
+    "investment_securities": 96054000,
+    "treasury_stock": -27225000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36368-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

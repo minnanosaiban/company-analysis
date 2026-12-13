@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E36655",
+    "sec_code": "7376",
+    "company_name": "ＢＣＣ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SHQS"
+  },
+  "financials": {
+    "net_sales": 1279949000,
+    "ordinary_income": 65665000,
+    "eps": 40.85,
+    "eps_diluted": 39.64,
+    "operating_cf": 88174000,
+    "investing_cf": -44716000,
+    "financing_cf": 3365000,
+    "net_assets": 647317000,
+    "total_assets": 915003000,
+    "bps": 582.38,
+    "cash_end": 643425000,
+    "equity_ratio": 0.707,
+    "roe": 0.072,
+    "per": 49.8,
+    "gross_profit": 525832000,
+    "operating_income": 67319000,
+    "income_tax_expense": 19678000,
+    "interest_bearing_debt_noncurrent": 30010000,
+    "current_portion_lt_loans": 12415000,
+    "depreciation": 5179000,
+    "capex_ppe": -30455000,
+    "capex_intangible": -320000,
+    "current_assets": 806688000,
+    "current_liabilities": 237675000,
+    "noncurrent_assets": 108314000,
+    "noncurrent_liabilities": 30010000,
+    "ppe": 28945000,
+    "intangible_assets": 572000,
+    "investment_securities": 27523000,
+    "treasury_stock": -14384000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36655-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

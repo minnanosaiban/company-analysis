@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03724",
+    "sec_code": "8508",
+    "company_name": "Ｊトラスト株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T3YK"
+  },
+  "financials": {
+    "dps": 10,
+    "net_income": 12632000000,
+    "comprehensive_income": 16873000000,
+    "net_assets": 117268000000,
+    "total_assets": 1115943000000,
+    "equity_ratio": 0.105,
+    "bps": 1004.63,
+    "eps": 110.75,
+    "eps_diluted": 110.75,
+    "roe": 0.119,
+    "per": 4.68,
+    "operating_cf": 49518000000,
+    "investing_cf": -9121000000,
+    "financing_cf": 7289000000,
+    "cash_end": 131960000000,
+    "operating_income": 14589000000,
+    "income_tax_expense": 3538000000,
+    "sga_expense": 30447000000,
+    "profit_before_tax": 17205000000,
+    "depreciation": 4532000000,
+    "capex_intangible": -519000000,
+    "ppe": 10592000000,
+    "goodwill": 30839000000,
+    "intangible_assets": 12667000000,
+    "equity_method_investments": 6626000000,
+    "treasury_stock": -7690000000,
+    "noncontrolling_interests": 15081000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03724-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04604",
+    "sec_code": "－",
+    "company_name": "名古屋競馬株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YDCG"
+  },
+  "financials": {
+    "dps": 550,
+    "net_sales": 4684000000,
+    "ordinary_income": 2298000000,
+    "eps": 1841.24,
+    "operating_cf": 2591000000,
+    "investing_cf": -1962000000,
+    "financing_cf": -453000000,
+    "net_assets": 57884000000,
+    "total_assets": 59032000000,
+    "bps": 69909.32,
+    "cash_end": 781000000,
+    "equity_ratio": 0.981,
+    "roe": 0.0268,
+    "gross_profit": 2421280000,
+    "operating_income": 1929356000,
+    "income_tax_expense": 704421000,
+    "depreciation": 993821000,
+    "capex_ppe": -1691987000,
+    "capex_intangible": -1030000,
+    "current_assets": 8006954000,
+    "current_liabilities": 489495000,
+    "noncurrent_assets": 51025367000,
+    "noncurrent_liabilities": 658746000,
+    "ppe": 15769473000,
+    "intangible_assets": 51904000,
+    "investment_securities": 35074193000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04604-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

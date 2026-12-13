@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E21391",
+    "sec_code": "3264",
+    "company_name": "株式会社アスコット",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIAG"
+  },
+  "financials": {
+    "net_sales": 24932000000,
+    "ordinary_income": -479000000,
+    "net_income": 12000000,
+    "comprehensive_income": -1122000000,
+    "eps": 0.11,
+    "eps_diluted": 0.1,
+    "dps": 3,
+    "operating_cf": 1117000000,
+    "investing_cf": 2117000000,
+    "financing_cf": 2300000000,
+    "net_assets": 24918000000,
+    "total_assets": 67040000000,
+    "bps": 179.77,
+    "cash_end": 8337000000,
+    "equity_ratio": 0.348,
+    "roe": 0.001,
+    "per": 1698.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E21391-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

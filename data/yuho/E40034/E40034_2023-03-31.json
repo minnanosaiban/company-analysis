@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E40034",
+    "sec_code": "263A",
+    "company_name": "株式会社デジタルキューブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YN30"
+  },
+  "financials": {
+    "net_sales": 433481000,
+    "ordinary_income": -40432000,
+    "net_income": -34995000,
+    "comprehensive_income": -34995000,
+    "eps": -94.24,
+    "operating_cf": -30178000,
+    "investing_cf": -19591000,
+    "financing_cf": 29662000,
+    "net_assets": 27032000,
+    "total_assets": 203699000,
+    "bps": 58.51,
+    "cash_end": 80654000,
+    "equity_ratio": 0.133
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40034-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

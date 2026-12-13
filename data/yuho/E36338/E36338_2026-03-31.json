@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E36338",
+    "sec_code": "－",
+    "company_name": "オリックス銀行株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-30",
+    "doc_id": "S100YNMH"
+  },
+  "financials": {
+    "dps": 25000,
+    "ordinary_income": 25148000000,
+    "eps": 14586.63,
+    "operating_cf": -25091000000,
+    "investing_cf": 133916000000,
+    "financing_cf": -30000000000,
+    "net_assets": 259225000000,
+    "total_assets": 3200518000000,
+    "bps": 216021.61,
+    "cash_end": 320579000000,
+    "equity_ratio": 0.08,
+    "roe": 0.066,
+    "income_tax_expense": 7364000000,
+    "bonds_payable": 85000000000,
+    "depreciation": 2176000000,
+    "capex_ppe": -140000000,
+    "capex_intangible": -1562000000,
+    "ppe": 4684000000,
+    "intangible_assets": 5381000000,
+    "ordinary_revenue": 85888000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36338-000_2026-03-31_01_2026-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

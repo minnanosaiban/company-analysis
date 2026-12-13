@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E01857",
+    "sec_code": "6904",
+    "company_name": "原田工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YJHN"
+  },
+  "financials": {
+    "net_sales": 42192309000,
+    "ordinary_income": 2311065000,
+    "net_income": 433729000,
+    "comprehensive_income": 487166000,
+    "eps": 20.51,
+    "dps": 7.5,
+    "operating_cf": 4168221000,
+    "investing_cf": -569539000,
+    "financing_cf": -3119637000,
+    "net_assets": 13709624000,
+    "total_assets": 35843126000,
+    "bps": 648.15,
+    "cash_end": 6982965000,
+    "equity_ratio": 0.3825,
+    "roe": 0.032,
+    "per": 22.43,
+    "gross_profit": 9535131000,
+    "operating_income": 2398047000,
+    "income_tax_expense": 752550000,
+    "interest_bearing_debt_current": 14067329000,
+    "depreciation": 1238031000,
+    "capex_ppe": -552044000,
+    "current_assets": 26651541000,
+    "current_liabilities": 20664944000,
+    "noncurrent_assets": 9191585000,
+    "noncurrent_liabilities": 1468557000,
+    "trade_payables": 2313175000,
+    "ppe": 5613859000,
+    "intangible_assets": 65659000,
+    "treasury_stock": -302485000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01857-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

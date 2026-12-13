@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37435",
+    "sec_code": "5033",
+    "company_name": "株式会社ヌーラボ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TX20"
+  },
+  "financials": {
+    "net_sales": 2706183000,
+    "ordinary_income": 92564000,
+    "net_income": 88424000,
+    "comprehensive_income": 97905000,
+    "eps": 13.98,
+    "operating_cf": 297323000,
+    "investing_cf": -130737000,
+    "financing_cf": 417413000,
+    "net_assets": 958630000,
+    "total_assets": 2611400000,
+    "bps": 148.62,
+    "cash_end": 1742622000,
+    "equity_ratio": 0.367,
+    "roe": 0.092,
+    "per": 66.24,
+    "gross_profit": 1733647000,
+    "operating_income": 101150000,
+    "income_tax_expense": 14166000,
+    "interest_bearing_debt_noncurrent": 5250000,
+    "current_portion_lt_loans": 8500000,
+    "depreciation": 92457000,
+    "capex_ppe": -20246000,
+    "capex_intangible": -107674000,
+    "current_assets": 2233647000,
+    "current_liabilities": 1642528000,
+    "noncurrent_assets": 377753000,
+    "noncurrent_liabilities": 10241000,
+    "ppe": 39788000,
+    "intangible_assets": 236224000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37435-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

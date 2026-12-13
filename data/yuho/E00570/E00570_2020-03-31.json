@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00570",
+    "sec_code": "8091",
+    "company_name": "ニチモウ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TNTN"
+  },
+  "financials": {
+    "net_sales": 117900000000,
+    "ordinary_income": 2338000000,
+    "net_income": 2365000000,
+    "comprehensive_income": 1029000000,
+    "eps": 345.43,
+    "eps_diluted": 335.1,
+    "dps": 100,
+    "operating_cf": 1721000000,
+    "investing_cf": -865000000,
+    "financing_cf": -915000000,
+    "net_assets": 15500000000,
+    "total_assets": 62152000000,
+    "bps": 2242.53,
+    "cash_end": 5305000000,
+    "equity_ratio": 0.248,
+    "roe": 0.157,
+    "per": 2.4
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00570-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

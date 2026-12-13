@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01262",
+    "sec_code": "5449",
+    "company_name": "大阪製鐵株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W3DT"
+  },
+  "financials": {
+    "net_sales": 116424000000,
+    "ordinary_income": 4911000000,
+    "net_income": 3227000000,
+    "comprehensive_income": 4991000000,
+    "eps": 82.94,
+    "dps": 34,
+    "operating_cf": 7613000000,
+    "investing_cf": -5875000000,
+    "financing_cf": -1472000000,
+    "net_assets": 158211000000,
+    "total_assets": 203485000000,
+    "bps": 4008,
+    "cash_end": 44140000000,
+    "equity_ratio": 0.767,
+    "roe": 0.021,
+    "per": 34.3,
+    "gross_profit": 13052000000,
+    "operating_income": 5328000000,
+    "income_tax_expense": 2255000000,
+    "interest_bearing_debt_current": 18269000000,
+    "depreciation": 4786000000,
+    "current_assets": 108890000000,
+    "current_liabilities": 40379000000,
+    "noncurrent_assets": 94594000000,
+    "noncurrent_liabilities": 4894000000,
+    "trade_payables": 14134000000,
+    "ppe": 81833000000,
+    "intangible_assets": 17000000,
+    "investment_securities": 553000000,
+    "treasury_stock": -4539000000,
+    "noncontrolling_interests": 2223000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01262-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

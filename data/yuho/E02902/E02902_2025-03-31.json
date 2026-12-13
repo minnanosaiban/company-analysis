@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02902",
+    "sec_code": "7619",
+    "company_name": "田中商事株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W38F"
+  },
+  "financials": {
+    "net_sales": 41452421000,
+    "ordinary_income": 1231394000,
+    "net_income": 878022000,
+    "comprehensive_income": 977645000,
+    "eps": 108.95,
+    "dps": 30,
+    "operating_cf": 328892000,
+    "investing_cf": -718540000,
+    "financing_cf": -731144000,
+    "net_assets": 14890286000,
+    "total_assets": 29472454000,
+    "bps": 1839,
+    "cash_end": 3075427000,
+    "equity_ratio": 0.505,
+    "roe": 0.06,
+    "per": 6.2,
+    "gross_profit": 6204303000,
+    "operating_income": 1220724000,
+    "income_tax_expense": 361928000,
+    "interest_bearing_debt_current": 4030000000,
+    "current_portion_of_bonds": 6800000,
+    "depreciation": 349484000,
+    "current_assets": 16371397000,
+    "current_liabilities": 12463010000,
+    "noncurrent_assets": 13101056000,
+    "noncurrent_liabilities": 2119157000,
+    "trade_payables": 7327783000,
+    "ppe": 11117549000,
+    "goodwill": 19983000,
+    "intangible_assets": 543598000,
+    "treasury_stock": -538831000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02902-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

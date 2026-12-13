@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03538",
+    "sec_code": "－",
+    "company_name": "株式会社りそな銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YDPD"
+  },
+  "financials": {
+    "ordinary_income": 139519000000,
+    "net_income": 98031000000,
+    "comprehensive_income": 64257000000,
+    "eps": 0.72,
+    "dps": 0.2905,
+    "operating_cf": -1293769000000,
+    "investing_cf": -260340000000,
+    "financing_cf": -30046000000,
+    "net_assets": 1544784000000,
+    "total_assets": 42798550000000,
+    "bps": 11.37,
+    "cash_end": 12854627000000,
+    "equity_ratio": 0.0358,
+    "roe": 0.0645,
+    "ordinary_revenue": 511749000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03538-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

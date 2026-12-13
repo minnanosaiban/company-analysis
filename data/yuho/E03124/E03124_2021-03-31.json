@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03124",
+    "sec_code": "8219",
+    "company_name": "青山商事株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TWZS"
+  },
+  "financials": {
+    "net_sales": 161404000000,
+    "ordinary_income": -11436000000,
+    "net_income": -38887000000,
+    "comprehensive_income": -34586000000,
+    "eps": -781.33,
+    "operating_cf": -6135000000,
+    "investing_cf": 13229000000,
+    "financing_cf": -9777000000,
+    "net_assets": 164460000000,
+    "total_assets": 329452000000,
+    "bps": 3231.5,
+    "cash_end": 40250000000,
+    "equity_ratio": 0.488,
+    "roe": -0.218
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03124-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

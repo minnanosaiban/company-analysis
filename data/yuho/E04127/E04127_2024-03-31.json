@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04127",
+    "sec_code": "－",
+    "company_name": "福井鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TNDV"
+  },
+  "financials": {
+    "net_sales": 3293367000,
+    "ordinary_income": -851172000,
+    "net_income": -56815000,
+    "comprehensive_income": -47117000,
+    "eps": -76.78,
+    "operating_cf": 678752000,
+    "investing_cf": -664941000,
+    "financing_cf": -172750000,
+    "net_assets": 426501000,
+    "total_assets": 5278944000,
+    "bps": 575.37,
+    "cash_end": 399776000,
+    "equity_ratio": 0.081,
+    "roe": -0.127,
+    "operating_income": -854500000,
+    "income_tax_expense": 3673000,
+    "interest_bearing_debt_current": 1641416000,
+    "interest_bearing_debt_noncurrent": 921217000,
+    "lease_liabilities_current": 112520000,
+    "lease_liabilities_noncurrent": 240660000,
+    "depreciation": 226506000,
+    "capex_ppe": -703492000,
+    "current_assets": 2241811000,
+    "current_liabilities": 3062138000,
+    "noncurrent_assets": 3037133000,
+    "noncurrent_liabilities": 1790304000,
+    "trade_payables": 78177000,
+    "ppe": 2757345000,
+    "intangible_assets": 117558000,
+    "investment_securities": 78352000,
+    "noncontrolling_interests": 727000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04127-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

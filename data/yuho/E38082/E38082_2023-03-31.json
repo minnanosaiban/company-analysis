@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38082",
+    "sec_code": "9204",
+    "company_name": "スカイマーク株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSEY"
+  },
+  "financials": {
+    "dps": 5,
+    "ordinary_income": 3713000000,
+    "eps": 111.88,
+    "operating_cf": 5911000000,
+    "investing_cf": -2269000000,
+    "financing_cf": 9608000000,
+    "net_assets": 23917000000,
+    "total_assets": 107837000000,
+    "bps": 396.46,
+    "cash_end": 22519000000,
+    "equity_ratio": 0.222,
+    "roe": 0.345,
+    "per": 10.6,
+    "operating_income": 3453000000,
+    "income_tax_expense": 32000000,
+    "interest_bearing_debt_current": 30000000000,
+    "interest_bearing_debt_noncurrent": 1000000000,
+    "lease_liabilities_current": 153000000,
+    "lease_liabilities_noncurrent": 572000000,
+    "depreciation": 2407000000,
+    "capex_ppe": -1471000000,
+    "capex_intangible": -25000000,
+    "current_assets": 34433000000,
+    "current_liabilities": 61378000000,
+    "noncurrent_assets": 73403000000,
+    "noncurrent_liabilities": 22541000000,
+    "ppe": 14829000000,
+    "intangible_assets": 376000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38082-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

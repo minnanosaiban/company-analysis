@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04013",
+    "sec_code": "8917",
+    "company_name": "ファースト住建株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-29",
+    "doc_id": "S100SOUS"
+  },
+  "financials": {
+    "net_sales": 43593545000,
+    "ordinary_income": 2579875000,
+    "net_income": 1670875000,
+    "comprehensive_income": 1739180000,
+    "eps": 120.29,
+    "eps_diluted": 119.97,
+    "dps": 43,
+    "operating_cf": 11869781000,
+    "investing_cf": -819295000,
+    "financing_cf": -3402609000,
+    "net_assets": 34428709000,
+    "total_assets": 47565238000,
+    "bps": 2407.69,
+    "cash_end": 17928368000,
+    "equity_ratio": 0.703,
+    "roe": 0.051,
+    "per": 8.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04013-000_2023-10-31_01_2024-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

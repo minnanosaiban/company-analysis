@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E04990",
+    "sec_code": "4679",
+    "company_name": "株式会社　田　谷",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-18",
+    "doc_id": "S100VZ0S"
+  },
+  "financials": {
+    "net_sales": 5444575000,
+    "ordinary_income": 4245000,
+    "eps": -12.46,
+    "operating_cf": -67111000,
+    "investing_cf": -167199000,
+    "financing_cf": 134380000,
+    "net_assets": 416658000,
+    "total_assets": 1986701000,
+    "bps": 81.5,
+    "cash_end": 166232000,
+    "equity_ratio": 0.209,
+    "gross_profit": 842148000,
+    "operating_income": 3885000,
+    "income_tax_expense": 29944000,
+    "interest_bearing_debt_current": 70002000,
+    "interest_bearing_debt_noncurrent": 255913000,
+    "current_portion_of_bonds": 56000000,
+    "current_portion_lt_loans": 74508000,
+    "depreciation": 88589000,
+    "capex_ppe": -197722000,
+    "capex_intangible": -36696000,
+    "current_assets": 557368000,
+    "current_liabilities": 866331000,
+    "noncurrent_assets": 1429332000,
+    "noncurrent_liabilities": 703711000,
+    "ppe": 606000000,
+    "intangible_assets": 89075000,
+    "treasury_stock": -159497000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04990-000_2025-03-31_01_2025-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03571",
+    "sec_code": "8358",
+    "company_name": "スルガ銀行株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TRES"
+  },
+  "financials": {
+    "ordinary_income": 41763000000,
+    "net_income": 25324000000,
+    "comprehensive_income": 15192000000,
+    "eps": 109.32,
+    "dps": 5,
+    "operating_cf": 460788000000,
+    "investing_cf": -7865000000,
+    "financing_cf": -596000000,
+    "net_assets": 256892000000,
+    "total_assets": 3481579000000,
+    "bps": 1108.48,
+    "cash_end": 870004000000,
+    "equity_ratio": 0.073,
+    "roe": 0.1017,
+    "per": 3.23,
+    "ordinary_revenue": 118008000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03571-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

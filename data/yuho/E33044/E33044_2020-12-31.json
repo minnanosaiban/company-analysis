@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E33044",
+    "sec_code": "4597",
+    "company_name": "ソレイジア・ファーマ株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-22",
+    "doc_id": "S100T3PI"
+  },
+  "financials": {
+    "net_sales": 454000000,
+    "net_income": -4127000000,
+    "comprehensive_income": -4129000000,
+    "net_assets": 3652000000,
+    "total_assets": 5775000000,
+    "equity_ratio": 0.632,
+    "bps": 29.78,
+    "eps": -35.16,
+    "eps_diluted": -35.16,
+    "operating_cf": -2789000000,
+    "investing_cf": -171000000,
+    "financing_cf": 1829000000,
+    "cash_end": 2964000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33044-000_2023-12-31_01_2024-03-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

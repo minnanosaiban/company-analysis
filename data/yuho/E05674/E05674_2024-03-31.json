@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E05674",
+    "sec_code": "3840",
+    "company_name": "パス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TX8G"
+  },
+  "financials": {
+    "net_sales": 2320056000,
+    "ordinary_income": -168359000,
+    "net_income": -175879000,
+    "comprehensive_income": -175879000,
+    "eps": -3.31,
+    "operating_cf": -76610000,
+    "investing_cf": -87374000,
+    "financing_cf": 287690000,
+    "net_assets": 1200635000,
+    "total_assets": 1677657000,
+    "bps": 21.2,
+    "cash_end": 296585000,
+    "equity_ratio": 0.712,
+    "gross_profit": 1100915000,
+    "operating_income": -172336000,
+    "income_tax_expense": 11571000,
+    "depreciation": 10239000,
+    "capex_ppe": -82690000,
+    "current_assets": 1366170000,
+    "current_liabilities": 455897000,
+    "noncurrent_assets": 311486000,
+    "noncurrent_liabilities": 21123000,
+    "trade_receivables": 243290000,
+    "ppe": 203794000,
+    "goodwill": 70734000,
+    "intangible_assets": 72891000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05674-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

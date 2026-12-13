@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E27615",
+    "sec_code": "3185",
+    "company_name": "夢展望株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXCH"
+  },
+  "financials": {
+    "net_sales": 4656417000,
+    "net_income": -352264000,
+    "comprehensive_income": -311919000,
+    "net_assets": 282434000,
+    "total_assets": 2655455000,
+    "equity_ratio": 0.106,
+    "bps": 19.17,
+    "eps": -23.98,
+    "eps_diluted": -23.98,
+    "operating_cf": 80526000,
+    "investing_cf": -242906000,
+    "financing_cf": -122411000,
+    "cash_end": 514008000,
+    "operating_income": -278763000,
+    "gross_profit": 2172774000,
+    "income_tax_expense": -2416000,
+    "sga_expense": 2396989000,
+    "profit_before_tax": -354680000,
+    "depreciation": 120114000,
+    "capex_ppe": -3367000,
+    "capex_intangible": -4760000,
+    "current_assets": 2397930000,
+    "current_liabilities": 1938008000,
+    "noncurrent_assets": 257525000,
+    "trade_receivables": 458080000,
+    "inventories": 1025885000,
+    "trade_payables": 327993000,
+    "ppe": 133731000,
+    "intangible_assets": 2158000,
+    "treasury_stock": -85000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27615-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

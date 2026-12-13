@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05336",
+    "sec_code": "3710",
+    "company_name": "ジョルダン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-26",
+    "doc_id": "S100XDG9"
+  },
+  "financials": {
+    "net_sales": 2834256000,
+    "ordinary_income": 258244000,
+    "net_income": 261735000,
+    "comprehensive_income": 210703000,
+    "eps": 51.31,
+    "dps": 6,
+    "operating_cf": 322270000,
+    "investing_cf": -82942000,
+    "financing_cf": -40520000,
+    "net_assets": 4602885000,
+    "total_assets": 5502462000,
+    "bps": 898.56,
+    "cash_end": 3222306000,
+    "equity_ratio": 0.833,
+    "roe": 0.058,
+    "per": 11.6,
+    "gross_profit": 1258688000,
+    "operating_income": 45658000,
+    "income_tax_expense": 85335000,
+    "depreciation": 127844000,
+    "capex_ppe": -5465000,
+    "capex_intangible": -68207000,
+    "current_assets": 4044054000,
+    "current_liabilities": 896628000,
+    "noncurrent_assets": 1458407000,
+    "noncurrent_liabilities": 2948000,
+    "ppe": 727513000,
+    "intangible_assets": 101300000,
+    "investment_securities": 407747000,
+    "treasury_stock": -121537000,
+    "noncontrolling_interests": 19581000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05336-000_2025-09-30_01_2025-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

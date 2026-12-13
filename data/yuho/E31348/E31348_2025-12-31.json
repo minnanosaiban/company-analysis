@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E31348",
+    "sec_code": "3911",
+    "company_name": "株式会社Aiming",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-26",
+    "doc_id": "S100XU6G"
+  },
+  "financials": {
+    "net_sales": 15826223000,
+    "ordinary_income": 1411414000,
+    "net_income": 1086086000,
+    "comprehensive_income": 1259669000,
+    "eps": 23.27,
+    "operating_cf": 4530288000,
+    "investing_cf": -1697510000,
+    "financing_cf": -192387000,
+    "net_assets": 6896460000,
+    "total_assets": 9205501000,
+    "bps": 147.34,
+    "cash_end": 5498628000,
+    "equity_ratio": 0.747,
+    "roe": 0.171,
+    "per": 9.63,
+    "gross_profit": 9579043000,
+    "operating_income": 2079810000,
+    "income_tax_expense": 167424000,
+    "interest_bearing_debt_current": 100000000,
+    "depreciation": 70339000,
+    "capex_ppe": -16802000,
+    "current_assets": 7807650000,
+    "current_liabilities": 2148451000,
+    "noncurrent_assets": 1397851000,
+    "noncurrent_liabilities": 160589000,
+    "ppe": 336660000,
+    "intangible_assets": 2954000,
+    "noncontrolling_interests": 20313000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31348-000_2025-12-31_01_2026-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

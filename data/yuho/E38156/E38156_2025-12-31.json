@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38156",
+    "sec_code": "4892",
+    "company_name": "株式会社サイフューズ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-27",
+    "doc_id": "S100XV4M"
+  },
+  "financials": {
+    "net_sales": 230999000,
+    "ordinary_income": -761301000,
+    "eps": -86.78,
+    "operating_cf": -534793000,
+    "investing_cf": -397564000,
+    "financing_cf": 1256323000,
+    "net_assets": 2757627000,
+    "total_assets": 4266026000,
+    "bps": 276.42,
+    "cash_end": 2376535000,
+    "equity_ratio": 0.623,
+    "gross_profit": 113894000,
+    "operating_income": -828179000,
+    "income_tax_expense": 2542000,
+    "interest_bearing_debt_current": 485000000,
+    "interest_bearing_debt_noncurrent": 642336000,
+    "current_portion_lt_loans": 184664000,
+    "depreciation": 35494000,
+    "capex_ppe": -47139000,
+    "capex_intangible": -425000,
+    "current_assets": 3934469000,
+    "current_liabilities": 866063000,
+    "noncurrent_assets": 331557000,
+    "noncurrent_liabilities": 642336000,
+    "ppe": 155089000,
+    "intangible_assets": 3391000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38156-000_2025-12-31_01_2026-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03304",
+    "sec_code": "7578",
+    "company_name": "株式会社ニチリョク",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2025-06-27",
+    "doc_id": "S100W8IJ",
+    "amendment_doc_id": "S100YM11"
+  },
+  "financials": {
+    "net_sales": 2239421000,
+    "ordinary_income": -294660000,
+    "eps": -26.12,
+    "operating_cf": -113543000,
+    "investing_cf": 152498000,
+    "financing_cf": -214797000,
+    "net_assets": 2897693000,
+    "total_assets": 5787816000,
+    "bps": 180.87,
+    "cash_end": 107064000,
+    "equity_ratio": 0.5,
+    "roe": -0.134,
+    "per": -7.92,
+    "gross_profit": 1556980000,
+    "operating_income": -101329000,
+    "income_tax_expense": 9322000,
+    "interest_bearing_debt_current": 538204000,
+    "interest_bearing_debt_noncurrent": 361268000,
+    "current_portion_lt_loans": 1320063000,
+    "lease_liabilities_current": 2264000,
+    "capex_ppe": -4845000,
+    "current_assets": 536192000,
+    "current_liabilities": 2270837000,
+    "noncurrent_assets": 5248624000,
+    "noncurrent_liabilities": 619285000,
+    "ppe": 1524319000,
+    "intangible_assets": 10744000,
+    "treasury_stock": -2790000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03304-000_2025-03-31_01_2025-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

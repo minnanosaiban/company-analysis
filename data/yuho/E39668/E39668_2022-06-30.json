@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E39668",
+    "sec_code": "196A",
+    "company_name": "株式会社ＭＦＳ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFDA"
+  },
+  "financials": {
+    "net_sales": 843689000,
+    "ordinary_income": -552070000,
+    "net_income": -555521000,
+    "comprehensive_income": -555521000,
+    "eps": -103.58,
+    "operating_cf": -824880000,
+    "investing_cf": 102497000,
+    "financing_cf": 200000000,
+    "net_assets": 468927000,
+    "total_assets": 925947000,
+    "bps": -816.41,
+    "cash_end": 495627000,
+    "equity_ratio": 0.506
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39668-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

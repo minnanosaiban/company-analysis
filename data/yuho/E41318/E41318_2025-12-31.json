@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E41318",
+    "sec_code": "504A",
+    "company_name": "イノバセル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-26",
+    "doc_id": "S100XUN8"
+  },
+  "financials": {
+    "ordinary_income": -2853829000,
+    "net_income": -2855124000,
+    "comprehensive_income": -3235602000,
+    "eps": -89,
+    "operating_cf": -1995296000,
+    "investing_cf": -53732000,
+    "financing_cf": 4089625000,
+    "net_assets": -630254000,
+    "total_assets": 5092561000,
+    "bps": -78.95,
+    "cash_end": 4101476000,
+    "operating_income": -2231686000,
+    "income_tax_expense": 1294000,
+    "interest_bearing_debt_noncurrent": 4588003000,
+    "current_portion_lt_loans": 86953000,
+    "lease_liabilities_current": 16813000,
+    "lease_liabilities_noncurrent": 504408000,
+    "depreciation": 63986000,
+    "capex_ppe": -42758000,
+    "capex_intangible": -9841000,
+    "current_assets": 4496297000,
+    "current_liabilities": 432146000,
+    "noncurrent_assets": 596264000,
+    "noncurrent_liabilities": 5290669000,
+    "ppe": 543465000,
+    "intangible_assets": 20832000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41318-000_2025-12-31_01_2026-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

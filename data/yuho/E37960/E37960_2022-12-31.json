@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E37960",
+    "sec_code": "7112",
+    "company_name": "株式会社キューブ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5DX"
+  },
+  "financials": {
+    "net_sales": 5559828000,
+    "ordinary_income": 898467000,
+    "eps": 110.58,
+    "eps_diluted": 110.25,
+    "operating_cf": 393769000,
+    "investing_cf": -137520000,
+    "financing_cf": 1430469000,
+    "net_assets": 3670461000,
+    "total_assets": 4619080000,
+    "bps": 604.29,
+    "cash_end": 2783143000,
+    "equity_ratio": 0.795,
+    "roe": 0.23,
+    "per": 11,
+    "gross_profit": 2938609000,
+    "operating_income": 907662000,
+    "income_tax_expense": 316374000,
+    "depreciation": 35484000,
+    "capex_ppe": -26073000,
+    "capex_intangible": -7414000,
+    "current_assets": 4079122000,
+    "current_liabilities": 880726000,
+    "noncurrent_assets": 539957000,
+    "noncurrent_liabilities": 67892000,
+    "trade_receivables": 353833000,
+    "ppe": 130184000,
+    "intangible_assets": 13238000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37960-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

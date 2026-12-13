@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03546",
+    "sec_code": "8343",
+    "company_name": "株式会社秋田銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-15",
+    "doc_id": "S100YATN"
+  },
+  "financials": {
+    "ordinary_income": 11246000000,
+    "net_income": 7692000000,
+    "comprehensive_income": 24481000000,
+    "eps": 433.02,
+    "dps": 175,
+    "operating_cf": -63397000000,
+    "investing_cf": -31402000000,
+    "financing_cf": -2331000000,
+    "net_assets": 179304000000,
+    "total_assets": 3576817000000,
+    "bps": 10032.17,
+    "cash_end": 366718000000,
+    "equity_ratio": 0.049,
+    "roe": 0.0459,
+    "per": 11.29,
+    "income_tax_expense": 2358000000,
+    "depreciation": 1227000000,
+    "capex_ppe": -610000000,
+    "capex_intangible": -417000000,
+    "ppe": 17325000000,
+    "intangible_assets": 919000000,
+    "treasury_stock": -774000000,
+    "noncontrolling_interests": 754000000,
+    "ordinary_revenue": 61062000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03546-000_2026-03-31_01_2026-06-15.csv",
+    "parser_version": "0.1.3"
+  }
+}

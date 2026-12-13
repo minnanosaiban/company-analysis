@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E33392",
+    "sec_code": "7809",
+    "company_name": "株式会社壽屋",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2020-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFAX"
+  },
+  "financials": {
+    "dps": 15,
+    "net_sales": 7374415000,
+    "ordinary_income": 231434000,
+    "eps": 9.32,
+    "eps_diluted": 9.11,
+    "operating_cf": 667574000,
+    "investing_cf": -645707000,
+    "financing_cf": 48496000,
+    "net_assets": 2789458000,
+    "total_assets": 7787920000,
+    "bps": 346.04,
+    "cash_end": 297459000,
+    "equity_ratio": 0.358,
+    "roe": 0.027,
+    "per": 57.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33392-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

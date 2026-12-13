@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03673",
+    "sec_code": "8559",
+    "company_name": "株式会社豊和銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YF85"
+  },
+  "financials": {
+    "dps": 10,
+    "ordinary_income": 1207000000,
+    "eps": 69.27,
+    "eps_diluted": 17.08,
+    "operating_cf": -5775000000,
+    "investing_cf": -1333000000,
+    "financing_cf": -7533000000,
+    "net_assets": 27804000000,
+    "total_assets": 596133000000,
+    "bps": 922.3,
+    "cash_end": 35722000000,
+    "equity_ratio": 0.0466,
+    "roe": 0.0264,
+    "per": 7.07,
+    "income_tax_expense": 203000000,
+    "depreciation": 324000000,
+    "capex_ppe": -282000000,
+    "capex_intangible": -66000000,
+    "ppe": 5992000000,
+    "intangible_assets": 252000000,
+    "treasury_stock": -93000000,
+    "ordinary_revenue": 12042000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03673-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

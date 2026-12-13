@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E31019",
+    "sec_code": "3900",
+    "company_name": "株式会社クラウドワークス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIH4"
+  },
+  "financials": {
+    "net_sales": 8728350000,
+    "ordinary_income": -311993000,
+    "net_income": -53347000,
+    "comprehensive_income": -27356000,
+    "eps": -3.51,
+    "operating_cf": -989000,
+    "investing_cf": 536584000,
+    "financing_cf": -383118000,
+    "net_assets": 3127226000,
+    "total_assets": 5108916000,
+    "bps": 205.38,
+    "cash_end": 3418919000,
+    "equity_ratio": 0.612
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31019-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

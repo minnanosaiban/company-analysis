@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E02971",
+    "sec_code": "3323",
+    "company_name": "レカム株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJMP"
+  },
+  "financials": {
+    "net_sales": 6628429000,
+    "net_income": -316519000,
+    "comprehensive_income": -279276000,
+    "net_assets": 3677458000,
+    "total_assets": 8250898000,
+    "equity_ratio": 0.446,
+    "bps": 45.07,
+    "eps": -3.88,
+    "eps_diluted": -3.88,
+    "roe": -0.081,
+    "per": -22.14,
+    "operating_cf": 391468000,
+    "investing_cf": -242429000,
+    "financing_cf": -558729000,
+    "cash_end": 2992675000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02971-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03249",
+    "sec_code": "7455",
+    "company_name": "株式会社パリミキホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R4KM"
+  },
+  "financials": {
+    "net_sales": 48307000000,
+    "ordinary_income": 446000000,
+    "net_income": -730000000,
+    "comprehensive_income": -569000000,
+    "eps": -14.34,
+    "dps": 10,
+    "operating_cf": 1732000000,
+    "investing_cf": 99000000,
+    "financing_cf": -1277000000,
+    "net_assets": 29652000000,
+    "total_assets": 40770000000,
+    "bps": 576.69,
+    "cash_end": 10846000000,
+    "equity_ratio": 0.719
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03249-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

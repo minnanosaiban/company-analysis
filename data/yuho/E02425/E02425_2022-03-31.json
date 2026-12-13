@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E02425",
+    "sec_code": "7908",
+    "company_name": "株式会社きもと",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-31",
+    "doc_id": "S100TIRP"
+  },
+  "financials": {
+    "net_sales": 12235000000,
+    "ordinary_income": 815000000,
+    "net_income": 684000000,
+    "comprehensive_income": 936000000,
+    "eps": 14.51,
+    "dps": 6,
+    "operating_cf": 1573000000,
+    "investing_cf": -28000000,
+    "financing_cf": -235000000,
+    "net_assets": 18661000000,
+    "total_assets": 23819000000,
+    "bps": 395.79,
+    "cash_end": 13926000000,
+    "equity_ratio": 0.783,
+    "roe": 0.037,
+    "per": 14.96
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02425-000_2024-03-31_01_2024-05-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

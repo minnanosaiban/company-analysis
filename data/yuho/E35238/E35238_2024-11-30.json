@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E35238",
+    "sec_code": "7074",
+    "company_name": "株式会社トゥエンティーフォーセブン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-02-27",
+    "doc_id": "S100VAVY"
+  },
+  "financials": {
+    "net_sales": 2527254000,
+    "ordinary_income": -380730000,
+    "eps": -73.04,
+    "operating_cf": -498355000,
+    "investing_cf": -29034000,
+    "financing_cf": 447365000,
+    "net_assets": 147811000,
+    "total_assets": 1026747000,
+    "bps": 19.38,
+    "cash_end": 651321000,
+    "equity_ratio": 0.144,
+    "gross_profit": 929459000,
+    "operating_income": -363498000,
+    "income_tax_expense": 14975000,
+    "depreciation": 1348000,
+    "capex_ppe": -22143000,
+    "current_assets": 798754000,
+    "current_liabilities": 596073000,
+    "noncurrent_assets": 227992000,
+    "noncurrent_liabilities": 282861000,
+    "ppe": 1190000,
+    "treasury_stock": -132000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35238-000_2024-11-30_01_2025-02-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

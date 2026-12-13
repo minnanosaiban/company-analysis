@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03723",
+    "sec_code": "8742",
+    "company_name": "株式会社小林洋行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TWUS"
+  },
+  "financials": {
+    "ordinary_income": 236601000,
+    "net_income": 200253000,
+    "comprehensive_income": 280904000,
+    "eps": 16.08,
+    "dps": 3.5,
+    "operating_cf": 270711000,
+    "investing_cf": -250007000,
+    "financing_cf": -71785000,
+    "net_assets": 8872022000,
+    "total_assets": 16961124000,
+    "bps": 712.49,
+    "cash_end": 1764597000,
+    "equity_ratio": 0.523,
+    "roe": 0.0229,
+    "per": 14.8,
+    "operating_income": 178702000,
+    "income_tax_expense": 56438000,
+    "current_portion_lt_loans": 19800000,
+    "depreciation": 33345000,
+    "capex_ppe": -116469000,
+    "capex_intangible": -36782000,
+    "current_assets": 11306110000,
+    "current_liabilities": 7551482000,
+    "noncurrent_assets": 5655014000,
+    "noncurrent_liabilities": 521877000,
+    "ppe": 3845627000,
+    "goodwill": 7474000,
+    "intangible_assets": 55204000,
+    "investment_securities": 1347677000,
+    "treasury_stock": -70340000,
+    "net_sales": 4113775000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03723-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

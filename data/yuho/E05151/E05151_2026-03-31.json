@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05151",
+    "sec_code": "4814",
+    "company_name": "ネクストウェア株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YN09"
+  },
+  "financials": {
+    "net_sales": 2875675000,
+    "ordinary_income": -268568000,
+    "net_income": -462562000,
+    "comprehensive_income": -462562000,
+    "eps": -36.4,
+    "operating_cf": -136282000,
+    "investing_cf": -15617000,
+    "financing_cf": -1950000,
+    "net_assets": 760078000,
+    "total_assets": 1047311000,
+    "bps": 59.82,
+    "cash_end": 289448000,
+    "equity_ratio": 0.726,
+    "roe": -0.4666,
+    "gross_profit": 652444000,
+    "operating_income": -282182000,
+    "income_tax_expense": 6584000,
+    "depreciation": 95473000,
+    "capex_ppe": -21043000,
+    "capex_intangible": -49267000,
+    "current_assets": 788266000,
+    "current_liabilities": 276352000,
+    "noncurrent_assets": 259044000,
+    "noncurrent_liabilities": 10880000,
+    "ppe": 64364000,
+    "intangible_assets": 53530000,
+    "investment_securities": 15832000,
+    "treasury_stock": -104625000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05151-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E32855",
+    "sec_code": "3976",
+    "company_name": "株式会社シャノン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-27",
+    "doc_id": "S100XV3B"
+  },
+  "financials": {
+    "net_sales": 3208384000,
+    "ordinary_income": 64994000,
+    "net_income": -27673000,
+    "comprehensive_income": -27118000,
+    "eps": -5.18,
+    "operating_cf": 593829000,
+    "investing_cf": -61110000,
+    "financing_cf": -287038000,
+    "net_assets": 986294000,
+    "total_assets": 1998382000,
+    "bps": 165.94,
+    "cash_end": 1009496000,
+    "equity_ratio": 0.492,
+    "gross_profit": 2117062000,
+    "operating_income": 120747000,
+    "income_tax_expense": 21231000,
+    "interest_bearing_debt_noncurrent": 34656000,
+    "current_portion_of_bonds": 40000000,
+    "current_portion_lt_loans": 22476000,
+    "depreciation": 181872000,
+    "capex_ppe": -99592000,
+    "capex_intangible": -165437000,
+    "current_assets": 1400495000,
+    "current_liabilities": 977431000,
+    "noncurrent_assets": 597456000,
+    "noncurrent_liabilities": 34656000,
+    "trade_payables": 24106000,
+    "ppe": 90965000,
+    "goodwill": 80745000,
+    "intangible_assets": 410080000,
+    "treasury_stock": -485000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32855-000_2025-12-31_01_2026-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E34720",
+    "sec_code": "7060",
+    "company_name": "ギークス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSFN"
+  },
+  "financials": {
+    "net_sales": 3544309000,
+    "ordinary_income": 675446000,
+    "net_income": 390651000,
+    "comprehensive_income": 391102000,
+    "eps": 37.78,
+    "eps_diluted": 36.74,
+    "operating_cf": 39949000,
+    "investing_cf": -77131000,
+    "financing_cf": -20049000,
+    "net_assets": 3356232000,
+    "total_assets": 4700309000,
+    "bps": 321.99,
+    "cash_end": 2559268000,
+    "equity_ratio": 0.714,
+    "roe": 0.128,
+    "per": 43.7
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34720-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

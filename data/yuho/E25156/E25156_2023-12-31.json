@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E25156",
+    "sec_code": "5842",
+    "company_name": "インテグラル株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T5CH"
+  },
+  "financials": {
+    "net_sales": 14082580000,
+    "net_income": 7574494000,
+    "comprehensive_income": 7574494000,
+    "net_assets": 39864516000,
+    "total_assets": 56296580000,
+    "equity_ratio": 0.708,
+    "bps": 1202.64,
+    "eps": 262.37,
+    "eps_diluted": 243.93,
+    "roe": 0.256,
+    "per": 10.1,
+    "operating_cf": 5626472000,
+    "investing_cf": -5908000,
+    "financing_cf": 10992652000,
+    "cash_end": 18922810000,
+    "operating_income": 10994836000,
+    "income_tax_expense": 3345343000,
+    "lease_liabilities_current": 141989000,
+    "lease_liabilities_noncurrent": 35009000,
+    "profit_before_tax": 10919838000,
+    "depreciation": 185743000,
+    "capex_ppe": -5908000,
+    "current_assets": 19229785000,
+    "current_liabilities": 7519088000,
+    "noncurrent_assets": 37066794000,
+    "trade_receivables": 206383000,
+    "trade_payables": 781867000,
+    "ppe": 208363000,
+    "intangible_assets": 3765000,
+    "treasury_stock": -9141000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25156-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

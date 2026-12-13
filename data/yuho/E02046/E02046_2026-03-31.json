@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02046",
+    "sec_code": "7859",
+    "company_name": "株式会社アルメディオ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YHHV"
+  },
+  "financials": {
+    "net_sales": 2372446000,
+    "ordinary_income": -786563000,
+    "net_income": -470300000,
+    "comprehensive_income": -301829000,
+    "eps": -23.47,
+    "dps": 4.5,
+    "operating_cf": 501150000,
+    "investing_cf": -744216000,
+    "financing_cf": -366008000,
+    "net_assets": 7904557000,
+    "total_assets": 8444192000,
+    "bps": 394.53,
+    "cash_end": 3280096000,
+    "equity_ratio": 0.936,
+    "roe": -0.058,
+    "per": -12.95,
+    "gross_profit": 530559000,
+    "operating_income": -825641000,
+    "income_tax_expense": 5482000,
+    "interest_bearing_debt_current": 150000000,
+    "interest_bearing_debt_noncurrent": 13300000,
+    "current_portion_lt_loans": 16008000,
+    "depreciation": 308518000,
+    "capex_ppe": -544667000,
+    "current_assets": 6071405000,
+    "current_liabilities": 463670000,
+    "noncurrent_assets": 2372787000,
+    "noncurrent_liabilities": 75964000,
+    "ppe": 2146616000,
+    "intangible_assets": 413000,
+    "treasury_stock": -286233000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02046-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00447",
+    "sec_code": "2872",
+    "company_name": "株式会社セイヒョー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-29",
+    "doc_id": "S100TIPX"
+  },
+  "financials": {
+    "dps": 17,
+    "net_sales": 4256002000,
+    "ordinary_income": 66171000,
+    "eps": 39.95,
+    "operating_cf": 169462000,
+    "investing_cf": -531539000,
+    "financing_cf": 3855000,
+    "net_assets": 1279171000,
+    "total_assets": 2920191000,
+    "bps": 917.68,
+    "cash_end": 215119000,
+    "equity_ratio": 0.438,
+    "roe": 0.044,
+    "per": 44.9,
+    "gross_profit": 721476000,
+    "operating_income": 54586000,
+    "income_tax_expense": 10895000,
+    "interest_bearing_debt_current": 735000000,
+    "lease_liabilities_current": 27555000,
+    "lease_liabilities_noncurrent": 149933000,
+    "depreciation": 166582000,
+    "capex_ppe": -524431000,
+    "capex_intangible": -7930000,
+    "current_assets": 1250126000,
+    "current_liabilities": 1345978000,
+    "noncurrent_assets": 1670065000,
+    "noncurrent_liabilities": 295040000,
+    "ppe": 1476256000,
+    "intangible_assets": 16913000,
+    "investment_securities": 91372000,
+    "treasury_stock": -333200000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00447-000_2024-02-29_01_2024-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35941",
+    "sec_code": "4011",
+    "company_name": "株式会社ヘッドウォータース",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T69Y"
+  },
+  "financials": {
+    "net_sales": 2315088000,
+    "ordinary_income": 98300000,
+    "net_income": 70683000,
+    "comprehensive_income": 70934000,
+    "eps": 37.7,
+    "eps_diluted": 33.98,
+    "operating_cf": 87661000,
+    "investing_cf": -16221000,
+    "financing_cf": 8143000,
+    "net_assets": 961659000,
+    "total_assets": 1294238000,
+    "bps": 509.47,
+    "cash_end": 897899000,
+    "equity_ratio": 0.741,
+    "roe": 0.077,
+    "per": 210.3,
+    "gross_profit": 855088000,
+    "operating_income": 94861000,
+    "income_tax_expense": 28384000,
+    "depreciation": 15173000,
+    "capex_ppe": -15731000,
+    "capex_intangible": -490000,
+    "current_assets": 1226496000,
+    "current_liabilities": 332358000,
+    "noncurrent_assets": 67742000,
+    "noncurrent_liabilities": 220000,
+    "ppe": 30517000,
+    "intangible_assets": 13710000,
+    "treasury_stock": -227000,
+    "noncontrolling_interests": 3216000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35941-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

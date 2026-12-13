@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03120",
+    "sec_code": "8218",
+    "company_name": "株式会社コメリ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TPRM"
+  },
+  "financials": {
+    "ordinary_income": 18625000000,
+    "net_income": 11941000000,
+    "comprehensive_income": 12359000000,
+    "eps": 236.58,
+    "eps_diluted": 236.36,
+    "dps": 42,
+    "operating_cf": 24475000000,
+    "investing_cf": -9816000000,
+    "financing_cf": -9039000000,
+    "net_assets": 181990000000,
+    "total_assets": 331140000000,
+    "bps": 3659.43,
+    "cash_end": 9330000000,
+    "equity_ratio": 0.55,
+    "roe": 0.067,
+    "per": 8.18
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03120-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

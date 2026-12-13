@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E33626",
+    "sec_code": "3998",
+    "company_name": "株式会社すららネット",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T45L"
+  },
+  "financials": {
+    "net_sales": 2145874000,
+    "ordinary_income": 392755000,
+    "net_income": 304349000,
+    "comprehensive_income": 297328000,
+    "eps": 46.3,
+    "operating_cf": 475542000,
+    "investing_cf": -433831000,
+    "financing_cf": -220512000,
+    "net_assets": 2251609000,
+    "total_assets": 2708655000,
+    "bps": 338.44,
+    "cash_end": 1154743000,
+    "equity_ratio": 0.82,
+    "roe": 0.143,
+    "per": 9.8,
+    "gross_profit": 1512583000,
+    "operating_income": 387420000,
+    "income_tax_expense": 118083000,
+    "current_portion_lt_loans": 1500000,
+    "depreciation": 214164000,
+    "capex_ppe": -244000,
+    "capex_intangible": -426552000,
+    "current_assets": 1591131000,
+    "current_liabilities": 445646000,
+    "noncurrent_assets": 1117524000,
+    "noncurrent_liabilities": 11400000,
+    "ppe": 27272000,
+    "goodwill": 90253000,
+    "intangible_assets": 974568000,
+    "treasury_stock": -81833000,
+    "noncontrolling_interests": 31864000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33626-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

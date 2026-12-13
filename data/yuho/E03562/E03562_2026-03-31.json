@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03562",
+    "sec_code": "8360",
+    "company_name": "株式会社　山梨中央銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-15",
+    "doc_id": "S100YAZE"
+  },
+  "financials": {
+    "ordinary_income": 13832000000,
+    "net_income": 9987000000,
+    "comprehensive_income": 23520000000,
+    "eps": 325.99,
+    "eps_diluted": 325.69,
+    "dps": 131,
+    "operating_cf": -221027000000,
+    "investing_cf": -48227000000,
+    "financing_cf": -2911000000,
+    "net_assets": 233694000000,
+    "total_assets": 4581480000000,
+    "bps": 7596.93,
+    "cash_end": 282247000000,
+    "equity_ratio": 0.0508,
+    "roe": 0.0448,
+    "per": 15.92,
+    "income_tax_expense": 4318000000,
+    "depreciation": 2312000000,
+    "capex_ppe": -1762000000,
+    "capex_intangible": -751000000,
+    "ppe": 21909000000,
+    "intangible_assets": 3817000000,
+    "treasury_stock": -2598000000,
+    "noncontrolling_interests": 537000000,
+    "ordinary_revenue": 86104000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03562-000_2026-03-31_01_2026-06-15.csv",
+    "parser_version": "0.1.3"
+  }
+}

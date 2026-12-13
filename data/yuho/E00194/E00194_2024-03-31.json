@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00194",
+    "sec_code": "1980",
+    "company_name": "ダイダン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TW4N"
+  },
+  "financials": {
+    "net_sales": 197431000000,
+    "ordinary_income": 11918000000,
+    "net_income": 9087000000,
+    "comprehensive_income": 13894000000,
+    "eps": 212.1,
+    "dps": 103,
+    "operating_cf": 596000000,
+    "investing_cf": -603000000,
+    "financing_cf": -2829000000,
+    "net_assets": 93987000000,
+    "total_assets": 160553000000,
+    "bps": 2187.86,
+    "cash_end": 22665000000,
+    "equity_ratio": 0.584,
+    "roe": 0.103,
+    "per": 11.7,
+    "operating_income": 10877000000,
+    "income_tax_expense": 4668000000,
+    "interest_bearing_debt_current": 2788000000,
+    "interest_bearing_debt_noncurrent": 369000000,
+    "depreciation": 763000000,
+    "capex_ppe": -1616000000,
+    "current_assets": 112090000000,
+    "current_liabilities": 60895000000,
+    "noncurrent_assets": 48462000000,
+    "noncurrent_liabilities": 5670000000,
+    "ppe": 8396000000,
+    "intangible_assets": 1390000000,
+    "investment_securities": 21160000000,
+    "treasury_stock": -3099000000,
+    "noncontrolling_interests": 232000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00194-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

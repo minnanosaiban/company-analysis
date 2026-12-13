@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E38118",
+    "sec_code": "7115",
+    "company_name": "株式会社アルファパーチェス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-24",
+    "doc_id": "S100XT1E"
+  },
+  "financials": {
+    "net_sales": 58922000000,
+    "ordinary_income": 1483000000,
+    "net_income": 1031000000,
+    "comprehensive_income": 1031000000,
+    "eps": 106.21,
+    "eps_diluted": 102.02,
+    "dps": 37,
+    "operating_cf": 903000000,
+    "investing_cf": -923000000,
+    "financing_cf": -380000000,
+    "net_assets": 6742000000,
+    "total_assets": 19854000000,
+    "bps": 690.36,
+    "cash_end": 5360000000,
+    "equity_ratio": 0.34,
+    "roe": 0.161,
+    "per": 21.3,
+    "gross_profit": 6105098000,
+    "operating_income": 1468544000,
+    "income_tax_expense": 467682000,
+    "current_portion_lt_loans": 3372000,
+    "depreciation": 686450000,
+    "capex_ppe": -9526000,
+    "capex_intangible": -884416000,
+    "current_assets": 17144750000,
+    "current_liabilities": 13039550000,
+    "noncurrent_assets": 2709576000,
+    "noncurrent_liabilities": 72001000,
+    "ppe": 58046000,
+    "intangible_assets": 2347283000,
+    "treasury_stock": -225851000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38118-000_2025-12-31_01_2026-03-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

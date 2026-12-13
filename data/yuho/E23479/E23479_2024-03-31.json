@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E23479",
+    "sec_code": "4926",
+    "company_name": "株式会社シーボン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TT6P"
+  },
+  "financials": {
+    "net_sales": 8498973000,
+    "ordinary_income": 43983000,
+    "net_income": -26348000,
+    "comprehensive_income": -30578000,
+    "eps": -6.16,
+    "dps": 15,
+    "operating_cf": 278193000,
+    "investing_cf": -581943000,
+    "financing_cf": -31204000,
+    "net_assets": 5659857000,
+    "total_assets": 8808706000,
+    "bps": 1321.57,
+    "cash_end": 3633673000,
+    "equity_ratio": 0.642,
+    "gross_profit": 6399955000,
+    "operating_income": 29399000,
+    "income_tax_expense": 52448000,
+    "current_portion_lt_loans": 2900000,
+    "lease_liabilities_current": 1344000,
+    "depreciation": 142447000,
+    "capex_ppe": -571000000,
+    "capex_intangible": -12279000,
+    "current_assets": 5513791000,
+    "current_liabilities": 2692878000,
+    "noncurrent_assets": 3294915000,
+    "noncurrent_liabilities": 455971000,
+    "trade_receivables": 842074000,
+    "ppe": 1947938000,
+    "intangible_assets": 49808000,
+    "investment_securities": 331110000,
+    "treasury_stock": -1501000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E23479-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

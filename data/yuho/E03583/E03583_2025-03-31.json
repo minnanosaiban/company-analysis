@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E03583",
+    "sec_code": "8381",
+    "company_name": "株式会社山陰合同銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W06A"
+  },
+  "financials": {
+    "ordinary_income": 26716000000,
+    "net_income": 18737000000,
+    "comprehensive_income": -3602000000,
+    "eps": 122.89,
+    "eps_diluted": 122.86,
+    "dps": 48,
+    "operating_cf": 872171000000,
+    "investing_cf": -528145000000,
+    "financing_cf": -8995000000,
+    "net_assets": 312568000000,
+    "total_assets": 8549438000000,
+    "bps": 2053.29,
+    "cash_end": 1220027000000,
+    "equity_ratio": 0.036,
+    "roe": 0.0588,
+    "per": 10.55,
+    "income_tax_expense": 9442000000,
+    "depreciation": 3171000000,
+    "capex_ppe": -2789000000,
+    "capex_intangible": -853000000,
+    "ppe": 34992000000,
+    "goodwill": 74000000,
+    "intangible_assets": 2736000000,
+    "treasury_stock": -4604000000,
+    "noncontrolling_interests": 150000000,
+    "ordinary_revenue": 135314000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03583-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

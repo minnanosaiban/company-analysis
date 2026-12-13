@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03571",
+    "sec_code": "8358",
+    "company_name": "スルガ銀行株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-17",
+    "doc_id": "S100YCW1"
+  },
+  "financials": {
+    "ordinary_income": 35518000000,
+    "net_income": 34728000000,
+    "comprehensive_income": 51720000000,
+    "eps": 198.55,
+    "dps": 60,
+    "operating_cf": -148142000000,
+    "investing_cf": -81687000000,
+    "financing_cf": -24126000000,
+    "net_assets": 323441000000,
+    "total_assets": 3543585000000,
+    "bps": 1896.79,
+    "cash_end": 430500000000,
+    "equity_ratio": 0.091,
+    "roe": 0.1121,
+    "per": 10.02,
+    "income_tax_expense": 874000000,
+    "depreciation": 3931000000,
+    "capex_ppe": -1357000000,
+    "capex_intangible": -1639000000,
+    "ppe": 28655000000,
+    "goodwill": 776000000,
+    "intangible_assets": 8492000000,
+    "treasury_stock": -30948000000,
+    "noncontrolling_interests": 108000000,
+    "ordinary_revenue": 109912000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03571-000_2026-03-31_01_2026-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

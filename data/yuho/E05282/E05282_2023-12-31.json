@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05282",
+    "sec_code": "4356",
+    "company_name": "応用技術株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T39Z"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 7419439000,
+    "ordinary_income": 1048593000,
+    "eps": 125.41,
+    "operating_cf": 530710000,
+    "investing_cf": -40280000,
+    "financing_cf": -170733000,
+    "net_assets": 4954677000,
+    "total_assets": 6553771000,
+    "bps": 867.77,
+    "cash_end": 3389308000,
+    "equity_ratio": 0.756,
+    "roe": 0.153,
+    "per": 12.7,
+    "gross_profit": 2161809000,
+    "operating_income": 978221000,
+    "income_tax_expense": 372969000,
+    "depreciation": 55635000,
+    "capex_ppe": -38206000,
+    "capex_intangible": -14550000,
+    "current_assets": 6020976000,
+    "current_liabilities": 1508853000,
+    "noncurrent_assets": 532795000,
+    "noncurrent_liabilities": 90241000,
+    "ppe": 130134000,
+    "intangible_assets": 38439000,
+    "investment_securities": 200000,
+    "treasury_stock": -4389000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05282-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

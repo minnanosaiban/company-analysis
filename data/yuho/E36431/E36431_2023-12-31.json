@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36431",
+    "sec_code": "7363",
+    "company_name": "株式会社ベビーカレンダー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6QY"
+  },
+  "financials": {
+    "net_sales": 1203242000,
+    "ordinary_income": -26655000,
+    "eps": -111.48,
+    "operating_cf": -14107000,
+    "investing_cf": -290302000,
+    "financing_cf": -54780000,
+    "net_assets": 706104000,
+    "total_assets": 1017411000,
+    "bps": 783.1,
+    "cash_end": 357223000,
+    "equity_ratio": 0.694,
+    "gross_profit": 771115000,
+    "operating_income": -31363000,
+    "income_tax_expense": 1568000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 40930000,
+    "current_portion_lt_loans": 66934000,
+    "lease_liabilities_current": 160000,
+    "lease_liabilities_noncurrent": 591000,
+    "depreciation": 41968000,
+    "capex_ppe": -8324000,
+    "capex_intangible": -96978000,
+    "current_assets": 644886000,
+    "current_liabilities": 256305000,
+    "noncurrent_assets": 372524000,
+    "noncurrent_liabilities": 55000000,
+    "ppe": 11736000,
+    "goodwill": 52093000,
+    "intangible_assets": 313030000,
+    "investment_securities": 30000000,
+    "treasury_stock": -91957000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36431-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05514",
+    "sec_code": "2454",
+    "company_name": "株式会社オールアバウト",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TT67"
+  },
+  "financials": {
+    "net_sales": 15703035000,
+    "ordinary_income": -438440000,
+    "net_income": -456014000,
+    "comprehensive_income": -452805000,
+    "eps": -32.96,
+    "dps": 3,
+    "operating_cf": 340485000,
+    "investing_cf": -384856000,
+    "financing_cf": 18291000,
+    "net_assets": 4470665000,
+    "total_assets": 8175371000,
+    "bps": 294.07,
+    "cash_end": 1874711000,
+    "equity_ratio": 0.5,
+    "gross_profit": 9201826000,
+    "operating_income": -461159000,
+    "income_tax_expense": 7430000,
+    "depreciation": 373396000,
+    "capex_ppe": -4817000,
+    "capex_intangible": -294533000,
+    "current_assets": 5777051000,
+    "current_liabilities": 3555563000,
+    "noncurrent_assets": 2398320000,
+    "noncurrent_liabilities": 149142000,
+    "ppe": 262046000,
+    "goodwill": 4195000,
+    "intangible_assets": 976410000,
+    "investment_securities": 469365000,
+    "treasury_stock": -321356000,
+    "noncontrolling_interests": 377813000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05514-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

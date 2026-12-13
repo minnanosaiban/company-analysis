@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E30598",
+    "sec_code": "3297",
+    "company_name": "株式会社東武住販",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-30",
+    "doc_id": "S100UANF"
+  },
+  "financials": {
+    "dps": 39,
+    "net_sales": 7263972000,
+    "ordinary_income": 309394000,
+    "eps": 78.53,
+    "operating_cf": -388814000,
+    "investing_cf": -101459000,
+    "financing_cf": 510162000,
+    "net_assets": 4191441000,
+    "total_assets": 6291119000,
+    "bps": 1546.38,
+    "cash_end": 767498000,
+    "equity_ratio": 0.666,
+    "roe": 0.052,
+    "per": 14.2,
+    "gross_profit": 2007260000,
+    "operating_income": 311889000,
+    "income_tax_expense": 102163000,
+    "interest_bearing_debt_current": 496760000,
+    "interest_bearing_debt_noncurrent": 796689000,
+    "current_portion_lt_loans": 240733000,
+    "depreciation": 37704000,
+    "capex_ppe": -95412000,
+    "capex_intangible": -7000000,
+    "current_assets": 5437449000,
+    "current_liabilities": 1171649000,
+    "noncurrent_assets": 853670000,
+    "noncurrent_liabilities": 928027000,
+    "ppe": 678943000,
+    "intangible_assets": 11551000,
+    "investment_securities": 34485000,
+    "treasury_stock": -1220000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30598-000_2024-05-31_01_2024-08-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

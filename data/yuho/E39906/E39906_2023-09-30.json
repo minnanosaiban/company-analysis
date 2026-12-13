@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E39906",
+    "sec_code": "241A",
+    "company_name": "株式会社ROXX",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-19",
+    "doc_id": "S100UYEK"
+  },
+  "financials": {
+    "net_sales": 2075781000,
+    "ordinary_income": -742951000,
+    "eps": -111.81,
+    "operating_cf": -488200000,
+    "investing_cf": -51150000,
+    "financing_cf": 117847000,
+    "net_assets": 313113000,
+    "total_assets": 1484617000,
+    "bps": 46.55,
+    "cash_end": 781584000,
+    "equity_ratio": 0.21,
+    "gross_profit": 1740680000,
+    "operating_income": -746113000,
+    "income_tax_expense": 3407000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 83166000,
+    "current_portion_lt_loans": 27626000,
+    "depreciation": 2725000,
+    "capex_ppe": -47740000,
+    "current_assets": 1367673000,
+    "current_liabilities": 1088338000,
+    "noncurrent_assets": 116943000,
+    "noncurrent_liabilities": 83166000,
+    "ppe": 46582000,
+    "investment_securities": 995000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39906-000_2024-09-30_01_2024-12-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

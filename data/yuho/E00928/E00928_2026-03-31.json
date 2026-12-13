@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00928",
+    "sec_code": "4512",
+    "company_name": "わかもと製薬株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-18",
+    "doc_id": "S100YDBU"
+  },
+  "financials": {
+    "dps": 3.5,
+    "net_sales": 9906841000,
+    "ordinary_income": 256396000,
+    "eps": 6.54,
+    "operating_cf": -486912000,
+    "investing_cf": -657556000,
+    "financing_cf": 195885000,
+    "net_assets": 12008581000,
+    "total_assets": 16499607000,
+    "bps": 346,
+    "cash_end": 2006175000,
+    "equity_ratio": 0.7278,
+    "roe": 0.0192,
+    "per": 53.61,
+    "gross_profit": 4730482000,
+    "operating_income": 255542000,
+    "income_tax_expense": 84648000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 261540000,
+    "current_portion_lt_loans": 38460000,
+    "depreciation": 442932000,
+    "capex_ppe": -564531000,
+    "capex_intangible": -51243000,
+    "current_assets": 9671819000,
+    "current_liabilities": 2781298000,
+    "noncurrent_assets": 6827788000,
+    "noncurrent_liabilities": 1709727000,
+    "ppe": 3661676000,
+    "intangible_assets": 241524000,
+    "investment_securities": 2252637000,
+    "treasury_stock": -36614000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00928-000_2026-03-31_01_2026-06-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

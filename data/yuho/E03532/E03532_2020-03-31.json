@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03532",
+    "sec_code": "－",
+    "company_name": "株式会社みずほ銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-19",
+    "doc_id": "S100TNTX"
+  },
+  "financials": {
+    "ordinary_income": 540403000000,
+    "net_income": 387283000000,
+    "comprehensive_income": -7456000000,
+    "eps": 23978.06,
+    "eps_diluted": 23978.03,
+    "dps": 11990,
+    "operating_cf": 1112894000000,
+    "investing_cf": -5758240000000,
+    "financing_cf": 944921000000,
+    "net_assets": 7662251000000,
+    "total_assets": 193735481000000,
+    "bps": 471499.8,
+    "cash_end": 37553680000000,
+    "equity_ratio": 0.0393,
+    "roe": 0.0508,
+    "ordinary_revenue": 3302848000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03532-000_2024-03-31_01_2024-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

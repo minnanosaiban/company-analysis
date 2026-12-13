@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "edinet_code": "E03648",
+    "sec_code": "－",
+    "company_name": "株式会社静岡中央銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TU05"
+  },
+  "financials": {
+    "ordinary_income": 3257000000,
+    "net_income": 2295000000,
+    "comprehensive_income": 1632000000,
+    "eps": 95.64,
+    "dps": 5,
+    "operating_cf": -12261000000,
+    "investing_cf": -396000000,
+    "financing_cf": -119000000,
+    "net_assets": 55783000000,
+    "total_assets": 825076000000,
+    "bps": 2324.29,
+    "cash_end": 73326000000,
+    "equity_ratio": 0.0676,
+    "roe": 0.0417,
+    "income_tax_expense": 841000000,
+    "depreciation": 519000000,
+    "capex_ppe": -220000000,
+    "capex_intangible": -157000000,
+    "ppe": 8376000000,
+    "intangible_assets": 685000000,
+    "ordinary_revenue": 12533000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03648-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

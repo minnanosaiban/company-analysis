@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E36731",
+    "sec_code": "7379",
+    "company_name": "株式会社サーキュレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-10-27",
+    "doc_id": "S100S36N"
+  },
+  "financials": {
+    "net_sales": 8146148000,
+    "ordinary_income": 569574000,
+    "eps": 44.53,
+    "eps_diluted": 43.08,
+    "operating_cf": 381941000,
+    "investing_cf": -17405000,
+    "financing_cf": 9702000,
+    "net_assets": 2705059000,
+    "total_assets": 3747051000,
+    "bps": 325.6,
+    "cash_end": 2643529000,
+    "equity_ratio": 0.722,
+    "roe": 0.147,
+    "per": 20.4,
+    "gross_profit": 3336768000,
+    "operating_income": 569307000,
+    "income_tax_expense": 213460000,
+    "depreciation": 35620000,
+    "capex_ppe": -1495000,
+    "capex_intangible": -17268000,
+    "current_assets": 3516442000,
+    "current_liabilities": 1040686000,
+    "noncurrent_assets": 230609000,
+    "noncurrent_liabilities": 1305000,
+    "ppe": 26819000,
+    "intangible_assets": 73905000,
+    "treasury_stock": -90728000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36731-000_2023-07-31_01_2023-10-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

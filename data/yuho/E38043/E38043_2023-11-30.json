@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E38043",
+    "sec_code": "5243",
+    "company_name": "note株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-26",
+    "doc_id": "S100SY1F"
+  },
+  "financials": {
+    "net_sales": 2777125000,
+    "ordinary_income": -413388000,
+    "eps": -27.5,
+    "operating_cf": -346584000,
+    "investing_cf": -12782000,
+    "financing_cf": 158925000,
+    "net_assets": 1561844000,
+    "total_assets": 3312789000,
+    "bps": 102.52,
+    "cash_end": 1988208000,
+    "equity_ratio": 0.471,
+    "gross_profit": 2567274000,
+    "operating_income": -380222000,
+    "income_tax_expense": 2495000,
+    "interest_bearing_debt_noncurrent": 80000000,
+    "current_portion_lt_loans": 80000000,
+    "depreciation": 12799000,
+    "capex_ppe": -12353000,
+    "current_assets": 3242095000,
+    "current_liabilities": 1670944000,
+    "noncurrent_assets": 70693000,
+    "noncurrent_liabilities": 80000000,
+    "ppe": 18336000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38043-000_2023-11-30_01_2024-02-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

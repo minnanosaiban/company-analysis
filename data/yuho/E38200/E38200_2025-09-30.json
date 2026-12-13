@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38200",
+    "sec_code": "9342",
+    "company_name": "株式会社スマサポ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-18",
+    "doc_id": "S100XBCH"
+  },
+  "financials": {
+    "net_sales": 2816558000,
+    "ordinary_income": 191060000,
+    "eps": 54.15,
+    "eps_diluted": 53.87,
+    "operating_cf": 194153000,
+    "investing_cf": -107073000,
+    "financing_cf": -184000,
+    "net_assets": 571491000,
+    "total_assets": 830992000,
+    "bps": 237.61,
+    "cash_end": 372651000,
+    "equity_ratio": 0.688,
+    "roe": 0.257,
+    "per": 21.3,
+    "gross_profit": 1030035000,
+    "operating_income": 190339000,
+    "income_tax_expense": 44391000,
+    "depreciation": 59316000,
+    "capex_ppe": -455000,
+    "capex_intangible": -104955000,
+    "current_assets": 528162000,
+    "current_liabilities": 255931000,
+    "noncurrent_assets": 302830000,
+    "noncurrent_liabilities": 3569000,
+    "ppe": 2279000,
+    "intangible_assets": 253311000,
+    "treasury_stock": -46000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38200-000_2025-09-30_01_2025-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

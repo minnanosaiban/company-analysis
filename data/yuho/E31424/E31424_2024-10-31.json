@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E31424",
+    "sec_code": "6049",
+    "company_name": "株式会社イトクロ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-01-31",
+    "doc_id": "S100V5QN"
+  },
+  "financials": {
+    "net_sales": 3949880000,
+    "ordinary_income": -145585000,
+    "eps": 1.87,
+    "eps_diluted": 1.84,
+    "operating_cf": -458283000,
+    "investing_cf": 3259220000,
+    "financing_cf": -1082000,
+    "net_assets": 8873055000,
+    "total_assets": 9289551000,
+    "bps": 437.04,
+    "cash_end": 6862045000,
+    "equity_ratio": 0.954,
+    "roe": 0.004,
+    "per": 132.04,
+    "gross_profit": 3505222000,
+    "operating_income": -196069000,
+    "income_tax_expense": 5120000,
+    "lease_liabilities_current": 2863000,
+    "lease_liabilities_noncurrent": 10977000,
+    "depreciation": 35346000,
+    "capex_intangible": -19900000,
+    "current_assets": 7389268000,
+    "current_liabilities": 362213000,
+    "noncurrent_assets": 1900282000,
+    "noncurrent_liabilities": 54282000,
+    "ppe": 145646000,
+    "goodwill": 36732000,
+    "intangible_assets": 84492000,
+    "investment_securities": 1488936000,
+    "treasury_stock": -332448000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31424-000_2024-10-31_01_2025-01-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

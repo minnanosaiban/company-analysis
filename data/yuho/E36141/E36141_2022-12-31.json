@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E36141",
+    "sec_code": "7342",
+    "company_name": "ウェルスナビ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T4ME"
+  },
+  "financials": {
+    "ordinary_income": 214266000,
+    "eps": 6.07,
+    "eps_diluted": 5.79,
+    "operating_cf": -3117037000,
+    "investing_cf": -207592000,
+    "financing_cf": 616687000,
+    "net_assets": 10980571000,
+    "total_assets": 25964253000,
+    "bps": 226.98,
+    "cash_end": 14858673000,
+    "equity_ratio": 0.423,
+    "roe": 0.028,
+    "per": 222.7,
+    "operating_income": 209814000,
+    "income_tax_expense": 43455000,
+    "interest_bearing_debt_noncurrent": 1500000000,
+    "depreciation": 79706000,
+    "capex_ppe": -105553000,
+    "capex_intangible": -46545000,
+    "current_assets": 25474331000,
+    "current_liabilities": 13483681000,
+    "noncurrent_assets": 489921000,
+    "noncurrent_liabilities": 1500000000,
+    "ppe": 103720000,
+    "intangible_assets": 98452000,
+    "treasury_stock": -110000,
+    "net_sales": 6573470000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36141-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

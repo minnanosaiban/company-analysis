@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E34748",
+    "sec_code": "7063",
+    "company_name": "株式会社Birdman",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-29",
+    "doc_id": "S100Z4LC"
+  },
+  "financials": {
+    "net_sales": 294383000,
+    "ordinary_income": -1552670000,
+    "net_income": -1525543000,
+    "comprehensive_income": -1523636000,
+    "eps": -56.38,
+    "operating_cf": -1806988000,
+    "investing_cf": -1254976000,
+    "financing_cf": 1703956000,
+    "net_assets": 728441000,
+    "total_assets": 1810699000,
+    "bps": 21.38,
+    "cash_end": 370190000,
+    "equity_ratio": 0.398,
+    "gross_profit": -161691000,
+    "operating_income": -825695000,
+    "income_tax_expense": 2285000,
+    "interest_bearing_debt_current": 569554000,
+    "interest_bearing_debt_noncurrent": 69681000,
+    "current_portion_lt_loans": 126040000,
+    "capex_ppe": -704635000,
+    "current_assets": 1022899000,
+    "current_liabilities": 1012577000,
+    "noncurrent_assets": 787799000,
+    "noncurrent_liabilities": 69681000,
+    "ppe": 704635000,
+    "investment_securities": 15340000,
+    "treasury_stock": -203000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34748-000_2026-06-30_01_2026-09-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00513",
+    "sec_code": "2818",
+    "company_name": "株式会社ピエトロ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YFQA"
+  },
+  "financials": {
+    "net_sales": 12146122000,
+    "ordinary_income": 53545000,
+    "net_income": -32974000,
+    "comprehensive_income": -18734000,
+    "eps": -4.77,
+    "dps": 24,
+    "operating_cf": 597443000,
+    "investing_cf": -3278977000,
+    "financing_cf": 3772757000,
+    "net_assets": 6210702000,
+    "total_assets": 14322221000,
+    "bps": 896.47,
+    "cash_end": 2272478000,
+    "equity_ratio": 0.434,
+    "gross_profit": 6112647000,
+    "operating_income": 197088000,
+    "income_tax_expense": 38231000,
+    "interest_bearing_debt_current": 2120000000,
+    "interest_bearing_debt_noncurrent": 3341000000,
+    "lease_liabilities_noncurrent": 62308000,
+    "depreciation": 435572000,
+    "capex_ppe": -4189919000,
+    "capex_intangible": -43946000,
+    "current_assets": 4571400000,
+    "current_liabilities": 3969468000,
+    "noncurrent_assets": 9750820000,
+    "noncurrent_liabilities": 4142049000,
+    "ppe": 9128686000,
+    "intangible_assets": 70909000,
+    "investment_securities": 25864000,
+    "treasury_stock": -230048000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00513-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

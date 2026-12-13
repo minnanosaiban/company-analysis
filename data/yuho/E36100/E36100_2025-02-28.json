@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E36100",
+    "sec_code": "4017",
+    "company_name": "株式会社クリーマ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-23",
+    "doc_id": "S100VRXT"
+  },
+  "financials": {
+    "net_sales": 2507008000,
+    "ordinary_income": 104701000,
+    "net_income": 103017000,
+    "comprehensive_income": 103263000,
+    "eps": 15.3,
+    "eps_diluted": 15.28,
+    "operating_cf": 22925000,
+    "investing_cf": -23149000,
+    "financing_cf": -190400000,
+    "net_assets": 1105436000,
+    "total_assets": 3366740000,
+    "bps": 163.92,
+    "cash_end": 2440590000,
+    "equity_ratio": 0.328,
+    "roe": 0.098,
+    "per": 17.39,
+    "gross_profit": 1959416000,
+    "operating_income": 103126000,
+    "income_tax_expense": 16993000,
+    "interest_bearing_debt_noncurrent": 185142000,
+    "current_portion_lt_loans": 140364000,
+    "depreciation": 38725000,
+    "capex_ppe": -711000,
+    "current_assets": 3076699000,
+    "current_liabilities": 2076162000,
+    "noncurrent_assets": 290041000,
+    "noncurrent_liabilities": 185142000,
+    "ppe": 19295000,
+    "intangible_assets": 77154000,
+    "treasury_stock": -228000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36100-000_2025-02-28_01_2025-05-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

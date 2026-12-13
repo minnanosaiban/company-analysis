@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E00867",
+    "sec_code": "7886",
+    "company_name": "ヤマト・インダストリー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TT23"
+  },
+  "financials": {
+    "net_sales": 12966763000,
+    "ordinary_income": -484813000,
+    "net_income": -578756000,
+    "comprehensive_income": -600031000,
+    "eps": -576.16,
+    "operating_cf": -100105000,
+    "investing_cf": 290753000,
+    "financing_cf": 715627000,
+    "net_assets": 1330527000,
+    "total_assets": 8618966000,
+    "bps": 1324.58,
+    "cash_end": 2424893000,
+    "equity_ratio": 0.154,
+    "roe": -0.355
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00867-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

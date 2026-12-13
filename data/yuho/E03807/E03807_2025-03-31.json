@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03807",
+    "sec_code": "8628",
+    "company_name": "松井証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W2C3"
+  },
+  "financials": {
+    "dps": 40,
+    "ordinary_income": 15292000000,
+    "eps": 40.8,
+    "eps_diluted": 40.71,
+    "operating_cf": -43362000000,
+    "investing_cf": -4373000000,
+    "financing_cf": 53202000000,
+    "net_assets": 76600000000,
+    "total_assets": 1121828000000,
+    "bps": 296.48,
+    "cash_end": 81716000000,
+    "equity_ratio": 0.068,
+    "roe": 0.138,
+    "per": 18.68,
+    "operating_income": 15636000000,
+    "income_tax_expense": 4639000000,
+    "interest_bearing_debt_current": 302950000000,
+    "depreciation": 3638000000,
+    "capex_ppe": -430000000,
+    "capex_intangible": -3236000000,
+    "current_assets": 1100470000000,
+    "current_liabilities": 1040508000000,
+    "noncurrent_assets": 21358000000,
+    "noncurrent_liabilities": 334000000,
+    "ppe": 1675000000,
+    "intangible_assets": 8838000000,
+    "investment_securities": 7698000000,
+    "treasury_stock": -1375000000,
+    "net_sales": 39204000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03807-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

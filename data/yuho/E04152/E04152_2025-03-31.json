@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04152",
+    "sec_code": "－",
+    "company_name": "横浜高速鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W075"
+  },
+  "financials": {
+    "ordinary_income": 1154822000,
+    "eps": 1019.72,
+    "operating_cf": 6601750000,
+    "investing_cf": -2619743000,
+    "financing_cf": -4128934000,
+    "net_assets": 36897345000,
+    "total_assets": 196909445000,
+    "bps": 36417,
+    "cash_end": 9925674000,
+    "equity_ratio": 0.187,
+    "roe": 0.028,
+    "income_tax_expense": 189551000,
+    "interest_bearing_debt_noncurrent": 59690053000,
+    "bonds_payable": 60000000000,
+    "current_portion_of_bonds": 5000000000,
+    "current_portion_lt_loans": 6714837000,
+    "lease_liabilities_current": 15574000,
+    "lease_liabilities_noncurrent": 25483000,
+    "depreciation": 5809652000,
+    "capex_ppe": -2359255000,
+    "capex_intangible": -419423000,
+    "current_assets": 11023116000,
+    "current_liabilities": 21047419000,
+    "noncurrent_assets": 185656898000,
+    "noncurrent_liabilities": 138964680000,
+    "net_sales": 13255149000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04152-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

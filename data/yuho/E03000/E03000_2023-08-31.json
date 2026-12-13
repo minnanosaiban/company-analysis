@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03000",
+    "sec_code": "3045",
+    "company_name": "株式会社カワサキ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-27",
+    "doc_id": "S100UUSH"
+  },
+  "financials": {
+    "dps": 42,
+    "net_sales": 1748052000,
+    "ordinary_income": 290018000,
+    "eps": 95.47,
+    "operating_cf": 149315000,
+    "investing_cf": -984713000,
+    "financing_cf": 442653000,
+    "net_assets": 5355826000,
+    "total_assets": 7560912000,
+    "bps": 2492.54,
+    "cash_end": 226623000,
+    "equity_ratio": 0.708,
+    "roe": 0.039,
+    "per": 13.9,
+    "gross_profit": 711601000,
+    "operating_income": 283949000,
+    "income_tax_expense": 93261000,
+    "interest_bearing_debt_noncurrent": 970120000,
+    "current_portion_lt_loans": 210960000,
+    "depreciation": 233410000,
+    "capex_ppe": -948363000,
+    "capex_intangible": -2654000,
+    "current_assets": 788064000,
+    "current_liabilities": 460080000,
+    "noncurrent_assets": 6772847000,
+    "noncurrent_liabilities": 1745005000,
+    "ppe": 6299988000,
+    "intangible_assets": 19088000,
+    "treasury_stock": -475216000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03000-000_2024-08-31_01_2024-11-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

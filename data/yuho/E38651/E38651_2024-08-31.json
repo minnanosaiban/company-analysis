@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E38651",
+    "sec_code": "9331",
+    "company_name": "株式会社キャスター",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-28",
+    "doc_id": "S100USR6"
+  },
+  "financials": {
+    "net_sales": 4440248000,
+    "ordinary_income": -158955000,
+    "net_income": -217905000,
+    "comprehensive_income": -217905000,
+    "eps": -113.47,
+    "operating_cf": -153599000,
+    "investing_cf": -296730000,
+    "financing_cf": 570925000,
+    "net_assets": 1103151000,
+    "total_assets": 2455221000,
+    "bps": 562.5,
+    "cash_end": 1606886000,
+    "equity_ratio": 0.449,
+    "gross_profit": 1776734000,
+    "operating_income": -151258000,
+    "income_tax_expense": 5212000,
+    "interest_bearing_debt_current": 330000000,
+    "interest_bearing_debt_noncurrent": 158042000,
+    "current_portion_lt_loans": 37568000,
+    "depreciation": 2819000,
+    "capex_ppe": -2827000,
+    "capex_intangible": -7866000,
+    "current_assets": 2055529000,
+    "current_liabilities": 1183386000,
+    "noncurrent_assets": 399692000,
+    "noncurrent_liabilities": 168683000,
+    "ppe": 17708000,
+    "goodwill": 368590000,
+    "intangible_assets": 379004000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38651-000_2024-08-31_01_2024-11-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

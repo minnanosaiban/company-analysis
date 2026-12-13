@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E38163",
+    "sec_code": "5242",
+    "company_name": "株式会社アイズ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5HZ"
+  },
+  "financials": {
+    "net_sales": 847393000,
+    "ordinary_income": 142778000,
+    "eps": 119.64,
+    "eps_diluted": 110.14,
+    "operating_cf": 192663000,
+    "investing_cf": -37798000,
+    "financing_cf": 282540000,
+    "net_assets": 490717000,
+    "total_assets": 977508000,
+    "bps": 516.54,
+    "cash_end": 683264000,
+    "equity_ratio": 0.502,
+    "roe": 0.331,
+    "per": 27.08,
+    "gross_profit": 764334000,
+    "operating_income": 157756000,
+    "income_tax_expense": 51294000,
+    "interest_bearing_debt_noncurrent": 134346000,
+    "current_portion_lt_loans": 24660000,
+    "capex_ppe": -1326000,
+    "capex_intangible": -1855000,
+    "current_assets": 901227000,
+    "current_liabilities": 343962000,
+    "noncurrent_assets": 76281000,
+    "noncurrent_liabilities": 142828000,
+    "ppe": 23797000,
+    "intangible_assets": 2957000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38163-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

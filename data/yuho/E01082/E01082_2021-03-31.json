@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E01082",
+    "sec_code": "5017",
+    "company_name": "富士石油株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R4XH"
+  },
+  "financials": {
+    "net_sales": 344612000000,
+    "ordinary_income": 8293000000,
+    "net_income": 6528000000,
+    "comprehensive_income": 6892000000,
+    "eps": 84.72,
+    "dps": 10,
+    "operating_cf": 22762000000,
+    "investing_cf": -4056000000,
+    "financing_cf": -16712000000,
+    "net_assets": 48188000000,
+    "total_assets": 253007000000,
+    "bps": 623.28,
+    "cash_end": 12336000000,
+    "equity_ratio": 0.19,
+    "roe": 0.146,
+    "per": 2.7
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01082-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

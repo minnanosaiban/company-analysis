@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00130",
+    "sec_code": "1853",
+    "company_name": "株式会社森組",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TOAF"
+  },
+  "financials": {
+    "dps": 14,
+    "net_sales": 27582000000,
+    "ordinary_income": 1033000000,
+    "eps": 20.94,
+    "operating_cf": 680000000,
+    "investing_cf": -70000000,
+    "financing_cf": -468000000,
+    "net_assets": 14361000000,
+    "total_assets": 27393000000,
+    "bps": 438.51,
+    "cash_end": 9574000000,
+    "equity_ratio": 0.524,
+    "roe": 0.048,
+    "per": 16.6,
+    "gross_profit": 2473000000,
+    "operating_income": 1072000000,
+    "income_tax_expense": 415000000,
+    "interest_bearing_debt_current": 800000000,
+    "lease_liabilities_current": 8000000,
+    "lease_liabilities_noncurrent": 19000000,
+    "depreciation": 121000000,
+    "capex_ppe": -51000000,
+    "capex_intangible": -12000000,
+    "current_assets": 24528000000,
+    "current_liabilities": 12913000000,
+    "noncurrent_assets": 2864000000,
+    "noncurrent_liabilities": 118000000,
+    "ppe": 1577000000,
+    "intangible_assets": 45000000,
+    "investment_securities": 498000000,
+    "treasury_stock": -4000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00130-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

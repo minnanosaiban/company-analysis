@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E32141",
+    "sec_code": "3930",
+    "company_name": "株式会社はてな",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-10-28",
+    "doc_id": "S100UL9N"
+  },
+  "financials": {
+    "net_sales": 3150290000,
+    "ordinary_income": 182042000,
+    "eps": 33.73,
+    "eps_diluted": 33.37,
+    "operating_cf": 2584000,
+    "investing_cf": -158280000,
+    "financing_cf": -97141000,
+    "net_assets": 2488600000,
+    "total_assets": 2881189000,
+    "bps": 843.6,
+    "cash_end": 1390609000,
+    "equity_ratio": 0.864,
+    "roe": 0.04,
+    "per": 26.6,
+    "gross_profit": 2614258000,
+    "operating_income": 173402000,
+    "income_tax_expense": 52483000,
+    "depreciation": 113756000,
+    "capex_ppe": -33062000,
+    "capex_intangible": -81718000,
+    "current_assets": 2283076000,
+    "current_liabilities": 353262000,
+    "noncurrent_assets": 598112000,
+    "noncurrent_liabilities": 39326000,
+    "ppe": 92102000,
+    "intangible_assets": 220452000,
+    "investment_securities": 173647000,
+    "treasury_stock": -122989000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32141-000_2024-07-31_01_2024-10-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

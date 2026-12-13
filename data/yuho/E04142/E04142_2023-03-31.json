@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E04142",
+    "sec_code": "－",
+    "company_name": "のと鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TWCA"
+  },
+  "financials": {
+    "net_sales": 180474000,
+    "ordinary_income": -49938000,
+    "eps": -290.39,
+    "operating_cf": -251833000,
+    "investing_cf": -84205000,
+    "financing_cf": 361555000,
+    "net_assets": 162713000,
+    "total_assets": 227108000,
+    "bps": 18079.29,
+    "cash_end": 83357000,
+    "equity_ratio": 0.716,
+    "roe": -0.016,
+    "operating_income": -264977000,
+    "income_tax_expense": 536000,
+    "depreciation": 8231000,
+    "capex_ppe": -85581000,
+    "current_assets": 186354000,
+    "current_liabilities": 54054000,
+    "noncurrent_assets": 40754000,
+    "noncurrent_liabilities": 10340000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04142-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E33858",
+    "sec_code": "9271",
+    "company_name": "株式会社和心",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6SG"
+  },
+  "financials": {
+    "net_sales": 902142000,
+    "ordinary_income": -493389000,
+    "net_income": -554756000,
+    "comprehensive_income": -552576000,
+    "eps": -175.46,
+    "operating_cf": -311231000,
+    "investing_cf": 69884000,
+    "financing_cf": 114975000,
+    "net_assets": -433387000,
+    "total_assets": 566851000,
+    "bps": -136.63,
+    "cash_end": 126826000,
+    "equity_ratio": -0.834
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33858-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

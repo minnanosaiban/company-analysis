@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E37412",
+    "sec_code": "7384",
+    "company_name": "株式会社プロクレアホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W105"
+  },
+  "financials": {
+    "ordinary_income": 2432000000,
+    "net_income": 1227000000,
+    "comprehensive_income": -7613000000,
+    "eps": 43.2,
+    "dps": 50,
+    "operating_cf": 470259000000,
+    "investing_cf": -190550000000,
+    "financing_cf": -1436000000,
+    "net_assets": 158303000000,
+    "total_assets": 6061642000000,
+    "bps": 5573.53,
+    "cash_end": 1479717000000,
+    "equity_ratio": 0.0261,
+    "roe": 0.0075,
+    "per": 39.35,
+    "income_tax_expense": 1104000000,
+    "depreciation": 3959000000,
+    "capex_ppe": -2035000000,
+    "capex_intangible": -5984000000,
+    "ppe": 29473000000,
+    "intangible_assets": 10784000000,
+    "treasury_stock": -608000000,
+    "ordinary_revenue": 84674000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37412-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

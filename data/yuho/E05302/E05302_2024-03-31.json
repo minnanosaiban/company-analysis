@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05302",
+    "sec_code": "2323",
+    "company_name": "株式会社ｆｏｎｆｕｎ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TWBB"
+  },
+  "financials": {
+    "net_sales": 699744000,
+    "ordinary_income": 92112000,
+    "eps": 20.43,
+    "operating_cf": 175982000,
+    "investing_cf": 288048000,
+    "financing_cf": -89267000,
+    "net_assets": 621732000,
+    "total_assets": 1008524000,
+    "bps": 185.24,
+    "cash_end": 657927000,
+    "equity_ratio": 0.613,
+    "roe": 0.117,
+    "per": 42.1,
+    "gross_profit": 407594000,
+    "operating_income": 74617000,
+    "income_tax_expense": 290000,
+    "interest_bearing_debt_noncurrent": 185515000,
+    "current_portion_lt_loans": 63761000,
+    "depreciation": 5128000,
+    "capex_ppe": -498000,
+    "capex_intangible": -1720000,
+    "current_assets": 813822000,
+    "current_liabilities": 180924000,
+    "noncurrent_assets": 194702000,
+    "noncurrent_liabilities": 205867000,
+    "ppe": 3128000,
+    "goodwill": 124948000,
+    "intangible_assets": 126372000,
+    "treasury_stock": -175176000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05302-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04867",
+    "sec_code": "9663",
+    "company_name": "株式会社ナガワ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-15",
+    "doc_id": "S100YBEF"
+  },
+  "financials": {
+    "dps": 100,
+    "net_sales": 35385000000,
+    "ordinary_income": 5002000000,
+    "eps": 284.11,
+    "operating_cf": 2658000000,
+    "investing_cf": 1998000000,
+    "financing_cf": -1713000000,
+    "net_assets": 69245000000,
+    "total_assets": 79330000000,
+    "bps": 4467.57,
+    "cash_end": 14376000000,
+    "equity_ratio": 0.873,
+    "roe": 0.068,
+    "per": 19.6,
+    "gross_profit": 14099000000,
+    "operating_income": 4380000000,
+    "income_tax_expense": 2236000000,
+    "depreciation": 4577000000,
+    "current_assets": 27384000000,
+    "current_liabilities": 6299000000,
+    "noncurrent_assets": 51945000000,
+    "noncurrent_liabilities": 3785000000,
+    "ppe": 27961000000,
+    "intangible_assets": 195000000,
+    "investment_securities": 22763000000,
+    "treasury_stock": -3755000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04867-000_2026-03-31_01_2026-06-15.csv",
+    "parser_version": "0.1.3"
+  }
+}

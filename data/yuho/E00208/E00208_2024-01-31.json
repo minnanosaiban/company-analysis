@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00208",
+    "sec_code": "9743",
+    "company_name": "株式会社丹青社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-25",
+    "doc_id": "S100TAX0"
+  },
+  "financials": {
+    "net_sales": 81200945000,
+    "ordinary_income": 3995137000,
+    "net_income": 2771111000,
+    "comprehensive_income": 3409399000,
+    "eps": 58.06,
+    "dps": 30,
+    "operating_cf": 2781072000,
+    "investing_cf": -379427000,
+    "financing_cf": -1469415000,
+    "net_assets": 31626744000,
+    "total_assets": 50651905000,
+    "bps": 661,
+    "cash_end": 16694003000,
+    "equity_ratio": 0.624,
+    "roe": 0.091,
+    "per": 14.6,
+    "gross_profit": 14522267000,
+    "operating_income": 3883203000,
+    "income_tax_expense": 1398214000,
+    "depreciation": 166044000,
+    "capex_ppe": -72038000,
+    "capex_intangible": -75090000,
+    "current_assets": 42065621000,
+    "current_liabilities": 18058627000,
+    "noncurrent_assets": 8586283000,
+    "noncurrent_liabilities": 966533000,
+    "inventories": 1772225000,
+    "ppe": 588278000,
+    "intangible_assets": 243304000,
+    "investment_securities": 2816124000,
+    "treasury_stock": -407367000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00208-000_2024-01-31_01_2024-04-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

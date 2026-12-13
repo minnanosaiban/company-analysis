@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03645",
+    "sec_code": "8537",
+    "company_name": "株式会社大光銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100VZXH"
+  },
+  "financials": {
+    "ordinary_income": 3891000000,
+    "net_income": 2495000000,
+    "comprehensive_income": -2161000000,
+    "eps": 261.93,
+    "eps_diluted": 258.52,
+    "dps": 65,
+    "operating_cf": 40931000000,
+    "investing_cf": 846000000,
+    "financing_cf": -649000000,
+    "net_assets": 75522000000,
+    "total_assets": 1678812000000,
+    "bps": 7849.6,
+    "cash_end": 127103000000,
+    "equity_ratio": 0.0445,
+    "roe": 0.0327,
+    "per": 5.47,
+    "income_tax_expense": 1192000000,
+    "depreciation": 817000000,
+    "capex_ppe": -643000000,
+    "capex_intangible": -81000000,
+    "ppe": 14491000000,
+    "intangible_assets": 719000000,
+    "treasury_stock": -294000000,
+    "noncontrolling_interests": 541000000,
+    "ordinary_revenue": 22436000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03645-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

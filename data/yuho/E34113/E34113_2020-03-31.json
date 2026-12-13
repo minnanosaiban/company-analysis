@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E34113",
+    "sec_code": "7327",
+    "company_name": "株式会社第四北越フィナンシャルグループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TRKG"
+  },
+  "financials": {
+    "ordinary_income": 19410000000,
+    "net_income": 12875000000,
+    "comprehensive_income": -17578000000,
+    "eps": 282.17,
+    "eps_diluted": 280.81,
+    "dps": 120,
+    "operating_cf": 22883000000,
+    "investing_cf": 111069000000,
+    "financing_cf": -5348000000,
+    "net_assets": 406453000000,
+    "total_assets": 8966437000000,
+    "bps": 8502.89,
+    "cash_end": 1234458000000,
+    "equity_ratio": 0.0432,
+    "roe": 0.0322,
+    "per": 8.37,
+    "ordinary_revenue": 154698000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34113-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

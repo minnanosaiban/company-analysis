@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E36410",
+    "sec_code": "4192",
+    "company_name": "スパイダープラス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T4P2"
+  },
+  "financials": {
+    "net_sales": 2479404000,
+    "ordinary_income": -1161815000,
+    "eps": -30.73,
+    "operating_cf": -1000775000,
+    "investing_cf": -508676000,
+    "financing_cf": 363049000,
+    "net_assets": 3684864000,
+    "total_assets": 4794501000,
+    "bps": 108.27,
+    "cash_end": 3044793000,
+    "equity_ratio": 0.768,
+    "gross_profit": 1520590000,
+    "operating_income": -1142318000,
+    "income_tax_expense": 7500000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 247605000,
+    "current_portion_lt_loans": 95874000,
+    "lease_liabilities_current": 2519000,
+    "lease_liabilities_noncurrent": 4675000,
+    "depreciation": 122344000,
+    "capex_ppe": -257598000,
+    "capex_intangible": -450240000,
+    "current_assets": 3542040000,
+    "current_liabilities": 854655000,
+    "noncurrent_assets": 1252461000,
+    "noncurrent_liabilities": 254981000,
+    "ppe": 266360000,
+    "intangible_assets": 741563000,
+    "treasury_stock": -146000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36410-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

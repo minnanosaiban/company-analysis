@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05201",
+    "sec_code": "4288",
+    "company_name": "株式会社アズジェント",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W39D"
+  },
+  "financials": {
+    "net_sales": 2971173000,
+    "ordinary_income": -218318000,
+    "eps": -115.44,
+    "operating_cf": -161769000,
+    "investing_cf": -151800000,
+    "financing_cf": 199928000,
+    "net_assets": 336476000,
+    "total_assets": 1570610000,
+    "bps": 88.18,
+    "cash_end": 663993000,
+    "equity_ratio": 0.214,
+    "roe": -0.79,
+    "per": -4.36,
+    "gross_profit": 1086388000,
+    "operating_income": -205473000,
+    "income_tax_expense": 663000,
+    "interest_bearing_debt_current": 400000000,
+    "depreciation": 106275000,
+    "capex_ppe": -101187000,
+    "capex_intangible": -36549000,
+    "current_assets": 1440907000,
+    "current_liabilities": 1096059000,
+    "noncurrent_assets": 129702000,
+    "noncurrent_liabilities": 138074000,
+    "ppe": 18735000,
+    "investment_securities": 29518000,
+    "treasury_stock": -441000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05201-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

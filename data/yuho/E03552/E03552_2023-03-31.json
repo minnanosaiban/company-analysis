@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E03552",
+    "sec_code": "8338",
+    "company_name": "株式会社筑波銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSHP"
+  },
+  "financials": {
+    "ordinary_income": 1762000000,
+    "net_income": 2095000000,
+    "comprehensive_income": -12664000000,
+    "eps": 25.35,
+    "eps_diluted": 8.07,
+    "dps": 5,
+    "operating_cf": -261932000000,
+    "investing_cf": 59367000000,
+    "financing_cf": -431000000,
+    "net_assets": 91015000000,
+    "total_assets": 2767374000000,
+    "bps": 678.94,
+    "cash_end": 316959000000,
+    "equity_ratio": 0.0328,
+    "roe": 0.0214,
+    "per": 8.4,
+    "income_tax_expense": 458000000,
+    "depreciation": 2280000000,
+    "capex_ppe": -314000000,
+    "capex_intangible": -1209000000,
+    "ppe": 20113000000,
+    "intangible_assets": 4368000000,
+    "treasury_stock": -13000000,
+    "ordinary_revenue": 37098000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03552-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E03093",
+    "sec_code": "8166",
+    "company_name": "株式会社タカキュー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-22",
+    "doc_id": "S100VSQB"
+  },
+  "financials": {
+    "net_sales": 9650127000,
+    "ordinary_income": 355622000,
+    "eps": 80.18,
+    "eps_diluted": 25.44,
+    "operating_cf": -98243000,
+    "investing_cf": -65915000,
+    "financing_cf": 412163000,
+    "net_assets": 1075934000,
+    "total_assets": 5691894000,
+    "bps": 2.08,
+    "cash_end": 1378442000,
+    "equity_ratio": 0.187,
+    "per": 1.56,
+    "gross_profit": 5883397000,
+    "operating_income": 203588000,
+    "income_tax_expense": 72157000,
+    "interest_bearing_debt_noncurrent": 1991353000,
+    "depreciation": 147317000,
+    "capex_ppe": -26016000,
+    "capex_intangible": -83456000,
+    "current_assets": 3507309000,
+    "current_liabilities": 1794839000,
+    "noncurrent_assets": 2184584000,
+    "noncurrent_liabilities": 2821120000,
+    "ppe": 125306000,
+    "intangible_assets": 256984000,
+    "investment_securities": 655383000,
+    "treasury_stock": -26516000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03093-000_2025-02-28_01_2025-05-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

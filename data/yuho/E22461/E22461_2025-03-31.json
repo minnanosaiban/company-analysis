@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E22461",
+    "sec_code": "3634",
+    "company_name": "株式会社ソケッツ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W18O"
+  },
+  "financials": {
+    "dps": 3,
+    "net_sales": 1039861000,
+    "operating_cf": -151772000,
+    "investing_cf": -54592000,
+    "financing_cf": -7327000,
+    "net_assets": 552246000,
+    "total_assets": 814728000,
+    "bps": 212.4,
+    "cash_end": 464965000,
+    "equity_ratio": 0.639,
+    "gross_profit": 475948000,
+    "operating_income": -76663000,
+    "income_tax_expense": 530000,
+    "depreciation": 109000,
+    "capex_ppe": -204000,
+    "capex_intangible": -9903000,
+    "current_assets": 696749000,
+    "current_liabilities": 142681000,
+    "noncurrent_assets": 117979000,
+    "noncurrent_liabilities": 119800000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "investment_securities": 12290000,
+    "treasury_stock": -32099000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E22461-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

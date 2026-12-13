@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03807",
+    "sec_code": "8628",
+    "company_name": "松井証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-17",
+    "doc_id": "S100TMKM"
+  },
+  "financials": {
+    "dps": 40,
+    "ordinary_income": 15054000000,
+    "eps": 38.06,
+    "eps_diluted": 37.99,
+    "operating_cf": -5916000000,
+    "investing_cf": -8883000000,
+    "financing_cf": 8621000000,
+    "net_assets": 76326000000,
+    "total_assets": 1172667000000,
+    "bps": 295.59,
+    "cash_end": 76249000000,
+    "equity_ratio": 0.065,
+    "roe": 0.129,
+    "per": 21.7,
+    "operating_income": 15165000000,
+    "income_tax_expense": 4605000000,
+    "interest_bearing_debt_current": 238900000000,
+    "interest_bearing_debt_noncurrent": 50000000,
+    "depreciation": 3193000000,
+    "capex_ppe": -658000000,
+    "capex_intangible": -4900000000,
+    "current_assets": 1152453000000,
+    "current_liabilities": 1091878000000,
+    "noncurrent_assets": 20214000000,
+    "noncurrent_liabilities": 331000000,
+    "ppe": 1806000000,
+    "intangible_assets": 8805000000,
+    "investment_securities": 6649000000,
+    "treasury_stock": -1490000000,
+    "net_sales": 40207000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03807-000_2024-03-31_01_2024-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

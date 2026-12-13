@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03134",
+    "sec_code": "8230",
+    "company_name": "株式会社はせがわ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSCA"
+  },
+  "financials": {
+    "net_sales": 17917000000,
+    "ordinary_income": -951000000,
+    "net_income": -1114000000,
+    "comprehensive_income": -1229000000,
+    "eps": -61.47,
+    "dps": 3.75,
+    "operating_cf": -997000000,
+    "investing_cf": -140000000,
+    "financing_cf": 2006000000,
+    "net_assets": 8911000000,
+    "total_assets": 16896000000,
+    "bps": 490.73,
+    "cash_end": 2383000000,
+    "equity_ratio": 0.527
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03134-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

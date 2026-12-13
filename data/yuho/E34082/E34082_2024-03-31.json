@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E34082",
+    "sec_code": "6579",
+    "company_name": "ログリー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TYCD"
+  },
+  "financials": {
+    "net_sales": 2054553000,
+    "ordinary_income": -2351000,
+    "net_income": -46977000,
+    "comprehensive_income": -45228000,
+    "eps": -12.53,
+    "operating_cf": -112609000,
+    "investing_cf": -11134000,
+    "financing_cf": -187631000,
+    "net_assets": 676936000,
+    "total_assets": 1482764000,
+    "bps": 175.25,
+    "cash_end": 1009597000,
+    "equity_ratio": 0.449,
+    "gross_profit": 440479000,
+    "operating_income": -2236000,
+    "income_tax_expense": 12045000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 163192000,
+    "current_portion_lt_loans": 210198000,
+    "depreciation": 4886000,
+    "capex_ppe": -646000,
+    "capex_intangible": -10488000,
+    "current_assets": 1280526000,
+    "current_liabilities": 641711000,
+    "noncurrent_assets": 202237000,
+    "noncurrent_liabilities": 164116000,
+    "ppe": 1557000,
+    "intangible_assets": 10488000,
+    "investment_securities": 102403000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34082-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

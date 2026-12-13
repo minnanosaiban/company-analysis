@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E37709",
+    "sec_code": "7794",
+    "company_name": "株式会社イーディーピー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YJVF"
+  },
+  "financials": {
+    "net_sales": 516552000,
+    "ordinary_income": -1341129000,
+    "net_income": -2415745000,
+    "comprehensive_income": -2422085000,
+    "eps": -164.94,
+    "operating_cf": -968711000,
+    "investing_cf": -225849000,
+    "financing_cf": 542043000,
+    "net_assets": 1709702000,
+    "total_assets": 2510365000,
+    "bps": 110.49,
+    "cash_end": 825326000,
+    "equity_ratio": 0.681,
+    "roe": -0.943,
+    "gross_profit": -560588000,
+    "operating_income": -1360496000,
+    "income_tax_expense": 7188000,
+    "interest_bearing_debt_noncurrent": 334440000,
+    "current_portion_lt_loans": 135740000,
+    "lease_liabilities_noncurrent": 14362000,
+    "depreciation": 202023000,
+    "capex_ppe": -201666000,
+    "capex_intangible": -23235000,
+    "current_assets": 1924417000,
+    "current_liabilities": 321526000,
+    "noncurrent_assets": 585948000,
+    "noncurrent_liabilities": 479136000,
+    "ppe": 537301000,
+    "intangible_assets": 138000,
+    "treasury_stock": -1703000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37709-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

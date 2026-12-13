@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04744",
+    "sec_code": "－",
+    "company_name": "南部富士株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6WQ"
+  },
+  "financials": {
+    "net_sales": 60000000,
+    "ordinary_income": 1820000,
+    "eps": 25.97,
+    "operating_cf": 22377000,
+    "investing_cf": -5267000,
+    "financing_cf": -10536000,
+    "net_assets": 732633000,
+    "total_assets": 834710000,
+    "bps": 16842.15,
+    "cash_end": 63423000,
+    "equity_ratio": 0.878,
+    "roe": 0.0015,
+    "gross_profit": 21518000,
+    "operating_income": -2064000,
+    "income_tax_expense": 710000,
+    "interest_bearing_debt_noncurrent": 51241000,
+    "current_portion_lt_loans": 6408000,
+    "lease_liabilities_current": 8976000,
+    "lease_liabilities_noncurrent": 28072000,
+    "depreciation": 15563000,
+    "capex_ppe": -5267000,
+    "current_assets": 63423000,
+    "current_liabilities": 22763000,
+    "noncurrent_assets": 771286000,
+    "noncurrent_liabilities": 79313000,
+    "ppe": 771229000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04744-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E04511",
+    "sec_code": "9534",
+    "company_name": "北海道瓦斯株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TP8C"
+  },
+  "financials": {
+    "net_sales": 118161000000,
+    "ordinary_income": 5456000000,
+    "net_income": 4289000000,
+    "comprehensive_income": 4696000000,
+    "eps": 243.59,
+    "eps_diluted": 242.93,
+    "dps": 50,
+    "operating_cf": 22399000000,
+    "investing_cf": -10249000000,
+    "financing_cf": -7545000000,
+    "net_assets": 54234000000,
+    "total_assets": 151223000000,
+    "bps": 2961.32,
+    "cash_end": 6141000000,
+    "equity_ratio": 0.345,
+    "roe": 0.085,
+    "per": 6.6
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04511-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

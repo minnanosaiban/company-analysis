@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E39089",
+    "sec_code": "9238",
+    "company_name": "バリュークリエーション株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-29",
+    "doc_id": "S100Y7MG"
+  },
+  "financials": {
+    "dps": 2,
+    "net_sales": 3127333000,
+    "ordinary_income": -74907000,
+    "eps": -113.55,
+    "operating_cf": -179225000,
+    "investing_cf": -182428000,
+    "financing_cf": 347351000,
+    "net_assets": 39510000,
+    "total_assets": 1906068000,
+    "bps": 17.17,
+    "cash_end": 1124643000,
+    "equity_ratio": 0.021,
+    "gross_profit": 806185000,
+    "operating_income": -423841000,
+    "income_tax_expense": 833000,
+    "interest_bearing_debt_current": 120000000,
+    "interest_bearing_debt_noncurrent": 659340000,
+    "current_portion_lt_loans": 343508000,
+    "capex_ppe": -3722000,
+    "current_assets": 1780803000,
+    "current_liabilities": 1207217000,
+    "noncurrent_assets": 125265000,
+    "noncurrent_liabilities": 659340000,
+    "treasury_stock": -71158000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39089-000_2026-02-28_01_2026-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

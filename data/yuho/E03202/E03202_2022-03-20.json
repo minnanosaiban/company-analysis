@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03202",
+    "sec_code": "9950",
+    "company_name": "株式会社ハチバン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-20",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-13",
+    "doc_id": "S100TLOP"
+  },
+  "financials": {
+    "net_sales": 5400634000,
+    "ordinary_income": -69923000,
+    "net_income": -168642000,
+    "comprehensive_income": -173378000,
+    "eps": -57.7,
+    "dps": 20,
+    "operating_cf": 144588000,
+    "investing_cf": 39976000,
+    "financing_cf": -170460000,
+    "net_assets": 3162269000,
+    "total_assets": 5089337000,
+    "bps": 1081.57,
+    "cash_end": 1321819000,
+    "equity_ratio": 0.6214
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03202-000_2024-03-20_01_2024-06-13.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E41081",
+    "sec_code": "462A",
+    "company_name": "株式会社ＦＵＮＤＩＮＮＯ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-29",
+    "doc_id": "S100XI5B"
+  },
+  "financials": {
+    "ordinary_income": -1430083000,
+    "net_income": -1433922000,
+    "comprehensive_income": -1433922000,
+    "eps": -78.04,
+    "operating_cf": -1440300000,
+    "investing_cf": -193468000,
+    "financing_cf": 2849096000,
+    "net_assets": 4358484000,
+    "total_assets": 4694216000,
+    "bps": 204.69,
+    "cash_end": 3593495000,
+    "equity_ratio": 0.928,
+    "net_sales": 600487000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41081-000_2025-10-31_01_2026-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

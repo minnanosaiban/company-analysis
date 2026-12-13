@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E04591",
+    "sec_code": "9635",
+    "company_name": "武蔵野興業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TX10"
+  },
+  "financials": {
+    "net_sales": 1232352000,
+    "ordinary_income": 86653000,
+    "net_income": -216670000,
+    "comprehensive_income": -215436000,
+    "eps": -207.05,
+    "operating_cf": 58041000,
+    "investing_cf": -172771000,
+    "financing_cf": 272695000,
+    "net_assets": 3485654000,
+    "total_assets": 6062263000,
+    "bps": 3330.97,
+    "cash_end": 835368000,
+    "equity_ratio": 0.575,
+    "roe": -0.06,
+    "per": -10.38
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04591-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

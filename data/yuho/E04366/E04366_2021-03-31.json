@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E04366",
+    "sec_code": "9377",
+    "company_name": "株式会社エージーピー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-21",
+    "doc_id": "S100R03Y"
+  },
+  "financials": {
+    "net_sales": 10404895000,
+    "ordinary_income": -58026000,
+    "net_income": -45902000,
+    "comprehensive_income": 69743000,
+    "eps": -3.29,
+    "operating_cf": 1472043000,
+    "investing_cf": -792453000,
+    "financing_cf": 772671000,
+    "net_assets": 9330810000,
+    "total_assets": 14507396000,
+    "bps": 668.97,
+    "cash_end": 4883705000,
+    "equity_ratio": 0.643,
+    "roe": -0.005
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04366-000_2023-03-31_01_2023-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

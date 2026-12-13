@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E31905",
+    "sec_code": "7183",
+    "company_name": "あんしん保証株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TPL5"
+  },
+  "financials": {
+    "dps": 3,
+    "ordinary_income": 551069000,
+    "eps": 21.42,
+    "operating_cf": -30228000,
+    "investing_cf": -52166000,
+    "financing_cf": -68406000,
+    "net_assets": 2324419000,
+    "total_assets": 11112521000,
+    "bps": 133.57,
+    "cash_end": 1211549000,
+    "equity_ratio": 0.209,
+    "roe": 0.167,
+    "per": 12,
+    "operating_income": 439279000,
+    "income_tax_expense": 261815000,
+    "interest_bearing_debt_current": 500000000,
+    "depreciation": 57975000,
+    "capex_ppe": -35235000,
+    "capex_intangible": -15782000,
+    "current_assets": 9864836000,
+    "current_liabilities": 8782701000,
+    "noncurrent_assets": 1247684000,
+    "noncurrent_liabilities": 5400000,
+    "ppe": 68736000,
+    "intangible_assets": 129564000,
+    "investment_securities": 605000,
+    "treasury_stock": -160990000,
+    "net_sales": 4842004000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31905-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

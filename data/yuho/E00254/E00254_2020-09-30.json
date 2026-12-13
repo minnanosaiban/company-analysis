@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E00254",
+    "sec_code": "1795",
+    "company_name": "株式会社マサル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJCS"
+  },
+  "financials": {
+    "net_sales": 11409253000,
+    "ordinary_income": 643147000,
+    "net_income": 417824000,
+    "comprehensive_income": 400579000,
+    "eps": 481.72,
+    "dps": 160,
+    "operating_cf": 1206313000,
+    "investing_cf": -105761000,
+    "financing_cf": -255261000,
+    "net_assets": 4157546000,
+    "total_assets": 7639877000,
+    "bps": 4784.86,
+    "cash_end": 2385690000,
+    "equity_ratio": 0.544,
+    "roe": 0.104,
+    "per": 7.8
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00254-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

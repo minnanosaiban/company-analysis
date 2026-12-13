@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E34507",
+    "sec_code": "4425",
+    "company_name": "Ｋｕｄａｎ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TKFR"
+  },
+  "financials": {
+    "net_sales": 490952000,
+    "ordinary_income": -50494000,
+    "net_income": -69918000,
+    "comprehensive_income": -433328000,
+    "eps": -7.88,
+    "operating_cf": -490837000,
+    "investing_cf": -432784000,
+    "financing_cf": 1759564000,
+    "net_assets": 2090813000,
+    "total_assets": 2378416000,
+    "bps": 203.15,
+    "cash_end": 1719733000,
+    "equity_ratio": 0.879,
+    "gross_profit": 439000000,
+    "operating_income": -527176000,
+    "income_tax_expense": 1174000,
+    "interest_bearing_debt_current": 200000000,
+    "capex_ppe": -18249000,
+    "current_assets": 1953600000,
+    "current_liabilities": 280887000,
+    "noncurrent_assets": 424815000,
+    "noncurrent_liabilities": 6716000,
+    "inventories": 12522000,
+    "ppe": 0,
+    "investment_securities": 400000000,
+    "treasury_stock": -1704000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34507-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

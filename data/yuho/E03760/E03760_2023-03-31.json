@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03760",
+    "sec_code": "8613",
+    "company_name": "丸三証券株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TPBA"
+  },
+  "financials": {
+    "ordinary_income": 852000000,
+    "net_income": 778000000,
+    "comprehensive_income": 523000000,
+    "eps": 11.86,
+    "eps_diluted": 11.85,
+    "dps": 12,
+    "operating_cf": 10994000000,
+    "investing_cf": -4603000000,
+    "financing_cf": -1561000000,
+    "net_assets": 46086000000,
+    "total_assets": 67601000000,
+    "bps": 700.13,
+    "cash_end": 30978000000,
+    "equity_ratio": 0.6786,
+    "roe": 0.0168,
+    "per": 36.02,
+    "operating_income": 379000000,
+    "income_tax_expense": 301000000,
+    "interest_bearing_debt_current": 2750000000,
+    "depreciation": 518000000,
+    "current_assets": 51880000000,
+    "current_liabilities": 17591000000,
+    "noncurrent_assets": 15721000000,
+    "noncurrent_liabilities": 3757000000,
+    "ppe": 2660000000,
+    "intangible_assets": 304000000,
+    "investment_securities": 10935000000,
+    "treasury_stock": -970000000,
+    "net_sales": 14931000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03760-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

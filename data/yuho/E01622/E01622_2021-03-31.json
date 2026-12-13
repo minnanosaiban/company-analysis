@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E01622",
+    "sec_code": "6406",
+    "company_name": "フジテック株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-22",
+    "doc_id": "S100R1YD"
+  },
+  "financials": {
+    "net_sales": 169573000000,
+    "ordinary_income": 14633000000,
+    "net_income": 9287000000,
+    "comprehensive_income": 11003000000,
+    "eps": 114.52,
+    "eps_diluted": 114.46,
+    "dps": 60,
+    "operating_cf": 21542000000,
+    "investing_cf": -7955000000,
+    "financing_cf": -5866000000,
+    "net_assets": 125264000000,
+    "total_assets": 205196000000,
+    "bps": 1385.45,
+    "cash_end": 35840000000,
+    "equity_ratio": 0.548,
+    "roe": 0.085,
+    "per": 20.59
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01622-000_2023-03-31_01_2023-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

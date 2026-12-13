@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04381",
+    "sec_code": "－",
+    "company_name": "株式会社秋田放送",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YB1X"
+  },
+  "financials": {
+    "dps": 100,
+    "net_sales": 4013109000,
+    "ordinary_income": -9169000,
+    "eps": 590,
+    "operating_cf": 414514000,
+    "investing_cf": -596516000,
+    "financing_cf": -234520000,
+    "net_assets": 1699266000,
+    "total_assets": 7142222000,
+    "bps": 36940,
+    "cash_end": 1646183000,
+    "equity_ratio": 0.238,
+    "roe": 0.0161,
+    "gross_profit": 1777160000,
+    "operating_income": -45257000,
+    "income_tax_expense": 2017000,
+    "interest_bearing_debt_current": 90000000,
+    "interest_bearing_debt_noncurrent": 3723952000,
+    "current_portion_lt_loans": 196008000,
+    "lease_liabilities_current": 7860000,
+    "lease_liabilities_noncurrent": 14431000,
+    "depreciation": 514747000,
+    "capex_ppe": -111283000,
+    "capex_intangible": -3541000,
+    "current_assets": 2995336000,
+    "current_liabilities": 798472000,
+    "noncurrent_assets": 4146886000,
+    "noncurrent_liabilities": 4644484000,
+    "ppe": 3065489000,
+    "intangible_assets": 25600000,
+    "investment_securities": 1012448000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04381-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

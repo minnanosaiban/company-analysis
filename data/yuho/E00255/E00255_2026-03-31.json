@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E00255",
+    "sec_code": "1793",
+    "company_name": "株式会社大本組",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YI8J"
+  },
+  "financials": {
+    "dps": 50,
+    "net_sales": 87448000000,
+    "ordinary_income": 2708000000,
+    "eps": 71.33,
+    "operating_cf": -5114000000,
+    "investing_cf": -620000000,
+    "financing_cf": 2445000000,
+    "net_assets": 68700000000,
+    "total_assets": 103574000000,
+    "bps": 2701.11,
+    "cash_end": 6888000000,
+    "equity_ratio": 0.663,
+    "roe": 0.0272,
+    "per": 23.83,
+    "gross_profit": 8705000000,
+    "operating_income": 2362000000,
+    "income_tax_expense": 1043000000,
+    "interest_bearing_debt_current": 6500000000,
+    "depreciation": 498000000,
+    "capex_ppe": -411000000,
+    "capex_intangible": -207000000,
+    "current_assets": 76039000000,
+    "current_liabilities": 27329000000,
+    "noncurrent_assets": 27535000000,
+    "noncurrent_liabilities": 7545000000,
+    "ppe": 8200000000,
+    "intangible_assets": 289000000,
+    "investment_securities": 14280000000,
+    "treasury_stock": -1530000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00255-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

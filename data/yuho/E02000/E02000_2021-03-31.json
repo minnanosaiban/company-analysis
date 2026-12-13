@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02000",
+    "sec_code": "6416",
+    "company_name": "桂川電機株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-29",
+    "doc_id": "S100R11Q"
+  },
+  "financials": {
+    "net_sales": 5575936000,
+    "ordinary_income": -963678000,
+    "net_income": -745409000,
+    "comprehensive_income": -618215000,
+    "eps": -486.55,
+    "operating_cf": -364311000,
+    "investing_cf": 730705000,
+    "financing_cf": -6767000,
+    "net_assets": 4646470000,
+    "total_assets": 6482307000,
+    "bps": 3032.88,
+    "cash_end": 1952777000,
+    "equity_ratio": 0.7168,
+    "roe": -0.1459
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02000-000_2023-03-31_01_2023-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

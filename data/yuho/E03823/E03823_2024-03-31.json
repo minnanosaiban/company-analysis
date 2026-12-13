@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E03823",
+    "sec_code": "－",
+    "company_name": "東京海上日動火災保険株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TP1B"
+  },
+  "financials": {
+    "ordinary_income": 782822000000,
+    "net_income": 652865000000,
+    "comprehensive_income": 1868476000000,
+    "eps": 421.28,
+    "dps": 209.56,
+    "operating_cf": 877829000000,
+    "investing_cf": -686005000000,
+    "financing_cf": -188938000000,
+    "net_assets": 5094058000000,
+    "total_assets": 21536779000000,
+    "bps": 3178.44,
+    "cash_end": 855704000000,
+    "equity_ratio": 0.2287,
+    "roe": 0.16,
+    "bonds_payable": 224404000000,
+    "depreciation": 117532000000,
+    "capex_ppe": -18725000000,
+    "ppe": 373846000000,
+    "goodwill": 372624000000,
+    "intangible_assets": 1115834000000,
+    "noncontrolling_interests": 168448000000,
+    "ordinary_revenue": 6555274000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03823-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

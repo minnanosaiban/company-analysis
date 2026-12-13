@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E27530",
+    "sec_code": "6248",
+    "company_name": "株式会社横田製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TOX4"
+  },
+  "financials": {
+    "dps": 50,
+    "net_sales": 2049864000,
+    "ordinary_income": 369145000,
+    "eps": 146.03,
+    "operating_cf": 290433000,
+    "investing_cf": -57853000,
+    "financing_cf": -116640000,
+    "net_assets": 2692317000,
+    "total_assets": 3277715000,
+    "bps": 1451.27,
+    "cash_end": 1552121000,
+    "equity_ratio": 0.821,
+    "roe": 0.104,
+    "per": 9.3,
+    "gross_profit": 927865000,
+    "operating_income": 364983000,
+    "income_tax_expense": 114188000,
+    "lease_liabilities_current": 1133000,
+    "lease_liabilities_noncurrent": 4535000,
+    "depreciation": 50894000,
+    "capex_ppe": -41949000,
+    "capex_intangible": -15790000,
+    "current_assets": 2524078000,
+    "current_liabilities": 478249000,
+    "noncurrent_assets": 753637000,
+    "noncurrent_liabilities": 107148000,
+    "ppe": 556971000,
+    "intangible_assets": 58184000,
+    "treasury_stock": -22119000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27530-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

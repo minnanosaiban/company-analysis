@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05624",
+    "sec_code": "2120",
+    "company_name": "株式会社LIFULL",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SJ17"
+  },
+  "financials": {
+    "dps": 3.62,
+    "net_sales": 35857000000,
+    "net_income": -5901000000,
+    "comprehensive_income": -4496000000,
+    "net_assets": 28413000000,
+    "total_assets": 45887000000,
+    "equity_ratio": 0.619,
+    "bps": 215.61,
+    "eps": -44.78,
+    "roe": -0.191,
+    "operating_cf": 1287000000,
+    "investing_cf": -1068000000,
+    "financing_cf": -3291000000,
+    "cash_end": 13145000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05624-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

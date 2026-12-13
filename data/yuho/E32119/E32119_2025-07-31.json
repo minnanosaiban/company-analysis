@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E32119",
+    "sec_code": "2424",
+    "company_name": "株式会社ブラス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-10-28",
+    "doc_id": "S100WX02"
+  },
+  "financials": {
+    "net_sales": 13562102000,
+    "ordinary_income": 765093000,
+    "net_income": 412428000,
+    "comprehensive_income": 409153000,
+    "eps": 77.54,
+    "dps": 8,
+    "operating_cf": 1908894000,
+    "investing_cf": -833876000,
+    "financing_cf": -436235000,
+    "net_assets": 4155054000,
+    "total_assets": 11411573000,
+    "bps": 781.22,
+    "cash_end": 2234187000,
+    "equity_ratio": 0.364,
+    "roe": 0.104,
+    "per": 8.78,
+    "gross_profit": 9165526000,
+    "operating_income": 751976000,
+    "income_tax_expense": 290423000,
+    "interest_bearing_debt_noncurrent": 2743461000,
+    "current_portion_lt_loans": 1115335000,
+    "depreciation": 787380000,
+    "capex_ppe": -667113000,
+    "capex_intangible": -5787000,
+    "current_assets": 2769184000,
+    "current_liabilities": 3529035000,
+    "noncurrent_assets": 8642235000,
+    "noncurrent_liabilities": 3727483000,
+    "ppe": 6683474000,
+    "intangible_assets": 48894000,
+    "treasury_stock": -309910000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32119-000_2025-07-31_01_2025-10-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

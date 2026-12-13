@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05161",
+    "sec_code": "4824",
+    "company_name": "株式会社メディアシーク",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-10-26",
+    "doc_id": "S100S2AB"
+  },
+  "financials": {
+    "net_sales": 887076000,
+    "ordinary_income": 74931000,
+    "net_income": 55209000,
+    "comprehensive_income": -823933000,
+    "eps": 5.67,
+    "dps": 1,
+    "operating_cf": -18369000,
+    "investing_cf": -533067000,
+    "financing_cf": 18915000,
+    "net_assets": 3104428000,
+    "total_assets": 3772084000,
+    "bps": 316.48,
+    "cash_end": 616945000,
+    "equity_ratio": 0.817,
+    "roe": 0.016,
+    "per": 58.24,
+    "gross_profit": 338745000,
+    "operating_income": 40950000,
+    "income_tax_expense": 22977000,
+    "interest_bearing_debt_noncurrent": 88631000,
+    "current_portion_lt_loans": 49612000,
+    "depreciation": 9759000,
+    "capex_ppe": -31422000,
+    "current_assets": 766364000,
+    "current_liabilities": 123523000,
+    "noncurrent_assets": 3005720000,
+    "noncurrent_liabilities": 544132000,
+    "ppe": 35402000,
+    "investment_securities": 2898992000,
+    "treasury_stock": -39724000,
+    "noncontrolling_interests": 20842000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05161-000_2023-07-31_01_2023-10-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

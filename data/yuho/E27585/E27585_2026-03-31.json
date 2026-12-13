@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E27585",
+    "sec_code": "4978",
+    "company_name": "株式会社リプロセル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-26",
+    "doc_id": "S100YLVF"
+  },
+  "financials": {
+    "net_sales": 2233519000,
+    "ordinary_income": -581333000,
+    "net_income": -591693000,
+    "comprehensive_income": -200665000,
+    "eps": -6.25,
+    "operating_cf": -383526000,
+    "investing_cf": 57940000,
+    "net_assets": 8846726000,
+    "total_assets": 9652315000,
+    "bps": 93.09,
+    "cash_end": 2603703000,
+    "equity_ratio": 0.917,
+    "gross_profit": 1015356000,
+    "operating_income": -860064000,
+    "income_tax_expense": 4305000,
+    "depreciation": 72251000,
+    "capex_ppe": -98222000,
+    "current_assets": 7329361000,
+    "current_liabilities": 617234000,
+    "noncurrent_assets": 2322954000,
+    "noncurrent_liabilities": 188354000,
+    "ppe": 282409000,
+    "goodwill": 5426000,
+    "intangible_assets": 13847000,
+    "investment_securities": 1914189000,
+    "treasury_stock": -916000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27585-000_2026-03-31_01_2026-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

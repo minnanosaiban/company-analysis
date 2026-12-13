@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E01940",
+    "sec_code": "6846",
+    "company_name": "株式会社中央製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W6P2"
+  },
+  "financials": {
+    "dps": 42,
+    "net_sales": 4889000000,
+    "ordinary_income": 245000000,
+    "eps": 286.28,
+    "operating_cf": 530000000,
+    "investing_cf": -203000000,
+    "financing_cf": -26000000,
+    "net_assets": 2356000000,
+    "total_assets": 5009000000,
+    "bps": 3049.95,
+    "cash_end": 1366000000,
+    "equity_ratio": 0.47,
+    "roe": 0.097,
+    "per": 4.2,
+    "gross_profit": 1237054000,
+    "operating_income": 235804000,
+    "income_tax_expense": 48914000,
+    "interest_bearing_debt_current": 740000000,
+    "depreciation": 51456000,
+    "capex_ppe": -244890000,
+    "current_assets": 3750767000,
+    "current_liabilities": 2293228000,
+    "noncurrent_assets": 1259081000,
+    "noncurrent_liabilities": 359932000,
+    "ppe": 522405000,
+    "intangible_assets": 19609000,
+    "investment_securities": 317921000,
+    "treasury_stock": -17076000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01940-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01325",
+    "sec_code": "5900",
+    "company_name": "株式会社ダイケン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-29",
+    "doc_id": "S100Y6RH"
+  },
+  "financials": {
+    "net_sales": 11567552000,
+    "ordinary_income": 305308000,
+    "net_income": 296043000,
+    "comprehensive_income": 487978000,
+    "eps": 53.99,
+    "dps": 20,
+    "operating_cf": 535159000,
+    "investing_cf": -819021000,
+    "financing_cf": -109433000,
+    "net_assets": 13687029000,
+    "total_assets": 16932685000,
+    "bps": 2496.09,
+    "cash_end": 2569821000,
+    "equity_ratio": 0.808,
+    "roe": 0.022,
+    "per": 15.35,
+    "gross_profit": 3623130000,
+    "operating_income": 257423000,
+    "income_tax_expense": 190306000,
+    "depreciation": 386518000,
+    "capex_ppe": -596928000,
+    "capex_intangible": -34358000,
+    "current_assets": 10119964000,
+    "current_liabilities": 2834718000,
+    "noncurrent_assets": 6812720000,
+    "noncurrent_liabilities": 410936000,
+    "trade_payables": 578299000,
+    "ppe": 5153738000,
+    "intangible_assets": 127603000,
+    "investment_securities": 1250830000,
+    "treasury_stock": -329763000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01325-000_2026-02-28_01_2026-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

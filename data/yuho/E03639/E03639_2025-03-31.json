@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E03639",
+    "sec_code": "8550",
+    "company_name": "株式会社栃木銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W1SX"
+  },
+  "financials": {
+    "ordinary_income": -23641000000,
+    "net_income": -22328000000,
+    "comprehensive_income": 2004000000,
+    "eps": -215.45,
+    "dps": 7,
+    "operating_cf": -97699000000,
+    "investing_cf": 210553000000,
+    "financing_cf": -672000000,
+    "net_assets": 153093000000,
+    "total_assets": 3333907000000,
+    "bps": 1461.32,
+    "cash_end": 684471000000,
+    "equity_ratio": 0.0454,
+    "roe": -0.148,
+    "income_tax_expense": 374000000,
+    "depreciation": 1376000000,
+    "capex_ppe": -5982000000,
+    "capex_intangible": -303000000,
+    "ppe": 25168000000,
+    "intangible_assets": 1152000000,
+    "treasury_stock": -2288000000,
+    "noncontrolling_interests": 1604000000,
+    "ordinary_revenue": 45087000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03639-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

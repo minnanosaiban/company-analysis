@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E39928",
+    "sec_code": "245A",
+    "company_name": "株式会社ＩＮＧＳ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-29",
+    "doc_id": "S100UVCX"
+  },
+  "financials": {
+    "net_sales": 5261600000,
+    "ordinary_income": 265855000,
+    "eps": 34.11,
+    "operating_cf": 397928000,
+    "investing_cf": -394496000,
+    "financing_cf": 68863000,
+    "net_assets": 484355000,
+    "total_assets": 2892593000,
+    "bps": 242.18,
+    "cash_end": 661441000,
+    "equity_ratio": 0.167,
+    "roe": 0.152,
+    "gross_profit": 3458074000,
+    "operating_income": 283017000,
+    "income_tax_expense": 96599000,
+    "interest_bearing_debt_current": 10000000,
+    "interest_bearing_debt_noncurrent": 931578000,
+    "bonds_payable": 123000000,
+    "current_portion_of_bonds": 121000000,
+    "current_portion_lt_loans": 318027000,
+    "lease_liabilities_current": 2275000,
+    "lease_liabilities_noncurrent": 4361000,
+    "depreciation": 118835000,
+    "capex_ppe": -319505000,
+    "current_assets": 917524000,
+    "current_liabilities": 1020395000,
+    "noncurrent_assets": 1966415000,
+    "noncurrent_liabilities": 1387842000,
+    "ppe": 947493000,
+    "goodwill": 451499000,
+    "intangible_assets": 560947000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39928-000_2024-08-31_01_2024-11-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

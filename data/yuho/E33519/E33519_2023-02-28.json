@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E33519",
+    "sec_code": "3996",
+    "company_name": "サインポスト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-31",
+    "doc_id": "S100TIB8"
+  },
+  "financials": {
+    "net_sales": 2574056000,
+    "ordinary_income": -119454000,
+    "eps": -10.38,
+    "operating_cf": -184572000,
+    "investing_cf": -1178000,
+    "financing_cf": 169799000,
+    "net_assets": 1416577000,
+    "total_assets": 2395621000,
+    "bps": 110.87,
+    "cash_end": 1316189000,
+    "equity_ratio": 0.591,
+    "roe": -0.09,
+    "gross_profit": 699048000,
+    "operating_income": -110656000,
+    "income_tax_expense": 4730000,
+    "interest_bearing_debt_noncurrent": 64447000,
+    "bonds_payable": 220000000,
+    "current_portion_of_bonds": 80000000,
+    "current_portion_lt_loans": 74300000,
+    "depreciation": 15000,
+    "capex_ppe": -473000,
+    "current_assets": 1794223000,
+    "current_liabilities": 577049000,
+    "noncurrent_assets": 601398000,
+    "noncurrent_liabilities": 401994000,
+    "ppe": 0,
+    "intangible_assets": 0,
+    "investment_securities": 7193000,
+    "treasury_stock": -947000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33519-000_2024-02-29_01_2024-05-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

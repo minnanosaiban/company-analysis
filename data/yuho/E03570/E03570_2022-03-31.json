@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E03570",
+    "sec_code": "－",
+    "company_name": "株式会社静岡銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-19",
+    "doc_id": "S100QYY1"
+  },
+  "financials": {
+    "ordinary_income": 54219000000,
+    "net_income": 41635000000,
+    "comprehensive_income": 7300000000,
+    "eps": 73.27,
+    "eps_diluted": 70.54,
+    "dps": 26,
+    "operating_cf": 731100000000,
+    "investing_cf": -494773000000,
+    "financing_cf": -23825000000,
+    "net_assets": 1088247000000,
+    "total_assets": 14918227000000,
+    "bps": 1925.98,
+    "cash_end": 2129843000000,
+    "equity_ratio": 0.0728,
+    "roe": 0.038,
+    "per": 11.77,
+    "income_tax_expense": 15730000000,
+    "bonds_payable": 37118000000,
+    "depreciation": 19460000000,
+    "capex_ppe": -4518000000,
+    "capex_intangible": -9522000000,
+    "ppe": 54790000000,
+    "intangible_assets": 46574000000,
+    "treasury_stock": -29030000000,
+    "noncontrolling_interests": 1388000000,
+    "ordinary_revenue": 241600000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03570-000_2023-03-31_01_2023-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

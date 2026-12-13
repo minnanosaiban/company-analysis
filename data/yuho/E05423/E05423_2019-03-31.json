@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E05423",
+    "sec_code": "2412",
+    "company_name": "株式会社ベネフィット・ワン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-30",
+    "doc_id": "S100RAJA"
+  },
+  "financials": {
+    "net_sales": 34461000000,
+    "ordinary_income": 7707000000,
+    "net_income": 5176000000,
+    "comprehensive_income": 5089000000,
+    "eps": 32.05,
+    "dps": 25,
+    "operating_cf": 5628000000,
+    "investing_cf": -844000000,
+    "financing_cf": -2387000000,
+    "net_assets": 19882000000,
+    "total_assets": 34774000000,
+    "bps": 123.03,
+    "cash_end": 17328000000,
+    "equity_ratio": 0.571,
+    "roe": 0.28,
+    "per": 67.8
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05423-000_2023-03-31_01_2023-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

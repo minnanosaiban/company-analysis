@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E32400",
+    "sec_code": "6194",
+    "company_name": "株式会社アトラエ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-17",
+    "doc_id": "S100XAZ6"
+  },
+  "financials": {
+    "dps": 31,
+    "net_sales": 7634032000,
+    "ordinary_income": 1812734000,
+    "eps": 49.34,
+    "eps_diluted": 49.34,
+    "operating_cf": 1868794000,
+    "investing_cf": -457324000,
+    "financing_cf": -1613090000,
+    "net_assets": 5197089000,
+    "total_assets": 7217962000,
+    "bps": 190.61,
+    "cash_end": 4160593000,
+    "equity_ratio": 0.603,
+    "roe": 0.26,
+    "per": 15.63,
+    "gross_profit": 7380677000,
+    "operating_income": 1853356000,
+    "income_tax_expense": 533028000,
+    "interest_bearing_debt_current": 500000000,
+    "depreciation": 33991000,
+    "capex_ppe": -110729000,
+    "current_assets": 5034006000,
+    "current_liabilities": 2020872000,
+    "noncurrent_assets": 2183955000,
+    "ppe": 247790000,
+    "investment_securities": 1101394000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32400-000_2025-09-30_01_2025-12-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E00745",
+    "sec_code": "2388",
+    "company_name": "株式会社ウェッジホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-26",
+    "doc_id": "S100XDIK"
+  },
+  "financials": {
+    "net_sales": 816181000,
+    "ordinary_income": -297480000,
+    "net_income": -226643000,
+    "comprehensive_income": -106181000,
+    "eps": -5.34,
+    "operating_cf": -16073000,
+    "investing_cf": 1172131000,
+    "financing_cf": -9856000,
+    "net_assets": 2970605000,
+    "total_assets": 3684956000,
+    "bps": 68.39,
+    "cash_end": 1657300000,
+    "equity_ratio": 0.788,
+    "roe": -0.077,
+    "gross_profit": 283483000,
+    "operating_income": -91283000,
+    "income_tax_expense": 28945000,
+    "interest_bearing_debt_current": 2897000,
+    "interest_bearing_debt_noncurrent": 50079000,
+    "depreciation": 1245000,
+    "current_assets": 2946180000,
+    "current_liabilities": 256737000,
+    "noncurrent_assets": 738775000,
+    "noncurrent_liabilities": 457613000,
+    "trade_receivables": 111205000,
+    "trade_payables": 23168000,
+    "ppe": 4862000,
+    "intangible_assets": 494000,
+    "treasury_stock": -40961000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00745-000_2025-09-30_01_2025-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

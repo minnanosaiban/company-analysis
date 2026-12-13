@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00715",
+    "sec_code": "7901",
+    "company_name": "株式会社マツモト",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-07-22",
+    "doc_id": "S100YRR3"
+  },
+  "financials": {
+    "net_sales": 2126156000,
+    "ordinary_income": -84893000,
+    "eps": 137.76,
+    "operating_cf": -281372000,
+    "investing_cf": 450971000,
+    "financing_cf": 287233000,
+    "net_assets": 996426000,
+    "total_assets": 2367178000,
+    "bps": 880.19,
+    "cash_end": 676676000,
+    "equity_ratio": 0.421,
+    "roe": 0.172,
+    "per": 7.2,
+    "gross_profit": 351457000,
+    "operating_income": -159327000,
+    "income_tax_expense": 1779000,
+    "interest_bearing_debt_current": 200000000,
+    "interest_bearing_debt_noncurrent": 32120000,
+    "bonds_payable": 200000000,
+    "current_portion_lt_loans": 7152000,
+    "lease_liabilities_current": 46517000,
+    "lease_liabilities_noncurrent": 210989000,
+    "depreciation": 29571000,
+    "capex_ppe": -33939000,
+    "current_assets": 1084146000,
+    "current_liabilities": 732956000,
+    "noncurrent_assets": 1283031000,
+    "noncurrent_liabilities": 637795000,
+    "ppe": 1007477000,
+    "investment_securities": 145199000,
+    "treasury_stock": -18075000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00715-000_2026-04-30_01_2026-07-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

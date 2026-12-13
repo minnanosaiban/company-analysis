@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00221",
+    "sec_code": "1879",
+    "company_name": "新日本建設株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YHI2"
+  },
+  "financials": {
+    "net_sales": 138428000000,
+    "ordinary_income": 20771000000,
+    "net_income": 15224000000,
+    "comprehensive_income": 15744000000,
+    "eps": 260.3,
+    "dps": 67,
+    "operating_cf": 17244000000,
+    "investing_cf": -7555000000,
+    "financing_cf": -3517000000,
+    "net_assets": 134547000000,
+    "total_assets": 185296000000,
+    "bps": 2300.37,
+    "cash_end": 54824000000,
+    "equity_ratio": 0.726,
+    "roe": 0.119,
+    "per": 7.4,
+    "gross_profit": 25616000000,
+    "operating_income": 20405000000,
+    "income_tax_expense": 5675000000,
+    "depreciation": 483000000,
+    "capex_ppe": -526000000,
+    "capex_intangible": -25000000,
+    "current_assets": 170623000000,
+    "current_liabilities": 48669000000,
+    "noncurrent_assets": 14672000000,
+    "noncurrent_liabilities": 2078000000,
+    "ppe": 10566000000,
+    "intangible_assets": 105000000,
+    "investment_securities": 1972000000,
+    "treasury_stock": -575000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00221-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

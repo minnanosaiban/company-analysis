@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03557",
+    "sec_code": "8337",
+    "company_name": "株式会社千葉興業銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TQQ4"
+  },
+  "financials": {
+    "ordinary_income": 6725000000,
+    "net_income": 4530000000,
+    "comprehensive_income": -1717000000,
+    "eps": 51.75,
+    "eps_diluted": 20.27,
+    "dps": 3,
+    "operating_cf": -17954000000,
+    "investing_cf": 6526000000,
+    "financing_cf": -3998000000,
+    "net_assets": 166892000000,
+    "total_assets": 2851390000000,
+    "bps": 1687.69,
+    "cash_end": 132233000000,
+    "equity_ratio": 0.0573,
+    "roe": 0.0272,
+    "per": 4.88,
+    "ordinary_revenue": 50391000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03557-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

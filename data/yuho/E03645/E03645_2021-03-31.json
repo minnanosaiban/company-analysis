@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03645",
+    "sec_code": "8537",
+    "company_name": "株式会社大光銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TQJA"
+  },
+  "financials": {
+    "ordinary_income": 2576000000,
+    "net_income": 1571000000,
+    "comprehensive_income": 7107000000,
+    "eps": 165.92,
+    "eps_diluted": 163.89,
+    "dps": 50,
+    "operating_cf": 143439000000,
+    "investing_cf": -1667000000,
+    "financing_cf": -736000000,
+    "net_assets": 79679000000,
+    "total_assets": 1709198000000,
+    "bps": 8399.14,
+    "cash_end": 231901000000,
+    "equity_ratio": 0.0462,
+    "roe": 0.0207,
+    "per": 9.07,
+    "ordinary_revenue": 22117000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03645-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

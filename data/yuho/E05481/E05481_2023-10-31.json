@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E05481",
+    "sec_code": "9425",
+    "company_name": "日本テレホン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-31",
+    "doc_id": "S100SOO5"
+  },
+  "financials": {
+    "net_sales": 4089201000,
+    "ordinary_income": -204118000,
+    "eps": -14.14,
+    "operating_cf": -381052000,
+    "investing_cf": 245816000,
+    "financing_cf": 560165000,
+    "net_assets": 1051961000,
+    "total_assets": 1917619000,
+    "bps": 183.56,
+    "cash_end": 1090394000,
+    "equity_ratio": 0.548,
+    "roe": -0.074,
+    "gross_profit": 452616000,
+    "operating_income": -185344000,
+    "income_tax_expense": 3245000,
+    "interest_bearing_debt_current": 600000000,
+    "interest_bearing_debt_noncurrent": 73346000,
+    "current_portion_lt_loans": 39996000,
+    "depreciation": 2491000,
+    "current_assets": 1891898000,
+    "current_liabilities": 745945000,
+    "noncurrent_assets": 25720000,
+    "noncurrent_liabilities": 119711000,
+    "ppe": 4467000,
+    "treasury_stock": -9000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05481-000_2023-10-31_01_2024-01-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E31321",
+    "sec_code": "3224",
+    "company_name": "株式会社ゼネラル・オイスター",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXU4"
+  },
+  "financials": {
+    "net_sales": 3579252000,
+    "ordinary_income": -157131000,
+    "net_income": -106971000,
+    "comprehensive_income": -142255000,
+    "eps": -38.5,
+    "operating_cf": -37886000,
+    "investing_cf": -7057000,
+    "financing_cf": 36953000,
+    "net_assets": 272416000,
+    "total_assets": 1565850000,
+    "bps": 76.66,
+    "cash_end": 123626000,
+    "equity_ratio": 0.139,
+    "roe": -0.479
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31321-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

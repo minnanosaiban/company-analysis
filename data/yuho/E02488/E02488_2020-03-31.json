@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E02488",
+    "sec_code": "6257",
+    "company_name": "株式会社藤商事",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TUED"
+  },
+  "financials": {
+    "net_sales": 25172000000,
+    "ordinary_income": -2279000000,
+    "net_income": -4719000000,
+    "comprehensive_income": -4603000000,
+    "eps": -210.74,
+    "dps": 50,
+    "operating_cf": 1854000000,
+    "investing_cf": -1724000000,
+    "financing_cf": -1119000000,
+    "net_assets": 40006000000,
+    "total_assets": 46657000000,
+    "bps": 1786.35,
+    "cash_end": 20821000000,
+    "equity_ratio": 0.857,
+    "roe": -0.11
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02488-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

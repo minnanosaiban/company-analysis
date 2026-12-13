@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E26095",
+    "sec_code": "3169",
+    "company_name": "株式会社ミサワ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-04-24",
+    "doc_id": "S100Y0VC"
+  },
+  "financials": {
+    "dps": 8,
+    "net_sales": 12159248000,
+    "ordinary_income": 253104000,
+    "eps": 17.65,
+    "operating_cf": 631152000,
+    "investing_cf": -534154000,
+    "financing_cf": 158030000,
+    "net_assets": 3240816000,
+    "total_assets": 5517193000,
+    "bps": 458.94,
+    "cash_end": 1358685000,
+    "equity_ratio": 0.587,
+    "roe": 0.039,
+    "per": 35.9,
+    "gross_profit": 6198908000,
+    "operating_income": 235723000,
+    "income_tax_expense": 88947000,
+    "interest_bearing_debt_noncurrent": 216229000,
+    "current_portion_lt_loans": 85020000,
+    "depreciation": 122821000,
+    "capex_ppe": -157820000,
+    "capex_intangible": -364037000,
+    "current_assets": 3743110000,
+    "current_liabilities": 1990903000,
+    "noncurrent_assets": 1774082000,
+    "noncurrent_liabilities": 285474000,
+    "ppe": 431109000,
+    "intangible_assets": 527783000,
+    "treasury_stock": -31202000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26095-000_2026-01-31_01_2026-04-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

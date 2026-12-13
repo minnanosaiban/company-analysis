@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E34335",
+    "sec_code": "4421",
+    "company_name": "株式会社ディ・アイ・システム",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SIBE"
+  },
+  "financials": {
+    "net_sales": 4656418000,
+    "ordinary_income": 207588000,
+    "net_income": 149234000,
+    "comprehensive_income": 150385000,
+    "eps": 48.9,
+    "eps_diluted": 48.73,
+    "dps": 12.5,
+    "operating_cf": 191548000,
+    "investing_cf": -19411000,
+    "financing_cf": -45712000,
+    "net_assets": 1062200000,
+    "total_assets": 2063797000,
+    "bps": 335.51,
+    "cash_end": 888423000,
+    "equity_ratio": 0.4966,
+    "roe": 0.1541,
+    "per": 20.42
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34335-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

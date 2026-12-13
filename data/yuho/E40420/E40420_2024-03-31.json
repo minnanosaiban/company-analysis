@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E40420",
+    "sec_code": "331A",
+    "company_name": "株式会社メディックス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-26",
+    "doc_id": "S100W570"
+  },
+  "financials": {
+    "dps": 400,
+    "net_sales": 4179864000,
+    "ordinary_income": 804600000,
+    "eps": 64.85,
+    "operating_cf": 675834000,
+    "investing_cf": 8507000,
+    "financing_cf": -217719000,
+    "net_assets": 2157214000,
+    "total_assets": 5903944000,
+    "bps": 286.48,
+    "cash_end": 2780477000,
+    "equity_ratio": 0.365,
+    "roe": 0.252,
+    "gross_profit": 3737800000,
+    "operating_income": 801626000,
+    "income_tax_expense": 280670000,
+    "interest_bearing_debt_noncurrent": 111000000,
+    "current_portion_lt_loans": 229000000,
+    "lease_liabilities_current": 2473000,
+    "lease_liabilities_noncurrent": 11016000,
+    "depreciation": 41252000,
+    "capex_ppe": -35122000,
+    "capex_intangible": -8995000,
+    "current_assets": 5175257000,
+    "current_liabilities": 3125057000,
+    "noncurrent_assets": 728686000,
+    "noncurrent_liabilities": 621672000,
+    "ppe": 132454000,
+    "intangible_assets": 34806000,
+    "investment_securities": 27075000,
+    "treasury_stock": -16239000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40420-000_2025-03-31_01_2025-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

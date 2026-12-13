@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E34800",
+    "sec_code": "7804",
+    "company_name": "株式会社ビーアンドピー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-01-29",
+    "doc_id": "S100V58Y"
+  },
+  "financials": {
+    "dps": 60,
+    "net_sales": 3536204000,
+    "ordinary_income": 551262000,
+    "eps": 171.24,
+    "eps_diluted": 169.66,
+    "operating_cf": 442083000,
+    "investing_cf": -102445000,
+    "financing_cf": -95282000,
+    "net_assets": 3426229000,
+    "total_assets": 4136729000,
+    "bps": 1493.83,
+    "cash_end": 2983032000,
+    "equity_ratio": 0.8282,
+    "roe": 0.1197,
+    "per": 9.99,
+    "gross_profit": 1561915000,
+    "operating_income": 550518000,
+    "income_tax_expense": 176613000,
+    "depreciation": 66642000,
+    "capex_ppe": -87126000,
+    "capex_intangible": -14806000,
+    "current_assets": 3800264000,
+    "current_liabilities": 558319000,
+    "noncurrent_assets": 336465000,
+    "noncurrent_liabilities": 152180000,
+    "ppe": 122144000,
+    "goodwill": 9688000,
+    "intangible_assets": 28943000,
+    "treasury_stock": -15994000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34800-000_2024-10-31_01_2025-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

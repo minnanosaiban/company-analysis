@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E02016",
+    "sec_code": "6898",
+    "company_name": "トミタ電機株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-04-24",
+    "doc_id": "S100Y0O4"
+  },
+  "financials": {
+    "net_sales": 1603226000,
+    "ordinary_income": -27837000,
+    "net_income": 123761000,
+    "comprehensive_income": 111990000,
+    "eps": 151.82,
+    "operating_cf": -117125000,
+    "investing_cf": -26836000,
+    "financing_cf": 15068000,
+    "net_assets": 3981571000,
+    "total_assets": 4659965000,
+    "bps": 4874.05,
+    "cash_end": 1112273000,
+    "equity_ratio": 0.854,
+    "roe": 0.0316,
+    "per": 24.37,
+    "gross_profit": 414738000,
+    "operating_income": -61453000,
+    "income_tax_expense": 3499000,
+    "depreciation": 48527000,
+    "capex_ppe": -20371000,
+    "current_assets": 2456658000,
+    "current_liabilities": 259092000,
+    "noncurrent_assets": 2203307000,
+    "noncurrent_liabilities": 419301000,
+    "trade_receivables": 353611000,
+    "ppe": 2096418000,
+    "intangible_assets": 41366000,
+    "investment_securities": 63551000,
+    "treasury_stock": -125000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02016-000_2026-01-31_01_2026-04-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

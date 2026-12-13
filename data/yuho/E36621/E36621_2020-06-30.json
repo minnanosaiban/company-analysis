@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E36621",
+    "sec_code": "7369",
+    "company_name": "株式会社メイホーホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-30",
+    "doc_id": "S100UGIO"
+  },
+  "financials": {
+    "net_sales": 5233755000,
+    "ordinary_income": 322756000,
+    "net_income": 210304000,
+    "comprehensive_income": 210292000,
+    "eps": 175.25,
+    "operating_cf": -99299000,
+    "investing_cf": 6894000,
+    "financing_cf": -47750000,
+    "net_assets": 728431000,
+    "total_assets": 2483561000,
+    "bps": 607.03,
+    "cash_end": 239428000,
+    "equity_ratio": 0.2933,
+    "roe": 0.3374
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36621-000_2024-06-30_01_2024-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

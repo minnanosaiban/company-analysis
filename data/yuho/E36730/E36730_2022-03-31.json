@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E36730",
+    "sec_code": "7350",
+    "company_name": "株式会社おきなわフィナンシャルグループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVOL"
+  },
+  "financials": {
+    "ordinary_income": 8004000000,
+    "net_income": 5012000000,
+    "comprehensive_income": -96000000,
+    "eps": 211.53,
+    "eps_diluted": 211.12,
+    "dps": 35,
+    "operating_cf": 188081000000,
+    "investing_cf": -48787000000,
+    "financing_cf": -4096000000,
+    "net_assets": 159392000000,
+    "total_assets": 2855256000000,
+    "bps": 6829.18,
+    "cash_end": 590636000000,
+    "equity_ratio": 0.0557,
+    "roe": 0.0313,
+    "per": 9.71,
+    "ordinary_revenue": 50480000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36730-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

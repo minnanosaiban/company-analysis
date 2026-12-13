@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E30746",
+    "sec_code": "7173",
+    "company_name": "株式会社東京きらぼしフィナンシャルグループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TQ1S"
+  },
+  "financials": {
+    "ordinary_income": 30774000000,
+    "net_income": 21150000000,
+    "comprehensive_income": 10983000000,
+    "eps": 693,
+    "eps_diluted": 390.08,
+    "dps": 115,
+    "operating_cf": -38142000000,
+    "investing_cf": 132413000000,
+    "financing_cf": -3318000000,
+    "net_assets": 326972000000,
+    "total_assets": 6742149000000,
+    "bps": 9025.41,
+    "cash_end": 934079000000,
+    "equity_ratio": 0.0484,
+    "roe": 0.0654,
+    "per": 3.78,
+    "income_tax_expense": 7907000000,
+    "bonds_payable": 7008000000,
+    "depreciation": 5582000000,
+    "capex_ppe": -4093000000,
+    "capex_intangible": -4670000000,
+    "ppe": 55971000000,
+    "goodwill": 2985000000,
+    "intangible_assets": 12922000000,
+    "treasury_stock": -1198000000,
+    "noncontrolling_interests": 55000000,
+    "ordinary_revenue": 125291000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30746-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

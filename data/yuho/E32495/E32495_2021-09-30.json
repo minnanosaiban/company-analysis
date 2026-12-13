@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E32495",
+    "sec_code": "6200",
+    "company_name": "株式会社インソース",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-18",
+    "doc_id": "S100SHDR"
+  },
+  "financials": {
+    "net_sales": 7501115000,
+    "ordinary_income": 2416638000,
+    "net_income": 1571200000,
+    "comprehensive_income": 1573886000,
+    "eps": 18.71,
+    "eps_diluted": 18.7,
+    "dps": 15.5,
+    "operating_cf": 2356950000,
+    "investing_cf": -1544804000,
+    "financing_cf": -408168000,
+    "net_assets": 4500424000,
+    "total_assets": 6766705000,
+    "bps": 26.73,
+    "cash_end": 2624111000,
+    "equity_ratio": 0.665,
+    "roe": 0.426,
+    "per": 58.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32495-000_2023-09-30_01_2023-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

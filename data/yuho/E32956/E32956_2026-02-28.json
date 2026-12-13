@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E32956",
+    "sec_code": "3977",
+    "company_name": "フュージョン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-27",
+    "doc_id": "S100Y6LQ"
+  },
+  "financials": {
+    "net_sales": 1490439000,
+    "ordinary_income": 15914000,
+    "eps": 0.95,
+    "operating_cf": 18482000,
+    "investing_cf": -29414000,
+    "financing_cf": -49863000,
+    "net_assets": 363295000,
+    "total_assets": 687135000,
+    "bps": 249.48,
+    "cash_end": 307250000,
+    "equity_ratio": 0.523,
+    "roe": 0.004,
+    "per": 604.17,
+    "gross_profit": 630386000,
+    "operating_income": 17270000,
+    "income_tax_expense": 1027000,
+    "interest_bearing_debt_noncurrent": 116650000,
+    "current_portion_lt_loans": 40008000,
+    "depreciation": 23209000,
+    "capex_ppe": -19551000,
+    "current_assets": 531016000,
+    "current_liabilities": 186156000,
+    "noncurrent_assets": 156118000,
+    "noncurrent_liabilities": 137682000,
+    "ppe": 69268000,
+    "intangible_assets": 20989000,
+    "investment_securities": 36590000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32956-000_2026-02-28_01_2026-05-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

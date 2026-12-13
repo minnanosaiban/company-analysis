@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E34113",
+    "sec_code": "7327",
+    "company_name": "株式会社第四北越フィナンシャルグループ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W200"
+  },
+  "financials": {
+    "ordinary_income": 41112000000,
+    "net_income": 29349000000,
+    "comprehensive_income": -11612000000,
+    "eps": 335.91,
+    "dps": 131,
+    "operating_cf": -255788000000,
+    "investing_cf": 186554000000,
+    "financing_cf": -9431000000,
+    "net_assets": 478870000000,
+    "total_assets": 10977796000000,
+    "bps": 5487.84,
+    "cash_end": 2145045000000,
+    "equity_ratio": 0.0436,
+    "roe": 0.0599,
+    "per": 9.39,
+    "income_tax_expense": 10524000000,
+    "depreciation": 7021000000,
+    "capex_ppe": -2084000000,
+    "capex_intangible": -1892000000,
+    "ppe": 54179000000,
+    "intangible_assets": 6741000000,
+    "treasury_stock": -8692000000,
+    "noncontrolling_interests": 6000000,
+    "ordinary_revenue": 194646000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34113-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

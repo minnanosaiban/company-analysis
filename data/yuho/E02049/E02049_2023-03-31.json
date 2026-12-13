@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E02049",
+    "sec_code": "6337",
+    "company_name": "株式会社テセック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TTYP"
+  },
+  "financials": {
+    "net_sales": 8743000000,
+    "ordinary_income": 2513000000,
+    "net_income": 2255000000,
+    "comprehensive_income": 2265000000,
+    "eps": 399.88,
+    "dps": 100,
+    "operating_cf": 1445000000,
+    "investing_cf": -117000000,
+    "financing_cf": -676000000,
+    "net_assets": 12907000000,
+    "total_assets": 14337000000,
+    "bps": 2311.81,
+    "cash_end": 3048000000,
+    "equity_ratio": 0.9,
+    "roe": 0.186,
+    "per": 6.59,
+    "gross_profit": 4090000000,
+    "operating_income": 2133000000,
+    "income_tax_expense": 435000000,
+    "depreciation": 65000000,
+    "capex_ppe": -64000000,
+    "capex_intangible": -82000000,
+    "current_assets": 9903000000,
+    "current_liabilities": 1391000000,
+    "noncurrent_assets": 4433000000,
+    "noncurrent_liabilities": 37000000,
+    "ppe": 1488000000,
+    "intangible_assets": 86000000,
+    "investment_securities": 2474000000,
+    "treasury_stock": -414000000,
+    "noncontrolling_interests": 1000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02049-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

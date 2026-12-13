@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05169",
+    "sec_code": "4829",
+    "company_name": "日本エンタープライズ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-08-27",
+    "doc_id": "S100YZ0T"
+  },
+  "financials": {
+    "net_sales": 4466872000,
+    "ordinary_income": 106705000,
+    "net_income": 65836000,
+    "comprehensive_income": 138325000,
+    "eps": 1.71,
+    "dps": 3,
+    "operating_cf": 289936000,
+    "investing_cf": -81956000,
+    "financing_cf": -128078000,
+    "net_assets": 4893542000,
+    "total_assets": 5638172000,
+    "bps": 122.52,
+    "cash_end": 3930962000,
+    "equity_ratio": 0.837,
+    "roe": 0.014,
+    "per": 63.2,
+    "gross_profit": 1544909000,
+    "operating_income": 82085000,
+    "income_tax_expense": 51678000,
+    "depreciation": 117011000,
+    "capex_ppe": -3235000,
+    "capex_intangible": -82780000,
+    "current_assets": 4727645000,
+    "current_liabilities": 660388000,
+    "noncurrent_assets": 910526000,
+    "noncurrent_liabilities": 84241000,
+    "ppe": 219028000,
+    "intangible_assets": 229721000,
+    "investment_securities": 310810000,
+    "treasury_stock": -9000,
+    "noncontrolling_interests": 167867000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05169-000_2026-05-31_01_2026-08-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

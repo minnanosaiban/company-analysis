@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34851",
+    "sec_code": "7345",
+    "company_name": "株式会社アイ・パートナーズフィナンシャル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TTLU"
+  },
+  "financials": {
+    "net_sales": 3733084000,
+    "ordinary_income": 13558000,
+    "net_income": 7430000,
+    "comprehensive_income": 7430000,
+    "eps": 2.33,
+    "eps_diluted": 2.26,
+    "dps": 4,
+    "operating_cf": 14497000,
+    "investing_cf": -6621000,
+    "financing_cf": -31447000,
+    "net_assets": 634103000,
+    "total_assets": 1083291000,
+    "bps": 197.71,
+    "cash_end": 518728000,
+    "equity_ratio": 0.585,
+    "roe": 0.012,
+    "per": 173.9,
+    "gross_profit": 771078000,
+    "operating_income": 13734000,
+    "income_tax_expense": 12120000,
+    "lease_liabilities_current": 8106000,
+    "lease_liabilities_noncurrent": 15905000,
+    "depreciation": 22199000,
+    "capex_ppe": -3603000,
+    "current_assets": 903769000,
+    "current_liabilities": 401695000,
+    "noncurrent_assets": 179521000,
+    "noncurrent_liabilities": 47492000,
+    "ppe": 55153000,
+    "intangible_assets": 2116000,
+    "treasury_stock": -140328000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34851-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

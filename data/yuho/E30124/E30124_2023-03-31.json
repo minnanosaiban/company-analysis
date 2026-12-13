@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E30124",
+    "sec_code": "3294",
+    "company_name": "株式会社イーグランド",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-27",
+    "doc_id": "S100R6CG"
+  },
+  "financials": {
+    "dps": 79,
+    "net_sales": 25785745000,
+    "ordinary_income": 2455721000,
+    "eps": 285.87,
+    "eps_diluted": 282.11,
+    "operating_cf": -706532000,
+    "investing_cf": -1548688000,
+    "financing_cf": 1575606000,
+    "net_assets": 10304718000,
+    "total_assets": 27425820000,
+    "bps": 1689.1,
+    "cash_end": 4341324000,
+    "equity_ratio": 0.374,
+    "roe": 0.179,
+    "per": 5.26,
+    "gross_profit": 5055995000,
+    "operating_income": 2644399000,
+    "income_tax_expense": 751684000,
+    "interest_bearing_debt_current": 6925780000,
+    "interest_bearing_debt_noncurrent": 7951764000,
+    "current_portion_lt_loans": 758898000,
+    "depreciation": 66843000,
+    "capex_ppe": -1637500000,
+    "current_assets": 24738371000,
+    "current_liabilities": 9032955000,
+    "noncurrent_assets": 2687449000,
+    "noncurrent_liabilities": 8088146000,
+    "ppe": 2302956000,
+    "intangible_assets": 492000,
+    "treasury_stock": -413003000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30124-000_2023-03-31_01_2023-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

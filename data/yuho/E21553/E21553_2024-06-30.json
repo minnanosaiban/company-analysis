@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E21553",
+    "sec_code": "3628",
+    "company_name": "株式会社データホライゾン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-30",
+    "doc_id": "S100UGCZ"
+  },
+  "financials": {
+    "net_sales": 5007033000,
+    "ordinary_income": -773285000,
+    "net_income": -807185000,
+    "comprehensive_income": -840458000,
+    "eps": -63.7,
+    "operating_cf": 120130000,
+    "investing_cf": -789143000,
+    "financing_cf": 1015360000,
+    "net_assets": 3216305000,
+    "total_assets": 6660165000,
+    "bps": 245.38,
+    "cash_end": 1424737000,
+    "equity_ratio": 0.467,
+    "gross_profit": 1487805000,
+    "operating_income": -789849000,
+    "income_tax_expense": 19804000,
+    "interest_bearing_debt_current": 350000000,
+    "interest_bearing_debt_noncurrent": 1980000000,
+    "current_portion_lt_loans": 130000000,
+    "depreciation": 388103000,
+    "capex_ppe": -55324000,
+    "capex_intangible": -743727000,
+    "current_assets": 2323200000,
+    "current_liabilities": 1405504000,
+    "noncurrent_assets": 4336966000,
+    "noncurrent_liabilities": 2038357000,
+    "ppe": 541213000,
+    "goodwill": 2110670000,
+    "intangible_assets": 3518210000,
+    "treasury_stock": -8421000,
+    "noncontrolling_interests": 24663000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E21553-000_2024-06-30_01_2024-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E39222",
+    "sec_code": "5892",
+    "company_name": "株式会社yutori",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TW59"
+  },
+  "financials": {
+    "net_sales": 2470266000,
+    "ordinary_income": -54399000,
+    "eps": -15.41,
+    "operating_cf": -291610000,
+    "investing_cf": -227913000,
+    "financing_cf": 253718000,
+    "net_assets": 230524000,
+    "total_assets": 1341605000,
+    "bps": 34.33,
+    "cash_end": 244688000,
+    "equity_ratio": 0.172,
+    "gross_profit": 1349709000,
+    "operating_income": -47625000,
+    "income_tax_expense": 1102000,
+    "interest_bearing_debt_current": 400000000,
+    "interest_bearing_debt_noncurrent": 195802000,
+    "current_portion_lt_loans": 63276000,
+    "depreciation": 6096000,
+    "capex_ppe": -29102000,
+    "capex_intangible": -6733000,
+    "current_assets": 891170000,
+    "current_liabilities": 915278000,
+    "noncurrent_assets": 450434000,
+    "noncurrent_liabilities": 195802000,
+    "ppe": 46962000,
+    "goodwill": 316959000,
+    "intangible_assets": 322724000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39222-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

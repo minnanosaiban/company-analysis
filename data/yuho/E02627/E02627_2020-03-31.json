@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E02627",
+    "sec_code": "8105",
+    "company_name": "堀田丸正株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TRYD"
+  },
+  "financials": {
+    "net_sales": 5547476000,
+    "ordinary_income": -206475000,
+    "net_income": -144887000,
+    "comprehensive_income": -163203000,
+    "eps": -2.58,
+    "operating_cf": -105179000,
+    "investing_cf": 53068000,
+    "financing_cf": -2587000,
+    "net_assets": 4077806000,
+    "total_assets": 5107656000,
+    "bps": 72.5,
+    "cash_end": 2350477000,
+    "equity_ratio": 0.798,
+    "roe": -0.035
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02627-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

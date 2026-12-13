@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00715",
+    "sec_code": "7901",
+    "company_name": "株式会社マツモト",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-07-25",
+    "doc_id": "S100U3VG"
+  },
+  "financials": {
+    "net_sales": 2242743000,
+    "ordinary_income": 32735000,
+    "eps": 65.74,
+    "operating_cf": -73985000,
+    "investing_cf": -184135000,
+    "financing_cf": 292984000,
+    "net_assets": 1514313000,
+    "total_assets": 2825268000,
+    "bps": 1337.66,
+    "cash_end": 982964000,
+    "equity_ratio": 0.536,
+    "roe": 0.05,
+    "per": 49.3,
+    "gross_profit": 447163000,
+    "operating_income": 12135000,
+    "income_tax_expense": 6070000,
+    "interest_bearing_debt_current": 300000000,
+    "interest_bearing_debt_noncurrent": 42880000,
+    "current_portion_lt_loans": 57120000,
+    "depreciation": 27142000,
+    "capex_ppe": -219565000,
+    "capex_intangible": -4454000,
+    "current_assets": 1373242000,
+    "current_liabilities": 910490000,
+    "noncurrent_assets": 1452026000,
+    "noncurrent_liabilities": 400464000,
+    "ppe": 1185460000,
+    "intangible_assets": 3934000,
+    "investment_securities": 92335000,
+    "treasury_stock": -18063000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00715-000_2024-04-30_01_2024-07-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

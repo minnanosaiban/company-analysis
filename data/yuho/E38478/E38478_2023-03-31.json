@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38478",
+    "sec_code": "5253",
+    "company_name": "カバー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-07-01",
+    "doc_id": "S100TYFD"
+  },
+  "financials": {
+    "net_sales": 20451000000,
+    "ordinary_income": 3385000000,
+    "eps": 42.04,
+    "eps_diluted": 38.35,
+    "operating_cf": 4866000000,
+    "investing_cf": -2759000000,
+    "financing_cf": 1040000000,
+    "net_assets": 7006000000,
+    "total_assets": 15887000000,
+    "bps": 114.56,
+    "cash_end": 7793000000,
+    "equity_ratio": 0.441,
+    "roe": 0.358,
+    "per": 32.1,
+    "gross_profit": 9396000000,
+    "operating_income": 3417000000,
+    "income_tax_expense": 969000000,
+    "depreciation": 112000000,
+    "capex_ppe": -1463000000,
+    "capex_intangible": -899000000,
+    "current_assets": 11740000000,
+    "current_liabilities": 8838000000,
+    "noncurrent_assets": 4146000000,
+    "noncurrent_liabilities": 42000000,
+    "ppe": 1899000000,
+    "intangible_assets": 1065000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38478-000_2024-03-31_01_2024-07-01.csv",
+    "parser_version": "0.1.3"
+  }
+}

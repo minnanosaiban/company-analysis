@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E01577",
+    "sec_code": "6379",
+    "company_name": "レイズネクスト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TRFN"
+  },
+  "financials": {
+    "ordinary_income": 10239000000,
+    "net_income": 12258000000,
+    "comprehensive_income": 11769000000,
+    "eps": 234.86,
+    "dps": 53,
+    "operating_cf": -6384000000,
+    "investing_cf": -360000000,
+    "financing_cf": -5142000000,
+    "net_assets": 67819000000,
+    "total_assets": 99348000000,
+    "bps": 1233.48,
+    "cash_end": 6368000000,
+    "equity_ratio": 0.673,
+    "roe": 0.215,
+    "per": 5.2
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01577-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

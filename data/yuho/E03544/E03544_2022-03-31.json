@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03544",
+    "sec_code": "8349",
+    "company_name": "株式会社　東北銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSGY"
+  },
+  "financials": {
+    "ordinary_income": 2118000000,
+    "net_income": 1337000000,
+    "comprehensive_income": 321000000,
+    "eps": 141.08,
+    "eps_diluted": 69.22,
+    "dps": 50,
+    "operating_cf": 11063000000,
+    "investing_cf": -916000000,
+    "financing_cf": -474000000,
+    "net_assets": 39923000000,
+    "total_assets": 1026975000000,
+    "bps": 3154.96,
+    "cash_end": 164956000000,
+    "equity_ratio": 0.0388,
+    "roe": 0.0334,
+    "per": 7.21,
+    "ordinary_revenue": 13807000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03544-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

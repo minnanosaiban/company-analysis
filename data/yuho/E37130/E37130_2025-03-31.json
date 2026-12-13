@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37130",
+    "sec_code": "4414",
+    "company_name": "株式会社フレクト",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W10D"
+  },
+  "financials": {
+    "net_sales": 7949168000,
+    "ordinary_income": 1081232000,
+    "eps": 118.81,
+    "eps_diluted": 112.78,
+    "operating_cf": 895213000,
+    "investing_cf": -288048000,
+    "financing_cf": -54130000,
+    "net_assets": 2722308000,
+    "total_assets": 4198504000,
+    "bps": 443.67,
+    "cash_end": 2128101000,
+    "equity_ratio": 0.648,
+    "roe": 0.306,
+    "per": 15.5,
+    "gross_profit": 3542786000,
+    "operating_income": 1085310000,
+    "income_tax_expense": 337141000,
+    "interest_bearing_debt_noncurrent": 450117000,
+    "current_portion_lt_loans": 67752000,
+    "depreciation": 93104000,
+    "capex_ppe": -61273000,
+    "capex_intangible": -35412000,
+    "current_assets": 3733005000,
+    "current_liabilities": 994036000,
+    "noncurrent_assets": 465499000,
+    "noncurrent_liabilities": 482159000,
+    "ppe": 101986000,
+    "intangible_assets": 856000,
+    "treasury_stock": -92290000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37130-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

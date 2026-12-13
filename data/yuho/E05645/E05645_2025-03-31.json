@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05645",
+    "sec_code": "3825",
+    "company_name": "株式会社リミックスポイント",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W5OC"
+  },
+  "financials": {
+    "net_sales": 21129000000,
+    "ordinary_income": -541000000,
+    "net_income": -593000000,
+    "comprehensive_income": -593000000,
+    "eps": -4.92,
+    "operating_cf": -7967000000,
+    "investing_cf": -742000000,
+    "financing_cf": 236000000,
+    "net_assets": 17911000000,
+    "total_assets": 20543000000,
+    "bps": 145.68,
+    "cash_end": 5103000000,
+    "equity_ratio": 0.872,
+    "roe": -0.033,
+    "gross_profit": 1934000000,
+    "operating_income": -1211000000,
+    "income_tax_expense": 45000000,
+    "interest_bearing_debt_current": 200000000,
+    "interest_bearing_debt_noncurrent": 111000000,
+    "current_portion_lt_loans": 8000000,
+    "depreciation": 75000000,
+    "capex_ppe": -305000000,
+    "capex_intangible": -25000000,
+    "current_assets": 18657000000,
+    "current_liabilities": 2519000000,
+    "noncurrent_assets": 1886000000,
+    "noncurrent_liabilities": 111000000,
+    "ppe": 487000000,
+    "intangible_assets": 88000000,
+    "investment_securities": 350000000,
+    "treasury_stock": -1173000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05645-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

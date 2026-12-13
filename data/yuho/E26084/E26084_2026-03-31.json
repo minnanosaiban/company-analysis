@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E26084",
+    "sec_code": "9206",
+    "company_name": "株式会社スターフライヤー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YJFT"
+  },
+  "financials": {
+    "net_sales": 44795000000,
+    "ordinary_income": 684000000,
+    "eps": 34.38,
+    "eps_diluted": 33.76,
+    "operating_cf": 1559000000,
+    "investing_cf": -1509000000,
+    "financing_cf": -998000000,
+    "net_assets": 7222000000,
+    "total_assets": 36896000000,
+    "bps": -589.36,
+    "cash_end": 9220000000,
+    "equity_ratio": 0.196,
+    "roe": 0.075,
+    "per": 58.09,
+    "operating_income": 1389000000,
+    "income_tax_expense": 374000000,
+    "interest_bearing_debt_noncurrent": 1141000000,
+    "current_portion_lt_loans": 613000000,
+    "lease_liabilities_current": 708000000,
+    "lease_liabilities_noncurrent": 8357000000,
+    "depreciation": 1208000000,
+    "capex_ppe": -91000000,
+    "capex_intangible": -553000000,
+    "current_assets": 20568000000,
+    "current_liabilities": 6570000000,
+    "noncurrent_assets": 16327000000,
+    "noncurrent_liabilities": 23103000000,
+    "ppe": 12680000000,
+    "intangible_assets": 1100000000,
+    "investment_securities": 37000000,
+    "treasury_stock": -1000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26084-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

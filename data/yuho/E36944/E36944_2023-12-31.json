@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36944",
+    "sec_code": "4377",
+    "company_name": "株式会社ワンキャリア",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5FC"
+  },
+  "financials": {
+    "net_sales": 3970292000,
+    "eps": 120.24,
+    "eps_diluted": 113.72,
+    "operating_cf": 916972000,
+    "investing_cf": -362188000,
+    "financing_cf": -25996000,
+    "net_assets": 3056191000,
+    "total_assets": 4190004000,
+    "bps": 520.11,
+    "cash_end": 3186669000,
+    "equity_ratio": 0.7294,
+    "roe": 0.2596,
+    "per": 33.85,
+    "gross_profit": 3266784000,
+    "operating_income": 996039000,
+    "income_tax_expense": 295946000,
+    "interest_bearing_debt_current": 100000000,
+    "depreciation": 84862000,
+    "capex_ppe": -93914000,
+    "capex_intangible": -128910000,
+    "current_assets": 3434966000,
+    "current_liabilities": 1133812000,
+    "noncurrent_assets": 755038000,
+    "inventories": 90000,
+    "ppe": 159841000,
+    "intangible_assets": 280568000,
+    "investment_securities": 67624000,
+    "treasury_stock": -361000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36944-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

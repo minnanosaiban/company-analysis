@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E03401",
+    "sec_code": "2754",
+    "company_name": "株式会社東葛ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R3S1"
+  },
+  "financials": {
+    "net_sales": 7379840000,
+    "ordinary_income": 387074000,
+    "net_income": 242678000,
+    "comprehensive_income": 242678000,
+    "eps": 50.16,
+    "eps_diluted": 48.18,
+    "dps": 10,
+    "operating_cf": 472094000,
+    "investing_cf": -16344000,
+    "financing_cf": -66956000,
+    "net_assets": 4799662000,
+    "total_assets": 7079603000,
+    "bps": 981.84,
+    "cash_end": 2095081000,
+    "equity_ratio": 0.671,
+    "roe": 0.052,
+    "per": 7.78,
+    "gross_profit": 1704221000,
+    "operating_income": 378248000,
+    "income_tax_expense": 143949000,
+    "interest_bearing_debt_current": 844157000,
+    "depreciation": 135387000,
+    "capex_ppe": -22565000,
+    "capex_intangible": -3380000,
+    "current_assets": 3611988000,
+    "current_liabilities": 1919669000,
+    "noncurrent_assets": 3467614000,
+    "noncurrent_liabilities": 360270000,
+    "ppe": 3294335000,
+    "intangible_assets": 2784000,
+    "treasury_stock": -673000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03401-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

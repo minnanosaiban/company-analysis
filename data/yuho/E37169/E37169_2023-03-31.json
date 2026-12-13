@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E37169",
+    "sec_code": "4256",
+    "company_name": "株式会社サインド",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVYH"
+  },
+  "financials": {
+    "net_sales": 1303191000,
+    "ordinary_income": 348546000,
+    "net_income": 233231000,
+    "comprehensive_income": 233231000,
+    "eps": 40.21,
+    "eps_diluted": 37.31,
+    "operating_cf": 226007000,
+    "investing_cf": -2754326000,
+    "financing_cf": 1470934000,
+    "net_assets": 3157712000,
+    "total_assets": 5096786000,
+    "bps": 544.43,
+    "cash_end": 1950936000,
+    "equity_ratio": 0.62,
+    "roe": 0.074,
+    "per": 30.34,
+    "gross_profit": 1071780000,
+    "operating_income": 359966000,
+    "income_tax_expense": 124340000,
+    "interest_bearing_debt_noncurrent": 1371443000,
+    "current_portion_lt_loans": 210701000,
+    "depreciation": 8626000,
+    "capex_ppe": -6353000,
+    "current_assets": 2102451000,
+    "current_liabilities": 512560000,
+    "noncurrent_assets": 2994334000,
+    "noncurrent_liabilities": 1426514000,
+    "inventories": 2394000,
+    "ppe": 25882000,
+    "goodwill": 2695427000,
+    "intangible_assets": 2921835000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37169-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

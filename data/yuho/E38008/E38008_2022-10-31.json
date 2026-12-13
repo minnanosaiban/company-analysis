@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E38008",
+    "sec_code": "5132",
+    "company_name": "株式会社pluszero",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-29",
+    "doc_id": "S100SOS0"
+  },
+  "financials": {
+    "net_sales": 726075000,
+    "ordinary_income": 116353000,
+    "eps": 57.19,
+    "eps_diluted": 51.48,
+    "operating_cf": 114644000,
+    "investing_cf": -11921000,
+    "financing_cf": 564236000,
+    "net_assets": 820269000,
+    "total_assets": 1019480000,
+    "bps": 330.72,
+    "cash_end": 805616000,
+    "equity_ratio": 0.805,
+    "roe": 0.255,
+    "per": 78.77,
+    "gross_profit": 441845000,
+    "operating_income": 127675000,
+    "income_tax_expense": 48053000,
+    "depreciation": 2205000,
+    "capex_intangible": -26606000,
+    "current_assets": 947851000,
+    "current_liabilities": 199211000,
+    "noncurrent_assets": 71629000,
+    "ppe": 2936000,
+    "intangible_assets": 27381000,
+    "treasury_stock": -8000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38008-000_2023-10-31_01_2024-01-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

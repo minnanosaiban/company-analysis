@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E27208",
+    "sec_code": "4586",
+    "company_name": "株式会社メドレックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-31",
+    "doc_id": "S100VJ6C"
+  },
+  "financials": {
+    "net_sales": 257915000,
+    "ordinary_income": -755076000,
+    "net_income": -806756000,
+    "comprehensive_income": -810324000,
+    "eps": -18.56,
+    "operating_cf": -803403000,
+    "investing_cf": -3155000,
+    "financing_cf": 1066994000,
+    "net_assets": 2169999000,
+    "total_assets": 2275600000,
+    "bps": 44.53,
+    "cash_end": 1977638000,
+    "equity_ratio": 0.929,
+    "gross_profit": 257615000,
+    "operating_income": -793045000,
+    "income_tax_expense": 8936000,
+    "depreciation": 38427000,
+    "capex_ppe": -265000,
+    "current_assets": 2072735000,
+    "current_liabilities": 105601000,
+    "noncurrent_assets": 202864000,
+    "ppe": 123675000,
+    "investment_securities": 31191000,
+    "treasury_stock": 0
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27208-000_2024-12-31_01_2025-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

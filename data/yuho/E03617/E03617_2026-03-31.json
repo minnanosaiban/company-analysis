@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E03617",
+    "sec_code": "－",
+    "company_name": "株式会社三井住友銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": true,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YEQG",
+    "amendment_doc_id": "S100ZHEZ"
+  },
+  "financials": {
+    "ordinary_income": 2049358000000,
+    "net_income": 1397175000000,
+    "comprehensive_income": 1851626000000,
+    "eps": 13149.77,
+    "eps_diluted": 13149.64,
+    "dps": 9013,
+    "operating_cf": -10782316000000,
+    "investing_cf": 3300770000000,
+    "financing_cf": 487002000000,
+    "net_assets": 12170332000000,
+    "total_assets": 302766770000000,
+    "bps": 113024.39,
+    "cash_end": 56511716000000,
+    "equity_ratio": 0.0397,
+    "roe": 0.1201,
+    "income_tax_expense": 597812000000,
+    "bonds_payable": 1044530000000,
+    "commercial_papers": 3353481000000,
+    "depreciation": 171272000000,
+    "capex_ppe": -159415000000,
+    "capex_intangible": -182789000000,
+    "ppe": 906392000000,
+    "intangible_assets": 569111000000,
+    "treasury_stock": -210003000000,
+    "noncontrolling_interests": 161384000000,
+    "ordinary_revenue": 9002775000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03617-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

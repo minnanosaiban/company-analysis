@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03148",
+    "sec_code": "9854",
+    "company_name": "愛眼株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TW6C"
+  },
+  "financials": {
+    "net_sales": 14198000000,
+    "ordinary_income": -385000000,
+    "net_income": -803000000,
+    "comprehensive_income": -775000000,
+    "eps": -41.39,
+    "operating_cf": -97000000,
+    "investing_cf": -16000000,
+    "financing_cf": 0,
+    "net_assets": 12144000000,
+    "total_assets": 13991000000,
+    "bps": 625.78,
+    "cash_end": 2103000000,
+    "equity_ratio": 0.868,
+    "roe": -0.064,
+    "gross_profit": 9876000000,
+    "operating_income": -475000000,
+    "income_tax_expense": 90000000,
+    "lease_liabilities_noncurrent": 3000000,
+    "depreciation": 245000000,
+    "capex_ppe": -244000000,
+    "current_assets": 7424000000,
+    "current_liabilities": 1318000000,
+    "noncurrent_assets": 6567000000,
+    "noncurrent_liabilities": 528000000,
+    "trade_payables": 366000000,
+    "ppe": 2974000000,
+    "intangible_assets": 29000000,
+    "investment_securities": 522000000,
+    "treasury_stock": -1051000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03148-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

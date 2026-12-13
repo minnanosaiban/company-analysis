@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E00585",
+    "sec_code": "3011",
+    "company_name": "株式会社バナーズ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TPTC"
+  },
+  "financials": {
+    "net_sales": 3953634000,
+    "ordinary_income": -50365000,
+    "net_income": -243003000,
+    "comprehensive_income": -241103000,
+    "eps": -14.51,
+    "dps": 2,
+    "operating_cf": 146082000,
+    "investing_cf": -1143516000,
+    "financing_cf": 1366225000,
+    "net_assets": 2334065000,
+    "total_assets": 8281809000,
+    "bps": 139.38,
+    "cash_end": 1301319000,
+    "equity_ratio": 0.2805
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00585-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

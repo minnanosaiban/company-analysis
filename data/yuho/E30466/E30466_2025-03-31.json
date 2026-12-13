@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E30466",
+    "sec_code": "3686",
+    "company_name": "株式会社ディー・エル・イー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-30",
+    "doc_id": "S100W9FR"
+  },
+  "financials": {
+    "net_sales": 1978904000,
+    "ordinary_income": -394463000,
+    "net_income": -728502000,
+    "comprehensive_income": -1013645000,
+    "eps": -17.14,
+    "operating_cf": -463090000,
+    "investing_cf": 10562000,
+    "financing_cf": 29185000,
+    "net_assets": 1860427000,
+    "total_assets": 2630624000,
+    "bps": 42.51,
+    "cash_end": 587872000,
+    "equity_ratio": 0.687,
+    "gross_profit": 745324000,
+    "operating_income": -489248000,
+    "income_tax_expense": 5092000,
+    "interest_bearing_debt_current": 25000000,
+    "depreciation": 63804000,
+    "capex_ppe": -4907000,
+    "capex_intangible": -825000,
+    "current_assets": 1133310000,
+    "current_liabilities": 458856000,
+    "noncurrent_assets": 1497313000,
+    "noncurrent_liabilities": 311340000,
+    "ppe": 2099000,
+    "goodwill": 67785000,
+    "intangible_assets": 67785000,
+    "investment_securities": 1329253000,
+    "noncontrolling_interests": 51108000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30466-000_2025-03-31_01_2025-06-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

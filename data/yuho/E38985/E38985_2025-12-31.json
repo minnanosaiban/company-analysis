@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "edinet_code": "E38985",
+    "sec_code": "4896",
+    "company_name": "株式会社ケイファーマ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-24",
+    "doc_id": "S100XSVP"
+  },
+  "financials": {
+    "ordinary_income": -920527000,
+    "eps": -85.59,
+    "operating_cf": -918005000,
+    "investing_cf": -54683000,
+    "financing_cf": 1496325000,
+    "net_assets": 1265435000,
+    "total_assets": 2939220000,
+    "bps": 109,
+    "cash_end": 2791835000,
+    "equity_ratio": 0.431,
+    "operating_income": -916056000,
+    "income_tax_expense": 2729000,
+    "bonds_payable": 1500000000,
+    "capex_ppe": -11186000,
+    "current_assets": 2890790000,
+    "current_liabilities": 101769000,
+    "noncurrent_assets": 48430000,
+    "noncurrent_liabilities": 1572015000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38985-000_2025-12-31_01_2026-03-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

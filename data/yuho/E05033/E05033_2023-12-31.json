@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05033",
+    "sec_code": "4722",
+    "company_name": "フューチャー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5KL"
+  },
+  "financials": {
+    "net_sales": 59324000000,
+    "ordinary_income": 14087000000,
+    "net_income": 9221000000,
+    "comprehensive_income": 10044000000,
+    "eps": 104.12,
+    "dps": 40,
+    "operating_cf": 7568000000,
+    "investing_cf": -3029000000,
+    "financing_cf": -3898000000,
+    "net_assets": 51387000000,
+    "total_assets": 66043000000,
+    "bps": 580.1,
+    "cash_end": 28215000000,
+    "equity_ratio": 0.778,
+    "roe": 0.192,
+    "per": 16.95,
+    "gross_profit": 28807000000,
+    "operating_income": 13700000000,
+    "income_tax_expense": 4103000000,
+    "depreciation": 1147000000,
+    "capex_ppe": -166000000,
+    "capex_intangible": -1335000000,
+    "current_assets": 44237000000,
+    "current_liabilities": 10842000000,
+    "noncurrent_assets": 21806000000,
+    "noncurrent_liabilities": 3813000000,
+    "ppe": 1020000000,
+    "goodwill": 1083000000,
+    "intangible_assets": 5684000000,
+    "investment_securities": 13770000000,
+    "treasury_stock": -2201000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05033-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E03406",
+    "sec_code": "2764",
+    "company_name": "株式会社ひらまつ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TUS4"
+  },
+  "financials": {
+    "net_sales": 6266361000,
+    "ordinary_income": -2440082000,
+    "net_income": -4111513000,
+    "comprehensive_income": -4106391000,
+    "eps": -94.22,
+    "operating_cf": -2695745000,
+    "investing_cf": -2874116000,
+    "financing_cf": 1577843000,
+    "net_assets": 3185084000,
+    "total_assets": 19377796000,
+    "bps": 70.51,
+    "cash_end": 640327000,
+    "equity_ratio": 0.16,
+    "roe": -0.8087
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03406-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

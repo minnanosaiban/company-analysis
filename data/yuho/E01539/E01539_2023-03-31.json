@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01539",
+    "sec_code": "6335",
+    "company_name": "株式会社東京機械製作所",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TNDH"
+  },
+  "financials": {
+    "net_sales": 8769000000,
+    "ordinary_income": 824000000,
+    "net_income": 558000000,
+    "comprehensive_income": 529000000,
+    "eps": 64.01,
+    "operating_cf": 5472000000,
+    "investing_cf": -33000000,
+    "financing_cf": -1469000000,
+    "net_assets": 8527000000,
+    "total_assets": 14927000000,
+    "bps": 863.61,
+    "cash_end": 6241000000,
+    "equity_ratio": 0.5047,
+    "roe": 0.0766,
+    "per": 7.87,
+    "gross_profit": 1882851000,
+    "operating_income": 676791000,
+    "income_tax_expense": 146420000,
+    "lease_liabilities_current": 12215000,
+    "lease_liabilities_noncurrent": 41217000,
+    "depreciation": 154958000,
+    "current_assets": 11540232000,
+    "current_liabilities": 3623988000,
+    "noncurrent_assets": 3387576000,
+    "noncurrent_liabilities": 2776596000,
+    "trade_payables": 1613747000,
+    "ppe": 2867819000,
+    "intangible_assets": 9156000,
+    "investment_securities": 256259000,
+    "treasury_stock": -3925000,
+    "noncontrolling_interests": 992334000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01539-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

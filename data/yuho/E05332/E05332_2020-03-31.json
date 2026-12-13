@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05332",
+    "sec_code": "2359",
+    "company_name": "株式会社コア",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSDS"
+  },
+  "financials": {
+    "net_sales": 20997367000,
+    "ordinary_income": 1852689000,
+    "net_income": 1172735000,
+    "comprehensive_income": 1154503000,
+    "eps": 82.84,
+    "eps_diluted": 82.76,
+    "dps": 27,
+    "operating_cf": 1325726000,
+    "investing_cf": -348607000,
+    "financing_cf": -931810000,
+    "net_assets": 11157589000,
+    "total_assets": 18245169000,
+    "bps": 785.79,
+    "cash_end": 2658886000,
+    "equity_ratio": 0.61,
+    "roe": 0.11,
+    "per": 14.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05332-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

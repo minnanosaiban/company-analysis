@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E03355",
+    "sec_code": "2666",
+    "company_name": "株式会社オートウェーブ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W15T"
+  },
+  "financials": {
+    "dps": 3,
+    "net_sales": 8871344000,
+    "ordinary_income": 411116000,
+    "eps": 18.6,
+    "operating_cf": 325095000,
+    "investing_cf": -203261000,
+    "financing_cf": -242839000,
+    "net_assets": 4139399000,
+    "total_assets": 7520246000,
+    "bps": 286.45,
+    "cash_end": 529690000,
+    "equity_ratio": 0.55,
+    "roe": 0.067,
+    "per": 7.96,
+    "gross_profit": 2784722000,
+    "operating_income": 274463000,
+    "income_tax_expense": 156572000,
+    "interest_bearing_debt_current": 500000000,
+    "interest_bearing_debt_noncurrent": 880000000,
+    "current_portion_lt_loans": 200000000,
+    "depreciation": 234218000,
+    "capex_ppe": -188332000,
+    "capex_intangible": -13869000,
+    "current_assets": 1825971000,
+    "current_liabilities": 1682200000,
+    "noncurrent_assets": 5694275000,
+    "noncurrent_liabilities": 1698647000,
+    "ppe": 4678252000,
+    "intangible_assets": 41513000,
+    "treasury_stock": -155000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03355-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

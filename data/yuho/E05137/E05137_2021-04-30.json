@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E05137",
+    "sec_code": "9444",
+    "company_name": "株式会社トーシンホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-10-31",
+    "doc_id": "S100WXOA"
+  },
+  "financials": {
+    "net_sales": 20979507000,
+    "ordinary_income": 615520000,
+    "net_income": -657753000,
+    "comprehensive_income": -647282000,
+    "eps": -102.52,
+    "dps": 22,
+    "operating_cf": 1281050000,
+    "investing_cf": -584169000,
+    "financing_cf": -551275000,
+    "net_assets": 2780661000,
+    "total_assets": 23338788000,
+    "bps": 424.67,
+    "cash_end": 1675485000,
+    "equity_ratio": 0.1177,
+    "roe": -0.2104
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05137-000_2025-04-30_01_2025-10-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

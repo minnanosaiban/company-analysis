@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E35758",
+    "sec_code": "4052",
+    "company_name": "フィーチャ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-30",
+    "doc_id": "S100UGKF"
+  },
+  "financials": {
+    "net_sales": 494209000,
+    "ordinary_income": -2956000,
+    "net_income": -7884000,
+    "comprehensive_income": -5816000,
+    "eps": -1.35,
+    "operating_cf": -18776000,
+    "investing_cf": -9273000,
+    "financing_cf": 186854000,
+    "net_assets": 729879000,
+    "total_assets": 768102000,
+    "bps": 124.76,
+    "cash_end": 578443000,
+    "equity_ratio": 0.95,
+    "gross_profit": 330865000,
+    "operating_income": -3567000,
+    "income_tax_expense": 2322000,
+    "depreciation": 12859000,
+    "capex_ppe": -9273000,
+    "current_assets": 698224000,
+    "current_liabilities": 38222000,
+    "noncurrent_assets": 69877000,
+    "ppe": 20753000,
+    "intangible_assets": 1130000,
+    "treasury_stock": -23000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35758-000_2024-06-30_01_2024-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

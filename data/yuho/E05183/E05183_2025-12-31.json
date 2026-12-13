@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05183",
+    "sec_code": "4840",
+    "company_name": "株式会社トライアイズ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XU05"
+  },
+  "financials": {
+    "net_sales": 1424424000,
+    "ordinary_income": 231771000,
+    "net_income": -423105000,
+    "comprehensive_income": -861900000,
+    "eps": -54.2,
+    "operating_cf": -849802000,
+    "investing_cf": 1049222000,
+    "financing_cf": 229181000,
+    "net_assets": 4362682000,
+    "total_assets": 4969390000,
+    "bps": 550.54,
+    "cash_end": 3257762000,
+    "equity_ratio": 0.864,
+    "gross_profit": 188867000,
+    "operating_income": -204944000,
+    "income_tax_expense": 56762000,
+    "current_portion_lt_loans": 464000000,
+    "depreciation": 11560000,
+    "capex_ppe": -888000,
+    "capex_intangible": -180000,
+    "current_assets": 4728558000,
+    "current_liabilities": 591198000,
+    "noncurrent_assets": 240831000,
+    "noncurrent_liabilities": 15509000,
+    "trade_receivables": 7490000,
+    "trade_payables": 2363000,
+    "ppe": 119588000,
+    "intangible_assets": 4093000,
+    "investment_securities": 36657000,
+    "treasury_stock": -200369000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05183-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E04539",
+    "sec_code": "9708",
+    "company_name": "株式会社帝国ホテル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W0PW"
+  },
+  "financials": {
+    "net_sales": 52610000000,
+    "ordinary_income": 2062000000,
+    "net_income": 2585000000,
+    "comprehensive_income": 3023000000,
+    "eps": 21.79,
+    "dps": 6,
+    "operating_cf": 7063000000,
+    "investing_cf": -14137000000,
+    "financing_cf": -724000000,
+    "net_assets": 45347000000,
+    "total_assets": 69034000000,
+    "bps": 382.2,
+    "cash_end": 19939000000,
+    "equity_ratio": 0.657,
+    "roe": 0.059,
+    "per": 41,
+    "operating_income": 1590000000,
+    "income_tax_expense": 29000000,
+    "depreciation": 1983000000,
+    "capex_ppe": -14749000000,
+    "capex_intangible": -351000000,
+    "current_assets": 27785000000,
+    "current_liabilities": 7545000000,
+    "noncurrent_assets": 41249000000,
+    "noncurrent_liabilities": 16141000000,
+    "ppe": 29085000000,
+    "intangible_assets": 1598000000,
+    "investment_securities": 5822000000,
+    "treasury_stock": -89000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04539-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E42057",
+    "sec_code": "618A",
+    "company_name": "株式会社KOMPEITO",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-24",
+    "doc_id": "S100ZJLJ"
+  },
+  "financials": {
+    "net_sales": 3101345000,
+    "ordinary_income": -460685000,
+    "net_income": -466576000,
+    "comprehensive_income": -471573000,
+    "eps": -55.09,
+    "operating_cf": -523810000,
+    "investing_cf": -92761000,
+    "financing_cf": 2106064000,
+    "net_assets": 965269000,
+    "total_assets": 2983711000,
+    "bps": -188.15,
+    "cash_end": 2314036000,
+    "equity_ratio": 0.323
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E42057-000_2026-08-31_01_2026-11-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

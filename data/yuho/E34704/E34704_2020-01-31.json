@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E34704",
+    "sec_code": "7678",
+    "company_name": "株式会社あさくま",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-04-30",
+    "doc_id": "S100TC85"
+  },
+  "financials": {
+    "net_sales": 8849866000,
+    "ordinary_income": 239692000,
+    "net_income": 69019000,
+    "comprehensive_income": 69019000,
+    "eps": 13.27,
+    "eps_diluted": 13.13,
+    "dps": 15,
+    "operating_cf": 53896000,
+    "investing_cf": -1276565000,
+    "financing_cf": 629662000,
+    "net_assets": 3896295000,
+    "total_assets": 5063443000,
+    "bps": 728.99,
+    "cash_end": 1735248000,
+    "equity_ratio": 0.769,
+    "roe": 0.019,
+    "per": 110.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34704-000_2024-01-31_01_2024-04-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

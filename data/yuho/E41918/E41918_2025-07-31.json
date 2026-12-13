@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E41918",
+    "sec_code": "604A",
+    "company_name": "株式会社ビーエイブル",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-10-30",
+    "doc_id": "S100ZAWS"
+  },
+  "financials": {
+    "net_sales": 8984171000,
+    "ordinary_income": 656824000,
+    "eps": 65.83,
+    "operating_cf": -305797000,
+    "investing_cf": -120390000,
+    "financing_cf": 37616000,
+    "net_assets": 5095907000,
+    "total_assets": 9578630000,
+    "bps": 705.32,
+    "cash_end": 1197283000,
+    "equity_ratio": 0.532,
+    "roe": 0.098,
+    "gross_profit": 2136788000,
+    "operating_income": 671305000,
+    "income_tax_expense": 161934000,
+    "interest_bearing_debt_current": 600000000,
+    "interest_bearing_debt_noncurrent": 1420540000,
+    "current_portion_lt_loans": 325040000,
+    "lease_liabilities_current": 13890000,
+    "lease_liabilities_noncurrent": 42870000,
+    "depreciation": 243261000,
+    "capex_ppe": -85498000,
+    "capex_intangible": -37703000,
+    "current_assets": 4383884000,
+    "current_liabilities": 2898916000,
+    "noncurrent_assets": 5194745000,
+    "noncurrent_liabilities": 1583805000,
+    "ppe": 2195715000,
+    "intangible_assets": 151182000,
+    "investment_securities": 42827000,
+    "treasury_stock": -452750000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41918-000_2026-07-31_01_2026-10-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

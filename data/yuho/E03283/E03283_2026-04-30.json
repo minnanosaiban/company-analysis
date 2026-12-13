@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E03283",
+    "sec_code": "2294",
+    "company_name": "株式会社柿安本店",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-07-23",
+    "doc_id": "S100YRG8"
+  },
+  "financials": {
+    "net_sales": 36072000000,
+    "ordinary_income": 1473000000,
+    "net_income": 811000000,
+    "comprehensive_income": 1260000000,
+    "eps": 84.69,
+    "dps": 85,
+    "operating_cf": 1541000000,
+    "investing_cf": -657000000,
+    "financing_cf": -826000000,
+    "net_assets": 15504000000,
+    "total_assets": 19480000000,
+    "bps": 1617.93,
+    "cash_end": 8052000000,
+    "equity_ratio": 0.796,
+    "roe": 0.053,
+    "per": 31.72,
+    "gross_profit": 19334000000,
+    "operating_income": 1426000000,
+    "income_tax_expense": 518000000,
+    "depreciation": 618000000,
+    "capex_ppe": -460000000,
+    "current_assets": 11571000000,
+    "current_liabilities": 3490000000,
+    "noncurrent_assets": 7908000000,
+    "noncurrent_liabilities": 484000000,
+    "ppe": 5604000000,
+    "intangible_assets": 172000000,
+    "investment_securities": 562000000,
+    "treasury_stock": -5889000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03283-000_2026-04-30_01_2026-07-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

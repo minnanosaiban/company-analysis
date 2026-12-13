@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36896",
+    "sec_code": "9246",
+    "company_name": "株式会社プロジェクトホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-31",
+    "doc_id": "S100VIYR"
+  },
+  "financials": {
+    "net_sales": 5279803000,
+    "ordinary_income": -229416000,
+    "net_income": -393640000,
+    "comprehensive_income": -393640000,
+    "eps": -72.59,
+    "operating_cf": -131970000,
+    "investing_cf": 6040000,
+    "financing_cf": -21830000,
+    "net_assets": 2241833000,
+    "total_assets": 5540358000,
+    "bps": 413.58,
+    "cash_end": 2624582000,
+    "equity_ratio": 0.405,
+    "gross_profit": 1756835000,
+    "operating_income": -187748000,
+    "income_tax_expense": 89337000,
+    "interest_bearing_debt_noncurrent": 1590812000,
+    "current_portion_of_bonds": 5000000,
+    "current_portion_lt_loans": 634804000,
+    "depreciation": 211818000,
+    "capex_ppe": -600095000,
+    "current_assets": 3683060000,
+    "current_liabilities": 1495950000,
+    "noncurrent_assets": 1857253000,
+    "noncurrent_liabilities": 1802575000,
+    "trade_receivables": 585562000,
+    "ppe": 579592000,
+    "goodwill": 255875000,
+    "intangible_assets": 447975000,
+    "investment_securities": 18050000,
+    "treasury_stock": -729319000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36896-000_2024-12-31_01_2025-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

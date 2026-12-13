@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "edinet_code": "E41318",
+    "sec_code": "504A",
+    "company_name": "イノバセル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-26",
+    "doc_id": "S100XUN8"
+  },
+  "financials": {
+    "ordinary_income": -2000857000,
+    "net_income": -2002340000,
+    "comprehensive_income": -2177074000,
+    "eps": -75.39,
+    "operating_cf": -1407038000,
+    "investing_cf": 1002715000,
+    "financing_cf": 510714000,
+    "net_assets": -1737916000,
+    "total_assets": 2404029000,
+    "bps": -96.94,
+    "cash_end": 1096958000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41318-000_2025-12-31_01_2026-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

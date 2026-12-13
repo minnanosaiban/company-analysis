@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E04136",
+    "sec_code": "9012",
+    "company_name": "秩父鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TQIF"
+  },
+  "financials": {
+    "ordinary_income": -497708000,
+    "net_income": -531341000,
+    "comprehensive_income": -440023000,
+    "eps": -357.63,
+    "operating_cf": 465412000,
+    "investing_cf": -122849000,
+    "financing_cf": 279881000,
+    "net_assets": 10191953000,
+    "total_assets": 23449967000,
+    "bps": 6852.43,
+    "cash_end": 1268495000,
+    "equity_ratio": 0.434,
+    "roe": -0.051,
+    "net_sales": 3933279000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04136-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E31035",
+    "sec_code": "2586",
+    "company_name": "株式会社フルッタフルッタ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TWFX"
+  },
+  "financials": {
+    "net_sales": 804885000,
+    "ordinary_income": -307346000,
+    "eps": -10.41,
+    "operating_cf": -310775000,
+    "investing_cf": -744000,
+    "financing_cf": -240000,
+    "net_assets": 899309000,
+    "total_assets": 1201400000,
+    "bps": 29.34,
+    "cash_end": 250006000,
+    "equity_ratio": 0.748,
+    "gross_profit": 312259000,
+    "operating_income": -312012000,
+    "income_tax_expense": 950000,
+    "current_portion_lt_loans": 100000000,
+    "current_assets": 764306000,
+    "current_liabilities": 298344000,
+    "noncurrent_assets": 437093000,
+    "noncurrent_liabilities": 3746000,
+    "investment_securities": 374926000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31035-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

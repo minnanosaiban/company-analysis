@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E36860",
+    "sec_code": "6522",
+    "company_name": "株式会社アスタリスク",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-26",
+    "doc_id": "S100Z5F3"
+  },
+  "financials": {
+    "net_sales": 1516720000,
+    "ordinary_income": -156912000,
+    "net_income": -271796000,
+    "comprehensive_income": -281401000,
+    "eps": -33.91,
+    "operating_cf": -199419000,
+    "investing_cf": -23682000,
+    "financing_cf": 2364209000,
+    "net_assets": 3833692000,
+    "total_assets": 4874840000,
+    "bps": 416.8,
+    "cash_end": 3104117000,
+    "equity_ratio": 0.786,
+    "gross_profit": 614205000,
+    "operating_income": -189647000,
+    "income_tax_expense": 6807000,
+    "interest_bearing_debt_current": 650000000,
+    "interest_bearing_debt_noncurrent": 30028000,
+    "current_portion_lt_loans": 19992000,
+    "depreciation": 54301000,
+    "capex_ppe": -22844000,
+    "current_assets": 3960224000,
+    "current_liabilities": 983012000,
+    "noncurrent_assets": 914615000,
+    "noncurrent_liabilities": 58135000,
+    "ppe": 878313000,
+    "intangible_assets": 6645000,
+    "investment_securities": 0,
+    "treasury_stock": -150000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36860-000_2026-08-31_01_2026-11-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

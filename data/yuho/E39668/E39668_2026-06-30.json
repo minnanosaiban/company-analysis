@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E39668",
+    "sec_code": "196A",
+    "company_name": "株式会社ＭＦＳ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-25",
+    "doc_id": "S100Z3J0"
+  },
+  "financials": {
+    "net_sales": 8317996000,
+    "ordinary_income": 215503000,
+    "net_income": 308811000,
+    "comprehensive_income": 309274000,
+    "eps": 31.99,
+    "eps_diluted": 31.95,
+    "operating_cf": -1015289000,
+    "investing_cf": 4626000,
+    "financing_cf": 1194471000,
+    "net_assets": 2845133000,
+    "total_assets": 4008469000,
+    "bps": 277.37,
+    "cash_end": 1800292000,
+    "equity_ratio": 0.706,
+    "roe": 0.122,
+    "per": 9.1,
+    "gross_profit": 1912013000,
+    "operating_income": 222408000,
+    "income_tax_expense": 2580000,
+    "interest_bearing_debt_current": 600000000,
+    "interest_bearing_debt_noncurrent": 203540000,
+    "current_portion_lt_loans": 107160000,
+    "depreciation": 28324000,
+    "capex_ppe": -5073000,
+    "current_assets": 3548172000,
+    "current_liabilities": 959796000,
+    "noncurrent_assets": 454264000,
+    "noncurrent_liabilities": 203540000,
+    "ppe": 11730000,
+    "intangible_assets": 48304000,
+    "investment_securities": 99920000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39668-000_2026-06-30_01_2026-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

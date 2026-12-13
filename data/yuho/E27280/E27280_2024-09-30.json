@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E27280",
+    "sec_code": "3672",
+    "company_name": "株式会社オルトプラス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-26",
+    "doc_id": "S100V05N"
+  },
+  "financials": {
+    "net_sales": 3516498000,
+    "ordinary_income": -416200000,
+    "net_income": -452268000,
+    "comprehensive_income": -452312000,
+    "eps": -22.01,
+    "operating_cf": -410771000,
+    "investing_cf": 62969000,
+    "financing_cf": 266580000,
+    "net_assets": 777884000,
+    "total_assets": 1541653000,
+    "bps": 35.62,
+    "cash_end": 766132000,
+    "equity_ratio": 0.501,
+    "gross_profit": 214939000,
+    "operating_income": -452772000,
+    "income_tax_expense": 3005000,
+    "depreciation": 2465000,
+    "capex_ppe": -454000,
+    "current_assets": 1422242000,
+    "current_liabilities": 759562000,
+    "noncurrent_assets": 119410000,
+    "noncurrent_liabilities": 4206000,
+    "ppe": 1417000,
+    "investment_securities": 4863000,
+    "treasury_stock": 0,
+    "noncontrolling_interests": 3565000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27280-000_2024-09-30_01_2024-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

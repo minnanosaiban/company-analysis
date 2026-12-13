@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E37432",
+    "sec_code": "9215",
+    "company_name": "株式会社ＣａＳｙ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-29",
+    "doc_id": "S100SZDA"
+  },
+  "financials": {
+    "net_sales": 1335178000,
+    "ordinary_income": 22047000,
+    "eps": 5.21,
+    "eps_diluted": 5.17,
+    "operating_cf": 35820000,
+    "investing_cf": -17710000,
+    "financing_cf": 139978000,
+    "net_assets": 218662000,
+    "total_assets": 443062000,
+    "bps": 115.57,
+    "cash_end": 327867000,
+    "equity_ratio": 0.494,
+    "roe": 0.072,
+    "per": 177.4,
+    "gross_profit": 470692000,
+    "operating_income": 33604000,
+    "income_tax_expense": 3029000,
+    "interest_bearing_debt_noncurrent": 70000000,
+    "depreciation": 4951000,
+    "capex_intangible": -17710000,
+    "current_assets": 400779000,
+    "current_liabilities": 154400000,
+    "noncurrent_assets": 42282000,
+    "noncurrent_liabilities": 70000000,
+    "ppe": 4982000,
+    "intangible_assets": 24634000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37432-000_2023-11-30_01_2024-02-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

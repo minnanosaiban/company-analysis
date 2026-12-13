@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E36351",
+    "sec_code": "4176",
+    "company_name": "株式会社ココナラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-28",
+    "doc_id": "S100UUTP"
+  },
+  "financials": {
+    "net_sales": 4679023000,
+    "ordinary_income": -168277000,
+    "net_income": -75899000,
+    "comprehensive_income": -169454000,
+    "eps": -3.2,
+    "operating_cf": 114229000,
+    "investing_cf": -932664000,
+    "financing_cf": 761221000,
+    "net_assets": 3125963000,
+    "total_assets": 5232914000,
+    "bps": 81.65,
+    "cash_end": 2993732000,
+    "equity_ratio": 0.372,
+    "gross_profit": 4350598000,
+    "operating_income": -126388000,
+    "income_tax_expense": 16689000,
+    "depreciation": 29314000,
+    "capex_ppe": -98575000,
+    "current_assets": 3690665000,
+    "current_liabilities": 2089497000,
+    "noncurrent_assets": 1542249000,
+    "noncurrent_liabilities": 17453000,
+    "ppe": 184620000,
+    "goodwill": 144721000,
+    "intangible_assets": 208287000,
+    "investment_securities": 893174000,
+    "noncontrolling_interests": 1068862000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36351-000_2024-08-31_01_2024-11-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

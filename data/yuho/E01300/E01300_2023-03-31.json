@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E01300",
+    "sec_code": "5721",
+    "company_name": "株式会社エス・サイエンス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXGC"
+  },
+  "financials": {
+    "net_sales": 1360625000,
+    "ordinary_income": -93423000,
+    "net_income": -105516000,
+    "comprehensive_income": -59139000,
+    "eps": -0.75,
+    "operating_cf": -142414000,
+    "investing_cf": -289195000,
+    "financing_cf": -10000,
+    "net_assets": 2630769000,
+    "total_assets": 2947570000,
+    "bps": 18.58,
+    "cash_end": 1288533000,
+    "equity_ratio": 0.893,
+    "gross_profit": 229864000,
+    "operating_income": -117222000,
+    "income_tax_expense": 8909000,
+    "interest_bearing_debt_current": 3000000,
+    "depreciation": 1535000,
+    "capex_intangible": -373000,
+    "current_assets": 2341111000,
+    "current_liabilities": 207089000,
+    "noncurrent_assets": 606458000,
+    "noncurrent_liabilities": 109710000,
+    "trade_payables": 131103000,
+    "ppe": 2294000,
+    "intangible_assets": 342000,
+    "investment_securities": 467824000,
+    "treasury_stock": -94000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01300-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

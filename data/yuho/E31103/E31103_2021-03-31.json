@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E31103",
+    "sec_code": "6032",
+    "company_name": "株式会社インターワークス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R2AS"
+  },
+  "financials": {
+    "net_sales": 1665869000,
+    "ordinary_income": -307932000,
+    "net_income": -334115000,
+    "comprehensive_income": -334115000,
+    "eps": -34.21,
+    "dps": 15,
+    "operating_cf": -220393000,
+    "investing_cf": 37962000,
+    "financing_cf": -289190000,
+    "net_assets": 1922490000,
+    "total_assets": 2099869000,
+    "bps": 196.2,
+    "cash_end": 1121363000,
+    "equity_ratio": 0.916
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31103-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E05314",
+    "sec_code": "2337",
+    "company_name": "いちご株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-27",
+    "doc_id": "S100THVY"
+  },
+  "financials": {
+    "net_sales": 61368000000,
+    "ordinary_income": 7179000000,
+    "net_income": 5027000000,
+    "comprehensive_income": 5000000000,
+    "eps": 10.48,
+    "dps": 7,
+    "operating_cf": 15463000000,
+    "investing_cf": -15630000000,
+    "financing_cf": 10167000000,
+    "net_assets": 110255000000,
+    "total_assets": 347076000000,
+    "bps": 209.81,
+    "cash_end": 50590000000,
+    "equity_ratio": 0.285,
+    "roe": 0.05,
+    "per": 33.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05314-000_2024-02-29_01_2024-05-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

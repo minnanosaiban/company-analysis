@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E27063",
+    "sec_code": "6165",
+    "company_name": "パンチ工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TUBU"
+  },
+  "financials": {
+    "net_sales": 35348000000,
+    "ordinary_income": 712000000,
+    "net_income": -3485000000,
+    "comprehensive_income": -3882000000,
+    "eps": -160.01,
+    "dps": 2,
+    "operating_cf": 2490000000,
+    "investing_cf": -1788000000,
+    "financing_cf": -772000000,
+    "net_assets": 11747000000,
+    "total_assets": 25576000000,
+    "bps": 536.64,
+    "cash_end": 3366000000,
+    "equity_ratio": 0.458,
+    "roe": -0.255
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27063-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

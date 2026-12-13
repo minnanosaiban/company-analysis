@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E01577",
+    "sec_code": "6379",
+    "company_name": "レイズネクスト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W2AC"
+  },
+  "financials": {
+    "ordinary_income": 11094000000,
+    "net_income": 8100000000,
+    "comprehensive_income": 8061000000,
+    "eps": 150.89,
+    "dps": 91,
+    "operating_cf": -107000000,
+    "investing_cf": -2304000000,
+    "financing_cf": -6490000000,
+    "net_assets": 85654000000,
+    "total_assets": 115196000000,
+    "bps": 1576.12,
+    "cash_end": 3575000000,
+    "equity_ratio": 0.738,
+    "roe": 0.096,
+    "per": 10,
+    "operating_income": 10858000000,
+    "income_tax_expense": 3908000000,
+    "interest_bearing_debt_current": 1500000000,
+    "depreciation": 1226000000,
+    "current_assets": 87315000000,
+    "current_liabilities": 26414000000,
+    "noncurrent_assets": 27881000000,
+    "noncurrent_liabilities": 3127000000,
+    "ppe": 18480000000,
+    "intangible_assets": 1684000000,
+    "investment_securities": 4711000000,
+    "treasury_stock": -434000000,
+    "noncontrolling_interests": 608000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01577-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

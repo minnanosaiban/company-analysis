@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E02183",
+    "sec_code": "7254",
+    "company_name": "株式会社ユニバンス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TS23"
+  },
+  "financials": {
+    "net_sales": 56288534000,
+    "ordinary_income": -1153079000,
+    "net_income": -3562303000,
+    "comprehensive_income": -4495929000,
+    "eps": -171.01,
+    "dps": 3,
+    "operating_cf": 2035807000,
+    "investing_cf": -5906103000,
+    "financing_cf": 3590508000,
+    "net_assets": 15636742000,
+    "total_assets": 42296359000,
+    "bps": 750.66,
+    "cash_end": 3127930000,
+    "equity_ratio": 0.37,
+    "roe": -0.204,
+    "per": -0.99
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02183-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

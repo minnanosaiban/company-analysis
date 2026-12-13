@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03588",
+    "sec_code": "8386",
+    "company_name": "株式会社百十四銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TLBV"
+  },
+  "financials": {
+    "ordinary_income": 11982000000,
+    "net_income": 7715000000,
+    "comprehensive_income": -34246000000,
+    "eps": 261.35,
+    "eps_diluted": 261.22,
+    "dps": 80,
+    "operating_cf": 74580000000,
+    "investing_cf": -249748000000,
+    "financing_cf": -2511000000,
+    "net_assets": 249831000000,
+    "total_assets": 4953946000000,
+    "bps": 8461.18,
+    "cash_end": 622399000000,
+    "equity_ratio": 0.0504,
+    "roe": 0.0287,
+    "per": 7.5,
+    "ordinary_revenue": 76728000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03588-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

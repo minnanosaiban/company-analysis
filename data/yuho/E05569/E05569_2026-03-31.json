@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E05569",
+    "sec_code": "2479",
+    "company_name": "株式会社ジェイテック",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YN23"
+  },
+  "financials": {
+    "net_sales": 3358223000,
+    "ordinary_income": 212207000,
+    "net_income": 147075000,
+    "comprehensive_income": 137415000,
+    "eps": 18.37,
+    "dps": 13,
+    "operating_cf": 123682000,
+    "investing_cf": -12012000,
+    "financing_cf": -142727000,
+    "net_assets": 1476358000,
+    "total_assets": 2138961000,
+    "bps": 183.92,
+    "cash_end": 1469016000,
+    "equity_ratio": 0.69,
+    "roe": 0.102,
+    "per": 12.85,
+    "gross_profit": 1075736000,
+    "operating_income": 235598000,
+    "income_tax_expense": 66987000,
+    "current_portion_lt_loans": 19895000,
+    "depreciation": 6397000,
+    "capex_ppe": -7477000,
+    "current_assets": 1988357000,
+    "current_liabilities": 397774000,
+    "noncurrent_assets": 150604000,
+    "noncurrent_liabilities": 264829000,
+    "ppe": 35464000,
+    "intangible_assets": 742000,
+    "investment_securities": 7456000,
+    "treasury_stock": -83081000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05569-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03632",
+    "sec_code": "8524",
+    "company_name": "株式会社北洋銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-19",
+    "doc_id": "S100VZRN"
+  },
+  "financials": {
+    "ordinary_income": 28070000000,
+    "net_income": 20608000000,
+    "comprehensive_income": -54235000000,
+    "eps": 53.92,
+    "eps_diluted": 53.91,
+    "dps": 19,
+    "operating_cf": -67499000000,
+    "investing_cf": -328515000000,
+    "financing_cf": -9050000000,
+    "net_assets": 384411000000,
+    "total_assets": 13446736000000,
+    "bps": 1010.42,
+    "cash_end": 2633583000000,
+    "equity_ratio": 0.0282,
+    "roe": 0.05,
+    "per": 9.58,
+    "income_tax_expense": 6885000000,
+    "depreciation": 10044000000,
+    "capex_ppe": -5286000000,
+    "capex_intangible": -2418000000,
+    "ppe": 71675000000,
+    "intangible_assets": 15847000000,
+    "treasury_stock": -8351000000,
+    "noncontrolling_interests": 3931000000,
+    "ordinary_revenue": 150637000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03632-000_2025-03-31_01_2025-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "edinet_code": "E26837",
+    "sec_code": "－",
+    "company_name": "株式会社国際協力銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TRX5"
+  },
+  "financials": {
+    "ordinary_income": 156518000000,
+    "net_income": 156585000000,
+    "comprehensive_income": -31243000000,
+    "eps": 0.08,
+    "operating_cf": 411380000000,
+    "investing_cf": -11064000000,
+    "financing_cf": 77670000000,
+    "net_assets": 2949394000000,
+    "total_assets": 20157883000000,
+    "bps": 1.5,
+    "cash_end": 1205858000000,
+    "equity_ratio": 0.1463,
+    "roe": 0.0535,
+    "income_tax_expense": 13000000,
+    "bonds_payable": 6191755000000,
+    "depreciation": 3445000000,
+    "capex_ppe": -2192000000,
+    "capex_intangible": -2045000000,
+    "ppe": 30730000000,
+    "intangible_assets": 8461000000,
+    "noncontrolling_interests": 283000000,
+    "ordinary_revenue": 659923000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26837-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

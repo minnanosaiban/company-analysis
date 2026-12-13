@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03581",
+    "sec_code": "8370",
+    "company_name": "株式会社紀陽銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TT9I"
+  },
+  "financials": {
+    "ordinary_income": 5072000000,
+    "net_income": 3924000000,
+    "comprehensive_income": -13644000000,
+    "eps": 59.83,
+    "eps_diluted": 59.78,
+    "dps": 40,
+    "operating_cf": -582293000000,
+    "investing_cf": 214643000000,
+    "financing_cf": -5611000000,
+    "net_assets": 223792000000,
+    "total_assets": 5483332000000,
+    "bps": 3401.78,
+    "cash_end": 1001855000000,
+    "equity_ratio": 0.0404,
+    "roe": 0.0169,
+    "per": 24.8,
+    "income_tax_expense": 720000000,
+    "depreciation": 2584000000,
+    "capex_ppe": -1215000000,
+    "capex_intangible": -1786000000,
+    "ppe": 33820000000,
+    "intangible_assets": 4176000000,
+    "treasury_stock": -3081000000,
+    "noncontrolling_interests": 1774000000,
+    "ordinary_revenue": 84449000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03581-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

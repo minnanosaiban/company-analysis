@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E37419",
+    "sec_code": "7793",
+    "company_name": "株式会社イメージ・マジック",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6I1"
+  },
+  "financials": {
+    "net_sales": 4376930000,
+    "ordinary_income": 342131000,
+    "eps": 95.27,
+    "eps_diluted": 87.73,
+    "operating_cf": 425317000,
+    "investing_cf": -347266000,
+    "financing_cf": 104895000,
+    "net_assets": 1534600000,
+    "total_assets": 2685553000,
+    "bps": 663.29,
+    "cash_end": 862485000,
+    "equity_ratio": 0.571,
+    "roe": 0.155,
+    "per": 16.62,
+    "gross_profit": 1630599000,
+    "operating_income": 344145000,
+    "income_tax_expense": 86024000,
+    "interest_bearing_debt_noncurrent": 249278000,
+    "current_portion_lt_loans": 97321000,
+    "lease_liabilities_current": 18997000,
+    "lease_liabilities_noncurrent": 43097000,
+    "depreciation": 133638000,
+    "capex_ppe": -305213000,
+    "capex_intangible": -23706000,
+    "current_assets": 1762400000,
+    "current_liabilities": 819884000,
+    "noncurrent_assets": 923153000,
+    "noncurrent_liabilities": 331068000,
+    "ppe": 710885000,
+    "intangible_assets": 67918000,
+    "treasury_stock": -107000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37419-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

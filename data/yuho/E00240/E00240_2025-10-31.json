@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00240",
+    "sec_code": "1840",
+    "company_name": "株式会社　土屋ホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-01-26",
+    "doc_id": "S100XHBD"
+  },
+  "financials": {
+    "net_sales": 31456837000,
+    "ordinary_income": -95302000,
+    "net_income": -93275000,
+    "comprehensive_income": 181380000,
+    "dps": 10,
+    "operating_cf": 1250270000,
+    "investing_cf": -2100866000,
+    "financing_cf": -996980000,
+    "net_assets": 13041058000,
+    "total_assets": 26989584000,
+    "bps": 505.95,
+    "cash_end": 4795443000,
+    "equity_ratio": 0.4832,
+    "gross_profit": 8126956000,
+    "operating_income": -122694000,
+    "income_tax_expense": 109885000,
+    "interest_bearing_debt_noncurrent": 3000000000,
+    "lease_liabilities_current": 28009000,
+    "lease_liabilities_noncurrent": 51158000,
+    "depreciation": 355840000,
+    "capex_ppe": -2122478000,
+    "capex_intangible": -69281000,
+    "current_assets": 14138699000,
+    "current_liabilities": 9200124000,
+    "noncurrent_assets": 12850543000,
+    "noncurrent_liabilities": 4748401000,
+    "ppe": 10566392000,
+    "intangible_assets": 200853000,
+    "investment_securities": 1274480000,
+    "treasury_stock": -33000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00240-000_2025-10-31_01_2026-01-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

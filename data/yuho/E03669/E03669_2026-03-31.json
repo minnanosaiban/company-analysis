@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03669",
+    "sec_code": "8560",
+    "company_name": "株式会社宮崎太陽銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-22",
+    "doc_id": "S100YG72"
+  },
+  "financials": {
+    "ordinary_income": 2590000000,
+    "net_income": 1480000000,
+    "comprehensive_income": 3619000000,
+    "eps": 261.51,
+    "eps_diluted": 190.16,
+    "dps": 50,
+    "operating_cf": 7635000000,
+    "investing_cf": -5461000000,
+    "financing_cf": -873000000,
+    "net_assets": 47667000000,
+    "total_assets": 832270000000,
+    "bps": 7875.53,
+    "cash_end": 76363000000,
+    "equity_ratio": 0.0552,
+    "roe": 0.0322,
+    "per": 8.41,
+    "income_tax_expense": 1074000000,
+    "depreciation": 564000000,
+    "capex_ppe": -612000000,
+    "capex_intangible": -82000000,
+    "ppe": 13269000000,
+    "intangible_assets": 185000000,
+    "treasury_stock": -669000000,
+    "noncontrolling_interests": 1720000000,
+    "ordinary_revenue": 18046000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03669-000_2026-03-31_01_2026-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

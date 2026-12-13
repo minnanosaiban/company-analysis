@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E00567",
+    "sec_code": "3529",
+    "company_name": "アツギ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TU7T"
+  },
+  "financials": {
+    "net_sales": 19621000000,
+    "ordinary_income": -204000000,
+    "net_income": -5933000000,
+    "comprehensive_income": -7775000000,
+    "eps": -370.1,
+    "dps": 15,
+    "operating_cf": 1013000000,
+    "investing_cf": -158000000,
+    "financing_cf": -479000000,
+    "net_assets": 35756000000,
+    "total_assets": 42395000000,
+    "bps": 2222.64,
+    "cash_end": 7461000000,
+    "equity_ratio": 0.84,
+    "roe": -0.149
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00567-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

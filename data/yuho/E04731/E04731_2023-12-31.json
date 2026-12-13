@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04731",
+    "sec_code": "－",
+    "company_name": "株式会社山田クラブ２１",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T3YT"
+  },
+  "financials": {
+    "net_sales": 4358760000,
+    "ordinary_income": 602340000,
+    "net_income": 392996000,
+    "comprehensive_income": 681381000,
+    "eps": 5485.48,
+    "operating_cf": 536373000,
+    "investing_cf": -20951000,
+    "financing_cf": -476001000,
+    "net_assets": 4671954000,
+    "total_assets": 10663055000,
+    "cash_end": 1646725000,
+    "equity_ratio": 0.4381,
+    "roe": 0.0907,
+    "gross_profit": 901655000,
+    "operating_income": 611267000,
+    "income_tax_expense": 225206000,
+    "interest_bearing_debt_noncurrent": 2433500000,
+    "current_portion_lt_loans": 120000000,
+    "lease_liabilities_current": 29835000,
+    "lease_liabilities_noncurrent": 51948000,
+    "depreciation": 143346000,
+    "capex_ppe": -20950000,
+    "current_assets": 1885889000,
+    "current_liabilities": 1531359000,
+    "noncurrent_assets": 8777165000,
+    "noncurrent_liabilities": 4459740000,
+    "inventories": 28324000,
+    "ppe": 6777970000,
+    "intangible_assets": 9245000,
+    "investment_securities": 515661000,
+    "treasury_stock": -5942000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04731-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

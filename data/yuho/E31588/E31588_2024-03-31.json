@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E31588",
+    "sec_code": "3136",
+    "company_name": "株式会社エコノス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-07-01",
+    "doc_id": "S100TY7L"
+  },
+  "financials": {
+    "net_sales": 4466984000,
+    "ordinary_income": 186252000,
+    "eps": 78.58,
+    "operating_cf": 226197000,
+    "investing_cf": -46342000,
+    "financing_cf": -201008000,
+    "net_assets": 782745000,
+    "total_assets": 2740996000,
+    "bps": 593.68,
+    "cash_end": 495895000,
+    "equity_ratio": 0.286,
+    "roe": 0.142,
+    "per": 8.2,
+    "gross_profit": 2981145000,
+    "operating_income": 227865000,
+    "income_tax_expense": 38331000,
+    "interest_bearing_debt_current": 110000000,
+    "interest_bearing_debt_noncurrent": 587443000,
+    "current_portion_lt_loans": 271003000,
+    "lease_liabilities_current": 50063000,
+    "lease_liabilities_noncurrent": 402221000,
+    "depreciation": 76042000,
+    "capex_ppe": -40795000,
+    "current_assets": 1697181000,
+    "current_liabilities": 764872000,
+    "noncurrent_assets": 1043815000,
+    "noncurrent_liabilities": 1193378000,
+    "ppe": 625621000,
+    "intangible_assets": 1380000,
+    "investment_securities": 41739000,
+    "treasury_stock": -164000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31588-000_2024-03-31_01_2024-07-01.csv",
+    "parser_version": "0.1.3"
+  }
+}

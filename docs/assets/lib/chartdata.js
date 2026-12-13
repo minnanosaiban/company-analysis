@@ -1,6 +1,6 @@
 // 図に渡すデータの組み立て（画面・ECharts に依存しない。テストできる部分）。
 // tests/make_expected_charts.py の Python の基準実装と同じ計算にそろえる（tests/charts.test.mjs で照合）。
-import { isNum } from './fields.js?v=f8d7b5ad02';
+import { isNum } from './fields.js?v=e38669b0c4';
 
 /** 昇順にした配列の q 分位点（線形補間）。 */
 export function quantile(sorted, q) {
@@ -292,12 +292,12 @@ export function median(values) {
 }
 
 /**
- * 業種の全社を、指標 key の大きい順に並べる。
+ * 同じ業種（by='i'）または分類（by='k'）の全社を、指標 key の大きい順に並べる。
  * 戻り値: { rows:[{ e, name, sec, rank, value, ...compareValues }]（値のない会社は末尾・rank は null）, median, count（値のある社数） }
  * rank は大きい順（同じ値は同じ順位）。
  */
-export function peerRanking(data, industry, key) {
-  const rows = data.companies.filter((c) => c.i === industry && data.byCompany.has(c.e))
+export function peerRanking(data, group, key, by = 'i') {
+  const rows = data.companies.filter((c) => c[by] === group && data.byCompany.has(c.e))
     .map((c) => {
       const cmp = compareValues(data.byCompany.get(c.e));
       return { e: c.e, name: c.n, sec: c.s, value: cmp.values[key], ...cmp };

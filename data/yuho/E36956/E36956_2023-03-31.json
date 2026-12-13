@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E36956",
+    "sec_code": "4890",
+    "company_name": "株式会社坪田ラボ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TO2G"
+  },
+  "financials": {
+    "net_sales": 954693000,
+    "ordinary_income": 144221000,
+    "eps": 3.66,
+    "eps_diluted": 3.52,
+    "operating_cf": 28491000,
+    "investing_cf": -54027000,
+    "financing_cf": 1011623000,
+    "net_assets": 1950373000,
+    "total_assets": 2672961000,
+    "bps": 77.07,
+    "cash_end": 2161016000,
+    "equity_ratio": 0.73,
+    "roe": 0.0669,
+    "per": 226.3,
+    "gross_profit": 719136000,
+    "operating_income": 167031000,
+    "income_tax_expense": 56098000,
+    "interest_bearing_debt_noncurrent": 114860000,
+    "current_portion_lt_loans": 24480000,
+    "depreciation": 39188000,
+    "capex_ppe": -43758000,
+    "capex_intangible": -4999000,
+    "current_assets": 2568615000,
+    "current_liabilities": 607728000,
+    "noncurrent_assets": 104345000,
+    "noncurrent_liabilities": 114860000,
+    "ppe": 77939000,
+    "intangible_assets": 11543000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36956-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

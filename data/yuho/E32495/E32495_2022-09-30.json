@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E32495",
+    "sec_code": "6200",
+    "company_name": "株式会社インソース",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-18",
+    "doc_id": "S100SHDR"
+  },
+  "financials": {
+    "net_sales": 9418481000,
+    "ordinary_income": 3346340000,
+    "net_income": 2233615000,
+    "comprehensive_income": 2234879000,
+    "eps": 26.53,
+    "eps_diluted": 26.52,
+    "dps": 21.5,
+    "operating_cf": 2544151000,
+    "investing_cf": -687153000,
+    "financing_cf": -655065000,
+    "net_assets": 6125437000,
+    "total_assets": 8729790000,
+    "bps": 72.75,
+    "cash_end": 3827499000,
+    "equity_ratio": 0.702,
+    "roe": 0.42,
+    "per": 49.5,
+    "gross_profit": 7214112000,
+    "operating_income": 3367383000,
+    "income_tax_expense": 1166523000,
+    "depreciation": 134534000,
+    "capex_ppe": -695583000,
+    "current_assets": 5260816000,
+    "current_liabilities": 2559407000,
+    "noncurrent_assets": 3468974000,
+    "noncurrent_liabilities": 44945000,
+    "ppe": 2427011000,
+    "goodwill": 36118000,
+    "intangible_assets": 446657000,
+    "investment_securities": 72012000,
+    "treasury_stock": -449751000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32495-000_2023-09-30_01_2023-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

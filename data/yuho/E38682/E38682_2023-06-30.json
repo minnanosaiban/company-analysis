@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E38682",
+    "sec_code": "5884",
+    "company_name": "株式会社クラダシ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-26",
+    "doc_id": "S100UFLN"
+  },
+  "financials": {
+    "net_sales": 2910235000,
+    "ordinary_income": -171604000,
+    "eps": -17.4,
+    "operating_cf": -161905000,
+    "investing_cf": -51470000,
+    "financing_cf": 480322000,
+    "net_assets": 1024305000,
+    "total_assets": 1342715000,
+    "bps": 95.17,
+    "cash_end": 1048856000,
+    "equity_ratio": 0.763,
+    "roe": -0.201,
+    "gross_profit": 1298593000,
+    "operating_income": -164154000,
+    "income_tax_expense": 3376000,
+    "interest_bearing_debt_noncurrent": 38117000,
+    "current_portion_lt_loans": 25808000,
+    "depreciation": 16617000,
+    "capex_ppe": -12818000,
+    "capex_intangible": -41056000,
+    "current_assets": 1231351000,
+    "current_liabilities": 280293000,
+    "noncurrent_assets": 111364000,
+    "noncurrent_liabilities": 38117000,
+    "ppe": 14543000,
+    "intangible_assets": 72951000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38682-000_2024-06-30_01_2024-09-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

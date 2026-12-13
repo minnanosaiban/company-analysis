@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04691",
+    "sec_code": "9679",
+    "company_name": "ホウライ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-16",
+    "doc_id": "S100XAG9"
+  },
+  "financials": {
+    "dps": 24,
+    "ordinary_income": 734892000,
+    "eps": 118.89,
+    "operating_cf": 938917000,
+    "investing_cf": -1095499000,
+    "financing_cf": -346026000,
+    "net_assets": 9865029000,
+    "total_assets": 19706820000,
+    "bps": 2355.5,
+    "cash_end": 1817639000,
+    "equity_ratio": 0.501,
+    "roe": 0.052,
+    "per": 16.7,
+    "operating_income": 616770000,
+    "income_tax_expense": 173957000,
+    "interest_bearing_debt_noncurrent": 2858400000,
+    "current_portion_lt_loans": 120800000,
+    "lease_liabilities_current": 18194000,
+    "lease_liabilities_noncurrent": 45615000,
+    "depreciation": 452508000,
+    "capex_ppe": -1040295000,
+    "capex_intangible": -27869000,
+    "current_assets": 2753072000,
+    "current_liabilities": 1507408000,
+    "noncurrent_assets": 16953748000,
+    "noncurrent_liabilities": 8334382000,
+    "ppe": 15847931000,
+    "intangible_assets": 43175000,
+    "investment_securities": 863773000,
+    "treasury_stock": -19817000,
+    "net_sales": 6111745000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04691-000_2025-09-30_01_2025-12-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

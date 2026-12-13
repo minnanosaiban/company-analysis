@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E40253",
+    "sec_code": "298A",
+    "company_name": "GVA TECH株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-27",
+    "doc_id": "S100VH5E"
+  },
+  "financials": {
+    "net_sales": 728243000,
+    "ordinary_income": -430188000,
+    "eps": -137.69,
+    "operating_cf": -262565000,
+    "investing_cf": -220246000,
+    "financing_cf": 864557000,
+    "net_assets": 333506000,
+    "total_assets": 1018758000,
+    "bps": -438.66,
+    "cash_end": 536609000,
+    "equity_ratio": 0.2888,
+    "gross_profit": 473761000,
+    "operating_income": -416007000,
+    "income_tax_expense": 530000,
+    "interest_bearing_debt_current": 101235000,
+    "interest_bearing_debt_noncurrent": 251617000,
+    "current_portion_lt_loans": 104736000,
+    "depreciation": 76419000,
+    "capex_ppe": -4121000,
+    "capex_intangible": -211060000,
+    "current_assets": 647924000,
+    "current_liabilities": 433635000,
+    "noncurrent_assets": 370834000,
+    "noncurrent_liabilities": 251617000,
+    "ppe": 4256000,
+    "intangible_assets": 356834000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40253-000_2024-12-31_01_2025-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

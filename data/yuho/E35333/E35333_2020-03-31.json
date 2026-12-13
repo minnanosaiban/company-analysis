@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E35333",
+    "sec_code": "4485",
+    "company_name": "株式会社JTOWER",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-28",
+    "doc_id": "S100R6WC"
+  },
+  "financials": {
+    "net_sales": 2558500000,
+    "ordinary_income": 5642000,
+    "net_income": -13182000,
+    "comprehensive_income": -47898000,
+    "eps": -0.94,
+    "operating_cf": 3165959000,
+    "investing_cf": -2699453000,
+    "financing_cf": 4385594000,
+    "net_assets": 6635166000,
+    "total_assets": 14646796000,
+    "bps": 323.58,
+    "cash_end": 6851458000,
+    "equity_ratio": 0.453,
+    "roe": -0.003
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35333-000_2023-03-31_01_2023-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

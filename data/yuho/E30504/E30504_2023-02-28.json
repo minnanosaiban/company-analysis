@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E30504",
+    "sec_code": "3192",
+    "company_name": "株式会社白鳩",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-30",
+    "doc_id": "S100TIWU"
+  },
+  "financials": {
+    "net_sales": 6354148000,
+    "ordinary_income": 33178000,
+    "eps": 11.1,
+    "operating_cf": -8030000,
+    "investing_cf": 267049000,
+    "financing_cf": -75000000,
+    "net_assets": 2202986000,
+    "total_assets": 6287229000,
+    "bps": 330.98,
+    "cash_end": 692314000,
+    "equity_ratio": 0.35,
+    "roe": 0.034,
+    "per": 25,
+    "gross_profit": 2429321000,
+    "operating_income": 57329000,
+    "income_tax_expense": 3240000,
+    "interest_bearing_debt_current": 2000000000,
+    "current_portion_lt_loans": 1312500000,
+    "depreciation": 224796000,
+    "capex_ppe": -2304000,
+    "capex_intangible": -7609000,
+    "current_assets": 2086047000,
+    "current_liabilities": 4007420000,
+    "noncurrent_assets": 4201181000,
+    "noncurrent_liabilities": 76821000,
+    "ppe": 4117478000,
+    "intangible_assets": 29368000,
+    "treasury_stock": -87000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30504-000_2024-02-29_01_2024-05-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

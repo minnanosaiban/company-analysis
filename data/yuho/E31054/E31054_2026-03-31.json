@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E31054",
+    "sec_code": "6035",
+    "company_name": "株式会社アイ・アールジャパンホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-12",
+    "doc_id": "S100YATA"
+  },
+  "financials": {
+    "net_sales": 6141932000,
+    "ordinary_income": 1301110000,
+    "net_income": 898606000,
+    "comprehensive_income": 916651000,
+    "eps": 50.59,
+    "dps": 28,
+    "operating_cf": 1548413000,
+    "investing_cf": -303593000,
+    "financing_cf": -408358000,
+    "net_assets": 6122114000,
+    "total_assets": 7503161000,
+    "bps": 344.65,
+    "cash_end": 4988575000,
+    "equity_ratio": 0.816,
+    "roe": 0.153,
+    "per": 13.9,
+    "gross_profit": 4876457000,
+    "operating_income": 1283995000,
+    "income_tax_expense": 418865000,
+    "interest_bearing_debt_current": 200000000,
+    "depreciation": 336762000,
+    "capex_ppe": -41041000,
+    "capex_intangible": -279365000,
+    "current_assets": 5729949000,
+    "current_liabilities": 1303853000,
+    "noncurrent_assets": 1773211000,
+    "noncurrent_liabilities": 77193000,
+    "ppe": 226122000,
+    "intangible_assets": 844404000,
+    "investment_securities": 140172000,
+    "treasury_stock": -410109000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31054-000_2026-03-31_01_2026-06-12.csv",
+    "parser_version": "0.1.3"
+  }
+}

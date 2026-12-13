@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E01850",
+    "sec_code": "6820",
+    "company_name": "アイコム株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TPC7"
+  },
+  "financials": {
+    "net_sales": 34173000000,
+    "ordinary_income": 3262000000,
+    "net_income": 2574000000,
+    "comprehensive_income": 3432000000,
+    "eps": 179.39,
+    "dps": 72,
+    "operating_cf": 3418000000,
+    "investing_cf": 2484000000,
+    "financing_cf": -718000000,
+    "net_assets": 60450000000,
+    "total_assets": 67163000000,
+    "bps": 4211.85,
+    "cash_end": 27978000000,
+    "equity_ratio": 0.9,
+    "roe": 0.044,
+    "per": 14.1,
+    "gross_profit": 14286000000,
+    "operating_income": 2850000000,
+    "income_tax_expense": 799000000,
+    "depreciation": 855000000,
+    "capex_ppe": -694000000,
+    "capex_intangible": -32000000,
+    "current_assets": 49166000000,
+    "current_liabilities": 5340000000,
+    "noncurrent_assets": 17997000000,
+    "noncurrent_liabilities": 1373000000,
+    "ppe": 7738000000,
+    "intangible_assets": 183000000,
+    "investment_securities": 6301000000,
+    "treasury_stock": -1445000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01850-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

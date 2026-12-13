@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05143",
+    "sec_code": "4800",
+    "company_name": "オリコン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TS8B"
+  },
+  "financials": {
+    "net_sales": 4172255000,
+    "ordinary_income": 1161261000,
+    "net_income": 765332000,
+    "comprehensive_income": 759099000,
+    "eps": 55.68,
+    "eps_diluted": 55.55,
+    "dps": 17,
+    "operating_cf": 828802000,
+    "investing_cf": -92997000,
+    "financing_cf": -489591000,
+    "net_assets": 3005008000,
+    "total_assets": 3857663000,
+    "bps": 217.71,
+    "cash_end": 2160121000,
+    "equity_ratio": 0.779,
+    "roe": 0.271,
+    "per": 12.57
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05143-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

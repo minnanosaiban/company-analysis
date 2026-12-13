@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00313",
+    "sec_code": "1723",
+    "company_name": "日本電技株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YH9O"
+  },
+  "financials": {
+    "net_sales": 46371000000,
+    "ordinary_income": 12126000000,
+    "net_income": 8442000000,
+    "comprehensive_income": 9621000000,
+    "eps": 132.49,
+    "dps": 160,
+    "operating_cf": 11045000000,
+    "investing_cf": -5820000000,
+    "financing_cf": -2385000000,
+    "net_assets": 46857000000,
+    "total_assets": 61099000000,
+    "bps": 735.21,
+    "cash_end": 13585000000,
+    "equity_ratio": 0.767,
+    "roe": 0.196,
+    "per": 16.69,
+    "gross_profit": 21963000000,
+    "operating_income": 11821000000,
+    "income_tax_expense": 3922000000,
+    "lease_liabilities_noncurrent": 482000000,
+    "depreciation": 461000000,
+    "capex_ppe": -2474000000,
+    "capex_intangible": -256000000,
+    "current_assets": 35959000000,
+    "current_liabilities": 13162000000,
+    "noncurrent_assets": 25139000000,
+    "noncurrent_liabilities": 1079000000,
+    "ppe": 3187000000,
+    "intangible_assets": 768000000,
+    "investment_securities": 17685000000,
+    "treasury_stock": -739000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00313-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

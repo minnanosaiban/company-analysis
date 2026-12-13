@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E33044",
+    "sec_code": "4597",
+    "company_name": "ソレイジア・ファーマ株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-26",
+    "doc_id": "S100VH78"
+  },
+  "financials": {
+    "net_sales": 316000000,
+    "net_income": -1941000000,
+    "comprehensive_income": -1933000000,
+    "net_assets": 1156000000,
+    "total_assets": 1362000000,
+    "equity_ratio": 0.849,
+    "bps": 5.3,
+    "eps": -9.77,
+    "eps_diluted": -9.77,
+    "operating_cf": -1033000000,
+    "investing_cf": 0,
+    "financing_cf": 1180000000,
+    "cash_end": 886000000,
+    "operating_income": -1951000000,
+    "gross_profit": 185000000,
+    "income_tax_expense": -19000000,
+    "lease_liabilities_current": 25000000,
+    "lease_liabilities_noncurrent": 0,
+    "sga_expense": 1721000000,
+    "profit_before_tax": -1961000000,
+    "depreciation": 195000000,
+    "capex_ppe": -1000000,
+    "current_assets": 1266000000,
+    "current_liabilities": 193000000,
+    "noncurrent_assets": 96000000,
+    "trade_receivables": 232000000,
+    "inventories": 128000000,
+    "trade_payables": 121000000,
+    "ppe": 19000000,
+    "equity_method_investments": 1000000,
+    "treasury_stock": -65000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33044-000_2024-12-31_01_2025-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

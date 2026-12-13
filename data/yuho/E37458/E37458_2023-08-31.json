@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E37458",
+    "sec_code": "5026",
+    "company_name": "株式会社トリプルアイズ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-11-29",
+    "doc_id": "S100UVBA"
+  },
+  "financials": {
+    "net_sales": 2346256000,
+    "ordinary_income": -290152000,
+    "net_income": -825317000,
+    "comprehensive_income": -825317000,
+    "eps": -118.67,
+    "operating_cf": -241265000,
+    "investing_cf": -399609000,
+    "financing_cf": 1315511000,
+    "net_assets": 332145000,
+    "total_assets": 2302647000,
+    "bps": 47.61,
+    "cash_end": 1754566000,
+    "equity_ratio": 0.144,
+    "gross_profit": 578145000,
+    "operating_income": -269757000,
+    "income_tax_expense": 5706000,
+    "interest_bearing_debt_current": 240000000,
+    "interest_bearing_debt_noncurrent": 1123771000,
+    "current_portion_lt_loans": 240442000,
+    "depreciation": 17783000,
+    "capex_ppe": -13179000,
+    "capex_intangible": -133326000,
+    "current_assets": 2152690000,
+    "current_liabilities": 846719000,
+    "noncurrent_assets": 149956000,
+    "noncurrent_liabilities": 1123782000,
+    "ppe": 15624000,
+    "goodwill": 2559000,
+    "intangible_assets": 14148000,
+    "investment_securities": 92880000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37458-000_2024-08-31_01_2024-11-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

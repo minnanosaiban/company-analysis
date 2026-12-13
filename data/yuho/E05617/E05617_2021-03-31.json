@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E05617",
+    "sec_code": "2121",
+    "company_name": "株式会社MIXI",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TR2T"
+  },
+  "financials": {
+    "net_sales": 119319000000,
+    "ordinary_income": 23019000000,
+    "net_income": 15692000000,
+    "comprehensive_income": 16364000000,
+    "eps": 208.24,
+    "eps_diluted": 205.72,
+    "dps": 110,
+    "operating_cf": 34672000000,
+    "investing_cf": -7159000000,
+    "financing_cf": -3141000000,
+    "net_assets": 189590000000,
+    "total_assets": 226356000000,
+    "bps": 2497.55,
+    "cash_end": 149812000000,
+    "equity_ratio": 0.832,
+    "roe": 0.085,
+    "per": 13.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05617-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

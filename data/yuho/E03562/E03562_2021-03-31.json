@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03562",
+    "sec_code": "8360",
+    "company_name": "株式会社　山梨中央銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TOD2"
+  },
+  "financials": {
+    "ordinary_income": 6229000000,
+    "net_income": 3090000000,
+    "comprehensive_income": 22851000000,
+    "eps": 96.92,
+    "eps_diluted": 96.67,
+    "dps": 35,
+    "operating_cf": 446423000000,
+    "investing_cf": -62012000000,
+    "financing_cf": -1117000000,
+    "net_assets": 221439000000,
+    "total_assets": 4185672000000,
+    "bps": 6849.57,
+    "cash_end": 740447000000,
+    "equity_ratio": 0.0522,
+    "roe": 0.0148,
+    "per": 9.48,
+    "ordinary_revenue": 49602000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03562-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

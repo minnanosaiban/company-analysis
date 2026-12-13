@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E40748",
+    "sec_code": "391A",
+    "company_name": "株式会社山忠",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-04-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-07-31",
+    "doc_id": "S100WFWF"
+  },
+  "financials": {
+    "net_sales": 4458758000,
+    "ordinary_income": 414546000,
+    "net_income": 308461000,
+    "comprehensive_income": 314653000,
+    "eps": 286.01,
+    "dps": 20,
+    "operating_cf": 978966000,
+    "investing_cf": -355856000,
+    "financing_cf": -772780000,
+    "net_assets": 3019338000,
+    "total_assets": 11649923000,
+    "bps": 2799.57,
+    "cash_end": 1521129000,
+    "equity_ratio": 0.259,
+    "roe": 0.107
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40748-000_2025-04-30_01_2025-07-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

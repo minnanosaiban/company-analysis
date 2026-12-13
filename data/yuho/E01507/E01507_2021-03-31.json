@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E01507",
+    "sec_code": "6147",
+    "company_name": "株式会社ヤマザキ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TQBZ"
+  },
+  "financials": {
+    "net_sales": 2317143000,
+    "ordinary_income": -369178000,
+    "net_income": -378610000,
+    "comprehensive_income": -284261000,
+    "eps": -85.32,
+    "dps": 15,
+    "operating_cf": 270924000,
+    "investing_cf": 3262000,
+    "financing_cf": -151584000,
+    "net_assets": 1774750000,
+    "total_assets": 4093135000,
+    "bps": 399.96,
+    "cash_end": 245130000,
+    "equity_ratio": 0.434,
+    "roe": -0.195
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01507-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

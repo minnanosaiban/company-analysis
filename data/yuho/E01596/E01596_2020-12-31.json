@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E01596",
+    "sec_code": "6440",
+    "company_name": "JUKI株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-26",
+    "doc_id": "S100T4CI"
+  },
+  "financials": {
+    "net_sales": 70401000000,
+    "ordinary_income": -3957000000,
+    "net_income": -4688000000,
+    "comprehensive_income": -5321000000,
+    "eps": -160.04,
+    "dps": 20,
+    "operating_cf": 8509000000,
+    "investing_cf": -2698000000,
+    "financing_cf": 2034000000,
+    "net_assets": 31368000000,
+    "total_assets": 110230000000,
+    "bps": 1059.32,
+    "cash_end": 13820000000,
+    "equity_ratio": 0.2815
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01596-000_2023-12-31_01_2024-03-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E22007",
+    "sec_code": "3688",
+    "company_name": "株式会社CARTA HOLDINGS",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-25",
+    "doc_id": "S100T3LL"
+  },
+  "financials": {
+    "net_sales": 24111000000,
+    "ordinary_income": 1798000000,
+    "net_income": -2360000000,
+    "comprehensive_income": -2144000000,
+    "eps": -93.81,
+    "dps": 54,
+    "operating_cf": 1739000000,
+    "investing_cf": -2775000000,
+    "financing_cf": -1610000000,
+    "net_assets": 23833000000,
+    "total_assets": 49863000000,
+    "bps": 935.06,
+    "cash_end": 13528000000,
+    "equity_ratio": 0.472,
+    "gross_profit": 21480000000,
+    "operating_income": 1301000000,
+    "income_tax_expense": 813000000,
+    "depreciation": 627000000,
+    "capex_ppe": -154000000,
+    "capex_intangible": -241000000,
+    "current_assets": 37669000000,
+    "current_liabilities": 25704000000,
+    "noncurrent_assets": 12194000000,
+    "noncurrent_liabilities": 325000000,
+    "ppe": 1908000000,
+    "goodwill": 600000000,
+    "intangible_assets": 2168000000,
+    "investment_securities": 5195000000,
+    "noncontrolling_interests": 231000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E22007-000_2023-12-31_01_2024-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

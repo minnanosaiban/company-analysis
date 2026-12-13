@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E02337",
+    "sec_code": "7709",
+    "company_name": "クボテック株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TK4Z"
+  },
+  "financials": {
+    "net_sales": 1217776000,
+    "ordinary_income": -179604000,
+    "net_income": -204852000,
+    "comprehensive_income": -256511000,
+    "eps": -14.88,
+    "operating_cf": -146231000,
+    "investing_cf": -228197000,
+    "financing_cf": -215658000,
+    "net_assets": 720176000,
+    "total_assets": 1581292000,
+    "bps": 52.31,
+    "cash_end": 817543000,
+    "equity_ratio": 0.455,
+    "roe": -0.241,
+    "gross_profit": 455404000,
+    "operating_income": -194342000,
+    "income_tax_expense": 5898000,
+    "interest_bearing_debt_noncurrent": 234084000,
+    "current_portion_lt_loans": 174656000,
+    "depreciation": 150445000,
+    "capex_ppe": -12045000,
+    "current_assets": 1305402000,
+    "current_liabilities": 594304000,
+    "noncurrent_assets": 275890000,
+    "noncurrent_liabilities": 266811000,
+    "trade_payables": 46109000,
+    "ppe": 751000,
+    "intangible_assets": 240513000,
+    "investment_securities": 368000,
+    "treasury_stock": -81717000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02337-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E00633",
+    "sec_code": "7896",
+    "company_name": "セブン工業株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-19",
+    "doc_id": "S100YEA0"
+  },
+  "financials": {
+    "dps": 20,
+    "net_sales": 15589000000,
+    "ordinary_income": -60000000,
+    "eps": -28.66,
+    "operating_cf": -264000000,
+    "investing_cf": -674000000,
+    "financing_cf": 484000000,
+    "net_assets": 6097000000,
+    "total_assets": 10949000000,
+    "bps": 1366.17,
+    "cash_end": 743000000,
+    "equity_ratio": 0.557,
+    "gross_profit": 2094000000,
+    "operating_income": -56000000,
+    "income_tax_expense": 15000000,
+    "interest_bearing_debt_current": 400000000,
+    "interest_bearing_debt_noncurrent": 1525000000,
+    "current_portion_lt_loans": 400000000,
+    "lease_liabilities_current": 49000000,
+    "lease_liabilities_noncurrent": 212000000,
+    "depreciation": 236000000,
+    "capex_ppe": -622000000,
+    "capex_intangible": -34000000,
+    "current_assets": 6168000000,
+    "current_liabilities": 3025000000,
+    "noncurrent_assets": 4781000000,
+    "noncurrent_liabilities": 1825000000,
+    "ppe": 4368000000,
+    "intangible_assets": 110000000,
+    "investment_securities": 15000000,
+    "treasury_stock": -244000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00633-000_2026-03-31_01_2026-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

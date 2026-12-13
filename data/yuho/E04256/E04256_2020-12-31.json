@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E04256",
+    "sec_code": "9173",
+    "company_name": "東海汽船株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5JC"
+  },
+  "financials": {
+    "net_sales": 8970894000,
+    "ordinary_income": -322207000,
+    "net_income": -328215000,
+    "comprehensive_income": -412073000,
+    "eps": -149.54,
+    "operating_cf": -726634000,
+    "investing_cf": -2118418000,
+    "financing_cf": 3341696000,
+    "net_assets": 4837484000,
+    "total_assets": 21431126000,
+    "bps": 2174.96,
+    "cash_end": 1758824000,
+    "equity_ratio": 0.223
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04256-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

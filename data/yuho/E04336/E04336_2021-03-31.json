@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E04336",
+    "sec_code": "9193",
+    "company_name": "東京汽船株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TTQV"
+  },
+  "financials": {
+    "net_sales": 9889499000,
+    "ordinary_income": -340118000,
+    "net_income": -94195000,
+    "comprehensive_income": 267478000,
+    "eps": -9.47,
+    "dps": 10,
+    "operating_cf": 231732000,
+    "investing_cf": 1404157000,
+    "financing_cf": -238580000,
+    "net_assets": 21277235000,
+    "total_assets": 26993977000,
+    "bps": 2048.85,
+    "cash_end": 4152188000,
+    "equity_ratio": 0.755,
+    "roe": -0.005
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04336-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

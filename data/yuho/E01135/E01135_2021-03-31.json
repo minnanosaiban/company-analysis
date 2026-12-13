@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E01135",
+    "sec_code": "5343",
+    "company_name": "ニッコー株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TNNZ"
+  },
+  "financials": {
+    "net_sales": 11458000000,
+    "ordinary_income": -491000000,
+    "net_income": -682000000,
+    "comprehensive_income": -640000000,
+    "eps": -29.29,
+    "operating_cf": -109000000,
+    "investing_cf": -260000000,
+    "financing_cf": 601000000,
+    "net_assets": 772000000,
+    "total_assets": 9003000000,
+    "bps": 33.16,
+    "cash_end": 1278000000,
+    "equity_ratio": 0.086,
+    "roe": -0.624
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01135-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

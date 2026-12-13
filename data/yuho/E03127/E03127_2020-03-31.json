@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03127",
+    "sec_code": "8279",
+    "company_name": "株式会社ヤオコー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-27",
+    "doc_id": "S100R3Z8"
+  },
+  "financials": {
+    "net_sales": 442220000000,
+    "ordinary_income": 19629000000,
+    "net_income": 12458000000,
+    "comprehensive_income": 12430000000,
+    "eps": 320.85,
+    "eps_diluted": 305.44,
+    "dps": 65,
+    "operating_cf": 29218000000,
+    "investing_cf": -21992000000,
+    "financing_cf": 1418000000,
+    "net_assets": 104037000000,
+    "total_assets": 244511000000,
+    "bps": 2679.23,
+    "cash_end": 24338000000,
+    "equity_ratio": 0.425,
+    "roe": 0.126,
+    "per": 20.8
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03127-000_2023-03-31_01_2023-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

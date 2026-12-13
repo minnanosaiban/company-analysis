@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E35250",
+    "sec_code": "7083",
+    "company_name": "ＡＨＣグループ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-28",
+    "doc_id": "S100SZ0P"
+  },
+  "financials": {
+    "net_sales": 4904246000,
+    "ordinary_income": -200480000,
+    "net_income": -253891000,
+    "comprehensive_income": -253891000,
+    "eps": -121.82,
+    "operating_cf": -102690000,
+    "investing_cf": -909084000,
+    "financing_cf": 582030000,
+    "net_assets": 1085658000,
+    "total_assets": 5206497000,
+    "bps": 518.44,
+    "cash_end": 2058618000,
+    "equity_ratio": 0.209,
+    "gross_profit": 247032000,
+    "operating_income": -215932000,
+    "income_tax_expense": 16228000,
+    "interest_bearing_debt_current": 50000000,
+    "interest_bearing_debt_noncurrent": 3050409000,
+    "lease_liabilities_current": 3592000,
+    "depreciation": 89716000,
+    "capex_ppe": -633728000,
+    "capex_intangible": -3050000,
+    "current_assets": 3111938000,
+    "current_liabilities": 1061927000,
+    "noncurrent_assets": 2092005000,
+    "noncurrent_liabilities": 3058912000,
+    "inventories": 9854000,
+    "ppe": 1219850000,
+    "goodwill": 303551000,
+    "intangible_assets": 343843000,
+    "treasury_stock": -4055000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35250-000_2023-11-30_01_2024-02-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

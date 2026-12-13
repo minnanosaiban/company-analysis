@@ -1,0 +1,40 @@
+{
+  "metadata": {
+    "edinet_code": "E03456",
+    "sec_code": "3370",
+    "company_name": "株式会社フジタコーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TU4L"
+  },
+  "financials": {
+    "net_assets": 83799000,
+    "total_assets": 2984453000,
+    "bps": -8.87,
+    "equity_ratio": 0.028,
+    "interest_bearing_debt_current": 267431000,
+    "interest_bearing_debt_noncurrent": 2103474000,
+    "lease_liabilities_current": 10982000,
+    "lease_liabilities_noncurrent": 16795000,
+    "current_assets": 913612000,
+    "current_liabilities": 666512000,
+    "noncurrent_assets": 2070841000,
+    "noncurrent_liabilities": 2234141000,
+    "ppe": 1322104000,
+    "goodwill": 78146000,
+    "intangible_assets": 225569000,
+    "investment_securities": 57014000,
+    "treasury_stock": -53000,
+    "noncontrolling_interests": 70000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03456-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

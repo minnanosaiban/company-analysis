@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E27043",
+    "sec_code": "6087",
+    "company_name": "株式会社アビスト",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-12-18",
+    "doc_id": "S100XARO"
+  },
+  "financials": {
+    "dps": 102,
+    "net_sales": 10627251000,
+    "ordinary_income": 977142000,
+    "eps": 163.24,
+    "operating_cf": 445244000,
+    "investing_cf": -343813000,
+    "financing_cf": -446719000,
+    "net_assets": 7405345000,
+    "total_assets": 9769086000,
+    "bps": 1861.03,
+    "cash_end": 4143252000,
+    "equity_ratio": 0.758,
+    "roe": 0.091,
+    "per": 19.4,
+    "gross_profit": 2935406000,
+    "operating_income": 963907000,
+    "income_tax_expense": 216745000,
+    "interest_bearing_debt_current": 10000000,
+    "depreciation": 127832000,
+    "capex_ppe": -106170000,
+    "capex_intangible": -125700000,
+    "current_assets": 6043993000,
+    "current_liabilities": 1555743000,
+    "noncurrent_assets": 3725093000,
+    "noncurrent_liabilities": 807996000,
+    "ppe": 1997091000,
+    "intangible_assets": 151311000,
+    "investment_securities": 1188234000,
+    "treasury_stock": -2679000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E27043-000_2025-09-30_01_2025-12-18.csv",
+    "parser_version": "0.1.3"
+  }
+}

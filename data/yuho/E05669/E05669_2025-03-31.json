@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E05669",
+    "sec_code": "3841",
+    "company_name": "株式会社ジーダット",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-16",
+    "doc_id": "S100VY2W"
+  },
+  "financials": {
+    "dps": 40,
+    "net_sales": 2062768000,
+    "ordinary_income": 290075000,
+    "eps": 55.45,
+    "operating_cf": 137866000,
+    "investing_cf": 13999000,
+    "financing_cf": -153973000,
+    "net_assets": 3594265000,
+    "total_assets": 4273372000,
+    "bps": 933.74,
+    "cash_end": 2545775000,
+    "equity_ratio": 0.8411,
+    "roe": 0.0599,
+    "per": 24.38,
+    "gross_profit": 1305735000,
+    "operating_income": 256990000,
+    "income_tax_expense": 34252000,
+    "depreciation": 31786000,
+    "capex_ppe": -15922000,
+    "capex_intangible": -3000000,
+    "current_assets": 3107601000,
+    "current_liabilities": 675407000,
+    "noncurrent_assets": 1165771000,
+    "noncurrent_liabilities": 3700000,
+    "ppe": 22701000,
+    "intangible_assets": 14589000,
+    "investment_securities": 132121000,
+    "treasury_stock": -28639000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05669-000_2025-03-31_01_2025-06-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

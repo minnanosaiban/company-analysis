@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E37397",
+    "sec_code": "5025",
+    "company_name": "株式会社マーキュリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-05-29",
+    "doc_id": "S100VUDI"
+  },
+  "financials": {
+    "net_sales": 1763285000,
+    "ordinary_income": 166605000,
+    "eps": 48.81,
+    "eps_diluted": 48.28,
+    "operating_cf": 343407000,
+    "investing_cf": -34302000,
+    "financing_cf": -71371000,
+    "net_assets": 889059000,
+    "total_assets": 1187300000,
+    "bps": 327.25,
+    "cash_end": 683053000,
+    "equity_ratio": 0.7086,
+    "roe": 0.158,
+    "per": 14.4,
+    "gross_profit": 787561000,
+    "operating_income": 170149000,
+    "income_tax_expense": 67402000,
+    "lease_liabilities_current": 504000,
+    "lease_liabilities_noncurrent": 1779000,
+    "depreciation": 88924000,
+    "capex_ppe": -13578000,
+    "capex_intangible": -18950000,
+    "current_assets": 939252000,
+    "current_liabilities": 291545000,
+    "noncurrent_assets": 248047000,
+    "noncurrent_liabilities": 6695000,
+    "ppe": 37863000,
+    "intangible_assets": 82589000,
+    "investment_securities": 11200000,
+    "treasury_stock": -129325000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37397-000_2025-02-28_01_2025-05-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

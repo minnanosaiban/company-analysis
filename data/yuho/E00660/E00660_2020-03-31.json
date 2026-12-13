@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E00660",
+    "sec_code": "3880",
+    "company_name": "大王製紙株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSSV"
+  },
+  "financials": {
+    "net_sales": 546433000000,
+    "ordinary_income": 28111000000,
+    "net_income": 19199000000,
+    "comprehensive_income": 13476000000,
+    "eps": 127.91,
+    "eps_diluted": 115.18,
+    "dps": 13.5,
+    "operating_cf": 68012000000,
+    "investing_cf": -47869000000,
+    "financing_cf": -14049000000,
+    "net_assets": 209536000000,
+    "total_assets": 763059000000,
+    "bps": 1319.57,
+    "cash_end": 109384000000,
+    "equity_ratio": 0.261,
+    "roe": 0.1,
+    "per": 11.4
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00660-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

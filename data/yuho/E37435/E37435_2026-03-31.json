@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E37435",
+    "sec_code": "5033",
+    "company_name": "株式会社ヌーラボ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-24",
+    "doc_id": "S100YH55"
+  },
+  "financials": {
+    "net_sales": 4393663000,
+    "ordinary_income": 374369000,
+    "net_income": 178546000,
+    "comprehensive_income": 166369000,
+    "eps": 27.67,
+    "eps_diluted": 27.66,
+    "operating_cf": 282672000,
+    "investing_cf": -350515000,
+    "financing_cf": -99611000,
+    "net_assets": 1978532000,
+    "total_assets": 4519483000,
+    "bps": 310.76,
+    "cash_end": 2975985000,
+    "equity_ratio": 0.438,
+    "roe": 0.092,
+    "per": 25.26,
+    "gross_profit": 3242995000,
+    "operating_income": 354591000,
+    "income_tax_expense": 123813000,
+    "depreciation": 120204000,
+    "capex_ppe": -18000000,
+    "capex_intangible": -289183000,
+    "current_assets": 3771876000,
+    "current_liabilities": 2532161000,
+    "noncurrent_assets": 747607000,
+    "noncurrent_liabilities": 8790000,
+    "ppe": 37414000,
+    "intangible_assets": 461352000,
+    "treasury_stock": -100036000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E37435-000_2026-03-31_01_2026-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

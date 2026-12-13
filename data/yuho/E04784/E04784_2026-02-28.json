@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E04784",
+    "sec_code": "8181",
+    "company_name": "株式会社東天紅",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-02-28",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-05-27",
+    "doc_id": "S100Y6NU"
+  },
+  "financials": {
+    "dps": 15,
+    "net_sales": 4807526000,
+    "ordinary_income": 474063000,
+    "eps": 240.77,
+    "operating_cf": 627135000,
+    "investing_cf": -150231000,
+    "financing_cf": -262048000,
+    "net_assets": 7387360000,
+    "total_assets": 11289243000,
+    "bps": 2876.5,
+    "cash_end": 1873805000,
+    "equity_ratio": 0.654,
+    "roe": 0.088,
+    "per": 4.5,
+    "gross_profit": 2885442000,
+    "operating_income": 515239000,
+    "income_tax_expense": 11874000,
+    "interest_bearing_debt_current": 1120000000,
+    "interest_bearing_debt_noncurrent": 1532800000,
+    "current_portion_lt_loans": 138400000,
+    "depreciation": 293574000,
+    "capex_ppe": -146743000,
+    "current_assets": 2281989000,
+    "current_liabilities": 1850280000,
+    "noncurrent_assets": 9007253000,
+    "noncurrent_liabilities": 2051601000,
+    "ppe": 7876872000,
+    "intangible_assets": 10239000,
+    "investment_securities": 434788000,
+    "treasury_stock": -10276000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04784-000_2026-02-28_01_2026-05-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

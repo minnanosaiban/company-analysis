@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E39729",
+    "sec_code": "211A",
+    "company_name": "株式会社カドス・コーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-07-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-10-28",
+    "doc_id": "S100UL09"
+  },
+  "financials": {
+    "dps": 20000,
+    "net_sales": 5659947000,
+    "ordinary_income": 511716000,
+    "eps": 487.84,
+    "operating_cf": 136674000,
+    "investing_cf": -266574000,
+    "financing_cf": 142114000,
+    "net_assets": 3045293000,
+    "total_assets": 7667228000,
+    "bps": 4060.39,
+    "cash_end": 1165464000,
+    "equity_ratio": 0.397,
+    "roe": 0.127,
+    "gross_profit": 1074896000,
+    "operating_income": 521343000,
+    "income_tax_expense": 181032000,
+    "interest_bearing_debt_noncurrent": 1591438000,
+    "bonds_payable": 500000000,
+    "lease_liabilities_current": 1125000,
+    "lease_liabilities_noncurrent": 3096000,
+    "depreciation": 240041000,
+    "capex_ppe": -281997000,
+    "capex_intangible": -2542000,
+    "current_assets": 2628007000,
+    "current_liabilities": 1642620000,
+    "noncurrent_assets": 5039220000,
+    "noncurrent_liabilities": 2979314000,
+    "ppe": 3801675000,
+    "intangible_assets": 416452000,
+    "investment_securities": 3150000,
+    "treasury_stock": -350000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39729-000_2024-07-31_01_2024-10-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

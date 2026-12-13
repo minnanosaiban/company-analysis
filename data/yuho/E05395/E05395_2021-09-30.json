@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E05395",
+    "sec_code": "3726",
+    "company_name": "株式会社フォーシーズＨＤ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-26",
+    "doc_id": "S100SJDS"
+  },
+  "financials": {
+    "net_sales": 2469048000,
+    "ordinary_income": -150493000,
+    "net_income": -178196000,
+    "comprehensive_income": -178196000,
+    "eps": -24.94,
+    "operating_cf": -106129000,
+    "investing_cf": -8783000,
+    "financing_cf": -84085000,
+    "net_assets": 595501000,
+    "total_assets": 1821100000,
+    "bps": 81.6,
+    "cash_end": 770145000,
+    "equity_ratio": 0.322,
+    "roe": -0.285
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05395-000_2023-09-30_01_2023-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

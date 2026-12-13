@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E02075",
+    "sec_code": "6731",
+    "company_name": "株式会社ピクセラ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-28",
+    "doc_id": "S100SJRX"
+  },
+  "financials": {
+    "net_sales": 3735813000,
+    "ordinary_income": -1095281000,
+    "net_income": -1240234000,
+    "comprehensive_income": -1240234000,
+    "eps": -15.57,
+    "operating_cf": -513146000,
+    "investing_cf": -204830000,
+    "financing_cf": 851585000,
+    "net_assets": 1344820000,
+    "total_assets": 1981565000,
+    "bps": 13.46,
+    "cash_end": 344027000,
+    "equity_ratio": 0.679
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02075-000_2023-09-30_01_2023-12-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

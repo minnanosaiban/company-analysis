@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04899",
+    "sec_code": "9625",
+    "company_name": "株式会社セレスポ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-19",
+    "doc_id": "S100TMLR"
+  },
+  "financials": {
+    "dps": 70,
+    "net_sales": 19925934000,
+    "ordinary_income": 3081855000,
+    "eps": 371.51,
+    "operating_cf": 1053356000,
+    "investing_cf": -82633000,
+    "financing_cf": -595153000,
+    "net_assets": 10801208000,
+    "total_assets": 14647740000,
+    "bps": 1933.56,
+    "cash_end": 8094374000,
+    "equity_ratio": 0.737,
+    "roe": 0.207,
+    "per": 2.5,
+    "gross_profit": 6874977000,
+    "operating_income": 3022460000,
+    "income_tax_expense": 974936000,
+    "interest_bearing_debt_current": 550000000,
+    "lease_liabilities_current": 12502000,
+    "lease_liabilities_noncurrent": 24788000,
+    "depreciation": 101354000,
+    "capex_ppe": -27510000,
+    "capex_intangible": -64025000,
+    "current_assets": 10346334000,
+    "current_liabilities": 3611924000,
+    "noncurrent_assets": 4301405000,
+    "noncurrent_liabilities": 234607000,
+    "ppe": 3622502000,
+    "intangible_assets": 88135000,
+    "investment_securities": 13467000,
+    "treasury_stock": -33856000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04899-000_2024-03-31_01_2024-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

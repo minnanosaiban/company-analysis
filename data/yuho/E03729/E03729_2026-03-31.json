@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E03729",
+    "sec_code": "8421",
+    "company_name": "信金中央金庫",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YH59"
+  },
+  "financials": {
+    "ordinary_income": 56156000000,
+    "net_income": 43006000000,
+    "comprehensive_income": 148016000000,
+    "eps": 4694.61,
+    "dps": 3000,
+    "operating_cf": -5269014000000,
+    "investing_cf": -831575000000,
+    "financing_cf": -22737000000,
+    "net_assets": 1637718000000,
+    "total_assets": 46866489000000,
+    "bps": 258011,
+    "cash_end": 12227841000000,
+    "equity_ratio": 0.034,
+    "roe": 0.0275,
+    "per": 42.34,
+    "income_tax_expense": 16090000000,
+    "depreciation": 11510000000,
+    "capex_ppe": -5531000000,
+    "capex_intangible": -4802000000,
+    "ppe": 77656000000,
+    "intangible_assets": 21511000000,
+    "noncontrolling_interests": 14820000000,
+    "ordinary_revenue": 662624000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03729-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

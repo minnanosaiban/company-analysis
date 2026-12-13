@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E25283",
+    "sec_code": "3649",
+    "company_name": "株式会社ファインデックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T5J2"
+  },
+  "financials": {
+    "net_sales": 5191735000,
+    "ordinary_income": 1527453000,
+    "net_income": 1059140000,
+    "comprehensive_income": 1056045000,
+    "eps": 41.31,
+    "dps": 13,
+    "operating_cf": 842844000,
+    "investing_cf": -296937000,
+    "financing_cf": -270494000,
+    "net_assets": 4845360000,
+    "total_assets": 5934285000,
+    "bps": 188.67,
+    "cash_end": 2563160000,
+    "equity_ratio": 0.815,
+    "roe": 0.239,
+    "per": 24.93,
+    "gross_profit": 3329476000,
+    "operating_income": 1496570000,
+    "income_tax_expense": 495465000,
+    "depreciation": 45181000,
+    "capex_ppe": -28697000,
+    "capex_intangible": -254278000,
+    "current_assets": 5006955000,
+    "current_liabilities": 772846000,
+    "noncurrent_assets": 927330000,
+    "noncurrent_liabilities": 316078000,
+    "ppe": 89255000,
+    "intangible_assets": 290394000,
+    "investment_securities": 199130000,
+    "treasury_stock": -791956000,
+    "noncontrolling_interests": 6522000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25283-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

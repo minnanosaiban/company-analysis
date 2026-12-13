@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E32225",
+    "sec_code": "3936",
+    "company_name": "株式会社グローバルウェイ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-20",
+    "doc_id": "S100W0EO"
+  },
+  "financials": {
+    "net_sales": 3071643000,
+    "ordinary_income": -277599000,
+    "net_income": -320046000,
+    "comprehensive_income": -306241000,
+    "eps": -8.78,
+    "operating_cf": -542777000,
+    "investing_cf": 23797000,
+    "financing_cf": 191431000,
+    "net_assets": 1175891000,
+    "total_assets": 1772506000,
+    "bps": 19.66,
+    "cash_end": 653996000,
+    "equity_ratio": 0.4041,
+    "roe": -0.3642,
+    "gross_profit": 1570919000,
+    "operating_income": -261140000,
+    "income_tax_expense": 2459000,
+    "interest_bearing_debt_current": 235000000,
+    "current_portion_lt_loans": 6640000,
+    "capex_ppe": -205000,
+    "current_assets": 1601276000,
+    "current_liabilities": 596615000,
+    "noncurrent_assets": 171230000,
+    "investment_securities": 119968000,
+    "treasury_stock": -525000,
+    "noncontrolling_interests": 459005000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32225-000_2025-03-31_01_2025-06-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

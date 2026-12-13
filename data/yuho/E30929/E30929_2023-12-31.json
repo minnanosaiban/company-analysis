@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E30929",
+    "sec_code": "6099",
+    "company_name": "株式会社エラン",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-25",
+    "doc_id": "S100T3XJ"
+  },
+  "financials": {
+    "net_sales": 41425501000,
+    "ordinary_income": 3681575000,
+    "net_income": 2518738000,
+    "comprehensive_income": 2491272000,
+    "eps": 41.66,
+    "dps": 13,
+    "operating_cf": 1780782000,
+    "investing_cf": -1661156000,
+    "financing_cf": -667086000,
+    "net_assets": 10814362000,
+    "total_assets": 18993237000,
+    "bps": 178.86,
+    "cash_end": 5464270000,
+    "equity_ratio": 0.569,
+    "roe": 0.254,
+    "per": 26.79,
+    "gross_profit": 9751274000,
+    "operating_income": 3665409000,
+    "income_tax_expense": 1219211000,
+    "depreciation": 187645000,
+    "capex_ppe": -143240000,
+    "capex_intangible": -52278000,
+    "current_assets": 15506819000,
+    "current_liabilities": 8088663000,
+    "noncurrent_assets": 3486418000,
+    "noncurrent_liabilities": 90211000,
+    "ppe": 539974000,
+    "intangible_assets": 108878000,
+    "investment_securities": 2171326000,
+    "treasury_stock": -194125000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30929-000_2023-12-31_01_2024-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

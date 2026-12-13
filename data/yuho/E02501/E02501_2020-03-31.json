@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E02501",
+    "sec_code": "8007",
+    "company_name": "高島株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TRV1"
+  },
+  "financials": {
+    "net_sales": 88799000000,
+    "ordinary_income": 1784000000,
+    "net_income": 1237000000,
+    "comprehensive_income": 669000000,
+    "eps": 68.82,
+    "dps": 80,
+    "operating_cf": 3018000000,
+    "investing_cf": -594000000,
+    "financing_cf": -1108000000,
+    "net_assets": 16406000000,
+    "total_assets": 43800000000,
+    "bps": 912.54,
+    "cash_end": 4416000000,
+    "equity_ratio": 0.375,
+    "roe": 0.076,
+    "per": 5.29
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02501-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

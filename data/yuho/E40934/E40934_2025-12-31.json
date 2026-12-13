@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E40934",
+    "sec_code": "485A",
+    "company_name": "株式会社パワーエックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XSEW"
+  },
+  "financials": {
+    "net_sales": 19306000000,
+    "ordinary_income": -1796000000,
+    "net_income": -1646000000,
+    "comprehensive_income": -1582000000,
+    "eps": -51.4,
+    "operating_cf": 1369000000,
+    "investing_cf": -1466000000,
+    "financing_cf": 6306000000,
+    "net_assets": 6648000000,
+    "total_assets": 26236000000,
+    "bps": 171.38,
+    "cash_end": 7454000000,
+    "equity_ratio": 0.237,
+    "roe": -0.43,
+    "gross_profit": 5232000000,
+    "operating_income": -677000000,
+    "income_tax_expense": 10000000,
+    "interest_bearing_debt_current": 4000000000,
+    "interest_bearing_debt_noncurrent": 2000000000,
+    "current_portion_lt_loans": 750000000,
+    "lease_liabilities_current": 82000000,
+    "lease_liabilities_noncurrent": 595000000,
+    "depreciation": 458000000,
+    "capex_ppe": -1275000000,
+    "capex_intangible": -32000000,
+    "current_assets": 20197000000,
+    "current_liabilities": 16833000000,
+    "noncurrent_assets": 6038000000,
+    "noncurrent_liabilities": 2754000000,
+    "ppe": 4948000000,
+    "intangible_assets": 74000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40934-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

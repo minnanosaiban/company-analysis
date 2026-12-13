@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E05137",
+    "sec_code": "9444",
+    "company_name": "株式会社トーシンホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-05-08",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-24",
+    "doc_id": "S100Z3JM"
+  },
+  "financials": {
+    "net_sales": 340951000,
+    "ordinary_income": -232848000,
+    "net_income": -236932000,
+    "comprehensive_income": -236193000,
+    "eps": -36.65,
+    "operating_cf": -62810000,
+    "investing_cf": -878000,
+    "financing_cf": -1139000,
+    "net_assets": 893068000,
+    "total_assets": 20966093000,
+    "bps": 127.97,
+    "cash_end": 1476018000,
+    "equity_ratio": 0.0395,
+    "roe": -0.2506,
+    "gross_profit": 52834000,
+    "operating_income": -48414000,
+    "income_tax_expense": 2337000,
+    "interest_bearing_debt_current": 13644617000,
+    "lease_liabilities_current": 155862000,
+    "lease_liabilities_noncurrent": 407521000,
+    "depreciation": 9167000,
+    "current_assets": 5419370000,
+    "current_liabilities": 18495858000,
+    "noncurrent_assets": 15546723000,
+    "noncurrent_liabilities": 1577167000,
+    "trade_payables": 2173138000,
+    "ppe": 15085468000,
+    "intangible_assets": 135249000,
+    "investment_securities": 58695000,
+    "treasury_stock": -50042000,
+    "noncontrolling_interests": 65799000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05137-000_2026-05-08_01_2026-09-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

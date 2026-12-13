@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "edinet_code": "E25662",
+    "sec_code": "7022",
+    "company_name": "サノヤスホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-25",
+    "doc_id": "S100TSMK"
+  },
+  "financials": {
+    "net_sales": 44628000000,
+    "ordinary_income": -5154000000,
+    "net_income": -3685000000,
+    "comprehensive_income": -4437000000,
+    "eps": -112.47,
+    "dps": 5,
+    "operating_cf": -2680000000,
+    "investing_cf": -4123000000,
+    "financing_cf": -2821000000,
+    "net_assets": 7098000000,
+    "total_assets": 26401000000,
+    "bps": 213.41,
+    "cash_end": 5452000000,
+    "equity_ratio": 0.265
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E25662-000_2024-03-31_01_2024-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E39936",
+    "sec_code": "246A",
+    "company_name": "株式会社アスア",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-30",
+    "doc_id": "S100UGL5"
+  },
+  "financials": {
+    "dps": 5,
+    "net_sales": 1238686000,
+    "ordinary_income": 114899000,
+    "eps": 33.41,
+    "operating_cf": 102186000,
+    "investing_cf": -38748000,
+    "financing_cf": -94075000,
+    "net_assets": 464522000,
+    "total_assets": 1135396000,
+    "bps": 223.87,
+    "cash_end": 516055000,
+    "equity_ratio": 0.409,
+    "roe": 0.16,
+    "gross_profit": 541764000,
+    "operating_income": 114658000,
+    "income_tax_expense": 26723000,
+    "interest_bearing_debt_current": 140000000,
+    "interest_bearing_debt_noncurrent": 85323000,
+    "current_portion_lt_loans": 55527000,
+    "depreciation": 18009000,
+    "capex_ppe": -3653000,
+    "capex_intangible": -39073000,
+    "current_assets": 736372000,
+    "current_liabilities": 569295000,
+    "noncurrent_assets": 399023000,
+    "noncurrent_liabilities": 101578000,
+    "ppe": 165694000,
+    "intangible_assets": 46434000,
+    "investment_securities": 14224000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39936-000_2024-06-30_01_2024-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

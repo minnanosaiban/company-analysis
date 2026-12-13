@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E04730",
+    "sec_code": "－",
+    "company_name": "株式会社サイプレスクラブ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T2WQ"
+  },
+  "financials": {
+    "net_sales": 587528000,
+    "ordinary_income": 38887000,
+    "eps": 154.06,
+    "operating_cf": 144125000,
+    "investing_cf": -29778000,
+    "financing_cf": -116000000,
+    "net_assets": 941410000,
+    "total_assets": 1603641000,
+    "bps": 3776.47,
+    "cash_end": 113273000,
+    "equity_ratio": 0.587,
+    "roe": 0.041,
+    "gross_profit": 186339000,
+    "operating_income": 33712000,
+    "income_tax_expense": 543000,
+    "interest_bearing_debt_noncurrent": 60000000,
+    "lease_liabilities_current": 8752000,
+    "lease_liabilities_noncurrent": 11793000,
+    "depreciation": 23759000,
+    "capex_ppe": -29778000,
+    "current_assets": 214255000,
+    "current_liabilities": 442755000,
+    "noncurrent_assets": 1389385000,
+    "noncurrent_liabilities": 219474000,
+    "ppe": 1364945000,
+    "treasury_stock": -6700000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04730-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35157",
+    "sec_code": "7072",
+    "company_name": "株式会社インティメート・マージャー",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SI9A"
+  },
+  "financials": {
+    "net_sales": 2982406000,
+    "ordinary_income": 139065000,
+    "net_income": 100883000,
+    "comprehensive_income": 101037000,
+    "eps": 30.77,
+    "eps_diluted": 29.95,
+    "operating_cf": 148724000,
+    "investing_cf": -481000,
+    "financing_cf": 2992000,
+    "net_assets": 1531158000,
+    "total_assets": 2093090000,
+    "bps": 458.69,
+    "cash_end": 1611021000,
+    "equity_ratio": 0.7205,
+    "roe": 0.0694,
+    "per": 41.14,
+    "gross_profit": 780545000,
+    "operating_income": 138868000,
+    "income_tax_expense": 39329000,
+    "interest_bearing_debt_noncurrent": 100000000,
+    "depreciation": 2763000,
+    "capex_ppe": -481000,
+    "current_assets": 2018152000,
+    "current_liabilities": 455632000,
+    "noncurrent_assets": 74848000,
+    "noncurrent_liabilities": 106300000,
+    "ppe": 9245000,
+    "intangible_assets": 210000,
+    "treasury_stock": -212000,
+    "noncontrolling_interests": 19466000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35157-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

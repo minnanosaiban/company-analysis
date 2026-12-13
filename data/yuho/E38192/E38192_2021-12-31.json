@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E38192",
+    "sec_code": "9338",
+    "company_name": "株式会社ＩＮＦＯＲＩＣＨ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6TC"
+  },
+  "financials": {
+    "net_sales": 1645439000,
+    "ordinary_income": -1946355000,
+    "net_income": -2209555000,
+    "comprehensive_income": -2299053000,
+    "eps": -286.53,
+    "operating_cf": -1518975000,
+    "investing_cf": -724586000,
+    "financing_cf": 4030036000,
+    "net_assets": 3675449000,
+    "total_assets": 5693832000,
+    "bps": -1519.43,
+    "cash_end": 3004360000,
+    "equity_ratio": 0.645
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38192-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

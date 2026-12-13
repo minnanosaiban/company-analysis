@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E39203",
+    "sec_code": "5618",
+    "company_name": "ナイル株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T60D"
+  },
+  "financials": {
+    "net_sales": 5244053000,
+    "ordinary_income": -738701000,
+    "eps": -90.48,
+    "operating_cf": -668231000,
+    "investing_cf": -841000,
+    "financing_cf": 980361000,
+    "net_assets": 1292073000,
+    "total_assets": 3158144000,
+    "bps": 150,
+    "cash_end": 2098322000,
+    "equity_ratio": 0.405,
+    "gross_profit": 2328481000,
+    "operating_income": -677163000,
+    "income_tax_expense": 4308000,
+    "interest_bearing_debt_noncurrent": 843445000,
+    "current_portion_lt_loans": 276900000,
+    "depreciation": 4825000,
+    "capex_ppe": -596000,
+    "capex_intangible": -1490000,
+    "current_assets": 2943396000,
+    "current_liabilities": 1022625000,
+    "noncurrent_assets": 214748000,
+    "noncurrent_liabilities": 843445000,
+    "ppe": 15531000,
+    "intangible_assets": 1341000,
+    "investment_securities": 3000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39203-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

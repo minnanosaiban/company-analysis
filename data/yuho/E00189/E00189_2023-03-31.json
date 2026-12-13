@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00189",
+    "sec_code": "1981",
+    "company_name": "株式会社協和日成",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TR1B"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 34472729000,
+    "ordinary_income": 1338057000,
+    "eps": 81.3,
+    "operating_cf": 1107450000,
+    "investing_cf": -575074000,
+    "financing_cf": -966396000,
+    "net_assets": 17639938000,
+    "total_assets": 26390030000,
+    "bps": 1582.99,
+    "cash_end": 7626089000,
+    "equity_ratio": 0.6684,
+    "roe": 0.053,
+    "per": 17.7,
+    "gross_profit": 3500126000,
+    "operating_income": 1141836000,
+    "income_tax_expense": 358653000,
+    "lease_liabilities_current": 12798000,
+    "lease_liabilities_noncurrent": 24995000,
+    "depreciation": 203652000,
+    "capex_ppe": -504891000,
+    "capex_intangible": -12000000,
+    "current_assets": 16945859000,
+    "current_liabilities": 8278271000,
+    "noncurrent_assets": 9444171000,
+    "noncurrent_liabilities": 471820000,
+    "ppe": 5787489000,
+    "intangible_assets": 63840000,
+    "investment_securities": 2817765000,
+    "treasury_stock": -568570000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00189-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

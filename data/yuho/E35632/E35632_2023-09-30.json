@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E35632",
+    "sec_code": "4499",
+    "company_name": "株式会社Speee",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-21",
+    "doc_id": "S100SII7"
+  },
+  "financials": {
+    "net_sales": 13605291000,
+    "ordinary_income": 846962000,
+    "net_income": -1042023000,
+    "comprehensive_income": -1042169000,
+    "eps": -100.36,
+    "operating_cf": 477734000,
+    "investing_cf": -565199000,
+    "financing_cf": 1056170000,
+    "net_assets": 5044241000,
+    "total_assets": 11295740000,
+    "bps": 481.73,
+    "cash_end": 6643260000,
+    "equity_ratio": 0.446,
+    "gross_profit": 11461942000,
+    "operating_income": 810231000,
+    "income_tax_expense": 235022000,
+    "interest_bearing_debt_noncurrent": 878055000,
+    "current_portion_lt_loans": 933374000,
+    "depreciation": 108914000,
+    "capex_ppe": -257325000,
+    "capex_intangible": -32266000,
+    "current_assets": 9658102000,
+    "current_liabilities": 4919741000,
+    "noncurrent_assets": 1637637000,
+    "noncurrent_liabilities": 1331757000,
+    "trade_receivables": 2721757000,
+    "ppe": 426323000,
+    "intangible_assets": 137197000,
+    "investment_securities": 51466000,
+    "treasury_stock": -625000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35632-000_2023-09-30_01_2023-12-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

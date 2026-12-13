@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05289",
+    "sec_code": "2303",
+    "company_name": "株式会社ドーン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-08-29",
+    "doc_id": "S100U9KL"
+  },
+  "financials": {
+    "dps": 20,
+    "net_sales": 1500658000,
+    "ordinary_income": 547184000,
+    "eps": 125.09,
+    "operating_cf": 414663000,
+    "investing_cf": -129512000,
+    "financing_cf": -149177000,
+    "net_assets": 2480566000,
+    "total_assets": 2815510000,
+    "bps": 807.76,
+    "cash_end": 928985000,
+    "equity_ratio": 0.881,
+    "roe": 0.165,
+    "per": 16,
+    "gross_profit": 1017683000,
+    "operating_income": 533114000,
+    "income_tax_expense": 159620000,
+    "depreciation": 4808000,
+    "capex_ppe": -17588000,
+    "current_assets": 2157754000,
+    "current_liabilities": 283535000,
+    "noncurrent_assets": 657755000,
+    "noncurrent_liabilities": 51408000,
+    "ppe": 21131000,
+    "intangible_assets": 3214000,
+    "investment_securities": 548501000,
+    "treasury_stock": -298336000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05289-000_2024-05-31_01_2024-08-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

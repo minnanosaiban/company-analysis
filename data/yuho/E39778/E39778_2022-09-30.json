@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "edinet_code": "E39778",
+    "sec_code": "220A",
+    "company_name": "株式会社Faber Company",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-12-26",
+    "doc_id": "S100V0Y1"
+  },
+  "financials": {
+    "net_sales": 1996024000,
+    "ordinary_income": 311006000,
+    "net_income": 208074000,
+    "comprehensive_income": 213098000,
+    "eps": 86.7,
+    "operating_cf": 184237000,
+    "investing_cf": -1619000,
+    "net_assets": 1379972000,
+    "total_assets": 1795464000,
+    "bps": 574.99,
+    "cash_end": 1563596000,
+    "equity_ratio": 0.7686,
+    "roe": 0.1634
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E39778-000_2024-09-30_01_2024-12-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

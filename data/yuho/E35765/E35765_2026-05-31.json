@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E35765",
+    "sec_code": "4057",
+    "company_name": "株式会社インターファクトリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-08-19",
+    "doc_id": "S100YXG0"
+  },
+  "financials": {
+    "net_sales": 2862170000,
+    "ordinary_income": 54456000,
+    "eps": 8.51,
+    "eps_diluted": 8.48,
+    "operating_cf": 145496000,
+    "investing_cf": -216288000,
+    "financing_cf": -19855000,
+    "net_assets": 1211877000,
+    "total_assets": 1993719000,
+    "bps": 300.29,
+    "cash_end": 386660000,
+    "equity_ratio": 0.608,
+    "roe": 0.029,
+    "per": 42.54,
+    "gross_profit": 1177039000,
+    "operating_income": 64721000,
+    "income_tax_expense": 6256000,
+    "interest_bearing_debt_current": 350000000,
+    "depreciation": 231062000,
+    "capex_ppe": -4907000,
+    "capex_intangible": -201975000,
+    "current_assets": 1232832000,
+    "current_liabilities": 758351000,
+    "noncurrent_assets": 760886000,
+    "noncurrent_liabilities": 23491000,
+    "ppe": 26505000,
+    "intangible_assets": 644048000,
+    "investment_securities": 4908000,
+    "treasury_stock": -46991000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35765-000_2026-05-31_01_2026-08-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

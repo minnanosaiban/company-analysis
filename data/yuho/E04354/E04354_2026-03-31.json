@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E04354",
+    "sec_code": "9087",
+    "company_name": "タカセ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-17",
+    "doc_id": "S100YD4T"
+  },
+  "financials": {
+    "ordinary_income": 245088000,
+    "net_income": 159162000,
+    "comprehensive_income": 478842000,
+    "eps": 79.85,
+    "dps": 35,
+    "operating_cf": 572160000,
+    "investing_cf": -148796000,
+    "financing_cf": -424850000,
+    "net_assets": 7664106000,
+    "total_assets": 9801589000,
+    "bps": 3937.7,
+    "cash_end": 1801349000,
+    "equity_ratio": 0.782,
+    "roe": 0.021,
+    "per": 24.2,
+    "operating_income": 212028000,
+    "income_tax_expense": 50909000,
+    "interest_bearing_debt_current": 270000000,
+    "interest_bearing_debt_noncurrent": 199000000,
+    "current_portion_lt_loans": 248000000,
+    "depreciation": 297288000,
+    "capex_ppe": -92683000,
+    "current_assets": 3073334000,
+    "current_liabilities": 1348709000,
+    "noncurrent_assets": 6728254000,
+    "noncurrent_liabilities": 788773000,
+    "ppe": 4758080000,
+    "intangible_assets": 496500000,
+    "investment_securities": 938153000,
+    "treasury_stock": -210964000,
+    "net_sales": 8491508000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04354-000_2026-03-31_01_2026-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

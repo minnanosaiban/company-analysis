@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E30451",
+    "sec_code": "3190",
+    "company_name": "株式会社ホットマン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-23",
+    "doc_id": "S100YEJ9"
+  },
+  "financials": {
+    "dps": 11,
+    "net_sales": 22501115000,
+    "ordinary_income": 703947000,
+    "eps": 50.59,
+    "operating_cf": 1092720000,
+    "investing_cf": -311157000,
+    "financing_cf": -310551000,
+    "net_assets": 7733407000,
+    "total_assets": 16606511000,
+    "bps": 1096.08,
+    "cash_end": 1543821000,
+    "equity_ratio": 0.4657,
+    "roe": 0.0472,
+    "per": 11.27,
+    "gross_profit": 10052426000,
+    "operating_income": 648549000,
+    "income_tax_expense": 233448000,
+    "interest_bearing_debt_current": 3150000000,
+    "interest_bearing_debt_noncurrent": 688708000,
+    "current_portion_lt_loans": 421744000,
+    "depreciation": 423671000,
+    "capex_ppe": -448646000,
+    "capex_intangible": -700000,
+    "current_assets": 8132905000,
+    "current_liabilities": 6227653000,
+    "noncurrent_assets": 8473606000,
+    "noncurrent_liabilities": 2645450000,
+    "ppe": 6033827000,
+    "intangible_assets": 17271000,
+    "investment_securities": 394461000,
+    "treasury_stock": -108380000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30451-000_2026-03-31_01_2026-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

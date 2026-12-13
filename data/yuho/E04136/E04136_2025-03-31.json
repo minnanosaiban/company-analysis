@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E04136",
+    "sec_code": "9012",
+    "company_name": "秩父鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W52S"
+  },
+  "financials": {
+    "ordinary_income": 270069000,
+    "net_income": 115590000,
+    "comprehensive_income": 155717000,
+    "eps": 77.82,
+    "operating_cf": 538273000,
+    "investing_cf": -406067000,
+    "financing_cf": -36216000,
+    "net_assets": 5003559000,
+    "total_assets": 16899816000,
+    "bps": 3368.68,
+    "cash_end": 1077750000,
+    "equity_ratio": 0.296,
+    "roe": 0.023,
+    "per": 26,
+    "operating_income": 304969000,
+    "income_tax_expense": 22335000,
+    "interest_bearing_debt_current": 755000000,
+    "interest_bearing_debt_noncurrent": 3332599000,
+    "current_portion_lt_loans": 1438682000,
+    "depreciation": 200627000,
+    "current_assets": 2030781000,
+    "current_liabilities": 3988936000,
+    "noncurrent_assets": 14869034000,
+    "noncurrent_liabilities": 7907321000,
+    "trade_payables": 527812000,
+    "ppe": 14681167000,
+    "intangible_assets": 14596000,
+    "investment_securities": 111793000,
+    "treasury_stock": -32276000,
+    "net_sales": 5276389000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04136-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

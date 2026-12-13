@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E04592",
+    "sec_code": "9636",
+    "company_name": "株式会社きんえい",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-04-20",
+    "doc_id": "S100XZ5Y"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 3771317000,
+    "ordinary_income": 311555000,
+    "eps": 71.84,
+    "operating_cf": 630645000,
+    "investing_cf": -385924000,
+    "financing_cf": -197016000,
+    "net_assets": 2759534000,
+    "total_assets": 6021988000,
+    "bps": 989.8,
+    "cash_end": 134784000,
+    "equity_ratio": 0.458,
+    "roe": 0.075,
+    "per": 57.1,
+    "operating_income": 301544000,
+    "income_tax_expense": 90894000,
+    "interest_bearing_debt_current": 312500000,
+    "interest_bearing_debt_noncurrent": 2500000,
+    "current_portion_lt_loans": 10000000,
+    "depreciation": 294909000,
+    "capex_ppe": -290872000,
+    "capex_intangible": -1865000,
+    "current_assets": 1007740000,
+    "current_liabilities": 1262429000,
+    "noncurrent_assets": 5014248000,
+    "noncurrent_liabilities": 2000024000,
+    "ppe": 4032525000,
+    "intangible_assets": 2853000,
+    "investment_securities": 33686000,
+    "treasury_stock": -113023000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04592-000_2026-01-31_01_2026-04-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

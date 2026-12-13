@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E30140",
+    "sec_code": "6089",
+    "company_name": "株式会社ウィルグループ",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-23",
+    "doc_id": "S100W14P"
+  },
+  "financials": {
+    "dps": 44,
+    "net_sales": 139705000000,
+    "net_income": 1155000000,
+    "comprehensive_income": 899000000,
+    "net_assets": 17392000000,
+    "total_assets": 49923000000,
+    "equity_ratio": 0.348,
+    "bps": 760.08,
+    "eps": 50.64,
+    "eps_diluted": 50.44,
+    "roe": 0.066,
+    "per": 18.76,
+    "operating_cf": 1806000000,
+    "investing_cf": -695000000,
+    "financing_cf": -1233000000,
+    "cash_end": 6936000000,
+    "operating_income": 2338000000,
+    "gross_profit": 29383000000,
+    "income_tax_expense": 1035000000,
+    "sga_expense": 27270000000,
+    "profit_before_tax": 2177000000,
+    "depreciation": 2084000000,
+    "current_assets": 26551000000,
+    "current_liabilities": 25208000000,
+    "noncurrent_assets": 23371000000,
+    "trade_receivables": 18136000000,
+    "trade_payables": 16956000000,
+    "ppe": 1109000000,
+    "goodwill": 8166000000,
+    "treasury_stock": -204000000,
+    "noncontrolling_interests": -32000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30140-000_2025-03-31_01_2025-06-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

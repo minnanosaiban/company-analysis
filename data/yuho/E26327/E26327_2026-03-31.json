@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E26327",
+    "sec_code": "7157",
+    "company_name": "ライフネット生命保険株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-16",
+    "doc_id": "S100YC7R"
+  },
+  "financials": {
+    "net_income": 8041000000,
+    "comprehensive_income": 3445000000,
+    "net_assets": 95600000000,
+    "total_assets": 121834000000,
+    "equity_ratio": 0.785,
+    "bps": 1189.95,
+    "eps": 100.11,
+    "roe": 0.086,
+    "per": 20.09,
+    "operating_cf": 8820000000,
+    "investing_cf": -12181000000,
+    "financing_cf": -282000000,
+    "cash_end": 13598000000,
+    "income_tax_expense": 3349000000,
+    "profit_before_tax": 11389000000,
+    "depreciation": 1073000000,
+    "ppe": 427000000,
+    "intangible_assets": 2170000000,
+    "treasury_stock": 0,
+    "noncontrolling_interests": 9000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E26327-000_2026-03-31_01_2026-06-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

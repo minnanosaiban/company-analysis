@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E04141",
+    "sec_code": "－",
+    "company_name": "会津鉄道株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-29",
+    "doc_id": "S100YLU6"
+  },
+  "financials": {
+    "net_sales": 390471000,
+    "ordinary_income": -369084000,
+    "eps": -690.4,
+    "operating_cf": 512221000,
+    "investing_cf": -571173000,
+    "net_assets": 153944000,
+    "total_assets": 424636000,
+    "bps": 5131.47,
+    "cash_end": 44203000,
+    "equity_ratio": 0.362,
+    "roe": -0.1345,
+    "operating_income": -393723000,
+    "income_tax_expense": 1824000,
+    "depreciation": 36652000,
+    "capex_ppe": -571855000,
+    "capex_intangible": -740000,
+    "current_assets": 145589000,
+    "current_liabilities": 168261000,
+    "noncurrent_assets": 279047000,
+    "noncurrent_liabilities": 102431000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04141-000_2026-03-31_01_2026-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

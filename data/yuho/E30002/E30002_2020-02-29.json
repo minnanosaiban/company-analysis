@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E30002",
+    "sec_code": "3678",
+    "company_name": "株式会社メディアドゥ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-02-29",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-05-24",
+    "doc_id": "S100THRU"
+  },
+  "financials": {
+    "net_sales": 65860000000,
+    "ordinary_income": 1761000000,
+    "net_income": 884000000,
+    "comprehensive_income": 1062000000,
+    "eps": 64.58,
+    "eps_diluted": 60.85,
+    "dps": 13,
+    "operating_cf": 1928000000,
+    "investing_cf": -77000000,
+    "financing_cf": -1506000000,
+    "net_assets": 5838000000,
+    "total_assets": 34062000000,
+    "bps": 408.61,
+    "cash_end": 8089000000,
+    "equity_ratio": 0.17,
+    "roe": 0.174,
+    "per": 43.93
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30002-000_2024-02-29_01_2024-05-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

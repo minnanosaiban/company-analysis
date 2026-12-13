@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E32194",
+    "sec_code": "6191",
+    "company_name": "株式会社エアトリ",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-27",
+    "doc_id": "S100SJY3"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 17524000000,
+    "net_income": 2372000000,
+    "comprehensive_income": 2369000000,
+    "net_assets": 7475000000,
+    "total_assets": 21373000000,
+    "equity_ratio": 0.3497,
+    "bps": 334.54,
+    "eps": 112.15,
+    "eps_diluted": 109.48,
+    "roe": 0.5017,
+    "per": 39.23,
+    "operating_cf": 3630000000,
+    "investing_cf": -1715000000,
+    "financing_cf": -253000000,
+    "cash_end": 8771000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E32194-000_2023-09-30_01_2023-12-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

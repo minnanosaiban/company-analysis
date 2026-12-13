@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03688",
+    "sec_code": "8511",
+    "company_name": "日本証券金融株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TV29"
+  },
+  "financials": {
+    "ordinary_income": 4894000000,
+    "net_income": 3556000000,
+    "comprehensive_income": -11571000000,
+    "eps": 38.47,
+    "dps": 22,
+    "operating_cf": 275039000000,
+    "investing_cf": -4794000000,
+    "financing_cf": -2557000000,
+    "net_assets": 126687000000,
+    "total_assets": 9814494000000,
+    "bps": 1381.22,
+    "cash_end": 1252884000000,
+    "equity_ratio": 0.0129,
+    "roe": 0.0266,
+    "per": 12.81,
+    "net_sales": 29101000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03688-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "edinet_code": "E36825",
+    "sec_code": "4889",
+    "company_name": "株式会社レナサイエンス",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W34E"
+  },
+  "financials": {
+    "ordinary_income": -178987000,
+    "eps": 8.92,
+    "operating_cf": -176342000,
+    "investing_cf": 382147000,
+    "financing_cf": -52182000,
+    "net_assets": 1720151000,
+    "total_assets": 1871362000,
+    "bps": 135.32,
+    "cash_end": 1799816000,
+    "equity_ratio": 0.919,
+    "roe": 0.068,
+    "per": 117.4,
+    "gross_profit": 128946000,
+    "operating_income": -178827000,
+    "income_tax_expense": 30336000,
+    "depreciation": 62000,
+    "capex_ppe": -799000,
+    "current_assets": 1871252000,
+    "current_liabilities": 151210000,
+    "noncurrent_assets": 110000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36825-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

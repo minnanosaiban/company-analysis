@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E35289",
+    "sec_code": "7082",
+    "company_name": "株式会社ジモティー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T5BG"
+  },
+  "financials": {
+    "net_sales": 1751577000,
+    "ordinary_income": 519043000,
+    "eps": 84.73,
+    "eps_diluted": 83.84,
+    "operating_cf": 595427000,
+    "investing_cf": -175000,
+    "financing_cf": -598892000,
+    "net_assets": 987478000,
+    "total_assets": 1493192000,
+    "bps": 197.91,
+    "cash_end": 1120162000,
+    "equity_ratio": 0.6608,
+    "roe": 0.4175,
+    "per": 20.63,
+    "gross_profit": 1582242000,
+    "operating_income": 508897000,
+    "income_tax_expense": 76694000,
+    "interest_bearing_debt_noncurrent": 75000000,
+    "current_portion_lt_loans": 60000000,
+    "depreciation": -665000,
+    "capex_ppe": -1820000,
+    "current_assets": 1351846000,
+    "current_liabilities": 430714000,
+    "noncurrent_assets": 141346000,
+    "noncurrent_liabilities": 75000000,
+    "ppe": 4911000,
+    "investment_securities": 2369000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35289-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E34721",
+    "sec_code": "4438",
+    "company_name": "株式会社Welby",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-31",
+    "doc_id": "S100XVVP"
+  },
+  "financials": {
+    "net_sales": 635724000,
+    "ordinary_income": -454737000,
+    "net_income": -539688000,
+    "comprehensive_income": -534011000,
+    "eps": -65.21,
+    "operating_cf": -329486000,
+    "investing_cf": -105562000,
+    "financing_cf": 406048000,
+    "net_assets": 306321000,
+    "total_assets": 1054209000,
+    "bps": 26.59,
+    "cash_end": 711426000,
+    "equity_ratio": 0.209,
+    "gross_profit": 448667000,
+    "operating_income": -452827000,
+    "income_tax_expense": 1660000,
+    "interest_bearing_debt_noncurrent": 10197000,
+    "current_portion_lt_loans": 217508000,
+    "depreciation": 6966000,
+    "capex_ppe": -2807000,
+    "capex_intangible": -98427000,
+    "current_assets": 878225000,
+    "current_liabilities": 359691000,
+    "noncurrent_assets": 175984000,
+    "noncurrent_liabilities": 388197000,
+    "ppe": 0,
+    "goodwill": 100311000,
+    "intangible_assets": 100311000,
+    "investment_securities": 30000000,
+    "treasury_stock": -63000,
+    "noncontrolling_interests": 33994000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34721-000_2025-12-31_01_2026-03-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,6 +1,6 @@
 // データの読み込みと、会社×期の表の組み立て。画面に依存しない（fetch の基準 URL だけ渡す）。
-import { isNum } from './fields.js?v=f8d7b5ad02';
-import { classifyCF } from './cf.js?v=f8d7b5ad02';
+import { isNum } from './fields.js?v=e38669b0c4';
+import { classifyCF } from './cf.js?v=e38669b0c4';
 
 const GROUP_ORDER = { 商社: 0, 石油: 1 };
 
@@ -14,12 +14,14 @@ export async function loadData(base = 'data/') {
     if (!r.ok) throw new Error(`${name} を読み込めませんでした（${r.status}）`);
     return r.json();
   };
-  const [meta, companies, fin] = await Promise.all([get('meta.json'), get('companies.json'), get('financials.json')]);
-  return buildData(meta, companies, fin, base);
+  const [meta, companies, fin, classes] = await Promise.all([get('meta.json'), get('companies.json'), get('financials.json'), get('classes.json')]);
+  return buildData(meta, companies, fin, base, classes);
 }
 
 /** 読み込み済みの JSON から、アプリが使う形を作る（テストでも使う）。 */
-export function buildData(meta, companies, fin, base = 'data/') {
+export function buildData(meta, companies, fin, base = 'data/', classes = []) {
+  // 分類: 番号 → { no, name, industry }
+  const classMap = new Map(classes.map(([no, name, industry]) => [no, { no, name, industry }]));
   const byE = new Map(companies.map((c) => [c.e, c]));
   const industries = [...new Set(companies.map((c) => c.i).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ja'));
 
@@ -32,7 +34,7 @@ export function buildData(meta, companies, fin, base = 'data/') {
     if (!c) return;
     const r = {
       ...o, name: c.n, sec: c.s, industry: c.i, cons: c.c, group: c.gr,
-      std: o.a,
+      std: o.a, listed: c.l !== false, klass: classMap.get(c.k)?.name || '',
     };
     r.pattern = classifyCF(r.operating_cf, r.investing_cf, r.financing_cf);
     if (!byCompany.has(o.e)) byCompany.set(o.e, []);
@@ -43,7 +45,7 @@ export function buildData(meta, companies, fin, base = 'data/') {
     rows.forEach((r, i) => { r.offset = i; });
   });
 
-  return { meta, companies, byE, industries, byCompany, base, segCache: new Map() };
+  return { meta, companies, byE, industries, classes: classMap, byCompany, base, segCache: new Map() };
 }
 
 /** 全社の「offset 期前」の行（1社1行）。 */

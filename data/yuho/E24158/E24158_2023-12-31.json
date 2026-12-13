@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "edinet_code": "E24158",
+    "sec_code": "7776",
+    "company_name": "株式会社セルシード",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-28",
+    "doc_id": "S100T4XQ"
+  },
+  "financials": {
+    "net_sales": 190134000,
+    "ordinary_income": -710276000,
+    "eps": -29.43,
+    "operating_cf": -779435000,
+    "investing_cf": 56315000,
+    "financing_cf": 1814201000,
+    "net_assets": 2164721000,
+    "total_assets": 2465768000,
+    "bps": 68.08,
+    "cash_end": 2163292000,
+    "equity_ratio": 0.869,
+    "gross_profit": 107154000,
+    "operating_income": -697776000,
+    "income_tax_expense": 950000,
+    "interest_bearing_debt_noncurrent": 143750000,
+    "current_portion_lt_loans": 7500000,
+    "depreciation": 7939000,
+    "capex_ppe": -21632000,
+    "current_assets": 2351811000,
+    "current_liabilities": 123569000,
+    "noncurrent_assets": 113957000,
+    "noncurrent_liabilities": 177478000,
+    "investment_securities": 19788000,
+    "treasury_stock": -227000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24158-000_2023-12-31_01_2024-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

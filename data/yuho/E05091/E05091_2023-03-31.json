@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05091",
+    "sec_code": "4762",
+    "company_name": "株式会社エックスネット",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TUQ3"
+  },
+  "financials": {
+    "dps": 30,
+    "net_sales": 5357948000,
+    "ordinary_income": 985086000,
+    "eps": 84,
+    "operating_cf": 1156166000,
+    "investing_cf": -523340000,
+    "financing_cf": -239249000,
+    "net_assets": 8024080000,
+    "total_assets": 9281093000,
+    "bps": 971.25,
+    "cash_end": 2258679000,
+    "equity_ratio": 0.865,
+    "roe": 0.089,
+    "per": 12,
+    "gross_profit": 1506421000,
+    "operating_income": 950414000,
+    "income_tax_expense": 281700000,
+    "capex_ppe": -15036000,
+    "capex_intangible": -293678000,
+    "current_assets": 4243724000,
+    "current_liabilities": 669408000,
+    "noncurrent_assets": 5037369000,
+    "noncurrent_liabilities": 587604000,
+    "ppe": 92553000,
+    "intangible_assets": 1218977000,
+    "investment_securities": 3297441000,
+    "treasury_stock": -3000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05091-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

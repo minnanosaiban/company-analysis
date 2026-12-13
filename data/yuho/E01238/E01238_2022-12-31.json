@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E01238",
+    "sec_code": "5610",
+    "company_name": "大和重工株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T551"
+  },
+  "financials": {
+    "net_sales": 3865607000,
+    "ordinary_income": 63099000,
+    "eps": 53.77,
+    "operating_cf": -277850000,
+    "investing_cf": 49494000,
+    "financing_cf": 98967000,
+    "net_assets": 2496630000,
+    "total_assets": 5971418000,
+    "bps": 1896.41,
+    "cash_end": 727218000,
+    "equity_ratio": 0.4181,
+    "roe": 0.0287,
+    "per": 14.54,
+    "gross_profit": 639475000,
+    "operating_income": -61311000,
+    "income_tax_expense": 17317000,
+    "interest_bearing_debt_current": 1700000000,
+    "depreciation": 119347000,
+    "capex_ppe": -41175000,
+    "current_assets": 3442814000,
+    "current_liabilities": 2683897000,
+    "noncurrent_assets": 2528603000,
+    "noncurrent_liabilities": 790890000,
+    "ppe": 1018220000,
+    "intangible_assets": 3556000,
+    "investment_securities": 1275605000,
+    "treasury_stock": -34746000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01238-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

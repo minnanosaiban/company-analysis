@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E40189",
+    "sec_code": "340A",
+    "company_name": "株式会社ジグザグ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-05-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-08-27",
+    "doc_id": "S100WLLK"
+  },
+  "financials": {
+    "net_sales": 1412184000,
+    "ordinary_income": 310350000,
+    "eps": 121.11,
+    "eps_diluted": 107.21,
+    "operating_cf": 188794000,
+    "investing_cf": -1691000,
+    "financing_cf": 591063000,
+    "net_assets": 1114348000,
+    "total_assets": 2127783000,
+    "bps": 462.81,
+    "cash_end": 1463296000,
+    "equity_ratio": 0.524,
+    "roe": 0.36,
+    "per": 17.19,
+    "gross_profit": 958183000,
+    "operating_income": 322779000,
+    "income_tax_expense": 96707000,
+    "interest_bearing_debt_noncurrent": 13220000,
+    "current_portion_lt_loans": 13032000,
+    "depreciation": 1442000,
+    "capex_ppe": -1612000,
+    "current_assets": 1971184000,
+    "current_liabilities": 1000214000,
+    "noncurrent_assets": 156599000,
+    "noncurrent_liabilities": 13220000,
+    "ppe": 3775000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40189-000_2025-05-31_01_2025-08-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

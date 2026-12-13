@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E05286",
+    "sec_code": "2301",
+    "company_name": "株式会社学情",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-10-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-01-31",
+    "doc_id": "S100SOXC"
+  },
+  "financials": {
+    "dps": 51,
+    "net_sales": 8784768000,
+    "ordinary_income": 2563063000,
+    "eps": 125.74,
+    "eps_diluted": 125.52,
+    "operating_cf": 2277250000,
+    "investing_cf": -675343000,
+    "financing_cf": -682457000,
+    "net_assets": 13265283000,
+    "total_assets": 15605815000,
+    "bps": 948.81,
+    "cash_end": 3382812000,
+    "equity_ratio": 0.849,
+    "roe": 0.138,
+    "per": 13.3,
+    "gross_profit": 5867954000,
+    "operating_income": 2310487000,
+    "income_tax_expense": 848849000,
+    "depreciation": 151991000,
+    "capex_ppe": -38463000,
+    "capex_intangible": -202092000,
+    "current_assets": 6626734000,
+    "current_liabilities": 2104145000,
+    "noncurrent_assets": 8979080000,
+    "noncurrent_liabilities": 236386000,
+    "ppe": 847505000,
+    "intangible_assets": 486364000,
+    "investment_securities": 5926873000,
+    "treasury_stock": -1795248000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05286-000_2023-10-31_01_2024-01-31.csv",
+    "parser_version": "0.1.3"
+  }
+}

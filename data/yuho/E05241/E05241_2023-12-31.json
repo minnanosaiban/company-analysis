@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E05241",
+    "sec_code": "2721",
+    "company_name": "株式会社ジェイホールディングス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-29",
+    "doc_id": "S100T6JQ"
+  },
+  "financials": {
+    "net_sales": 175433000,
+    "ordinary_income": -279261000,
+    "net_income": -296785000,
+    "comprehensive_income": -296785000,
+    "eps": -44.81,
+    "operating_cf": -198038000,
+    "investing_cf": -2165000,
+    "financing_cf": 99276000,
+    "net_assets": 282447000,
+    "total_assets": 331097000,
+    "bps": 38.13,
+    "cash_end": 23764000,
+    "equity_ratio": 0.775,
+    "gross_profit": 101360000,
+    "operating_income": -279841000,
+    "income_tax_expense": 2064000,
+    "depreciation": 8318000,
+    "capex_ppe": -6430000,
+    "current_assets": 92756000,
+    "current_liabilities": 46001000,
+    "noncurrent_assets": 238340000,
+    "noncurrent_liabilities": 2648000,
+    "ppe": 35000000,
+    "goodwill": 187014000,
+    "intangible_assets": 187014000,
+    "treasury_stock": -24000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05241-000_2023-12-31_01_2024-03-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

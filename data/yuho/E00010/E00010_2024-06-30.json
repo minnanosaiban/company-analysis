@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E00010",
+    "sec_code": "1382",
+    "company_name": "株式会社ホーブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2024-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-09-25",
+    "doc_id": "S100UCNU"
+  },
+  "financials": {
+    "net_sales": 2519019000,
+    "ordinary_income": 38094000,
+    "net_income": 20012000,
+    "comprehensive_income": 20012000,
+    "eps": 26.27,
+    "dps": 50,
+    "operating_cf": -159782000,
+    "investing_cf": -24709000,
+    "financing_cf": -41904000,
+    "net_assets": 769645000,
+    "total_assets": 1123842000,
+    "bps": 1010.46,
+    "cash_end": 351517000,
+    "equity_ratio": 0.685,
+    "roe": 0.026,
+    "per": 85.7,
+    "gross_profit": 551989000,
+    "operating_income": 32703000,
+    "income_tax_expense": 10190000,
+    "interest_bearing_debt_noncurrent": 4016000,
+    "current_portion_lt_loans": 3996000,
+    "depreciation": 18105000,
+    "capex_ppe": -27651000,
+    "current_assets": 984893000,
+    "current_liabilities": 205032000,
+    "noncurrent_assets": 138948000,
+    "noncurrent_liabilities": 149164000,
+    "inventories": 36516000,
+    "ppe": 91763000,
+    "treasury_stock": -393000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00010-000_2024-06-30_01_2024-09-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

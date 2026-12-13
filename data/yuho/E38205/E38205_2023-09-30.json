@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E38205",
+    "sec_code": "5137",
+    "company_name": "株式会社スマートドライブ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-25",
+    "doc_id": "S100SJ2W"
+  },
+  "financials": {
+    "net_sales": 1709054000,
+    "ordinary_income": -26796000,
+    "net_income": -28851000,
+    "comprehensive_income": -29197000,
+    "eps": -4.73,
+    "operating_cf": -107325000,
+    "investing_cf": -113325000,
+    "financing_cf": 347243000,
+    "net_assets": 489500000,
+    "total_assets": 1507978000,
+    "bps": 77.67,
+    "cash_end": 971167000,
+    "equity_ratio": 0.32,
+    "gross_profit": 1129052000,
+    "operating_income": -9740000,
+    "income_tax_expense": 2290000,
+    "interest_bearing_debt_noncurrent": 530000000,
+    "depreciation": 15709000,
+    "capex_ppe": -5131000,
+    "capex_intangible": -108452000,
+    "current_assets": 1391987000,
+    "current_liabilities": 488477000,
+    "noncurrent_assets": 115991000,
+    "noncurrent_liabilities": 530000000,
+    "inventories": 57901000,
+    "ppe": 5684000,
+    "intangible_assets": 105844000,
+    "treasury_stock": -170000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38205-000_2023-09-30_01_2023-12-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

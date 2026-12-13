@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "edinet_code": "E35518",
+    "sec_code": "4883",
+    "company_name": "株式会社モダリス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-27",
+    "doc_id": "S100T4QK"
+  },
+  "financials": {
+    "ordinary_income": -1995790000,
+    "net_income": -2702709000,
+    "comprehensive_income": -2691382000,
+    "eps": -92.85,
+    "operating_cf": -1895773000,
+    "investing_cf": -185719000,
+    "financing_cf": 63683000,
+    "net_assets": 2941232000,
+    "total_assets": 3129833000,
+    "bps": 99.53,
+    "cash_end": 2933162000,
+    "equity_ratio": 0.934,
+    "operating_income": -2063194000,
+    "income_tax_expense": 1451000,
+    "depreciation": 123675000,
+    "capex_ppe": -197287000,
+    "current_assets": 3061228000,
+    "current_liabilities": 141840000,
+    "noncurrent_assets": 68605000,
+    "noncurrent_liabilities": 46760000,
+    "treasury_stock": -97000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35518-000_2023-12-31_01_2024-03-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

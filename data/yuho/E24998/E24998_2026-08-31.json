@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E24998",
+    "sec_code": "3647",
+    "company_name": "株式会社アスリナ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-26",
+    "doc_id": "S100ZKD3"
+  },
+  "financials": {
+    "net_sales": 885554000,
+    "ordinary_income": -333280000,
+    "net_income": -301330000,
+    "comprehensive_income": -294159000,
+    "eps": -14.85,
+    "operating_cf": -592334000,
+    "investing_cf": -48220000,
+    "financing_cf": 262431000,
+    "net_assets": 820924000,
+    "total_assets": 1568442000,
+    "bps": 35.95,
+    "cash_end": 178749000,
+    "equity_ratio": 0.49,
+    "gross_profit": 237032000,
+    "operating_income": -321915000,
+    "income_tax_expense": 8953000,
+    "interest_bearing_debt_noncurrent": 9883000,
+    "current_portion_lt_loans": 6252000,
+    "lease_liabilities_current": 7108000,
+    "lease_liabilities_noncurrent": 12183000,
+    "depreciation": 52797000,
+    "capex_ppe": -1739000,
+    "current_assets": 1397371000,
+    "current_liabilities": 420882000,
+    "noncurrent_assets": 171071000,
+    "noncurrent_liabilities": 326635000,
+    "ppe": 91854000,
+    "intangible_assets": 19041000,
+    "treasury_stock": -227809000,
+    "noncontrolling_interests": 47733000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24998-000_2026-08-31_01_2026-11-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

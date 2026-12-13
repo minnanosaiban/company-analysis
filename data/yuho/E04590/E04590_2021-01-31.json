@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E04590",
+    "sec_code": "8842",
+    "company_name": "株式会社東京楽天地",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-04-27",
+    "doc_id": "S100QK6S"
+  },
+  "financials": {
+    "net_sales": 8171439000,
+    "ordinary_income": -98922000,
+    "net_income": -290661000,
+    "comprehensive_income": -318602000,
+    "eps": -48.61,
+    "dps": 60,
+    "operating_cf": 1645295000,
+    "investing_cf": -984899000,
+    "financing_cf": -2187240000,
+    "net_assets": 30537290000,
+    "total_assets": 40604176000,
+    "bps": 5106.93,
+    "cash_end": 1415174000,
+    "equity_ratio": 0.752,
+    "roe": -0.009
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E04590-000_2023-01-31_01_2023-04-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "edinet_code": "E38641",
+    "sec_code": "5580",
+    "company_name": "株式会社プロディライト",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-08-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-11-26",
+    "doc_id": "S100ZK0G"
+  },
+  "financials": {
+    "net_sales": 3163375000,
+    "ordinary_income": 118709000,
+    "net_income": -56606000,
+    "comprehensive_income": -56606000,
+    "eps": -33.64,
+    "operating_cf": 118332000,
+    "investing_cf": -92871000,
+    "financing_cf": -841000,
+    "net_assets": 898023000,
+    "total_assets": 1618655000,
+    "bps": 533.49,
+    "cash_end": 575160000,
+    "equity_ratio": 0.5548,
+    "roe": -0.0611,
+    "gross_profit": 1463717000,
+    "operating_income": 122562000,
+    "income_tax_expense": 68612000,
+    "interest_bearing_debt_current": 100000000,
+    "interest_bearing_debt_noncurrent": 115253000,
+    "current_portion_lt_loans": 32849000,
+    "depreciation": 45450000,
+    "capex_ppe": -5582000,
+    "capex_intangible": -37563000,
+    "current_assets": 1341555000,
+    "current_liabilities": 531715000,
+    "noncurrent_assets": 277099000,
+    "noncurrent_liabilities": 188916000,
+    "ppe": 32287000,
+    "goodwill": 41054000,
+    "intangible_assets": 143446000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E38641-000_2026-08-31_01_2026-11-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

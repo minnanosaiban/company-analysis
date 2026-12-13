@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E40223",
+    "sec_code": "303A",
+    "company_name": "株式会社ｖｉｓｕｍｏ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-16",
+    "doc_id": "S100YCOW"
+  },
+  "financials": {
+    "net_sales": 973156000,
+    "ordinary_income": 83074000,
+    "eps": 41.82,
+    "eps_diluted": 41.45,
+    "operating_cf": 155130000,
+    "investing_cf": -219133000,
+    "net_assets": 688521000,
+    "total_assets": 1014118000,
+    "bps": 334.91,
+    "cash_end": 306659000,
+    "equity_ratio": 0.677,
+    "roe": 0.106,
+    "per": 18.17,
+    "gross_profit": 588487000,
+    "operating_income": 81757000,
+    "income_tax_expense": 17395000,
+    "interest_bearing_debt_noncurrent": 100000000,
+    "depreciation": 99955000,
+    "capex_ppe": -2479000,
+    "capex_intangible": -171260000,
+    "current_assets": 461503000,
+    "current_liabilities": 186411000,
+    "noncurrent_assets": 552615000,
+    "noncurrent_liabilities": 139186000,
+    "ppe": 9209000,
+    "intangible_assets": 457841000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40223-000_2026-03-31_01_2026-06-16.csv",
+    "parser_version": "0.1.3"
+  }
+}

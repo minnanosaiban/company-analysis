@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E34471",
+    "sec_code": "1449",
+    "company_name": "株式会社ＦＵＪＩジャパン",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-03-25",
+    "doc_id": "S100XT84"
+  },
+  "financials": {
+    "dps": 3,
+    "net_sales": 989140000,
+    "ordinary_income": -68805000,
+    "eps": 50.44,
+    "operating_cf": -61812000,
+    "investing_cf": 292123000,
+    "financing_cf": -165511000,
+    "net_assets": 368768000,
+    "total_assets": 654034000,
+    "bps": 173.13,
+    "cash_end": 185781000,
+    "equity_ratio": 0.564,
+    "roe": 0.341,
+    "per": 5.33,
+    "gross_profit": 282597000,
+    "operating_income": -67590000,
+    "income_tax_expense": 13049000,
+    "interest_bearing_debt_noncurrent": 123160000,
+    "current_portion_lt_loans": 36440000,
+    "lease_liabilities_current": 3819000,
+    "depreciation": 28520000,
+    "capex_ppe": -5074000,
+    "current_assets": 385807000,
+    "current_liabilities": 144997000,
+    "noncurrent_assets": 268227000,
+    "noncurrent_liabilities": 140268000,
+    "ppe": 236331000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34471-000_2025-12-31_01_2026-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

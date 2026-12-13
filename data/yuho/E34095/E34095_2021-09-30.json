@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E34095",
+    "sec_code": "1446",
+    "company_name": "株式会社キャンディル",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-22",
+    "doc_id": "S100SIN9"
+  },
+  "financials": {
+    "net_sales": 11220318000,
+    "ordinary_income": 36650000,
+    "net_income": -72823000,
+    "comprehensive_income": -72823000,
+    "eps": -6.79,
+    "dps": 6,
+    "operating_cf": -35518000,
+    "investing_cf": -93732000,
+    "financing_cf": -725820000,
+    "net_assets": 3260895000,
+    "total_assets": 7366592000,
+    "bps": 304.07,
+    "cash_end": 2600363000,
+    "equity_ratio": 0.443,
+    "roe": -0.022
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E34095-000_2023-09-30_01_2023-12-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

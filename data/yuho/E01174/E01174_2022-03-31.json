@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E01174",
+    "sec_code": "5277",
+    "company_name": "株式会社スパンクリートコーポレーション",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R3LR"
+  },
+  "financials": {
+    "net_sales": 2575678000,
+    "ordinary_income": -385084000,
+    "net_income": -274153000,
+    "comprehensive_income": -403090000,
+    "eps": -35.9,
+    "operating_cf": -287824000,
+    "investing_cf": 27183000,
+    "financing_cf": 158049000,
+    "net_assets": 6554170000,
+    "total_assets": 7810645000,
+    "bps": 850.13,
+    "cash_end": 2562237000,
+    "equity_ratio": 0.811,
+    "gross_profit": 157365000,
+    "operating_income": -382638000,
+    "income_tax_expense": 3785000,
+    "interest_bearing_debt_current": 500000000,
+    "lease_liabilities_current": 1846000,
+    "lease_liabilities_noncurrent": 5693000,
+    "depreciation": 114039000,
+    "capex_ppe": -135957000,
+    "capex_intangible": -105000,
+    "current_assets": 3709700000,
+    "current_liabilities": 827654000,
+    "noncurrent_assets": 4100944000,
+    "noncurrent_liabilities": 428821000,
+    "ppe": 3866210000,
+    "intangible_assets": 7755000,
+    "investment_securities": 196023000,
+    "treasury_stock": -451339000,
+    "noncontrolling_interests": 222394000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01174-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

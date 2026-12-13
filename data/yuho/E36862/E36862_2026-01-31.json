@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "edinet_code": "E36862",
+    "sec_code": "5075",
+    "company_name": "アップコン株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-04-23",
+    "doc_id": "S100Y0D4"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 1387514000,
+    "ordinary_income": 428983000,
+    "eps": 72.01,
+    "operating_cf": 358191000,
+    "investing_cf": -283281000,
+    "financing_cf": 183141000,
+    "net_assets": 1858822000,
+    "total_assets": 2322724000,
+    "bps": 438.72,
+    "cash_end": 1333788000,
+    "equity_ratio": 0.8,
+    "roe": 0.179,
+    "per": 16.64,
+    "gross_profit": 911022000,
+    "operating_income": 420606000,
+    "income_tax_expense": 131148000,
+    "interest_bearing_debt_noncurrent": 198896000,
+    "current_portion_lt_loans": 22104000,
+    "lease_liabilities_current": 2912000,
+    "lease_liabilities_noncurrent": 4362000,
+    "depreciation": 8627000,
+    "capex_ppe": -247492000,
+    "current_assets": 1648916000,
+    "current_liabilities": 260643000,
+    "noncurrent_assets": 673808000,
+    "noncurrent_liabilities": 203258000,
+    "ppe": 262917000,
+    "intangible_assets": 27000,
+    "investment_securities": 352916000,
+    "treasury_stock": -168000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E36862-000_2026-01-31_01_2026-04-23.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E33039",
+    "sec_code": "3983",
+    "company_name": "株式会社オロ",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-03-25",
+    "doc_id": "S100T43Y"
+  },
+  "financials": {
+    "dps": 10,
+    "net_sales": 4877561000,
+    "net_income": 1074183000,
+    "comprehensive_income": 1077698000,
+    "net_assets": 6333772000,
+    "total_assets": 9720443000,
+    "equity_ratio": 0.652,
+    "bps": 381.41,
+    "eps": 64.69,
+    "roe": 0.183,
+    "per": 67.8,
+    "operating_cf": 1329354000,
+    "investing_cf": -232336000,
+    "financing_cf": -328817000,
+    "cash_end": 5904772000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33039-000_2023-12-31_01_2024-03-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

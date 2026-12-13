@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02848",
+    "sec_code": "7501",
+    "company_name": "株式会社ティムコ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-02-26",
+    "doc_id": "S100XMV5"
+  },
+  "financials": {
+    "dps": 12,
+    "net_sales": 3219133000,
+    "ordinary_income": -85393000,
+    "eps": -52.04,
+    "operating_cf": -247566000,
+    "investing_cf": 197598000,
+    "financing_cf": -30595000,
+    "net_assets": 4366128000,
+    "total_assets": 5463645000,
+    "bps": 1763.06,
+    "cash_end": 566150000,
+    "equity_ratio": 0.799,
+    "roe": -0.029,
+    "gross_profit": 1451352000,
+    "operating_income": -98279000,
+    "income_tax_expense": 13792000,
+    "depreciation": 63171000,
+    "capex_ppe": -36400000,
+    "capex_intangible": -12740000,
+    "current_assets": 3695388000,
+    "current_liabilities": 852417000,
+    "noncurrent_assets": 1768256000,
+    "noncurrent_liabilities": 245098000,
+    "ppe": 1072738000,
+    "intangible_assets": 35988000,
+    "investment_securities": 592704000,
+    "treasury_stock": -478135000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02848-000_2025-11-30_01_2026-02-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

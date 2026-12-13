@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E41973",
+    "sec_code": "607A",
+    "company_name": "株式会社エブリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-06-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-09-30",
+    "doc_id": "S100Z5DN"
+  },
+  "financials": {
+    "net_sales": 5025554000,
+    "ordinary_income": 318752000,
+    "eps": 42.02,
+    "operating_cf": 292464000,
+    "investing_cf": -875000,
+    "financing_cf": -209400000,
+    "net_assets": 1711852000,
+    "total_assets": 2635474000,
+    "bps": 87.19,
+    "cash_end": 1823631000,
+    "equity_ratio": 0.6495,
+    "roe": 0.283,
+    "gross_profit": 3056984000,
+    "operating_income": 324654000,
+    "income_tax_expense": 4056000,
+    "interest_bearing_debt_noncurrent": 300000000,
+    "lease_liabilities_current": 1978000,
+    "lease_liabilities_noncurrent": 2911000,
+    "depreciation": 5709000,
+    "capex_ppe": -254000,
+    "current_assets": 2428940000,
+    "current_liabilities": 620710000,
+    "noncurrent_assets": 206533000,
+    "noncurrent_liabilities": 302911000,
+    "ppe": 9459000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41973-000_2026-06-30_01_2026-09-30.csv",
+    "parser_version": "0.1.3"
+  }
+}

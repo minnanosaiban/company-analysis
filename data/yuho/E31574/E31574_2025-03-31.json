@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E31574",
+    "sec_code": "3137",
+    "company_name": "株式会社ファンデリー",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-25",
+    "doc_id": "S100W4Y8"
+  },
+  "financials": {
+    "net_sales": 2464162000,
+    "ordinary_income": -182287000,
+    "eps": -28.97,
+    "operating_cf": 249143000,
+    "investing_cf": -1437000,
+    "financing_cf": -270360000,
+    "net_assets": 221995000,
+    "total_assets": 4179988000,
+    "bps": 35.03,
+    "cash_end": 758883000,
+    "equity_ratio": 0.053,
+    "roe": -0.585,
+    "gross_profit": 1034163000,
+    "operating_income": -133610000,
+    "income_tax_expense": 1290000,
+    "interest_bearing_debt_noncurrent": 3445430000,
+    "current_portion_lt_loans": 270360000,
+    "depreciation": 240591000,
+    "capex_ppe": -1395000,
+    "current_assets": 1155551000,
+    "current_liabilities": 507061000,
+    "noncurrent_assets": 3024436000,
+    "noncurrent_liabilities": 3450931000,
+    "ppe": 2976941000,
+    "intangible_assets": 2038000,
+    "treasury_stock": -96299000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E31574-000_2025-03-31_01_2025-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

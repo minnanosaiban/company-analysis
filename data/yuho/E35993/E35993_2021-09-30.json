@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "edinet_code": "E35993",
+    "sec_code": "7356",
+    "company_name": "Retty株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2021-09-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-12-20",
+    "doc_id": "S100SI6D"
+  },
+  "financials": {
+    "net_sales": 1938488000,
+    "ordinary_income": -356299000,
+    "eps": -31.28,
+    "operating_cf": -439734000,
+    "investing_cf": -61185000,
+    "financing_cf": 671482000,
+    "net_assets": 1114136000,
+    "total_assets": 1727887000,
+    "bps": 95.8,
+    "cash_end": 629158000,
+    "equity_ratio": 0.645
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E35993-000_2023-09-30_01_2023-12-20.csv",
+    "parser_version": "0.1.3"
+  }
+}

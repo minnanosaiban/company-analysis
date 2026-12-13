@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E05215",
+    "sec_code": "4299",
+    "company_name": "株式会社ハイマックス",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-24",
+    "doc_id": "S100TQ65"
+  },
+  "financials": {
+    "net_sales": 17331000000,
+    "ordinary_income": 1844000000,
+    "net_income": 1294000000,
+    "comprehensive_income": 1278000000,
+    "eps": 111.27,
+    "dps": 43,
+    "operating_cf": 1579000000,
+    "investing_cf": 15000000,
+    "financing_cf": -507000000,
+    "net_assets": 10313000000,
+    "total_assets": 12875000000,
+    "bps": 886.45,
+    "cash_end": 7324000000,
+    "equity_ratio": 0.801,
+    "roe": 0.131,
+    "per": 12.62,
+    "gross_profit": 3471000000,
+    "operating_income": 1833000000,
+    "income_tax_expense": 521000000,
+    "depreciation": 45000000,
+    "current_assets": 10993000000,
+    "current_liabilities": 2221000000,
+    "noncurrent_assets": 1882000000,
+    "noncurrent_liabilities": 342000000,
+    "ppe": 105000000,
+    "intangible_assets": 21000000,
+    "treasury_stock": -299000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E05215-000_2024-03-31_01_2024-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "edinet_code": "E03580",
+    "sec_code": "8367",
+    "company_name": "株式会社南都銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-28",
+    "doc_id": "S100TXF7"
+  },
+  "financials": {
+    "ordinary_income": 6322000000,
+    "net_income": 4731000000,
+    "comprehensive_income": -18499000000,
+    "eps": 147.75,
+    "dps": 113,
+    "operating_cf": -513864000000,
+    "investing_cf": 108355000000,
+    "financing_cf": -5171000000,
+    "net_assets": 262798000000,
+    "total_assets": 6542117000000,
+    "bps": 8276.62,
+    "cash_end": 1083159000000,
+    "equity_ratio": 0.0401,
+    "roe": 0.0172,
+    "per": 15.72,
+    "income_tax_expense": 1380000000,
+    "depreciation": 3412000000,
+    "capex_ppe": -4829000000,
+    "capex_intangible": -1461000000,
+    "ppe": 40493000000,
+    "intangible_assets": 4674000000,
+    "treasury_stock": -3418000000,
+    "ordinary_revenue": 77748000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03580-000_2024-03-31_01_2024-06-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

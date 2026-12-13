@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "edinet_code": "E02345",
+    "sec_code": "6678",
+    "company_name": "株式会社テクノメディカ",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TS45"
+  },
+  "financials": {
+    "dps": 60,
+    "net_sales": 9367586000,
+    "ordinary_income": 1668300000,
+    "eps": 136.35,
+    "operating_cf": 887240000,
+    "investing_cf": -155370000,
+    "financing_cf": -505088000,
+    "net_assets": 16386854000,
+    "total_assets": 19443171000,
+    "bps": 1933.89,
+    "cash_end": 11750289000,
+    "equity_ratio": 0.8428,
+    "roe": 0.0718,
+    "per": 13.9,
+    "gross_profit": 4630294000,
+    "operating_income": 1649453000,
+    "income_tax_expense": 526952000,
+    "depreciation": 108056000,
+    "capex_ppe": -133181000,
+    "capex_intangible": -5557000,
+    "current_assets": 17307030000,
+    "current_liabilities": 2810442000,
+    "noncurrent_assets": 2136141000,
+    "noncurrent_liabilities": 245874000,
+    "ppe": 1527602000,
+    "intangible_assets": 22981000,
+    "treasury_stock": -541795000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02345-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E02488",
+    "sec_code": "6257",
+    "company_name": "株式会社藤商事",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2026-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-06-25",
+    "doc_id": "S100YK8S"
+  },
+  "financials": {
+    "net_sales": 23542000000,
+    "ordinary_income": -3711000000,
+    "net_income": -2083000000,
+    "comprehensive_income": -2711000000,
+    "eps": -99.6,
+    "dps": 50,
+    "operating_cf": -4895000000,
+    "investing_cf": 322000000,
+    "financing_cf": -1161000000,
+    "net_assets": 42935000000,
+    "total_assets": 47692000000,
+    "bps": 2051.93,
+    "cash_end": 15815000000,
+    "equity_ratio": 0.9,
+    "roe": -0.046,
+    "gross_profit": 12073000000,
+    "operating_income": -3902000000,
+    "income_tax_expense": 37000000,
+    "depreciation": 1947000000,
+    "capex_ppe": -1308000000,
+    "capex_intangible": -75000000,
+    "current_assets": 27814000000,
+    "current_liabilities": 3116000000,
+    "noncurrent_assets": 19877000000,
+    "noncurrent_liabilities": 1639000000,
+    "ppe": 7182000000,
+    "intangible_assets": 679000000,
+    "investment_securities": 8809000000,
+    "treasury_stock": -2637000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E02488-000_2026-03-31_01_2026-06-25.csv",
+    "parser_version": "0.1.3"
+  }
+}

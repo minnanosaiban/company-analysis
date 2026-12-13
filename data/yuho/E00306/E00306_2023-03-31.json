@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "edinet_code": "E00306",
+    "sec_code": "1734",
+    "company_name": "株式会社北弘電社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-29",
+    "doc_id": "S100R8K7"
+  },
+  "financials": {
+    "net_sales": 13301801000,
+    "ordinary_income": -2064358000,
+    "eps": -4568.11,
+    "operating_cf": -1798435000,
+    "investing_cf": 413332000,
+    "financing_cf": 1378236000,
+    "net_assets": -2638814000,
+    "total_assets": 7415354000,
+    "bps": -4184.24,
+    "cash_end": 1465617000,
+    "equity_ratio": -0.356,
+    "gross_profit": -532159000,
+    "operating_income": -2059254000,
+    "income_tax_expense": -11902000,
+    "interest_bearing_debt_current": 5100000000,
+    "lease_liabilities_current": 23381000,
+    "lease_liabilities_noncurrent": 35091000,
+    "capex_ppe": -2022000,
+    "current_assets": 6255078000,
+    "current_liabilities": 9384896000,
+    "noncurrent_assets": 1160276000,
+    "noncurrent_liabilities": 669273000,
+    "ppe": 802431000,
+    "intangible_assets": 52096000,
+    "investment_securities": 246089000,
+    "treasury_stock": -30136000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00306-000_2023-03-31_01_2023-06-29.csv",
+    "parser_version": "0.1.3"
+  }
+}

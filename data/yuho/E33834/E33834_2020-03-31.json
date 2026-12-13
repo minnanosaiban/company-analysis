@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E33834",
+    "sec_code": "3447",
+    "company_name": "信和株式会社",
+    "accounting_standard": "IFRS",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-26",
+    "doc_id": "S100TSWL"
+  },
+  "financials": {
+    "dps": 44,
+    "net_sales": 17081549000,
+    "net_income": 1467274000,
+    "net_assets": 13740672000,
+    "total_assets": 21620530000,
+    "equity_ratio": 0.636,
+    "bps": 975.26,
+    "eps": 104.85,
+    "eps_diluted": 104.21,
+    "roe": 0.11,
+    "per": 7,
+    "operating_cf": 3121693000,
+    "investing_cf": -515640000,
+    "financing_cf": -1227922000,
+    "cash_end": 3120411000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E33834-000_2024-03-31_01_2024-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

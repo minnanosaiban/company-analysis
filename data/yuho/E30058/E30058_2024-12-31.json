@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E30058",
+    "sec_code": "4588",
+    "company_name": "オンコリスバイオファーマ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2024-12-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-03-28",
+    "doc_id": "S100VIBY"
+  },
+  "financials": {
+    "net_sales": 31384000,
+    "ordinary_income": -1663911000,
+    "eps": -77.17,
+    "operating_cf": -2020088000,
+    "investing_cf": -4705000,
+    "financing_cf": 2879444000,
+    "net_assets": 2752209000,
+    "total_assets": 3198858000,
+    "bps": 110.4,
+    "cash_end": 2165918000,
+    "equity_ratio": 0.858,
+    "gross_profit": 31384000,
+    "operating_income": -1681403000,
+    "income_tax_expense": 3763000,
+    "interest_bearing_debt_current": 127776000,
+    "interest_bearing_debt_noncurrent": 166656000,
+    "lease_liabilities_current": 10177000,
+    "lease_liabilities_noncurrent": 20031000,
+    "depreciation": 815000,
+    "capex_ppe": -3519000,
+    "current_assets": 3098244000,
+    "current_liabilities": 252390000,
+    "noncurrent_assets": 100614000,
+    "noncurrent_liabilities": 194258000,
+    "treasury_stock": -142000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E30058-000_2024-12-31_01_2025-03-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

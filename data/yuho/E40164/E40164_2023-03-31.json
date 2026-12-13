@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E40164",
+    "sec_code": "296A",
+    "company_name": "令和アカウンティング・ホールディングス株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-17",
+    "doc_id": "S100VYST"
+  },
+  "financials": {
+    "net_sales": 3884960000,
+    "ordinary_income": 767327000,
+    "net_income": 327141000,
+    "comprehensive_income": 331879000,
+    "eps": 8.72,
+    "dps": 6.4,
+    "operating_cf": 160190000,
+    "investing_cf": -12070000,
+    "financing_cf": -222989000,
+    "net_assets": 2032584000,
+    "total_assets": 5611018000,
+    "bps": 53.52,
+    "cash_end": 1353493000,
+    "equity_ratio": 0.3577,
+    "roe": 0.1677
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E40164-000_2025-03-31_01_2025-06-17.csv",
+    "parser_version": "0.1.3"
+  }
+}

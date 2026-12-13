@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E01100",
+    "sec_code": "5122",
+    "company_name": "オカモト株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TVPA"
+  },
+  "financials": {
+    "net_sales": 90503000000,
+    "ordinary_income": 8551000000,
+    "net_income": 3489000000,
+    "comprehensive_income": 1193000000,
+    "eps": 184.52,
+    "dps": 100,
+    "operating_cf": 12352000000,
+    "investing_cf": -4652000000,
+    "financing_cf": -3584000000,
+    "net_assets": 63838000000,
+    "total_assets": 104081000000,
+    "bps": 3258.01,
+    "cash_end": 25567000000,
+    "equity_ratio": 0.588,
+    "roe": 0.056,
+    "per": 21
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01100-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

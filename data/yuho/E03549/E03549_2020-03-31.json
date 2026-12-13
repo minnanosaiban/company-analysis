@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E03549",
+    "sec_code": "8344",
+    "company_name": "株式会社山形銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TORS"
+  },
+  "financials": {
+    "ordinary_income": 4634000000,
+    "net_income": 2537000000,
+    "comprehensive_income": -7997000000,
+    "eps": 77.86,
+    "dps": 30,
+    "operating_cf": 100034000000,
+    "investing_cf": -96695000000,
+    "financing_cf": -12162000000,
+    "net_assets": 147706000000,
+    "total_assets": 2653119000000,
+    "bps": 4526.62,
+    "cash_end": 75649000000,
+    "equity_ratio": 0.056,
+    "roe": 0.0167,
+    "per": 17.2,
+    "ordinary_revenue": 44041000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03549-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

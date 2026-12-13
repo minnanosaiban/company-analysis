@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03555",
+    "sec_code": "8336",
+    "company_name": "株式会社武蔵野銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-19",
+    "doc_id": "S100VZHU"
+  },
+  "financials": {
+    "ordinary_income": 18100000000,
+    "net_income": 13146000000,
+    "comprehensive_income": -2354000000,
+    "eps": 397.42,
+    "eps_diluted": 397.39,
+    "dps": 125,
+    "operating_cf": -28303000000,
+    "investing_cf": -37568000000,
+    "financing_cf": -3809000000,
+    "net_assets": 267974000000,
+    "total_assets": 5474957000000,
+    "bps": 8098.88,
+    "cash_end": 160617000000,
+    "equity_ratio": 0.0489,
+    "roe": 0.0485,
+    "per": 8.2,
+    "income_tax_expense": 4367000000,
+    "depreciation": 3980000000,
+    "capex_ppe": -924000000,
+    "capex_intangible": -2236000000,
+    "ppe": 53446000000,
+    "intangible_assets": 5396000000,
+    "treasury_stock": -791000000,
+    "noncontrolling_interests": 47000000,
+    "ordinary_revenue": 84084000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03555-000_2025-03-31_01_2025-06-19.csv",
+    "parser_version": "0.1.3"
+  }
+}

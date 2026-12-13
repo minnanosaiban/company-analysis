@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "edinet_code": "E41104",
+    "sec_code": "446A",
+    "company_name": "株式会社ノースサンド",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2026-01-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2026-04-28",
+    "doc_id": "S100Y1HV"
+  },
+  "financials": {
+    "net_sales": 26185000000,
+    "ordinary_income": 5479000000,
+    "eps": 65.51,
+    "eps_diluted": 64.92,
+    "operating_cf": 4286000000,
+    "investing_cf": -1871000000,
+    "financing_cf": 8912000000,
+    "net_assets": 16455000000,
+    "total_assets": 21861000000,
+    "bps": 238.48,
+    "cash_end": 14597000000,
+    "equity_ratio": 0.753,
+    "roe": 0.415,
+    "per": 24.1,
+    "gross_profit": 12781000000,
+    "operating_income": 5547000000,
+    "income_tax_expense": 1471000000,
+    "interest_bearing_debt_noncurrent": 361000000,
+    "current_portion_of_bonds": 20000000,
+    "current_portion_lt_loans": 240000000,
+    "lease_liabilities_current": 23000000,
+    "lease_liabilities_noncurrent": 89000000,
+    "capex_ppe": -33000000,
+    "current_assets": 18598000000,
+    "current_liabilities": 4735000000,
+    "noncurrent_assets": 3263000000,
+    "noncurrent_liabilities": 670000000,
+    "ppe": 654000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E41104-000_2026-01-31_01_2026-04-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

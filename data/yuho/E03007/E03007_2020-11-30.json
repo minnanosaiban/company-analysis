@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "edinet_code": "E03007",
+    "sec_code": "3089",
+    "company_name": "テクノアルファ株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2020-11-30",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-02-28",
+    "doc_id": "S100SZ1T"
+  },
+  "financials": {
+    "net_sales": 2329608000,
+    "ordinary_income": -2730000,
+    "net_income": -5435000,
+    "comprehensive_income": -10209000,
+    "eps": -3.08,
+    "dps": 25,
+    "operating_cf": 350314000,
+    "investing_cf": 15709000,
+    "financing_cf": 45200000,
+    "net_assets": 1438157000,
+    "total_assets": 2167309000,
+    "bps": 814.44,
+    "cash_end": 750129000,
+    "equity_ratio": 0.664,
+    "roe": -0.004
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03007-000_2023-11-30_01_2024-02-28.csv",
+    "parser_version": "0.1.3"
+  }
+}

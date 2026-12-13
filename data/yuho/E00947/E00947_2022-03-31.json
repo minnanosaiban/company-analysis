@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "edinet_code": "E00947",
+    "sec_code": "4534",
+    "company_name": "持田製薬株式会社",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TRAN"
+  },
+  "financials": {
+    "net_sales": 110179000000,
+    "ordinary_income": 14799000000,
+    "net_income": 10569000000,
+    "comprehensive_income": 7619000000,
+    "eps": 277.39,
+    "dps": 90,
+    "operating_cf": 7459000000,
+    "investing_cf": -2007000000,
+    "financing_cf": -5956000000,
+    "net_assets": 128646000000,
+    "total_assets": 163139000000,
+    "bps": 3424.21,
+    "cash_end": 40515000000,
+    "equity_ratio": 0.789,
+    "roe": 0.083,
+    "per": 13.5
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E00947-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

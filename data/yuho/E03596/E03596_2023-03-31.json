@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03596",
+    "sec_code": "8392",
+    "company_name": "株式会社大分銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2023-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-21",
+    "doc_id": "S100TOTX"
+  },
+  "financials": {
+    "ordinary_income": 7796000000,
+    "net_income": 5409000000,
+    "comprehensive_income": -9337000000,
+    "eps": 342.76,
+    "eps_diluted": 340.64,
+    "dps": 90,
+    "operating_cf": -95940000000,
+    "investing_cf": -120081000000,
+    "financing_cf": -1263000000,
+    "net_assets": 187520000000,
+    "total_assets": 4324388000000,
+    "bps": 11861.14,
+    "cash_end": 723685000000,
+    "equity_ratio": 0.0433,
+    "roe": 0.0281,
+    "per": 5.96,
+    "income_tax_expense": 1621000000,
+    "depreciation": 1536000000,
+    "capex_ppe": -2795000000,
+    "capex_intangible": -136000000,
+    "ppe": 30286000000,
+    "intangible_assets": 689000000,
+    "treasury_stock": -2078000000,
+    "noncontrolling_interests": 68000000,
+    "ordinary_revenue": 72905000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03596-000_2024-03-31_01_2024-06-21.csv",
+    "parser_version": "0.1.3"
+  }
+}

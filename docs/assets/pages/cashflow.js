@@ -1,12 +1,12 @@
 // CFパターン分類: 営業CF・投資CF・財務CF の符号で、経営フェーズを8パターンに分ける。
-import { esc, fmtValue, isNum, splitCsv } from '../lib/fields.js?v=f8d7b5ad02';
-import { periodRows } from '../lib/data.js?v=f8d7b5ad02';
-import { applyFilters } from '../lib/filters.js?v=f8d7b5ad02';
-import { PATTERNS, PATTERN_NAMES, PATTERN_COLOR } from '../lib/cf.js?v=f8d7b5ad02';
-import { renderSelector } from '../lib/selector_ui.js?v=f8d7b5ad02';
-import { renderPicker, renderFilterBanner } from '../lib/ui_common.js?v=f8d7b5ad02';
-import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=f8d7b5ad02';
-import { clipBounds } from '../lib/chartdata.js?v=f8d7b5ad02';
+import { esc, fmtValue, isNum, splitCsv, bySec } from '../lib/fields.js?v=e38669b0c4';
+import { periodRows } from '../lib/data.js?v=e38669b0c4';
+import { applyFilters } from '../lib/filters.js?v=e38669b0c4';
+import { PATTERNS, PATTERN_NAMES, PATTERN_COLOR } from '../lib/cf.js?v=e38669b0c4';
+import { renderSelector } from '../lib/selector_ui.js?v=e38669b0c4';
+import { renderPicker, renderFilterBanner } from '../lib/ui_common.js?v=e38669b0c4';
+import { loadECharts, mountChart, themeColors } from '../lib/charts.js?v=e38669b0c4';
+import { clipBounds } from '../lib/chartdata.js?v=e38669b0c4';
 
 const TRAIL_MAX = 30;   // 軌跡（過去期の線）を出す会社数の上限
 const LABEL_MAX = 40;   // 会社名ラベルを出す会社数の上限
@@ -183,7 +183,7 @@ export async function render(root, ctx) {
   } else indEl.innerHTML = '';
 
   // ── 会社別の表
-  const tbl = [...latestRows].sort((a, b) => a.sec.localeCompare(b.sec));
+  const tbl = [...latestRows].sort((a, b) => bySec(a.sec, b.sec));
   root.querySelector('#table').innerHTML = `
     <div class="table-wrap"><table class="data"><thead><tr><th class="l">会社</th><th class="l">業種</th><th class="l">FY</th><th class="l">パターン</th>
       <th>営業CF（億円）</th><th>投資CF（億円）</th><th>財務CF（億円）</th></tr></thead><tbody>

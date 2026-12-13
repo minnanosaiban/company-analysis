@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "edinet_code": "E01050",
+    "sec_code": "4080",
+    "company_name": "株式会社田中化学研究所",
+    "accounting_standard": "JP",
+    "is_consolidated": false,
+    "fiscal_year_end": "2022-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-26",
+    "doc_id": "S100R2IJ"
+  },
+  "financials": {
+    "net_sales": 40531000000,
+    "ordinary_income": 769000000,
+    "eps": 22.5,
+    "operating_cf": 145000000,
+    "investing_cf": -2201000000,
+    "financing_cf": 794000000,
+    "net_assets": 13360000000,
+    "total_assets": 39018000000,
+    "bps": 410.68,
+    "cash_end": 1303000000,
+    "equity_ratio": 0.342,
+    "roe": 0.056,
+    "per": 77.35,
+    "gross_profit": 2999000000,
+    "operating_income": 825000000,
+    "income_tax_expense": 84000000,
+    "interest_bearing_debt_current": 2300000000,
+    "interest_bearing_debt_noncurrent": 10800000000,
+    "current_portion_lt_loans": 1500000000,
+    "depreciation": 1703000000,
+    "capex_ppe": -2404000000,
+    "current_assets": 17950000000,
+    "current_liabilities": 14727000000,
+    "noncurrent_assets": 21067000000,
+    "noncurrent_liabilities": 10930000000,
+    "ppe": 20862000000,
+    "intangible_assets": 6000000,
+    "investment_securities": 82000000,
+    "treasury_stock": -2000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E01050-000_2023-03-31_01_2023-06-26.csv",
+    "parser_version": "0.1.3"
+  }
+}

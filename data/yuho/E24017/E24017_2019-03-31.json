@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E24017",
+    "sec_code": "2196",
+    "company_name": "株式会社エスクリ",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2019-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2023-06-22",
+    "doc_id": "S100R0NG"
+  },
+  "financials": {
+    "net_sales": 33302830000,
+    "ordinary_income": 2123041000,
+    "net_income": 1078028000,
+    "comprehensive_income": 1072229000,
+    "eps": 90.01,
+    "eps_diluted": 89.97,
+    "dps": 12,
+    "operating_cf": 3164764000,
+    "investing_cf": -831317000,
+    "financing_cf": -2341557000,
+    "net_assets": 7316002000,
+    "total_assets": 25114109000,
+    "bps": 615.53,
+    "cash_end": 4568351000,
+    "equity_ratio": 0.291,
+    "roe": 0.156,
+    "per": 7.3
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E24017-000_2023-03-31_01_2023-06-22.csv",
+    "parser_version": "0.1.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "edinet_code": "E03590",
+    "sec_code": "8387",
+    "company_name": "株式会社四国銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2021-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2024-06-27",
+    "doc_id": "S100TSRR"
+  },
+  "financials": {
+    "ordinary_income": 9482000000,
+    "net_income": 6641000000,
+    "comprehensive_income": 22508000000,
+    "eps": 156.8,
+    "eps_diluted": 156.53,
+    "dps": 30,
+    "operating_cf": 224249000000,
+    "investing_cf": -128306000000,
+    "financing_cf": -2284000000,
+    "net_assets": 158537000000,
+    "total_assets": 3330943000000,
+    "bps": 3810.73,
+    "cash_end": 327645000000,
+    "equity_ratio": 0.0475,
+    "roe": 0.0448,
+    "per": 4.98,
+    "ordinary_revenue": 41502000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03590-000_2024-03-31_01_2024-06-27.csv",
+    "parser_version": "0.1.3"
+  }
+}

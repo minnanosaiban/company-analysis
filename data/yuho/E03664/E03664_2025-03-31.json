@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "edinet_code": "E03664",
+    "sec_code": "8416",
+    "company_name": "株式会社高知銀行",
+    "accounting_standard": "JP",
+    "is_consolidated": true,
+    "fiscal_year_end": "2025-03-31",
+    "period_type": "FY",
+    "is_amendment": false,
+    "filing_date": "2025-06-24",
+    "doc_id": "S100W2YX"
+  },
+  "financials": {
+    "ordinary_income": 1224000000,
+    "net_income": 860000000,
+    "comprehensive_income": -7388000000,
+    "eps": 73.43,
+    "eps_diluted": 51.95,
+    "dps": 25,
+    "operating_cf": 25860000000,
+    "investing_cf": 6279000000,
+    "financing_cf": -413000000,
+    "net_assets": 54158000000,
+    "total_assets": 1153492000000,
+    "bps": 4347.89,
+    "cash_end": 94306000000,
+    "equity_ratio": 0.0439,
+    "roe": 0.0157,
+    "per": 10.86,
+    "income_tax_expense": 68000000,
+    "depreciation": 931000000,
+    "capex_ppe": -239000000,
+    "capex_intangible": -307000000,
+    "ppe": 15669000000,
+    "intangible_assets": 713000000,
+    "treasury_stock": -206000000,
+    "noncontrolling_interests": 3456000000,
+    "ordinary_revenue": 23479000000
+  },
+  "segments": [],
+  "_source": {
+    "format": "edinet-xbrl-csv",
+    "csv_file": "jpcrp030000-asr-001_E03664-000_2025-03-31_01_2025-06-24.csv",
+    "parser_version": "0.1.3"
+  }
+}
